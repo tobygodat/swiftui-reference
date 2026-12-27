@@ -1,0 +1,108 @@
+{
+ "case": "EffectFrames",
+ "scenario": "main",
+ "sourceSha256": "82deaa22da6fda4147abd29dd6856a6d38458b2d91249503061e314ddda54b7e",
+ "stepsSha256": "c1c65ba60bd0971657b508f18ecc9a3e754ccc76cf13b1d3bfb0417857cea9f4",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:50:08Z", "seconds": 13.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083191668", "commit": "73eb0d9f64a9006c434262a553807c751fdd22fe", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "text", "label": "taps 0", "value": "", "enabled": true, "frame": [177, 102.33, 48, 20.33]},
+    {"kind": "element", "label": "a beside", "value": "", "enabled": true, "frame": [201, 142.67, 40, 40]},
+    {"kind": "element", "label": "a offset", "value": "", "enabled": true, "frame": [171, 147.67, 40, 40]},
+    {"kind": "element", "label": "b back", "value": "", "enabled": true, "frame": [171, 202.67, 60, 30]},
+    {"kind": "element", "label": "b behind", "value": "", "enabled": true, "frame": [171, 210.67, 60, 30]},
+    {"kind": "element", "label": "c scaled", "value": "", "enabled": true, "frame": [181, 232.67, 80, 80]},
+    {"kind": "element", "label": "d turned", "value": "", "enabled": true, "frame": [191, 282.67, 20, 80]},
+    {"kind": "element", "label": "e slanted", "value": "", "enabled": true, "frame": [128.57, 352.67, 84.85, 84.85]},
+    {"kind": "element", "label": "f placed", "value": "", "enabled": true, "frame": [40, 452.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 245.67, 35.67, 20.33]},
+    {"kind": "text", "label": "taps 0", "value": "", "enabled": true, "frame": [177, 285.83, 48, 20.33]},
+    {"kind": "element", "label": "a over", "value": "", "enabled": true, "frame": [221, 326.33, 30, 30]},
+    {"kind": "element", "label": "a base", "value": "", "enabled": true, "frame": [151, 326.33, 100, 60]},
+    {"kind": "element", "label": "b base", "value": "", "enabled": true, "frame": [151, 406.33, 100, 60]},
+    {"kind": "element", "label": "b fills", "value": "", "enabled": true, "frame": [161, 416.33, 80, 40]},
+    {"kind": "element", "label": "c wide", "value": "", "enabled": true, "frame": [101, 471.33, 200, 60]},
+    {"kind": "element", "label": "d shadow", "value": "", "enabled": true, "frame": [151, 536.33, 100, 30]},
+    {"kind": "element", "label": "e clipped", "value": "", "enabled": true, "frame": [151, 586.33, 100, 30]},
+    {"kind": "element", "label": "f beside", "value": "", "enabled": true, "frame": [207, 636.33, 40, 20]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 219, 35.67, 20.33]},
+    {"kind": "text", "label": "taps 0", "value": "", "enabled": true, "frame": [177, 259.33, 48, 20.33]},
+    {"kind": "text", "label": "half", "value": "", "enabled": true, "frame": [186.83, 299.67, 28.33, 20.33]},
+    {"kind": "text", "label": "faint", "value": "", "enabled": true, "frame": [184.17, 340, 33.67, 20.33]},
+    {"kind": "text", "label": "flat", "value": "", "enabled": true, "frame": [201.17, 471.17, 0, 0]},
+    {"kind": "text", "label": "outside", "value": "", "enabled": true, "frame": [1172.83, 501.33, 56.33, 20.33]},
+    {"kind": "button", "label": "Faint button", "value": "", "enabled": true, "frame": [155.67, 541.67, 91, 20.33]},
+    {"kind": "button", "label": "Moved button", "value": "", "enabled": true, "frame": [188, 622.33, 106, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Faint button"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 219, 35.67, 20.33]},
+    {"kind": "text", "label": "taps 1", "value": "", "enabled": true, "frame": [178.5, 259.33, 45, 20.33]},
+    {"kind": "text", "label": "half", "value": "", "enabled": true, "frame": [186.83, 299.67, 28.33, 20.33]},
+    {"kind": "text", "label": "faint", "value": "", "enabled": true, "frame": [184.17, 340, 33.67, 20.33]},
+    {"kind": "text", "label": "flat", "value": "", "enabled": true, "frame": [201.17, 471.17, 0, 0]},
+    {"kind": "text", "label": "outside", "value": "", "enabled": true, "frame": [1172.83, 501.33, 56.33, 20.33]},
+    {"kind": "button", "label": "Faint button", "value": "", "enabled": true, "frame": [155.67, 541.67, 91, 20.33]},
+    {"kind": "button", "label": "Moved button", "value": "", "enabled": true, "frame": [188, 622.33, 106, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Moved button"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 219, 35.67, 20.33]},
+    {"kind": "text", "label": "taps 101", "value": "", "enabled": true, "frame": [169.67, 259.33, 62.67, 20.33]},
+    {"kind": "text", "label": "half", "value": "", "enabled": true, "frame": [186.83, 299.67, 28.33, 20.33]},
+    {"kind": "text", "label": "faint", "value": "", "enabled": true, "frame": [184.17, 340, 33.67, 20.33]},
+    {"kind": "text", "label": "flat", "value": "", "enabled": true, "frame": [201.17, 471.17, 0, 0]},
+    {"kind": "text", "label": "outside", "value": "", "enabled": true, "frame": [1172.83, 501.33, 56.33, 20.33]},
+    {"kind": "button", "label": "Faint button", "value": "", "enabled": true, "frame": [155.67, 541.67, 91, 20.33]},
+    {"kind": "button", "label": "Moved button", "value": "", "enabled": true, "frame": [188, 622.33, 106, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 380.33, 35.67, 20.33]},
+    {"kind": "text", "label": "taps 101", "value": "", "enabled": true, "frame": [169.67, 420.67, 62.67, 20.33]},
+    {"kind": "text", "label": "under", "value": "", "enabled": true, "frame": [178.83, 461, 44.33, 20.33]},
+    {"kind": "text", "label": "over", "value": "", "enabled": true, "frame": [184.33, 461, 33.33, 20.33]},
+    {"kind": "text", "label": "done", "value": "", "enabled": true, "frame": [181.67, 501.33, 38.67, 20.33]}
+   ]
+  }
+ ]
+}

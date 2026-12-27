@@ -1,0 +1,37 @@
+{
+ "case": "TextSides",
+ "scenario": "main",
+ "sourceSha256": "237b37ab90e39119638f7a1230a606888b7583408f5ab60ef537a03859c96fcf",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:52:24Z", "seconds": 16.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083191668", "commit": "73eb0d9f64a9006c434262a553807c751fdd22fe", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "alone: full leading leading",
+    "leading: full leading leading",
+    "center: full center center",
+    "trailing: full trailing trailing",
+    "trailing in a wide frame: full trailing trailing",
+    "center in a wide frame: full center center",
+    "inner wins: full trailing trailing",
+    "stack: full trailing trailing",
+    "stack alignment: full leading leading trailing",
+    "wrapped: full leading leading",
+    "wrapped trailing: full trailing trailing"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "sides", "value": "", "enabled": true, "frame": [181, 440.83, 40, 20.33]}
+   ]
+  }
+ ]
+}

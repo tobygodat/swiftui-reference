@@ -1,0 +1,79 @@
+{
+ "case": "ProgressFrames",
+ "scenario": "main",
+ "sourceSha256": "7cdf04eee71a436ad70236885dea21d148939abd47efcfa722a3d0f5e846ae5b",
+ "stepsSha256": "da65c2afdf2bf647af6a3bd18fab45104ab3695f45937bc9c08becc7599e762d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:51:07Z", "seconds": 32.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083191668", "commit": "73eb0d9f64a9006c434262a553807c751fdd22fe", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 289.67, 35.67, 20.33]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [181.33, 322, 39.33, 20.33]},
+    {"kind": "element", "label": "a spinner", "value": "", "enabled": true, "frame": [191, 354.33, 20, 20]},
+    {"kind": "element", "label": "b titled", "value": "", "enabled": true, "frame": [170.67, 386.33, 60.67, 46.67]},
+    {"kind": "element", "label": "Loading", "value": "1", "enabled": true, "frame": [170.67, 386.33, 60.67, 46.72]},
+    {"kind": "element", "label": "c bar", "value": "", "enabled": true, "frame": [0, 445, 402, 4]},
+    {"kind": "element", "label": "d of two", "value": "", "enabled": true, "frame": [0, 461, 402, 4]},
+    {"kind": "element", "label": "e titled bar", "value": "", "enabled": true, "frame": [0, 477, 402, 28.33]},
+    {"kind": "element", "label": "Copying", "value": "25%", "enabled": true, "frame": [0, 477.05, 402, 28.28]},
+    {"kind": "element", "label": "f labels", "value": "", "enabled": true, "frame": [0, 517.33, 402, 46.67]},
+    {"kind": "element", "label": "Files, one of four", "value": "25%", "enabled": true, "frame": [0, 517.38, 402, 46.67]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [0, 576.05, 32.67, 20.33]},
+    {"kind": "element", "label": "g in a row", "value": "", "enabled": true, "frame": [40.67, 576.33, 20, 20]},
+    {"kind": "element", "label": "g bar", "value": "", "enabled": true, "frame": [68.67, 584.33, 333.33, 4]},
+    {"kind": "element", "label": "h narrow", "value": "", "enabled": true, "frame": [151, 608.33, 100, 4]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "More"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 289.67, 35.67, 20.33]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [181.33, 322, 39.33, 20.33]},
+    {"kind": "element", "label": "a spinner", "value": "", "enabled": true, "frame": [191, 354.33, 20, 20]},
+    {"kind": "element", "label": "b titled", "value": "", "enabled": true, "frame": [170.67, 386.33, 60.67, 46.67]},
+    {"kind": "element", "label": "Loading", "value": "1", "enabled": true, "frame": [170.67, 386.33, 60.67, 46.72]},
+    {"kind": "element", "label": "c bar", "value": "", "enabled": true, "frame": [0, 445, 402, 4]},
+    {"kind": "element", "label": "d of two", "value": "", "enabled": true, "frame": [0, 461, 402, 4]},
+    {"kind": "element", "label": "e titled bar", "value": "", "enabled": true, "frame": [0, 477, 402, 28.33]},
+    {"kind": "element", "label": "Copying", "value": "75%", "enabled": true, "frame": [0, 477.05, 402, 28.28]},
+    {"kind": "element", "label": "f labels", "value": "", "enabled": true, "frame": [0, 517.33, 402, 46.67]},
+    {"kind": "element", "label": "Files, one of four", "value": "75%", "enabled": true, "frame": [0, 517.38, 402, 46.67]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [0, 576.05, 32.67, 20.33]},
+    {"kind": "element", "label": "g in a row", "value": "", "enabled": true, "frame": [40.67, 576.33, 20, 20]},
+    {"kind": "element", "label": "g bar", "value": "", "enabled": true, "frame": [68.67, 584.33, 333.33, 4]},
+    {"kind": "element", "label": "h narrow", "value": "", "enabled": true, "frame": [151, 608.33, 100, 4]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 270.67, 35.67, 20.33]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [181.33, 303, 39.33, 20.33]},
+    {"kind": "element", "label": "a large", "value": "", "enabled": true, "frame": [182.67, 335.33, 37, 37]},
+    {"kind": "element", "label": "b scaled", "value": "", "enabled": true, "frame": [191, 384.33, 20, 20]},
+    {"kind": "element", "label": "c no value", "value": "", "enabled": true, "frame": [191, 416.33, 20, 20]},
+    {"kind": "element", "label": "d circular", "value": "", "enabled": true, "frame": [191, 448.33, 20, 20]},
+    {"kind": "element", "label": "e linear", "value": "", "enabled": true, "frame": [0, 480.33, 402, 4]},
+    {"kind": "element", "label": "f too much", "value": "", "enabled": true, "frame": [0, 496.33, 402, 4]},
+    {"kind": "element", "label": "Wait", "value": "1", "enabled": true, "frame": [184.17, 512.33, 33.67, 46.88]},
+    {"kind": "element", "label": "g label", "value": "", "enabled": true, "frame": [184.33, 512.33, 33.67, 47]},
+    {"kind": "element", "label": "h frame", "value": "", "enabled": true, "frame": [0, 571.33, 402, 60]}
+   ]
+  }
+ ]
+}

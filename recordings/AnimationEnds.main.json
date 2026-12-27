@@ -1,0 +1,306 @@
+{
+ "case": "AnimationEnds",
+ "scenario": "main",
+ "sourceSha256": "4addb591af488a20e7a04928be3655129c4728e9b97495c360d0839dfb5c5463",
+ "stepsSha256": "91bb958c423706662a92c05582da6e8aac4f8aeb10975749601756ba5a2293c3",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:49:55Z", "seconds": 48.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083191668", "commit": "73eb0d9f64a9006c434262a553807c751fdd22fe", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "on false, count 0, loaded true", "value": "", "enabled": true, "frame": [90.17, 259.5, 221.67, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "off", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [191, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [181, 622.33, 40, 20]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Plain"],
+   "printed": [
+    "plain after true"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 0, loaded true", "value": "", "enabled": true, "frame": [93, 259.5, 216, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Result"],
+   "printed": [
+    "result count 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 1, loaded true", "value": "", "enabled": true, "frame": [94.17, 259.5, 213.67, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Completion"],
+   "printed": [
+    "in body 2",
+    "after call 2",
+    "completed 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 12, loaded true", "value": "", "enabled": true, "frame": [89.17, 259.5, 223.67, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Empty completion"],
+   "printed": [
+    "after empty call",
+    "completed with no change"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 12, loaded true", "value": "", "enabled": true, "frame": [89.17, 259.5, 223.67, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "No animation"],
+   "printed": [
+    "nil 13"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 13, loaded true", "value": "", "enabled": true, "frame": [89.17, 259.5, 223.67, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Throws"],
+   "printed": [
+    "caught, count 14"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 14, loaded true", "value": "", "enabled": true, "frame": [89, 259.5, 224, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Transaction"],
+   "printed": [
+    "transaction 15"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 15, loaded true", "value": "", "enabled": true, "frame": [89.33, 259.5, 223.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Show"],
+   "printed": [
+    "appeared"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 15, loaded true", "value": "", "enabled": true, "frame": [89.33, 243.33, 223.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 275.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 308, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 340.33, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 372.67, 137.67, 20.33]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 405, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 437.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 469.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 502, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 534.33, 402, 28]},
+    {"kind": "text", "label": "moved in", "value": "", "enabled": true, "frame": [166.5, 574.33, 69, 20.33]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 606.67, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 638.67, 80, 20]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["expect", "moved in"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 15, loaded true", "value": "", "enabled": true, "frame": [89.33, 243.33, 223.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 275.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 308, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 340.33, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 372.67, 137.67, 20.33]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 405, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 437.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 469.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 502, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 534.33, 402, 28]},
+    {"kind": "text", "label": "moved in", "value": "", "enabled": true, "frame": [166.5, 574.33, 69, 20.33]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 606.67, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 638.67, 80, 20]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Show"],
+   "printed": [
+    "disappeared"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 15, loaded true", "value": "", "enabled": true, "frame": [89.33, 259.5, 223.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["absent", "moved in"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "on true, count 15, loaded true", "value": "", "enabled": true, "frame": [89.33, 259.5, 223.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [241, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [161, 622.33, 80, 20]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Bound"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "on false, count 15, loaded true", "value": "", "enabled": true, "frame": [86.5, 259.5, 229, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "off", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [191, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [181, 622.33, 40, 20]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["value", "Bound", "off"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "on false, count 15, loaded true", "value": "", "enabled": true, "frame": [86.5, 259.5, 229, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 292, 36.67, 20.33]},
+    {"kind": "button", "label": "Result", "value": "", "enabled": true, "frame": [177.33, 324.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Completion", "value": "", "enabled": true, "frame": [157.33, 356.67, 87.67, 20.33]},
+    {"kind": "button", "label": "Empty completion", "value": "", "enabled": true, "frame": [132.33, 389, 137.67, 20]},
+    {"kind": "button", "label": "No animation", "value": "", "enabled": true, "frame": [151, 421, 100.33, 20.33]},
+    {"kind": "button", "label": "Throws", "value": "", "enabled": true, "frame": [173, 453.33, 56, 20.33]},
+    {"kind": "button", "label": "Transaction", "value": "", "enabled": true, "frame": [156.67, 485.67, 89, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 518, 42, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "off", "enabled": true, "frame": [0, 550.33, 402, 28]},
+    {"kind": "element", "label": "slides", "value": "", "enabled": true, "frame": [191, 590.33, 20, 20]},
+    {"kind": "element", "label": "grows", "value": "", "enabled": true, "frame": [181, 622.33, 40, 20]}
+   ]
+  }
+ ]
+}
