@@ -7,6 +7,7 @@ compare.py RECORDINGS OTHERS   two recordings, or two folders of them, apart fro
 Exit 0 when they agree, 1 when they differ, 2 when they cannot be compared.
 """
 import json, sys
+from collections import Counter
 from itertools import groupby
 from pathlib import Path
 
@@ -74,8 +75,22 @@ def settle_order(lines, text=lambda line: line):
     return result
 
 
+def drop_extra(lines, steps):
+    """Leave out lines that Apple prints only in some runs, where the recording allows them."""
+    kept, sure, index = [], [line for step in steps for line in step["printed"]], 0
+    extra = Counter(line for step in steps for line in step.get("sometimes", []))
+    for line in lines:
+        if index < len(sure) and line == sure[index]:
+            index += 1
+        elif extra[line]:
+            extra[line] -= 1
+            continue
+        kept.append(line)
+    return kept
+
+
 def compare_lines(lines, recording):
-    lines = settle_order(lines)
+    lines = settle_order(drop_extra(lines, recording["steps"]))
     apple = settle_order([(s, line) for s in recording["steps"] for line in s["printed"]], lambda pair: pair[1])
     for index in range(max(len(lines), len(apple))):
         a = lines[index] if index < len(lines) else None
@@ -108,6 +123,13 @@ def first_value_difference(a, b, path=""):
     return None
 
 
+def compare_recordings(first, second):
+    for a, b in zip(first["steps"], second["steps"]):
+        if "sometimes" in a and "sometimes" not in b:
+            b["printed"], b["sometimes"] = drop_extra(b["printed"], [a]), a["sometimes"]
+    return first_value_difference(first, second)
+
+
 def compare_folders(first, second):
     a, b = ({p.name: p for p in folder.glob("*.json")} for folder in (first, second))
     if not a and not b:
@@ -117,7 +139,7 @@ def compare_folders(first, second):
         if name not in a or name not in b:
             found = f"only in {first if name in a else second}"
         else:
-            found = first_value_difference(json.loads(a[name].read_text()), json.loads(b[name].read_text()))
+            found = compare_recordings(json.loads(a[name].read_text()), json.loads(b[name].read_text()))
         if found:
             differ = True
             print(f"{name}: {found}")
@@ -137,7 +159,7 @@ def main(first, second):
     if isinstance(trace, dict) and "frames" in trace:
         return compare_trace(trace, recording)
     if isinstance(trace, dict) and "stepsSha256" in trace:
-        return first_value_difference(trace, recording), "The recordings agree"
+        return compare_recordings(trace, recording), "The recordings agree"
     return compare_lines(first.read_text().splitlines(), recording)
 
 

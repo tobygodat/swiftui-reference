@@ -101,7 +101,9 @@ def write(path, recording):
     steps = []
     for step in recording["steps"]:
         fields = [f"   {one(k)}: {one(step[k])}" for k in ("step", "command", "error") if k in step]
-        for key in ("printed", "nodes"):
+        for key in ("printed", "sometimes", "nodes"):
+            if key not in step:
+                continue
             rows = ",\n".join(f"    {one({k: row[k] for k in order} if key == 'nodes' else row)}" for row in step[key])
             fields.append(f"   {one(key)}: [" + (f"\n{rows}\n   ]" if rows else "]"))
         steps.append("  {\n" + ",\n".join(fields) + "\n  }")

@@ -48,7 +48,7 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 | `["absent", "2 prints"]` | Fails if the text is on the screen |
 | `["value", "Open", "on"]` | Fails unless the toggle or field has that value |
 
-Use `print` to record events, counts and values. Start a line with `~` when Apple does not keep a fixed order: neighbouring `~` lines are sorted before they are saved or compared. Apple sometimes evaluates a `body` more often than it needs to. If a count changes between runs, print only the first evaluation, as `ListRows` does.
+Use `print` to record events, counts and values. Start a line with `~` when Apple does not keep a fixed order: neighbouring `~` lines are sorted before they are saved or compared. Apple sometimes evaluates a `body` that it skips in another run. For a case about that, record it several times and join the runs with `python3 merge.py recordings run1 run2 run3`: lines only some runs printed go in `sometimes`, and a comparison accepts them or their absence. Otherwise print only the first evaluation, as `ListRows` does.
 
 ## Read a recording
 
