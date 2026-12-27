@@ -1,0 +1,84 @@
+{
+ "case": "SmallForms",
+ "scenario": "main",
+ "sourceSha256": "d5c1d053f26ea7aaae639ff227a597f3963ce8b74faefdb3bc915e0ac32122cd",
+ "stepsSha256": "ae91a66529b7e55dd85741364575921ca03093c3b4a20d82e42ce3bf46134279",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T19:39:42Z", "seconds": 60.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52159863220", "commit": "8f8ad79d9e3e236ef527015593f2458a6a048e08", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ab", "value": "", "enabled": true, "frame": [175.33, 305, 21.33, 20.33]},
+    {"kind": "text", "label": "Cd", "value": "", "enabled": true, "frame": [204.67, 305, 22, 20.33]},
+    {"kind": "text", "label": "Ef", "value": "", "enabled": true, "frame": [178.17, 337.33, 15.67, 20.33]},
+    {"kind": "text", "label": "Gh", "value": "", "enabled": true, "frame": [201.83, 337.33, 22, 20.33]},
+    {"kind": "text", "label": "10", "value": "", "enabled": true, "frame": [179, 369.67, 34, 36]},
+    {"kind": "text", "label": "Wifi", "value": "", "enabled": true, "frame": [130, 421.5, 29.33, 20.33]},
+    {"kind": "button", "label": "Wireless", "value": "1", "enabled": true, "frame": [167.33, 417.67, 61, 28]},
+    {"kind": "toggle", "label": "", "value": "on", "enabled": true, "frame": [167.33, 417.67, 63, 28]},
+    {"kind": "text", "label": "after", "value": "", "enabled": true, "frame": [236.33, 421.5, 35.67, 20.33]},
+    {"kind": "text", "label": "Pick", "value": "", "enabled": true, "frame": [119.5, 464.67, 32.33, 20.33]},
+    {"kind": "button", "label": "Size, Small", "value": "", "enabled": true, "frame": [160, 457.67, 82, 34.33]},
+    {"kind": "text", "label": "next", "value": "", "enabled": true, "frame": [249.83, 464.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Plain, 7", "value": "", "enabled": true, "frame": [0, 504, 402, 20.33]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [0, 536.33, 402, 28.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 576.67, 29.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Wireless"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ab", "value": "", "enabled": true, "frame": [175.33, 305, 21.33, 20.33]},
+    {"kind": "text", "label": "Cd", "value": "", "enabled": true, "frame": [204.67, 305, 22, 20.33]},
+    {"kind": "text", "label": "Ef", "value": "", "enabled": true, "frame": [178.17, 337.33, 15.67, 20.33]},
+    {"kind": "text", "label": "Gh", "value": "", "enabled": true, "frame": [201.83, 337.33, 22, 20.33]},
+    {"kind": "text", "label": "10", "value": "", "enabled": true, "frame": [179, 369.67, 34, 36]},
+    {"kind": "text", "label": "Wifi", "value": "", "enabled": true, "frame": [130, 421.5, 29.33, 20.33]},
+    {"kind": "button", "label": "Wireless", "value": "0", "enabled": true, "frame": [167.33, 417.67, 61, 28]},
+    {"kind": "toggle", "label": "", "value": "off", "enabled": true, "frame": [167.33, 417.67, 63, 28]},
+    {"kind": "text", "label": "after", "value": "", "enabled": true, "frame": [236.33, 421.5, 35.67, 20.33]},
+    {"kind": "text", "label": "Pick", "value": "", "enabled": true, "frame": [119.5, 464.67, 32.33, 20.33]},
+    {"kind": "button", "label": "Size, Small", "value": "", "enabled": true, "frame": [160, 457.67, 82, 34.33]},
+    {"kind": "text", "label": "next", "value": "", "enabled": true, "frame": [249.83, 464.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Plain, 7", "value": "", "enabled": true, "frame": [0, 504, 402, 20.33]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [0, 536.33, 402, 28.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 576.67, 29.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "More"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ab", "value": "", "enabled": true, "frame": [175.33, 294.83, 21.33, 20.33]},
+    {"kind": "text", "label": "Cd", "value": "", "enabled": true, "frame": [204.67, 294.83, 22, 20.33]},
+    {"kind": "text", "label": "Ef", "value": "", "enabled": true, "frame": [178.17, 327.17, 15.67, 20.33]},
+    {"kind": "text", "label": "Gh", "value": "", "enabled": true, "frame": [201.83, 327.17, 22, 20.33]},
+    {"kind": "text", "label": "10", "value": "", "enabled": true, "frame": [179, 359.5, 34, 36]},
+    {"kind": "text", "label": "Wifi", "value": "", "enabled": true, "frame": [130, 411.33, 29.33, 20.33]},
+    {"kind": "button", "label": "Wireless", "value": "0", "enabled": true, "frame": [167.33, 407.67, 61, 28]},
+    {"kind": "toggle", "label": "", "value": "off", "enabled": true, "frame": [167.33, 407.67, 63, 28]},
+    {"kind": "text", "label": "after", "value": "", "enabled": true, "frame": [236.33, 411.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Pick", "value": "", "enabled": true, "frame": [119.5, 454.5, 32.33, 20.33]},
+    {"kind": "button", "label": "Size, Small", "value": "", "enabled": true, "frame": [160, 447.67, 82, 34.33]},
+    {"kind": "text", "label": "next", "value": "", "enabled": true, "frame": [249.83, 454.5, 32.67, 20.33]},
+    {"kind": "text", "label": "Plain, 7", "value": "", "enabled": true, "frame": [0, 493.83, 402, 20.33]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [0, 526, 402, 28.67]},
+    {"kind": "text", "label": "Inside", "value": "", "enabled": true, "frame": [178.33, 554.5, 45.33, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 586.83, 29.33, 20.33]}
+   ]
+  }
+ ]
+}

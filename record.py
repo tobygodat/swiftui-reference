@@ -113,7 +113,7 @@ def start_finger(device, folder):
         ["xcodebuild", "test", "-project", str(ROOT / "finger/Finger.xcodeproj"), "-scheme", "Finger",
          "-destination", f"id={device}", "-derivedDataPath", str(folder / "build")],
         stdout=log, stderr=subprocess.STDOUT, env={**os.environ, "TEST_RUNNER_FINGER": str(folder)})
-    end = time.time() + 600
+    end = time.time() + 1200
     while not (folder / "ready").exists():
         if finger.poll() is not None or time.time() > end:
             finger.kill()
