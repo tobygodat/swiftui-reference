@@ -1,0 +1,37 @@
+{
+  "main": [
+    ["tap", "auto"],
+    ["tap", "Clear"],
+    ["tap", "large"],
+    ["tap", "Clear"],
+    ["tap", "inline"],
+    ["tap", "Clear"],
+    ["tap", "untitled"],
+    ["tap", "Clear"],
+    ["tap", "hidden back"],
+    ["tap", "Clear"],
+    ["tap", "hidden bar"],
+    ["tap", "Clear"],
+    ["tap", "toolbar hidden"],
+    ["tap", "Clear"],
+    ["tap", "two"],
+    ["tap", "Clear"],
+    ["tap", "two inner"],
+    ["tap", "Clear"],
+    ["tap", "list"],
+    ["tap", "Clear"],
+    ["tap", "plain list"],
+    ["tap", "Clear"],
+    ["tap", "long"],
+    ["tap", "Clear"]
+  ],
+  "inline": [
+    ["tap", "Mode"],
+    ["tap", "auto"],
+    ["tap", "Clear"],
+    ["tap", "large"],
+    ["tap", "Clear"],
+    ["tap", "untitled"],
+    ["tap", "Clear"]
+  ]
+}
