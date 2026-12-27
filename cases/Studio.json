@@ -1,0 +1,4 @@
+{
+  "add": [["expect", "0 prints"], ["tap", "Add"], ["tap", "Add"], ["expect", "2 prints"], ["tap", "Clear"], ["expect", "0 prints"]],
+  "fresh": [["expect", "0 prints"], ["tap", "Add"], ["expect", "1 prints"]]
+}

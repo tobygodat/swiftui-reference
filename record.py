@@ -1,0 +1,176 @@
+#!/usr/bin/env python3
+"""Build each case with Apple's tools, run it in the iOS Simulator and write its recordings. Needs a Mac."""
+import argparse, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tempfile, time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+RUNTIME = os.environ.get("RUNTIME", "27.2")
+DEVICE = "iPhone-17-Pro"
+SDK = "iphonesimulator"
+
+
+def out(*args, **kw):
+    return subprocess.run([str(a) for a in args], check=True, text=True, stdout=subprocess.PIPE, **kw).stdout.strip()
+
+
+def sha(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def is_view(source):
+    return bool(re.search(r"^@main\b|:\s*View\b", source, re.M))
+
+
+def build(source, work, sdk):
+    """Return the program, its Swift language mode and, when Swift 6 mode rejected it, the errors."""
+    name, text = source.stem, source.read_text()
+    folder = work / name
+    folder.mkdir()
+    files, flags = [source], []
+    if is_view(text):
+        flags = ["-parse-as-library"]
+        files += [ROOT / "recorder/Recorder.swift", work / "start.o"]
+        if not re.search(r"^@main\b", text, re.M):
+            root = re.findall(r"^struct (\w+)\s*:\s*View\b", text, re.M)[-1]
+            entry = folder / "Entry.swift"
+            entry.write_text("import SwiftUI\n@main struct CaseEntry: App {\n"
+                             f"    var body: some Scene {{ WindowGroup {{ {root}() }} }}\n}}\n")
+            files.append(entry)
+    rejected = []
+    for mode in (6, 5):
+        command = ["xcrun", "--sdk", SDK, "swiftc", "-swift-version", mode, "-target", f"arm64-apple-ios{RUNTIME}-simulator",
+                   "-sdk", sdk, "-module-name", f"Case{name}", "-module-cache-path", work / "modules",
+                   *flags, *files, "-o", folder / name]
+        done = subprocess.run([str(c) for c in command], text=True, capture_output=True)
+        if done.returncode == 0:
+            break
+        errors = list(dict.fromkeys(re.findall(r"error: (.*)", done.stderr)))
+        if mode == 5:
+            raise SystemExit(f"{name} does not compile:\n{done.stderr}")
+        rejected = errors
+    if is_view(text):
+        app = work / f"{name}.app"
+        app.mkdir()
+        shutil.move(folder / name, app / name)
+        (app / "Info.plist").write_bytes(plistlib.dumps({
+            "CFBundleExecutable": name, "CFBundleIdentifier": f"reference.{name}", "CFBundleName": name,
+            "CFBundlePackageType": "APPL", "CFBundleShortVersionString": "1", "CFBundleVersion": "1",
+            "MinimumOSVersion": RUNTIME, "UILaunchScreen": {}}))
+        return app, mode, rejected
+    return folder / name, mode, rejected
+
+
+def play(sim, program, steps, limit):
+    if program.suffix != ".app":
+        if steps:
+            raise SystemExit(f"{program.name} has no view, so its steps must be empty")
+        done = subprocess.run([*sim("spawn"), str(program)], text=True, capture_output=True, timeout=limit,
+                              env={**os.environ, "SIMCTL_CHILD_TZ": "UTC"})
+        step = {"step": 0, "printed": done.stdout.splitlines(), "nodes": []}
+        if done.returncode:
+            step["error"] = f"exit {done.returncode}"
+            print(done.stderr[-3000:], file=sys.stderr)
+        return {"steps": [step]}
+    bundle = f"reference.{program.stem}"
+    subprocess.run([*sim("uninstall"), bundle], capture_output=True)
+    out(*sim("install"), program)
+    documents = Path(out(*sim("get_app_container"), bundle, "data")) / "Documents"
+    out(*sim("launch"), bundle, env={**os.environ, "SIMCTL_CHILD_TZ": "UTC", "SIMCTL_CHILD_STEPS": json.dumps(steps)})
+    end = time.time() + limit
+    while time.time() < end:
+        if (documents / "result.json").exists():
+            return json.loads((documents / "result.json").read_text())
+        time.sleep(0.2)
+    printed = documents / "printed.txt"
+    lines = printed.read_text().splitlines() if printed.exists() else []
+    return {"steps": [{"step": 0, "printed": lines, "nodes": [], "error": f"no result after {limit} s"}]}
+
+
+def write(path, recording):
+    def one(value):
+        return json.dumps(value, ensure_ascii=False)
+    lines = [f" {one(k)}: {one(v)}" for k, v in recording.items() if k != "steps"]
+    steps = []
+    for step in recording["steps"]:
+        fields = [f"   {one(k)}: {one(step[k])}" for k in ("step", "command", "error") if k in step]
+        for key in ("printed", "nodes"):
+            rows = ",\n".join(f"    {one(row)}" for row in step[key])
+            fields.append(f"   {one(key)}: [" + (f"\n{rows}\n   ]" if rows else "]"))
+        steps.append("  {\n" + ",\n".join(fields) + "\n  }")
+    lines.append(' "steps": [\n' + ",\n".join(steps) + "\n ]")
+    path.write_text("{\n" + ",\n".join(lines) + "\n}\n")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("cases", nargs="*", help="case names; all of them by default")
+    parser.add_argument("--out", type=Path, default=ROOT / "recordings")
+    parser.add_argument("--steps", type=Path, default=ROOT / "cases", help="folder with the steps files")
+    parser.add_argument("--limit", type=int, default=120, help="seconds for one scenario")
+    args = parser.parse_args()
+    plans = sorted(p for p in args.steps.glob("*.json") if not args.cases or p.stem in args.cases)
+    if not plans or set(args.cases) - {p.stem for p in plans}:
+        raise SystemExit("No steps file for " + (", ".join(args.cases) or str(args.steps)))
+    args.out.mkdir(parents=True, exist_ok=True)
+
+    work = Path(tempfile.mkdtemp())
+    sdk = out("xcrun", "--sdk", SDK, "--show-sdk-path")
+    out("xcrun", "--sdk", SDK, "clang", "-target", f"arm64-apple-ios{RUNTIME}-simulator", "-isysroot", sdk,
+        "-fobjc-arc", "-c", ROOT / "recorder/start.m", "-o", work / "start.o")
+    xcode = out("xcodebuild", "-version").split()
+    runtime = next(r for r in json.loads(out("xcrun", "simctl", "list", "runtimes", "-j"))["runtimes"]
+                   if r["identifier"] == "com.apple.CoreSimulator.SimRuntime.iOS-" + RUNTIME.replace(".", "-"))
+    environment = {
+        "xcode": f"{xcode[1]} ({xcode[-1]})",
+        "sdk": SDK + out("xcrun", "--sdk", SDK, "--show-sdk-version"),
+        "swift": re.search(r"Swift version (\S+)", out("xcrun", "swift", "--version", stderr=subprocess.DEVNULL))[1],
+        "runtime": f"iOS {runtime['version']} ({runtime['buildversion']})",
+        "device": DEVICE.replace("-", " "),
+    }
+    print(environment, flush=True)
+
+    devices = work / "devices"
+    devices.mkdir()
+    simctl = ["xcrun", "simctl", "--set", str(devices)]
+    device = out(*simctl, "create", "reference", f"com.apple.CoreSimulator.SimDeviceType.{DEVICE}", runtime["identifier"])
+    sim = lambda verb: [*simctl, verb, device]
+    failed = False
+    try:
+        subprocess.run(sim("boot"), check=True)
+        start = time.time()
+        with ThreadPoolExecutor(3) as pool:
+            built = dict(zip(plans, pool.map(lambda p: build(ROOT / "cases" / f"{p.stem}.swift", work, sdk), plans)))
+        print(f"built {len(plans)} cases in {time.time() - start:.0f} s", flush=True)
+        out(*sim("bootstatus"))
+        for key in ("AccessibilityEnabled", "ApplicationAccessibilityEnabled"):
+            out(*sim("spawn"), "defaults", "write", "com.apple.Accessibility", key, "-bool", "true")
+        for plan, (program, mode, rejected) in built.items():
+            for scenario, steps in json.loads(plan.read_text()).items():
+                start = time.time()
+                result = play(sim, program, steps, args.limit)
+                seconds = round(time.time() - start, 1)
+                recording = {
+                    "case": plan.stem, "scenario": scenario,
+                    "sourceSha256": sha(ROOT / "cases" / f"{plan.stem}.swift"), "stepsSha256": sha(plan),
+                    **environment, "swiftMode": mode, "swift6Errors": rejected,
+                    "window": result.get("window"), "scale": result.get("scale"),
+                    "volatile": {"recordedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "seconds": seconds,
+                                 "run": os.environ.get("RUN_URL"), "commit": os.environ.get("GITHUB_SHA"),
+                                 "image": os.environ.get("ImageVersion")},
+                    "steps": result["steps"]}
+                write(args.out / f"{plan.stem}.{scenario}.json", recording)
+                errors = [s for s in result["steps"] if "error" in s]
+                failed = failed or bool(errors)
+                print(f"{'FAIL' if errors else 'ok  '} {plan.stem}.{scenario} {seconds} s", flush=True)
+                for step in errors:
+                    print(f"     step {step['step']} {step.get('command')}: {step['error']}", flush=True)
+    finally:
+        subprocess.run(sim("shutdown"), capture_output=True)
+        subprocess.run(sim("delete"), capture_output=True)
+        shutil.rmtree(work, ignore_errors=True)
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
