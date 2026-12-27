@@ -1,0 +1,44 @@
+{
+ "case": "IsolationErrors",
+ "scenario": "main",
+ "sourceSha256": "b9b835e28b2e1c2a825d8320d938e8337aac4233fcbf07817b0cc4d2ca197ba1",
+ "stepsSha256": "5761dba3f974dc6e81ee476459dd7d2b9b564fa9c74755ea7ab907ad480b8905",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 5,
+ "swift6Errors": ["memberwise initializer for 'Desk' cannot be both nonisolated and main actor-isolated", "static property 'shared' is not concurrency-safe because it is nonisolated global shared mutable state [#MutableGlobalVariable]"],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:36:52Z", "seconds": 17.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52145052118", "commit": "2bd2c89b471df73a9da113bf40446c1d637720f6", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Lines 0", "value": "", "enabled": true, "frame": [173.5, 429.67, 55, 20.33]},
+    {"kind": "text", "label": "Pages 1", "value": "", "enabled": true, "frame": [171.67, 452, 58.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["expect", "Lines 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Lines 0", "value": "", "enabled": true, "frame": [173.5, 429.67, 55, 20.33]},
+    {"kind": "text", "label": "Pages 1", "value": "", "enabled": true, "frame": [171.67, 452, 58.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["expect", "Pages 1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Lines 0", "value": "", "enabled": true, "frame": [173.5, 429.67, 55, 20.33]},
+    {"kind": "text", "label": "Pages 1", "value": "", "enabled": true, "frame": [171.67, 452, 58.67, 20.33]}
+   ]
+  }
+ ]
+}
