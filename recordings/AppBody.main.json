@@ -1,0 +1,181 @@
+{
+ "case": "AppBody",
+ "scenario": "main",
+ "sourceSha256": "bb7e2e4ff7b61dec78e4156a510c62c09f15a1bb40a9303c24347967bd529c3d",
+ "stepsSha256": "633cd9b87484f694da7bc91e75220fe18e5a20f03a4af162a0f410a0bcd486b1",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:32:02Z", "seconds": 255.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52143611499", "commit": "98b9682f45be21b2db01bc5efbdca0a6e7466841", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "app init",
+    "make shared",
+    "make watched",
+    "app body, state 0 shared 0 watched 0",
+    "root body, state 0 shared 0 watched 0 counter 0",
+    "child body, counter 0",
+    "still body",
+    "root appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "State 0, shared 0, watched 0", "value": "", "enabled": true, "frame": [92.17, 351.5, 217.67, 20.33]},
+    {"kind": "text", "label": "Child 0", "value": "", "enabled": true, "frame": [174.17, 373.83, 53.67, 20.33]},
+    {"kind": "text", "label": "Still", "value": "", "enabled": true, "frame": [187.17, 396.17, 27.67, 20.33]},
+    {"kind": "button", "label": "Counter 0", "value": "", "enabled": true, "frame": [163, 418.67, 76, 20.33]},
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 441, 101.33, 20]},
+    {"kind": "button", "label": "Change shared", "value": "", "enabled": true, "frame": [143.33, 463, 115.67, 20.33]},
+    {"kind": "button", "label": "Change watched", "value": "", "enabled": true, "frame": [137, 485.33, 128.33, 20.33]},
+    {"kind": "button", "label": "Change all", "value": "", "enabled": true, "frame": [161, 507.67, 80, 20.33]},
+    {"kind": "button", "label": "Same state", "value": "", "enabled": true, "frame": [158.33, 530, 85.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Counter 0"],
+   "printed": [
+    "root body, state 0 shared 0 watched 0 counter 1",
+    "child body, counter 1",
+    "counter 0 to 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "State 0, shared 0, watched 0", "value": "", "enabled": true, "frame": [92.17, 351.5, 217.67, 20.33]},
+    {"kind": "text", "label": "Child 1", "value": "", "enabled": true, "frame": [175.5, 373.83, 51, 20.33]},
+    {"kind": "text", "label": "Still", "value": "", "enabled": true, "frame": [187.17, 396.17, 27.67, 20.33]},
+    {"kind": "button", "label": "Counter 1", "value": "", "enabled": true, "frame": [164.33, 418.67, 73.33, 20.33]},
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 441, 101.33, 20]},
+    {"kind": "button", "label": "Change shared", "value": "", "enabled": true, "frame": [143.33, 463, 115.67, 20.33]},
+    {"kind": "button", "label": "Change watched", "value": "", "enabled": true, "frame": [137, 485.33, 128.33, 20.33]},
+    {"kind": "button", "label": "Change all", "value": "", "enabled": true, "frame": [161, 507.67, 80, 20.33]},
+    {"kind": "button", "label": "Same state", "value": "", "enabled": true, "frame": [158.33, 530, 85.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Change state"],
+   "printed": [
+    "app body, state 1 shared 0 watched 0",
+    "root body, state 1 shared 0 watched 0 counter 1",
+    "state 0 to 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "State 1, shared 0, watched 0", "value": "", "enabled": true, "frame": [93.5, 351.5, 215, 20.33]},
+    {"kind": "text", "label": "Child 1", "value": "", "enabled": true, "frame": [175.5, 373.83, 51, 20.33]},
+    {"kind": "text", "label": "Still", "value": "", "enabled": true, "frame": [187.17, 396.17, 27.67, 20.33]},
+    {"kind": "button", "label": "Counter 1", "value": "", "enabled": true, "frame": [164.33, 418.67, 73.33, 20.33]},
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 441, 101.33, 20]},
+    {"kind": "button", "label": "Change shared", "value": "", "enabled": true, "frame": [143.33, 463, 115.67, 20.33]},
+    {"kind": "button", "label": "Change watched", "value": "", "enabled": true, "frame": [137, 485.33, 128.33, 20.33]},
+    {"kind": "button", "label": "Change all", "value": "", "enabled": true, "frame": [161, 507.67, 80, 20.33]},
+    {"kind": "button", "label": "Same state", "value": "", "enabled": true, "frame": [158.33, 530, 85.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Change shared"],
+   "printed": [
+    "app body, state 1 shared 1 watched 0",
+    "root body, state 1 shared 1 watched 0 counter 1",
+    "shared 0 to 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "State 1, shared 1, watched 0", "value": "", "enabled": true, "frame": [94.67, 351.5, 212.67, 20.33]},
+    {"kind": "text", "label": "Child 1", "value": "", "enabled": true, "frame": [175.5, 373.83, 51, 20.33]},
+    {"kind": "text", "label": "Still", "value": "", "enabled": true, "frame": [187.17, 396.17, 27.67, 20.33]},
+    {"kind": "button", "label": "Counter 1", "value": "", "enabled": true, "frame": [164.33, 418.67, 73.33, 20.33]},
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 441, 101.33, 20]},
+    {"kind": "button", "label": "Change shared", "value": "", "enabled": true, "frame": [143.33, 463, 115.67, 20.33]},
+    {"kind": "button", "label": "Change watched", "value": "", "enabled": true, "frame": [137, 485.33, 128.33, 20.33]},
+    {"kind": "button", "label": "Change all", "value": "", "enabled": true, "frame": [161, 507.67, 80, 20.33]},
+    {"kind": "button", "label": "Same state", "value": "", "enabled": true, "frame": [158.33, 530, 85.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Change watched"],
+   "printed": [
+    "root body, state 1 shared 1 watched 1 counter 1",
+    "watched 0 to 1",
+    "app body, state 1 shared 1 watched 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "State 1, shared 1, watched 1", "value": "", "enabled": true, "frame": [96.17, 351.5, 209.67, 20.33]},
+    {"kind": "text", "label": "Child 1", "value": "", "enabled": true, "frame": [175.5, 373.83, 51, 20.33]},
+    {"kind": "text", "label": "Still", "value": "", "enabled": true, "frame": [187.17, 396.17, 27.67, 20.33]},
+    {"kind": "button", "label": "Counter 1", "value": "", "enabled": true, "frame": [164.33, 418.67, 73.33, 20.33]},
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 441, 101.33, 20]},
+    {"kind": "button", "label": "Change shared", "value": "", "enabled": true, "frame": [143.33, 463, 115.67, 20.33]},
+    {"kind": "button", "label": "Change watched", "value": "", "enabled": true, "frame": [137, 485.33, 128.33, 20.33]},
+    {"kind": "button", "label": "Change all", "value": "", "enabled": true, "frame": [161, 507.67, 80, 20.33]},
+    {"kind": "button", "label": "Same state", "value": "", "enabled": true, "frame": [158.33, 530, 85.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Counter 1"],
+   "printed": [
+    "root body, state 1 shared 1 watched 1 counter 2",
+    "child body, counter 2",
+    "counter 1 to 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "State 1, shared 1, watched 1", "value": "", "enabled": true, "frame": [96.17, 351.5, 209.67, 20.33]},
+    {"kind": "text", "label": "Child 2", "value": "", "enabled": true, "frame": [174.33, 373.83, 53.33, 20.33]},
+    {"kind": "text", "label": "Still", "value": "", "enabled": true, "frame": [187.17, 396.17, 27.67, 20.33]},
+    {"kind": "button", "label": "Counter 2", "value": "", "enabled": true, "frame": [163.33, 418.67, 75.67, 20.33]},
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 441, 101.33, 20]},
+    {"kind": "button", "label": "Change shared", "value": "", "enabled": true, "frame": [143.33, 463, 115.67, 20.33]},
+    {"kind": "button", "label": "Change watched", "value": "", "enabled": true, "frame": [137, 485.33, 128.33, 20.33]},
+    {"kind": "button", "label": "Change all", "value": "", "enabled": true, "frame": [161, 507.67, 80, 20.33]},
+    {"kind": "button", "label": "Same state", "value": "", "enabled": true, "frame": [158.33, 530, 85.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Change all"],
+   "printed": [
+    "root body, state 1 shared 2 watched 2 counter 2",
+    "shared 1 to 2",
+    "watched 1 to 2",
+    "app body, state 2 shared 2 watched 2",
+    "root body, state 2 shared 2 watched 2 counter 2",
+    "state 1 to 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "State 2, shared 2, watched 2", "value": "", "enabled": true, "frame": [92.33, 351.5, 217.33, 20.33]},
+    {"kind": "text", "label": "Child 2", "value": "", "enabled": true, "frame": [174.33, 373.83, 53.33, 20.33]},
+    {"kind": "text", "label": "Still", "value": "", "enabled": true, "frame": [187.17, 396.17, 27.67, 20.33]},
+    {"kind": "button", "label": "Counter 2", "value": "", "enabled": true, "frame": [163.33, 418.67, 75.67, 20.33]},
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 441, 101.33, 20]},
+    {"kind": "button", "label": "Change shared", "value": "", "enabled": true, "frame": [143.33, 463, 115.67, 20.33]},
+    {"kind": "button", "label": "Change watched", "value": "", "enabled": true, "frame": [137, 485.33, 128.33, 20.33]},
+    {"kind": "button", "label": "Change all", "value": "", "enabled": true, "frame": [161, 507.67, 80, 20.33]},
+    {"kind": "button", "label": "Same state", "value": "", "enabled": true, "frame": [158.33, 530, 85.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Same state"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "State 2, shared 2, watched 2", "value": "", "enabled": true, "frame": [92.33, 351.5, 217.33, 20.33]},
+    {"kind": "text", "label": "Child 2", "value": "", "enabled": true, "frame": [174.33, 373.83, 53.33, 20.33]},
+    {"kind": "text", "label": "Still", "value": "", "enabled": true, "frame": [187.17, 396.17, 27.67, 20.33]},
+    {"kind": "button", "label": "Counter 2", "value": "", "enabled": true, "frame": [163.33, 418.67, 75.67, 20.33]},
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 441, 101.33, 20]},
+    {"kind": "button", "label": "Change shared", "value": "", "enabled": true, "frame": [143.33, 463, 115.67, 20.33]},
+    {"kind": "button", "label": "Change watched", "value": "", "enabled": true, "frame": [137, 485.33, 128.33, 20.33]},
+    {"kind": "button", "label": "Change all", "value": "", "enabled": true, "frame": [161, 507.67, 80, 20.33]},
+    {"kind": "button", "label": "Same state", "value": "", "enabled": true, "frame": [158.33, 530, 85.33, 20.33]}
+   ]
+  }
+ ]
+}
