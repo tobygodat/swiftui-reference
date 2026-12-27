@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["drag", "leaf 2", "-190 0"],
+    ["drag", "leaf 3", "190 0"],
+    ["drag", "leaf 2", "190 0"],
+    ["tap", "Third"],
+    ["tap", "Again"]
+  ]
+}
