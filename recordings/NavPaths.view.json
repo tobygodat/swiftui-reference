@@ -1,0 +1,156 @@
+{
+ "case": "NavPaths",
+ "scenario": "view",
+ "sourceSha256": "71744f3c045b39f87018d9d2a290c9ae9ce5b8eed07b342028906d9a90a198a6",
+ "stepsSha256": "ae47bc3b16979274d1179ca5e8634f9e6962dbb6d7a98ec351adb4c7950c58ea",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T11:14:11Z", "seconds": 34.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52097653096", "commit": "d576cde453708054eedbbe683e2517c154f0b8b5", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Root", "value": "", "enabled": true, "frame": [16, 119.67, 74.33, 40.67]},
+    {"kind": "text", "label": "path 0 true thing 0 shown false", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "button", "label": "Int 1", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "button", "label": "Text a", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "button", "label": "Unknown", "value": "", "enabled": true, "frame": [16, 324, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": false, "frame": [16, 376, 370, 52]},
+    {"kind": "button", "label": "View", "value": "", "enabled": true, "frame": [16, 428, 370, 52]},
+    {"kind": "button", "label": "Thing 1", "value": "", "enabled": true, "frame": [16, 480, 370, 52]},
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [16, 532, 370, 52]},
+    {"kind": "button", "label": "Push two", "value": "", "enabled": true, "frame": [16, 584, 370, 52]},
+    {"kind": "button", "label": "Coded", "value": "", "enabled": true, "frame": [16, 636, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "View"],
+   "printed": [
+    "appear View"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Root", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "View", "value": "", "enabled": true, "frame": [16, 119.67, 78.33, 40.67]},
+    {"kind": "text", "label": "View count 0", "value": "", "enabled": true, "frame": [151.33, 415.67, 99.33, 20.33]},
+    {"kind": "text", "label": "presented true true", "value": "", "enabled": true, "frame": [127.5, 438, 147, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 460.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Dismiss", "value": "", "enabled": true, "frame": [171.33, 482.67, 59.33, 20.33]},
+    {"kind": "button", "label": "Old dismiss", "value": "", "enabled": true, "frame": [157, 505, 88.33, 20.33]},
+    {"kind": "button", "label": "Int 7", "value": "", "enabled": true, "frame": [184.67, 527.33, 33, 20.33]},
+    {"kind": "button", "label": "Text b", "value": "", "enabled": true, "frame": [178, 549.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Unknown", "value": "", "enabled": true, "frame": [165.33, 572, 71.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Int 7"],
+   "printed": [
+    "path 1",
+    "appear View",
+    "appear Int 7",
+    "disappear View",
+    "disappear Int 7"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Int 7", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "View", "value": "", "enabled": true, "frame": [16, 119.67, 78.33, 40.67]},
+    {"kind": "text", "label": "View count 0", "value": "", "enabled": true, "frame": [151.33, 415.67, 99.33, 20.33]},
+    {"kind": "text", "label": "presented true true", "value": "", "enabled": true, "frame": [127.5, 438, 147, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 460.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Dismiss", "value": "", "enabled": true, "frame": [171.33, 482.67, 59.33, 20.33]},
+    {"kind": "button", "label": "Old dismiss", "value": "", "enabled": true, "frame": [157, 505, 88.33, 20.33]},
+    {"kind": "button", "label": "Int 7", "value": "", "enabled": true, "frame": [184.67, 527.33, 33, 20.33]},
+    {"kind": "button", "label": "Text b", "value": "", "enabled": true, "frame": [178, 549.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Unknown", "value": "", "enabled": true, "frame": [165.33, 572, 71.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Dismiss"],
+   "printed": [
+    "appear Int 7",
+    "disappear View"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Root", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Int 7", "value": "", "enabled": true, "frame": [16, 119.67, 69, 40.67]},
+    {"kind": "text", "label": "Int 7 count 0", "value": "", "enabled": true, "frame": [153.17, 415.67, 95.67, 20.33]},
+    {"kind": "text", "label": "presented true true", "value": "", "enabled": true, "frame": [127.5, 438, 147, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 460.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Dismiss", "value": "", "enabled": true, "frame": [171.33, 482.67, 59.33, 20.33]},
+    {"kind": "button", "label": "Old dismiss", "value": "", "enabled": true, "frame": [157, 505, 88.33, 20.33]},
+    {"kind": "button", "label": "Int 7", "value": "", "enabled": true, "frame": [184.67, 527.33, 33, 20.33]},
+    {"kind": "button", "label": "Text b", "value": "", "enabled": true, "frame": [178, 549.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Unknown", "value": "", "enabled": true, "frame": [165.33, 572, 71.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Dismiss"],
+   "printed": [
+    "path 0",
+    "disappear Int 7"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Root", "value": "", "enabled": true, "frame": [16, 119.67, 74.33, 40.67]},
+    {"kind": "text", "label": "path 0 true thing 0 shown false", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "button", "label": "Int 1", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "button", "label": "Text a", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "button", "label": "Unknown", "value": "", "enabled": true, "frame": [16, 324, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": false, "frame": [16, 376, 370, 52]},
+    {"kind": "button", "label": "View", "value": "", "enabled": true, "frame": [16, 428, 370, 52]},
+    {"kind": "button", "label": "Thing 1", "value": "", "enabled": true, "frame": [16, 480, 370, 52]},
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [16, 532, 370, 52]},
+    {"kind": "button", "label": "Push two", "value": "", "enabled": true, "frame": [16, 584, 370, 52]},
+    {"kind": "button", "label": "Coded", "value": "", "enabled": true, "frame": [16, 636, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Coded"],
+   "printed": [
+    "coded []"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Root", "value": "", "enabled": true, "frame": [16, 119.67, 74.33, 40.67]},
+    {"kind": "text", "label": "path 0 true thing 0 shown false", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "button", "label": "Int 1", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "button", "label": "Text a", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "button", "label": "Unknown", "value": "", "enabled": true, "frame": [16, 324, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": false, "frame": [16, 376, 370, 52]},
+    {"kind": "button", "label": "View", "value": "", "enabled": true, "frame": [16, 428, 370, 52]},
+    {"kind": "button", "label": "Thing 1", "value": "", "enabled": true, "frame": [16, 480, 370, 52]},
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [16, 532, 370, 52]},
+    {"kind": "button", "label": "Push two", "value": "", "enabled": true, "frame": [16, 584, 370, 52]},
+    {"kind": "button", "label": "Coded", "value": "", "enabled": true, "frame": [16, 636, 370, 52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Unknown"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Root", "value": "", "enabled": true, "frame": [16, 119.67, 74.33, 40.67]},
+    {"kind": "text", "label": "path 0 true thing 0 shown false", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "button", "label": "Int 1", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "button", "label": "Text a", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "button", "label": "Unknown", "value": "", "enabled": true, "frame": [16, 324, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": false, "frame": [16, 376, 370, 52]},
+    {"kind": "button", "label": "View", "value": "", "enabled": true, "frame": [16, 428, 370, 52]},
+    {"kind": "button", "label": "Thing 1", "value": "", "enabled": true, "frame": [16, 480, 370, 52]},
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [16, 532, 370, 52]},
+    {"kind": "button", "label": "Push two", "value": "", "enabled": true, "frame": [16, 584, 370, 52]},
+    {"kind": "button", "label": "Coded", "value": "", "enabled": true, "frame": [16, 636, 370, 52]}
+   ]
+  }
+ ]
+}
