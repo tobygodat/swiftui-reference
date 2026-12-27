@@ -1,0 +1,95 @@
+{
+ "case": "Lifecycle",
+ "scenario": "main",
+ "sourceSha256": "b3244a21c99c6d4e14020fd91b4628fa48bc7feca892e209f5326e69ea779fab",
+ "stepsSha256": "f97c298bda781f60691a23a3c591d5c64e768aea53360aa387f28fe77e1bc93e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:03:25Z", "seconds": 29.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "body parent",
+    "body first",
+    "body second",
+    "appear parent",
+    "appear second",
+    "change second 0 to 0",
+    "task second 0 starts",
+    "appear first",
+    "change first 0 to 0",
+    "task first 0 starts"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 407.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "text", "label": "first 0", "value": "", "enabled": true, "frame": [178.83, 452, 44.33, 20.33]},
+    {"kind": "text", "label": "second 0", "value": "", "enabled": true, "frame": [165.67, 474.33, 70.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add"],
+   "printed": [
+    "action",
+    "action ends, value 1",
+    "body parent",
+    "body first",
+    "change parent 0 to 1",
+    "change first 0 to 1",
+    "task first 1 starts",
+    "task first 0 cancelled"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 407.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "text", "label": "first 1", "value": "", "enabled": true, "frame": [180.33, 452, 41.33, 20.33]},
+    {"kind": "text", "label": "second 0", "value": "", "enabled": true, "frame": [165.67, 474.33, 70.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Show or hide"],
+   "printed": [
+    "body parent",
+    "disappear first",
+    "disappear second",
+    "task first 1 cancelled",
+    "task second 0 cancelled"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 429.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 452, 99, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Show or hide"],
+   "printed": [
+    "body parent",
+    "body first",
+    "body second",
+    "appear second",
+    "change second 0 to 0",
+    "task second 0 starts",
+    "appear first",
+    "change first 1 to 1",
+    "task first 1 starts"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 407.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "text", "label": "first 1", "value": "", "enabled": true, "frame": [180.33, 452, 41.33, 20.33]},
+    {"kind": "text", "label": "second 0", "value": "", "enabled": true, "frame": [165.67, 474.33, 70.67, 20.33]}
+   ]
+  }
+ ]
+}

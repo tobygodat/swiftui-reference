@@ -1,0 +1,36 @@
+{
+ "case": "LayoutPriority",
+ "scenario": "main",
+ "sourceSha256": "0fd92183482a9f8fa5abe05ca730126dae837b7e42c3204d29f50e2f31f8d8b0",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:02:56Z", "seconds": 20.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "a priority 1", "value": "", "enabled": true, "frame": [101, 381, 200, 20]},
+    {"kind": "element", "label": "a priority 0", "value": "", "enabled": true, "frame": [301, 381, 0, 20]},
+    {"kind": "element", "label": "b priority 1", "value": "", "enabled": true, "frame": [101, 411, 150, 20]},
+    {"kind": "element", "label": "b min 50", "value": "", "enabled": true, "frame": [251, 411, 50, 20]},
+    {"kind": "element", "label": "c max 80, priority 1", "value": "", "enabled": true, "frame": [101, 441, 80, 20]},
+    {"kind": "element", "label": "c priority 0", "value": "", "enabled": true, "frame": [181, 441, 60, 20]},
+    {"kind": "element", "label": "c priority 0, second", "value": "", "enabled": true, "frame": [241, 441, 60, 20]},
+    {"kind": "element", "label": "d priority 2, max 60", "value": "", "enabled": true, "frame": [101, 471, 60, 20]},
+    {"kind": "element", "label": "d priority 1", "value": "", "enabled": true, "frame": [161, 471, 110, 20]},
+    {"kind": "element", "label": "d min 30", "value": "", "enabled": true, "frame": [271, 471, 30, 20]},
+    {"kind": "element", "label": "e priority -1", "value": "", "enabled": true, "frame": [101, 501, 0, 20]},
+    {"kind": "element", "label": "e priority 0", "value": "", "enabled": true, "frame": [101, 501, 200, 20]}
+   ]
+  }
+ ]
+}

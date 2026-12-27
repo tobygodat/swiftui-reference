@@ -12,16 +12,16 @@
  "swift6Errors": ["memberwise initializer for 'PrintDesk' cannot be both nonisolated and main actor-isolated"],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T02:51:05Z", "seconds": 21.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52045730050", "commit": "29876669ea006a02af0a6228b2b73c43a7818540", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T03:12:16Z", "seconds": 18.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,
    "printed": [],
    "nodes": [
-    {"label": "Edition 07", "enabled": true, "kind": "text", "value": "", "frame": [161.33, 379.83, 79.33, 20.33]},
-    {"value": "", "label": "0 prints", "kind": "text", "enabled": true, "frame": [140, 418.17, 122, 40.67]},
-    {"value": "", "label": "Add", "enabled": true, "frame": [109.33, 477.33, 80.67, 44.33], "kind": "button"},
-    {"value": "", "kind": "button", "frame": [202, 477, 91, 45.33], "label": "Clear", "enabled": true}
+    {"kind": "text", "label": "Edition 07", "value": "", "enabled": true, "frame": [161.33, 379.83, 79.33, 20.33]},
+    {"kind": "text", "label": "0 prints", "value": "", "enabled": true, "frame": [140, 418.17, 122, 40.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [109.33, 477.33, 80.67, 44.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [202, 477, 91, 45.33]}
    ]
   },
   {
@@ -29,9 +29,9 @@
    "command": ["expect", "0 prints"],
    "printed": [],
    "nodes": [
-    {"enabled": true, "label": "Edition 07", "kind": "text", "value": "", "frame": [161.33, 379.83, 79.33, 20.33]},
-    {"frame": [140, 418.17, 122, 40.67], "kind": "text", "value": "", "label": "0 prints", "enabled": true},
-    {"enabled": true, "frame": [109.33, 477.33, 80.67, 44.33], "value": "", "label": "Add", "kind": "button"},
+    {"kind": "text", "label": "Edition 07", "value": "", "enabled": true, "frame": [161.33, 379.83, 79.33, 20.33]},
+    {"kind": "text", "label": "0 prints", "value": "", "enabled": true, "frame": [140, 418.17, 122, 40.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [109.33, 477.33, 80.67, 44.33]},
     {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [202, 477, 91, 45.33]}
    ]
   },
@@ -40,10 +40,10 @@
    "command": ["tap", "Add"],
    "printed": [],
    "nodes": [
-    {"label": "Edition 07", "enabled": true, "kind": "text", "frame": [161.33, 379.83, 79.33, 20.33], "value": ""},
+    {"kind": "text", "label": "Edition 07", "value": "", "enabled": true, "frame": [161.33, 379.83, 79.33, 20.33]},
     {"kind": "text", "label": "1 prints", "value": "", "enabled": true, "frame": [143, 418.17, 116, 40.67]},
-    {"value": "", "frame": [109.33, 477.33, 80.67, 44.33], "kind": "button", "label": "Add", "enabled": true},
-    {"frame": [202, 477, 91, 45.33], "kind": "button", "label": "Clear", "value": "", "enabled": true}
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [109.33, 477.33, 80.67, 44.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [202, 477, 91, 45.33]}
    ]
   },
   {
@@ -51,10 +51,10 @@
    "command": ["expect", "1 prints"],
    "printed": [],
    "nodes": [
-    {"enabled": true, "frame": [161.33, 379.83, 79.33, 20.33], "label": "Edition 07", "value": "", "kind": "text"},
-    {"enabled": true, "value": "", "label": "1 prints", "frame": [143, 418.17, 116, 40.67], "kind": "text"},
-    {"kind": "button", "value": "", "frame": [109.33, 477.33, 80.67, 44.33], "label": "Add", "enabled": true},
-    {"label": "Clear", "enabled": true, "frame": [202, 477, 91, 45.33], "value": "", "kind": "button"}
+    {"kind": "text", "label": "Edition 07", "value": "", "enabled": true, "frame": [161.33, 379.83, 79.33, 20.33]},
+    {"kind": "text", "label": "1 prints", "value": "", "enabled": true, "frame": [143, 418.17, 116, 40.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [109.33, 477.33, 80.67, 44.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [202, 477, 91, 45.33]}
    ]
   }
  ]

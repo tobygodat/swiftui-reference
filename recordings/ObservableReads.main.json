@@ -1,0 +1,154 @@
+{
+ "case": "ObservableReads",
+ "scenario": "main",
+ "sourceSha256": "4d2d5c97b851b14aadb2fa70720171d2108bc721d8ff7383e310a2e98cbc62c2",
+ "stepsSha256": "1c8fcc2e50801c926da9bf24f00c6d27d1b64facd90cbc7c5e16a8361afa0220",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:05:53Z", "seconds": 18.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "ObservableReads.body",
+    "ReadsA.body",
+    "ReadsEither.body",
+    "ReadsNone.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 0", "value": "", "enabled": true, "frame": [188.17, 362.67, 25.67, 20.33]},
+    {"kind": "text", "label": "Either A 0", "value": "", "enabled": true, "frame": [163.83, 385, 74.33, 20.33]},
+    {"kind": "text", "label": "None", "value": "", "enabled": true, "frame": [180.67, 407.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Add A", "value": "", "enabled": true, "frame": [178, 429.67, 46, 20.33]},
+    {"kind": "button", "label": "Add B", "value": "", "enabled": true, "frame": [178.33, 452, 45.67, 20.33]},
+    {"kind": "button", "label": "Same A", "value": "", "enabled": true, "frame": [171.67, 474.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Add A twice", "value": "", "enabled": true, "frame": [155.67, 496.67, 91, 20.33]},
+    {"kind": "button", "label": "Use B", "value": "", "enabled": true, "frame": [178.67, 519, 45, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add A"],
+   "printed": [
+    "ReadsA.body",
+    "ReadsEither.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 1", "value": "", "enabled": true, "frame": [189.5, 362.67, 23, 20.33]},
+    {"kind": "text", "label": "Either A 1", "value": "", "enabled": true, "frame": [165.33, 385, 71.33, 20.33]},
+    {"kind": "text", "label": "None", "value": "", "enabled": true, "frame": [180.67, 407.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Add A", "value": "", "enabled": true, "frame": [178, 429.67, 46, 20.33]},
+    {"kind": "button", "label": "Add B", "value": "", "enabled": true, "frame": [178.33, 452, 45.67, 20.33]},
+    {"kind": "button", "label": "Same A", "value": "", "enabled": true, "frame": [171.67, 474.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Add A twice", "value": "", "enabled": true, "frame": [155.67, 496.67, 91, 20.33]},
+    {"kind": "button", "label": "Use B", "value": "", "enabled": true, "frame": [178.67, 519, 45, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add B"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A 1", "value": "", "enabled": true, "frame": [189.5, 362.67, 23, 20.33]},
+    {"kind": "text", "label": "Either A 1", "value": "", "enabled": true, "frame": [165.33, 385, 71.33, 20.33]},
+    {"kind": "text", "label": "None", "value": "", "enabled": true, "frame": [180.67, 407.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Add A", "value": "", "enabled": true, "frame": [178, 429.67, 46, 20.33]},
+    {"kind": "button", "label": "Add B", "value": "", "enabled": true, "frame": [178.33, 452, 45.67, 20.33]},
+    {"kind": "button", "label": "Same A", "value": "", "enabled": true, "frame": [171.67, 474.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Add A twice", "value": "", "enabled": true, "frame": [155.67, 496.67, 91, 20.33]},
+    {"kind": "button", "label": "Use B", "value": "", "enabled": true, "frame": [178.67, 519, 45, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Same A"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A 1", "value": "", "enabled": true, "frame": [189.5, 362.67, 23, 20.33]},
+    {"kind": "text", "label": "Either A 1", "value": "", "enabled": true, "frame": [165.33, 385, 71.33, 20.33]},
+    {"kind": "text", "label": "None", "value": "", "enabled": true, "frame": [180.67, 407.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Add A", "value": "", "enabled": true, "frame": [178, 429.67, 46, 20.33]},
+    {"kind": "button", "label": "Add B", "value": "", "enabled": true, "frame": [178.33, 452, 45.67, 20.33]},
+    {"kind": "button", "label": "Same A", "value": "", "enabled": true, "frame": [171.67, 474.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Add A twice", "value": "", "enabled": true, "frame": [155.67, 496.67, 91, 20.33]},
+    {"kind": "button", "label": "Use B", "value": "", "enabled": true, "frame": [178.67, 519, 45, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Add A twice"],
+   "printed": [
+    "ReadsA.body",
+    "ReadsEither.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 3", "value": "", "enabled": true, "frame": [188.17, 362.67, 25.67, 20.33]},
+    {"kind": "text", "label": "Either A 3", "value": "", "enabled": true, "frame": [163.83, 385, 74.33, 20.33]},
+    {"kind": "text", "label": "None", "value": "", "enabled": true, "frame": [180.67, 407.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Add A", "value": "", "enabled": true, "frame": [178, 429.67, 46, 20.33]},
+    {"kind": "button", "label": "Add B", "value": "", "enabled": true, "frame": [178.33, 452, 45.67, 20.33]},
+    {"kind": "button", "label": "Same A", "value": "", "enabled": true, "frame": [171.67, 474.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Add A twice", "value": "", "enabled": true, "frame": [155.67, 496.67, 91, 20.33]},
+    {"kind": "button", "label": "Use B", "value": "", "enabled": true, "frame": [178.67, 519, 45, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Use B"],
+   "printed": [
+    "ReadsEither.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 3", "value": "", "enabled": true, "frame": [188.17, 362.67, 25.67, 20.33]},
+    {"kind": "text", "label": "Either B 1", "value": "", "enabled": true, "frame": [165.5, 385, 71, 20.33]},
+    {"kind": "text", "label": "None", "value": "", "enabled": true, "frame": [180.67, 407.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Add A", "value": "", "enabled": true, "frame": [178, 429.67, 46, 20.33]},
+    {"kind": "button", "label": "Add B", "value": "", "enabled": true, "frame": [178.33, 452, 45.67, 20.33]},
+    {"kind": "button", "label": "Same A", "value": "", "enabled": true, "frame": [171.67, 474.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Add A twice", "value": "", "enabled": true, "frame": [155.67, 496.67, 91, 20.33]},
+    {"kind": "button", "label": "Use B", "value": "", "enabled": true, "frame": [178.67, 519, 45, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Add A"],
+   "printed": [
+    "ReadsA.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 4", "value": "", "enabled": true, "frame": [188, 362.67, 26, 20.33]},
+    {"kind": "text", "label": "Either B 1", "value": "", "enabled": true, "frame": [165.5, 385, 71, 20.33]},
+    {"kind": "text", "label": "None", "value": "", "enabled": true, "frame": [180.67, 407.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Add A", "value": "", "enabled": true, "frame": [178, 429.67, 46, 20.33]},
+    {"kind": "button", "label": "Add B", "value": "", "enabled": true, "frame": [178.33, 452, 45.67, 20.33]},
+    {"kind": "button", "label": "Same A", "value": "", "enabled": true, "frame": [171.67, 474.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Add A twice", "value": "", "enabled": true, "frame": [155.67, 496.67, 91, 20.33]},
+    {"kind": "button", "label": "Use B", "value": "", "enabled": true, "frame": [178.67, 519, 45, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Add B"],
+   "printed": [
+    "ReadsEither.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 4", "value": "", "enabled": true, "frame": [188, 362.67, 26, 20.33]},
+    {"kind": "text", "label": "Either B 2", "value": "", "enabled": true, "frame": [164.17, 385, 73.67, 20.33]},
+    {"kind": "text", "label": "None", "value": "", "enabled": true, "frame": [180.67, 407.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Add A", "value": "", "enabled": true, "frame": [178, 429.67, 46, 20.33]},
+    {"kind": "button", "label": "Add B", "value": "", "enabled": true, "frame": [178.33, 452, 45.67, 20.33]},
+    {"kind": "button", "label": "Same A", "value": "", "enabled": true, "frame": [171.67, 474.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Add A twice", "value": "", "enabled": true, "frame": [155.67, 496.67, 91, 20.33]},
+    {"kind": "button", "label": "Use B", "value": "", "enabled": true, "frame": [178.67, 519, 45, 20.33]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "case": "ChartMarks",
+ "scenario": "main",
+ "sourceSha256": "caad07f56ac48efbacd31bd766cd7a87447f226808079e8337a48f73f42c7753",
+ "stepsSha256": "e740801a900453ffefdb36607930f7dcf26c4c8ea13954648e519b4c0eb324ca",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:00:51Z", "seconds": 19.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Add Thu", "value": "", "enabled": true, "frame": [169, 324.33, 64.33, 20.33]},
+    {"kind": "button", "label": "Lines", "value": "", "enabled": true, "frame": [181, 346.67, 40.33, 20.33]},
+    {"kind": "element", "label": "Mon", "value": "3", "enabled": true, "frame": [51, 377.67, 96, 182]},
+    {"kind": "element", "label": "Tue", "value": "8", "enabled": true, "frame": [147, 377.67, 96, 182]},
+    {"kind": "element", "label": "Wed", "value": "5", "enabled": true, "frame": [243, 377.67, 96, 182]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add Thu"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Add Thu", "value": "", "enabled": true, "frame": [169, 324.33, 64.33, 20.33]},
+    {"kind": "button", "label": "Lines", "value": "", "enabled": true, "frame": [181, 346.67, 40.33, 20.33]},
+    {"kind": "element", "label": "Mon", "value": "3", "enabled": true, "frame": [51, 377.67, 70.5, 182]},
+    {"kind": "element", "label": "Tue", "value": "8", "enabled": true, "frame": [121.5, 377.67, 70.5, 182]},
+    {"kind": "element", "label": "Wed", "value": "5", "enabled": true, "frame": [192, 377.67, 70.5, 182]},
+    {"kind": "element", "label": "Thu", "value": "16", "enabled": true, "frame": [262.5, 377.67, 70.5, 182]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Lines"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Add Thu", "value": "", "enabled": true, "frame": [169, 324.33, 64.33, 20.33]},
+    {"kind": "button", "label": "Lines", "value": "", "enabled": true, "frame": [181, 346.67, 40.33, 20.33]},
+    {"kind": "element", "label": "Mon", "value": "3", "enabled": true, "frame": [51, 377.67, 70.5, 182]},
+    {"kind": "element", "label": "Tue", "value": "8", "enabled": true, "frame": [121.5, 377.67, 70.5, 182]},
+    {"kind": "element", "label": "Wed", "value": "5", "enabled": true, "frame": [192, 377.67, 70.5, 182]},
+    {"kind": "element", "label": "Thu", "value": "16", "enabled": true, "frame": [262.5, 377.67, 70.5, 182]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "case": "SwiftDataModels",
+ "scenario": "main",
+ "sourceSha256": "37826892d2802ef468d82a4dcd7a69121a3a596acb57ee6633aace4c9ae9988f",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": null,
+ "scale": null,
+ "volatile": {"recordedAt": "2026-12-27T03:12:17Z", "seconds": 1.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "# insert",
+    "autosave true, main context autosave true",
+    "changes true, inserted 1",
+    "books through the inverse [\"long\"]",
+    "shelf of brief top",
+    "fetched before saving [\"brief\", \"long\"]",
+    "another context before saving []",
+    "changes false, another context [\"brief\", \"long\"]",
+    "# fetch",
+    "over 100 pages [\"long\"]",
+    "on top [\"brief\", \"long\"]",
+    "limit 1 [\"long\"]",
+    "# change and roll back",
+    "changes true, changed 1, order [\"long\", \"brief\"]",
+    "pages 20, changes false",
+    "# unique",
+    "shelves before saving 2",
+    "shelves after saving 1, books 2",
+    "top has [\"brief\", \"long\"]",
+    "# delete",
+    "books 4",
+    "deleted true, waiting 3, books 2",
+    "books after saving 2"
+   ],
+   "nodes": []
+  }
+ ]
+}

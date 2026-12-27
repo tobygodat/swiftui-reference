@@ -1,0 +1,173 @@
+{
+ "case": "SwiftDataQuery",
+ "scenario": "main",
+ "sourceSha256": "d1475fdfc9e9b5513d9791699e83d1d09c40cf32f91f0f24c5acf9ff99622d66",
+ "stepsSha256": "7f370de515c3de6a5ead975358affa599deea48b941f27dbcdd6707ee6456250",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:12:38Z", "seconds": 21.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "body, all [], high 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All ", "value": "", "enabled": true, "frame": [189.33, 362.67, 23.33, 20.33]},
+    {"kind": "text", "label": "High 0", "value": "", "enabled": true, "frame": [175.83, 385, 50.33, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Insert"],
+   "printed": [
+    "body, all [\"t0\"], high 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All t0", "value": "", "enabled": true, "frame": [181.33, 362.67, 39.33, 20.33]},
+    {"kind": "text", "label": "High 1", "value": "", "enabled": true, "frame": [177.33, 385, 47.33, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Insert"],
+   "printed": [
+    "body, all [\"t1\", \"t0\"], high 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All t1,t0", "value": "", "enabled": true, "frame": [172.83, 362.67, 56.33, 20.33]},
+    {"kind": "text", "label": "High 2", "value": "", "enabled": true, "frame": [176.17, 385, 49.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Save"],
+   "printed": [
+    "body, all [\"t1\", \"t0\"], high 2",
+    "body, all [\"t1\", \"t0\"], high 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All t1,t0", "value": "", "enabled": true, "frame": [172.83, 362.67, 56.33, 20.33]},
+    {"kind": "text", "label": "High 2", "value": "", "enabled": true, "frame": [176.17, 385, 49.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Raise last rank"],
+   "printed": [
+    "body, all [\"t0\", \"t1\"], high 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All t0,t1", "value": "", "enabled": true, "frame": [173, 362.67, 56, 20.33]},
+    {"kind": "text", "label": "High 2", "value": "", "enabled": true, "frame": [176.17, 385, 49.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Rename"],
+   "printed": [
+    "body, all [\"renamed\", \"t1\"], high 2",
+    "body, all [\"renamed\", \"t1\"], high 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All renamed,t1", "value": "", "enabled": true, "frame": [147, 362.67, 108, 20.33]},
+    {"kind": "text", "label": "High 2", "value": "", "enabled": true, "frame": [176.17, 385, 49.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Save"],
+   "printed": [
+    "body, all [\"renamed\", \"t1\"], high 2",
+    "body, all [\"renamed\", \"t1\"], high 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All renamed,t1", "value": "", "enabled": true, "frame": [147, 362.67, 108, 20.33]},
+    {"kind": "text", "label": "High 2", "value": "", "enabled": true, "frame": [176.17, 385, 49.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Delete first"],
+   "printed": [
+    "body, all [\"t1\"], high 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All t1", "value": "", "enabled": true, "frame": [182.83, 362.67, 36.33, 20.33]},
+    {"kind": "text", "label": "High 1", "value": "", "enabled": true, "frame": [177.33, 385, 47.33, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Roll back"],
+   "printed": [
+    "body, all [\"renamed\", \"t1\"], high 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "All renamed,t1", "value": "", "enabled": true, "frame": [147, 362.67, 108, 20.33]},
+    {"kind": "text", "label": "High 2", "value": "", "enabled": true, "frame": [176.17, 385, 49.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 407.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Raise last rank", "value": "", "enabled": true, "frame": [146, 429.67, 110.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 452, 62, 20.33]},
+    {"kind": "button", "label": "Delete first", "value": "", "enabled": true, "frame": [159.33, 474.33, 83.33, 20.33]},
+    {"kind": "button", "label": "Roll back", "value": "", "enabled": true, "frame": [166.67, 496.67, 69, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [182.67, 519, 37, 20.33]}
+   ]
+  }
+ ]
+}

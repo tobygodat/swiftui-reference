@@ -1,0 +1,83 @@
+{
+ "case": "Preferences",
+ "scenario": "main",
+ "sourceSha256": "5ff9aa48aaefe94847a4a1253d24e293510ca973f22e969f05d7dc39c16f850d",
+ "stepsSha256": "d0ba1c21e8d8a5903416d225d99e553a53854e2062faab50db495acdda6594d6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:06:09Z", "seconds": 16.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "nested outer",
+    "last behind",
+    "names [\"one\", \"two\", \"behind\"]",
+    "total 103"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "one", "value": "", "enabled": true, "frame": [186.67, 351.5, 28.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": true, "frame": [162.67, 373.83, 28, 20.33]},
+    {"kind": "text", "label": "silent", "value": "", "enabled": true, "frame": [198.67, 373.83, 40.67, 20.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 396.17, 61.33, 20.33]},
+    {"kind": "text", "label": "behind", "value": "", "enabled": true, "frame": [174.83, 396.17, 52.33, 20.33]},
+    {"kind": "text", "label": "Total 103", "value": "", "enabled": true, "frame": [166.33, 418.5, 69.33, 20.33]},
+    {"kind": "text", "label": "Names one,two,behind", "value": "", "enabled": true, "frame": [113.67, 440.83, 174.67, 20.33]},
+    {"kind": "text", "label": "Last behind", "value": "", "enabled": true, "frame": [156.5, 463.17, 89, 20.33]},
+    {"kind": "button", "label": "Extra", "value": "", "enabled": true, "frame": [181.67, 485.67, 39, 20.33]},
+    {"kind": "text", "label": "Outer over inner", "value": "", "enabled": true, "frame": [139.5, 507.83, 123, 20.33]},
+    {"kind": "text", "label": "No writer", "value": "", "enabled": true, "frame": [166.17, 530.17, 69.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Extra"],
+   "printed": [
+    "names [\"one\", \"two\", \"ten\", \"behind\"]",
+    "total 113"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "one", "value": "", "enabled": true, "frame": [186.67, 340.33, 28.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": true, "frame": [162.67, 362.67, 28, 20.33]},
+    {"kind": "text", "label": "silent", "value": "", "enabled": true, "frame": [198.67, 362.67, 40.67, 20.33]},
+    {"kind": "text", "label": "ten", "value": "", "enabled": true, "frame": [188.67, 385, 24.67, 20.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 407.33, 61.33, 20.33]},
+    {"kind": "text", "label": "behind", "value": "", "enabled": true, "frame": [174.83, 407.33, 52.33, 20.33]},
+    {"kind": "text", "label": "Total 113", "value": "", "enabled": true, "frame": [167.67, 429.67, 66.67, 20.33]},
+    {"kind": "text", "label": "Names one,two,ten,behind", "value": "", "enabled": true, "frame": [99.33, 452, 203.33, 20.33]},
+    {"kind": "text", "label": "Last behind", "value": "", "enabled": true, "frame": [156.5, 474.33, 89, 20.33]},
+    {"kind": "button", "label": "Extra", "value": "", "enabled": true, "frame": [181.67, 496.67, 39, 20.33]},
+    {"kind": "text", "label": "Outer over inner", "value": "", "enabled": true, "frame": [139.5, 519, 123, 20.33]},
+    {"kind": "text", "label": "No writer", "value": "", "enabled": true, "frame": [166.17, 541.33, 69.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Extra"],
+   "printed": [
+    "names [\"one\", \"two\", \"behind\"]",
+    "total 103"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "one", "value": "", "enabled": true, "frame": [186.67, 351.5, 28.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": true, "frame": [162.67, 373.83, 28, 20.33]},
+    {"kind": "text", "label": "silent", "value": "", "enabled": true, "frame": [198.67, 373.83, 40.67, 20.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 396.17, 61.33, 20.33]},
+    {"kind": "text", "label": "behind", "value": "", "enabled": true, "frame": [174.83, 396.17, 52.33, 20.33]},
+    {"kind": "text", "label": "Total 103", "value": "", "enabled": true, "frame": [166.33, 418.5, 69.33, 20.33]},
+    {"kind": "text", "label": "Names one,two,behind", "value": "", "enabled": true, "frame": [113.67, 440.83, 174.67, 20.33]},
+    {"kind": "text", "label": "Last behind", "value": "", "enabled": true, "frame": [156.5, 463.17, 89, 20.33]},
+    {"kind": "button", "label": "Extra", "value": "", "enabled": true, "frame": [181.67, 485.67, 39, 20.33]},
+    {"kind": "text", "label": "Outer over inner", "value": "", "enabled": true, "frame": [139.5, 507.83, 123, 20.33]},
+    {"kind": "text", "label": "No writer", "value": "", "enabled": true, "frame": [166.17, 530.17, 69.67, 20.33]}
+   ]
+  }
+ ]
+}

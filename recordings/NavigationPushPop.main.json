@@ -1,0 +1,181 @@
+{
+ "case": "NavigationPushPop",
+ "scenario": "main",
+ "sourceSha256": "e3141c7e8028ecd79ba7a523411973749fe313fc0a112a6d696747ff2a7e1037",
+ "stepsSha256": "2d754bf6793d890a405b85a2aea5f2be5260a3d96b1a3416e9878cf6a39c951c",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:04:33Z", "seconds": 29.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear root, path []"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 119.67, 94.33, 40.67]},
+    {"kind": "text", "label": "Root count 0", "value": "", "enabled": true, "frame": [152, 460.33, 98, 20.33]},
+    {"kind": "button", "label": "Add to root", "value": "", "enabled": true, "frame": [158.33, 482.67, 85.33, 20.33]},
+    {"kind": "button", "label": "Open 1", "value": "", "enabled": true, "frame": [174.33, 505, 53.33, 20.33]},
+    {"kind": "button", "label": "Open 1, 2, 3", "value": "", "enabled": true, "frame": [155.67, 527.33, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add to root"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 119.67, 94.33, 40.67]},
+    {"kind": "text", "label": "Root count 1", "value": "", "enabled": true, "frame": [153.5, 460.33, 95, 20.33]},
+    {"kind": "button", "label": "Add to root", "value": "", "enabled": true, "frame": [158.33, 482.67, 85.33, 20.33]},
+    {"kind": "button", "label": "Open 1", "value": "", "enabled": true, "frame": [174.33, 505, 53.33, 20.33]},
+    {"kind": "button", "label": "Open 1, 2, 3", "value": "", "enabled": true, "frame": [155.67, 527.33, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Open 1"],
+   "printed": [
+    "path [] to [1]",
+    "appear 1, path [1]",
+    "disappear root, path [1]"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "title", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 119.67, 135.33, 40.67]},
+    {"kind": "text", "label": "Detail 1 count 0", "value": "", "enabled": true, "frame": [142, 460.33, 118, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Push same", "value": "", "enabled": true, "frame": [159.33, 505, 83.33, 20.33]},
+    {"kind": "button", "label": "Pop to root", "value": "", "enabled": true, "frame": [158.67, 527.33, 84.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "title", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 119.67, 135.33, 40.67]},
+    {"kind": "text", "label": "Detail 1 count 1", "value": "", "enabled": true, "frame": [143.5, 460.33, 115, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Push same", "value": "", "enabled": true, "frame": [159.33, 505, 83.33, 20.33]},
+    {"kind": "button", "label": "Pop to root", "value": "", "enabled": true, "frame": [158.67, 527.33, 84.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Push same"],
+   "printed": [
+    "path [1] to [1, 1]",
+    "appear 1, path [1, 1]",
+    "disappear 1, path [1, 1]"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "title", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 119.67, 135.33, 40.67]},
+    {"kind": "text", "label": "Detail 1 count 0", "value": "", "enabled": true, "frame": [142, 460.33, 118, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Push same", "value": "", "enabled": true, "frame": [159.33, 505, 83.33, 20.33]},
+    {"kind": "button", "label": "Pop to root", "value": "", "enabled": true, "frame": [158.67, 527.33, 84.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Pop to root"],
+   "printed": [
+    "path [1, 1] to []",
+    "appear root, path []",
+    "disappear 1, path []"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 119.67, 94.33, 40.67]},
+    {"kind": "text", "label": "Root count 1", "value": "", "enabled": true, "frame": [153.5, 460.33, 95, 20.33]},
+    {"kind": "button", "label": "Add to root", "value": "", "enabled": true, "frame": [158.33, 482.67, 85.33, 20.33]},
+    {"kind": "button", "label": "Open 1", "value": "", "enabled": true, "frame": [174.33, 505, 53.33, 20.33]},
+    {"kind": "button", "label": "Open 1, 2, 3", "value": "", "enabled": true, "frame": [155.67, 527.33, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Open 1"],
+   "printed": [
+    "path [] to [1]",
+    "appear 1, path [1]",
+    "disappear root, path [1]"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "title", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 119.67, 135.33, 40.67]},
+    {"kind": "text", "label": "Detail 1 count 0", "value": "", "enabled": true, "frame": [142, 460.33, 118, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Push same", "value": "", "enabled": true, "frame": [159.33, 505, 83.33, 20.33]},
+    {"kind": "button", "label": "Pop to root", "value": "", "enabled": true, "frame": [158.67, 527.33, 84.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Pop to root"],
+   "printed": [
+    "path [1] to []",
+    "appear root, path []",
+    "disappear 1, path []"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 119.67, 94.33, 40.67]},
+    {"kind": "text", "label": "Root count 1", "value": "", "enabled": true, "frame": [153.5, 460.33, 95, 20.33]},
+    {"kind": "button", "label": "Add to root", "value": "", "enabled": true, "frame": [158.33, 482.67, 85.33, 20.33]},
+    {"kind": "button", "label": "Open 1", "value": "", "enabled": true, "frame": [174.33, 505, 53.33, 20.33]},
+    {"kind": "button", "label": "Open 1, 2, 3", "value": "", "enabled": true, "frame": [155.67, 527.33, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Open 1, 2, 3"],
+   "printed": [
+    "path [] to [1, 2, 3]",
+    "appear 3, path [1, 2, 3]",
+    "appear 1, path [1, 2, 3]",
+    "appear 2, path [1, 2, 3]",
+    "disappear root, path [1, 2, 3]"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Screen 2", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "title", "label": "Screen 3", "value": "", "enabled": true, "frame": [16, 119.67, 140.33, 40.67]},
+    {"kind": "text", "label": "Detail 3 count 0", "value": "", "enabled": true, "frame": [140.67, 460.33, 120.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Push same", "value": "", "enabled": true, "frame": [159.33, 505, 83.33, 20.33]},
+    {"kind": "button", "label": "Pop to root", "value": "", "enabled": true, "frame": [158.67, 527.33, 84.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Pop to root"],
+   "printed": [
+    "path [1, 2, 3] to []",
+    "disappear 1, path []",
+    "disappear 2, path []",
+    "appear root, path []",
+    "disappear 3, path []"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 119.67, 94.33, 40.67]},
+    {"kind": "text", "label": "Root count 1", "value": "", "enabled": true, "frame": [153.5, 460.33, 95, 20.33]},
+    {"kind": "button", "label": "Add to root", "value": "", "enabled": true, "frame": [158.33, 482.67, 85.33, 20.33]},
+    {"kind": "button", "label": "Open 1", "value": "", "enabled": true, "frame": [174.33, 505, 53.33, 20.33]},
+    {"kind": "button", "label": "Open 1, 2, 3", "value": "", "enabled": true, "frame": [155.67, 527.33, 90.67, 20.33]}
+   ]
+  }
+ ]
+}

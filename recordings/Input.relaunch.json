@@ -12,16 +12,16 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T02:49:37Z", "seconds": 45.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52045730050", "commit": "29876669ea006a02af0a6228b2b73c43a7818540", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T03:02:35Z", "seconds": 32.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,
    "printed": [],
    "nodes": [
-    {"value": "Lake", "kind": "field", "enabled": true, "label": "Street", "frame": [0, 404.33, 402, 22]},
-    {"label": "Open", "value": "", "enabled": true, "frame": [180.33, 432.67, 41.67, 20.33], "kind": "button"},
-    {"label": "Swap", "value": "", "kind": "button", "enabled": true, "frame": [180, 455, 42, 20.33]},
-    {"value": "", "frame": [172.5, 477.38, 57, 20.33], "kind": "text", "label": "Made 2", "enabled": true}
+    {"kind": "field", "label": "Street", "value": "Lake", "enabled": true, "frame": [0, 404.33, 402, 22]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 432.67, 41.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 455, 42, 20.33]},
+    {"kind": "text", "label": "Made 2", "value": "", "enabled": true, "frame": [172.5, 477.38, 57, 20.33]}
    ]
   },
   {
@@ -29,10 +29,10 @@
    "command": ["expect", "Made 2"],
    "printed": [],
    "nodes": [
-    {"label": "Street", "frame": [0, 404.33, 402, 22], "value": "Lake", "kind": "field", "enabled": true},
-    {"frame": [180.33, 432.67, 41.67, 20.33], "kind": "button", "value": "", "label": "Open", "enabled": true},
-    {"enabled": true, "frame": [180, 455, 42, 20.33], "kind": "button", "label": "Swap", "value": ""},
-    {"frame": [172.5, 477.38, 57, 20.33], "kind": "text", "value": "", "enabled": true, "label": "Made 2"}
+    {"kind": "field", "label": "Street", "value": "Lake", "enabled": true, "frame": [0, 404.33, 402, 22]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 432.67, 41.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 455, 42, 20.33]},
+    {"kind": "text", "label": "Made 2", "value": "", "enabled": true, "frame": [172.5, 477.38, 57, 20.33]}
    ]
   },
   {
@@ -40,14 +40,14 @@
    "command": ["tap", "Open"],
    "printed": [],
    "nodes": [
-    {"kind": "field", "enabled": true, "value": "Lake", "frame": [0, 359.67, 402, 22], "label": "Street"},
-    {"enabled": true, "kind": "button", "value": "", "label": "Open", "frame": [180.33, 388, 41.67, 20.33]},
-    {"kind": "button", "value": "", "enabled": true, "label": "Swap", "frame": [180, 410.33, 42, 20.33]},
-    {"label": "1: Lake, 0 stops", "enabled": true, "value": "", "frame": [142, 432.72, 118, 20.33], "kind": "text"},
-    {"label": "Scan", "frame": [182, 455, 38, 20.33], "value": "", "kind": "button", "enabled": true},
-    {"frame": [185.33, 477.33, 31.33, 20.33], "value": "", "kind": "button", "label": "Mail", "enabled": true},
-    {"value": "", "enabled": true, "frame": [170, 499.67, 62, 20.33], "kind": "button", "label": "Rename"},
-    {"label": "Made 2", "value": "", "enabled": true, "kind": "text", "frame": [172.5, 522.05, 57, 20.33]}
+    {"kind": "field", "label": "Street", "value": "Lake", "enabled": true, "frame": [0, 359.67, 402, 22]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 388, 41.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 410.33, 42, 20.33]},
+    {"kind": "text", "label": "1: Lake, 0 stops", "value": "", "enabled": true, "frame": [142, 432.72, 118, 20.33]},
+    {"kind": "button", "label": "Scan", "value": "", "enabled": true, "frame": [182, 455, 38, 20.33]},
+    {"kind": "button", "label": "Mail", "value": "", "enabled": true, "frame": [185.33, 477.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 499.67, 62, 20.33]},
+    {"kind": "text", "label": "Made 2", "value": "", "enabled": true, "frame": [172.5, 522.05, 57, 20.33]}
    ]
   },
   {
@@ -55,14 +55,14 @@
    "command": ["expect", "1: Lake, 0 stops"],
    "printed": [],
    "nodes": [
-    {"kind": "field", "value": "Lake", "label": "Street", "enabled": true, "frame": [0, 359.67, 402, 22]},
-    {"value": "", "frame": [180.33, 388, 41.67, 20.33], "kind": "button", "label": "Open", "enabled": true},
-    {"kind": "button", "value": "", "label": "Swap", "enabled": true, "frame": [180, 410.33, 42, 20.33]},
-    {"frame": [142, 432.72, 118, 20.33], "label": "1: Lake, 0 stops", "value": "", "kind": "text", "enabled": true},
-    {"enabled": true, "label": "Scan", "frame": [182, 455, 38, 20.33], "kind": "button", "value": ""},
-    {"label": "Mail", "kind": "button", "value": "", "enabled": true, "frame": [185.33, 477.33, 31.33, 20.33]},
-    {"enabled": true, "value": "", "frame": [170, 499.67, 62, 20.33], "kind": "button", "label": "Rename"},
-    {"value": "", "label": "Made 2", "enabled": true, "kind": "text", "frame": [172.5, 522.05, 57, 20.33]}
+    {"kind": "field", "label": "Street", "value": "Lake", "enabled": true, "frame": [0, 359.67, 402, 22]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 388, 41.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 410.33, 42, 20.33]},
+    {"kind": "text", "label": "1: Lake, 0 stops", "value": "", "enabled": true, "frame": [142, 432.72, 118, 20.33]},
+    {"kind": "button", "label": "Scan", "value": "", "enabled": true, "frame": [182, 455, 38, 20.33]},
+    {"kind": "button", "label": "Mail", "value": "", "enabled": true, "frame": [185.33, 477.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 499.67, 62, 20.33]},
+    {"kind": "text", "label": "Made 2", "value": "", "enabled": true, "frame": [172.5, 522.05, 57, 20.33]}
    ]
   },
   {
@@ -70,14 +70,14 @@
    "command": ["expect", "Made 2"],
    "printed": [],
    "nodes": [
-    {"frame": [0, 359.67, 402, 22], "enabled": true, "kind": "field", "value": "Lake", "label": "Street"},
-    {"label": "Open", "frame": [180.33, 388, 41.67, 20.33], "kind": "button", "value": "", "enabled": true},
-    {"frame": [180, 410.33, 42, 20.33], "label": "Swap", "value": "", "enabled": true, "kind": "button"},
-    {"label": "1: Lake, 0 stops", "value": "", "enabled": true, "frame": [142, 432.72, 118, 20.33], "kind": "text"},
-    {"kind": "button", "value": "", "enabled": true, "label": "Scan", "frame": [182, 455, 38, 20.33]},
-    {"frame": [185.33, 477.33, 31.33, 20.33], "label": "Mail", "enabled": true, "value": "", "kind": "button"},
-    {"enabled": true, "kind": "button", "value": "", "frame": [170, 499.67, 62, 20.33], "label": "Rename"},
-    {"label": "Made 2", "enabled": true, "value": "", "frame": [172.5, 522.05, 57, 20.33], "kind": "text"}
+    {"kind": "field", "label": "Street", "value": "Lake", "enabled": true, "frame": [0, 359.67, 402, 22]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 388, 41.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 410.33, 42, 20.33]},
+    {"kind": "text", "label": "1: Lake, 0 stops", "value": "", "enabled": true, "frame": [142, 432.72, 118, 20.33]},
+    {"kind": "button", "label": "Scan", "value": "", "enabled": true, "frame": [182, 455, 38, 20.33]},
+    {"kind": "button", "label": "Mail", "value": "", "enabled": true, "frame": [185.33, 477.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 499.67, 62, 20.33]},
+    {"kind": "text", "label": "Made 2", "value": "", "enabled": true, "frame": [172.5, 522.05, 57, 20.33]}
    ]
   }
  ]

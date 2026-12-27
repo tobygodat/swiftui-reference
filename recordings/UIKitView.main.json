@@ -1,0 +1,118 @@
+{
+ "case": "UIKitView",
+ "scenario": "main",
+ "sourceSha256": "ac8b3c114013a587e202377fb2d2c765227dda0d9abdb00de20c4d5e73f424ff",
+ "stepsSha256": "306c282dab6d1888fa8ea2957c6e6111a3d48012daf1bcbfe2a83638f1be4e8e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:12:58Z", "seconds": 20.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "makeCoordinator",
+    "Coordinator.init",
+    "makeUIView one, enabled true",
+    "updateUIView nil to one, enabled true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Text", "value": "", "enabled": true, "frame": [185, 361.67, 32, 20.33]},
+    {"kind": "button", "label": "Unrelated", "value": "", "enabled": true, "frame": [163.67, 384, 74.67, 20.33]},
+    {"kind": "button", "label": "Disable", "value": "", "enabled": true, "frame": [173, 406.33, 56.33, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 428.67, 99, 20.33]},
+    {"kind": "text", "label": "Unrelated 0", "value": "", "enabled": true, "frame": [156.33, 451.01, 89.33, 20.33]},
+    {"kind": "text", "label": "one", "value": "", "enabled": true, "frame": [186.67, 482, 28.67, 20.33]},
+    {"kind": "element", "label": "block", "value": "", "enabled": true, "frame": [0, 510.33, 402, 30]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Text"],
+   "printed": [
+    "updateUIView one to one+, enabled true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Text", "value": "", "enabled": true, "frame": [185, 361.67, 32, 20.33]},
+    {"kind": "button", "label": "Unrelated", "value": "", "enabled": true, "frame": [163.67, 384, 74.67, 20.33]},
+    {"kind": "button", "label": "Disable", "value": "", "enabled": true, "frame": [173, 406.33, 56.33, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 428.67, 99, 20.33]},
+    {"kind": "text", "label": "Unrelated 0", "value": "", "enabled": true, "frame": [156.33, 451.01, 89.33, 20.33]},
+    {"kind": "text", "label": "one+", "value": "", "enabled": true, "frame": [181.67, 482, 38.67, 20.33]},
+    {"kind": "element", "label": "block", "value": "", "enabled": true, "frame": [0, 510.33, 402, 30]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Unrelated"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Text", "value": "", "enabled": true, "frame": [185, 361.67, 32, 20.33]},
+    {"kind": "button", "label": "Unrelated", "value": "", "enabled": true, "frame": [163.67, 384, 74.67, 20.33]},
+    {"kind": "button", "label": "Disable", "value": "", "enabled": true, "frame": [173, 406.33, 56.33, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 428.67, 99, 20.33]},
+    {"kind": "text", "label": "Unrelated 1", "value": "", "enabled": true, "frame": [157.83, 451.01, 86.33, 20.33]},
+    {"kind": "text", "label": "one+", "value": "", "enabled": true, "frame": [181.67, 482, 38.67, 20.33]},
+    {"kind": "element", "label": "block", "value": "", "enabled": true, "frame": [0, 510.33, 402, 30]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Disable"],
+   "printed": [
+    "updateUIView one+ to one+, enabled false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Text", "value": "", "enabled": true, "frame": [185, 361.67, 32, 20.33]},
+    {"kind": "button", "label": "Unrelated", "value": "", "enabled": true, "frame": [163.67, 384, 74.67, 20.33]},
+    {"kind": "button", "label": "Disable", "value": "", "enabled": true, "frame": [173, 406.33, 56.33, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 428.67, 99, 20.33]},
+    {"kind": "text", "label": "Unrelated 1", "value": "", "enabled": true, "frame": [157.83, 451.01, 86.33, 20.33]},
+    {"kind": "text", "label": "one+", "value": "", "enabled": true, "frame": [181.67, 482, 38.67, 20.33]},
+    {"kind": "element", "label": "block", "value": "", "enabled": true, "frame": [0, 510.33, 402, 30]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Show or hide"],
+   "printed": [
+    "updateUIView one+ to one+, enabled false",
+    "dismantleUIView one+",
+    "Coordinator.deinit"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Text", "value": "", "enabled": true, "frame": [185, 376, 32, 20.33]},
+    {"kind": "button", "label": "Unrelated", "value": "", "enabled": true, "frame": [163.67, 398.33, 74.67, 20.33]},
+    {"kind": "button", "label": "Disable", "value": "", "enabled": true, "frame": [173, 420.67, 56.33, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 443, 99, 20.33]},
+    {"kind": "text", "label": "Unrelated 1", "value": "", "enabled": true, "frame": [157.83, 465.18, 86.33, 20.33]},
+    {"kind": "element", "label": "block", "value": "", "enabled": true, "frame": [0, 496, 402, 30]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Show or hide"],
+   "printed": [
+    "makeCoordinator",
+    "Coordinator.init",
+    "makeUIView one+, enabled false",
+    "updateUIView nil to one+, enabled false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Text", "value": "", "enabled": true, "frame": [185, 361.67, 32, 20.33]},
+    {"kind": "button", "label": "Unrelated", "value": "", "enabled": true, "frame": [163.67, 384, 74.67, 20.33]},
+    {"kind": "button", "label": "Disable", "value": "", "enabled": true, "frame": [173, 406.33, 56.33, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 428.67, 99, 20.33]},
+    {"kind": "text", "label": "Unrelated 1", "value": "", "enabled": true, "frame": [157.83, 451.01, 86.33, 20.33]},
+    {"kind": "text", "label": "one+", "value": "", "enabled": true, "frame": [181.67, 482, 38.67, 20.33]},
+    {"kind": "element", "label": "block", "value": "", "enabled": true, "frame": [0, 510.33, 402, 30]}
+   ]
+  }
+ ]
+}

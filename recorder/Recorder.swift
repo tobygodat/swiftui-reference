@@ -72,6 +72,12 @@ struct Node: Equatable {
             found.append(Node(kind: "field", label: field.placeholder ?? "", value: field.text ?? "",
                               enabled: field.isEnabled, frame: field.convert(field.bounds, to: window), object: field))
         }
+        if let hidden = found.firstIndex(where: { $0.label == "Back" && !$0.enabled }),
+           let back = found.firstIndex(where: { $0.enabled && $0.kind == "button" && $0.frame.contains(found[hidden].frame) }) {
+            found[back].value = found[back].label
+            found[back].label = "Back"
+            found.remove(at: hidden)
+        }
         return found.sorted {
             abs($0.frame.midY - $1.frame.midY) > 2 ? $0.frame.midY < $1.frame.midY : $0.frame.minX < $1.frame.minX
         }

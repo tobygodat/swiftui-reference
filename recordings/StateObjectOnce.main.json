@@ -1,0 +1,138 @@
+{
+ "case": "StateObjectOnce",
+ "scenario": "main",
+ "sourceSha256": "42041a7539558c9209d2f876e2b8519a7e5bc3e0591287c2b91bfd8024e3f869",
+ "stepsSha256": "afa91a426f6debf9a5104a1ba5da48a6daafd07c0b0dd76b3d66be19b535b2d8",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:11:37Z", "seconds": 55.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "StateObjectOnce.body",
+    "Holder.init",
+    "make used 1",
+    "make unused 2",
+    "Holder.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 0", "value": "", "enabled": true, "frame": [166.83, 385, 68.33, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 407.33, 36, 20.33]},
+    {"kind": "button", "label": "New ID", "value": "", "enabled": true, "frame": [173.67, 429.67, 54.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 452, 99, 20.33]},
+    {"kind": "text", "label": "Model 1 value 0", "value": "", "enabled": true, "frame": [141.83, 474.33, 118.33, 20.33]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 496.67, 59, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Pass"],
+   "printed": [
+    "StateObjectOnce.body",
+    "Holder.init"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 385, 65.33, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 407.33, 36, 20.33]},
+    {"kind": "button", "label": "New ID", "value": "", "enabled": true, "frame": [173.67, 429.67, 54.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 452, 99, 20.33]},
+    {"kind": "text", "label": "Model 1 value 0", "value": "", "enabled": true, "frame": [141.83, 474.33, 118.33, 20.33]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 496.67, 59, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Change"],
+   "printed": [
+    "Holder.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 385, 65.33, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 407.33, 36, 20.33]},
+    {"kind": "button", "label": "New ID", "value": "", "enabled": true, "frame": [173.67, 429.67, 54.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 452, 99, 20.33]},
+    {"kind": "text", "label": "Model 1 value 1", "value": "", "enabled": true, "frame": [143.33, 474.33, 115.33, 20.33]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 496.67, 59, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Pass"],
+   "printed": [
+    "StateObjectOnce.body",
+    "Holder.init"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 2", "value": "", "enabled": true, "frame": [167, 385, 68, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 407.33, 36, 20.33]},
+    {"kind": "button", "label": "New ID", "value": "", "enabled": true, "frame": [173.67, 429.67, 54.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 452, 99, 20.33]},
+    {"kind": "text", "label": "Model 1 value 1", "value": "", "enabled": true, "frame": [143.33, 474.33, 115.33, 20.33]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 496.67, 59, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "New ID"],
+   "printed": [
+    "StateObjectOnce.body",
+    "Holder.init",
+    "make used 3",
+    "make unused 4",
+    "Holder.body",
+    "release 1",
+    "release 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 2", "value": "", "enabled": true, "frame": [167, 385, 68, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 407.33, 36, 20.33]},
+    {"kind": "button", "label": "New ID", "value": "", "enabled": true, "frame": [173.67, 429.67, 54.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 452, 99, 20.33]},
+    {"kind": "text", "label": "Model 3 value 0", "value": "", "enabled": true, "frame": [140.5, 474.33, 121, 20.33]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 496.67, 59, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Show or hide"],
+   "printed": [
+    "StateObjectOnce.body",
+    "release 3",
+    "release 4"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 2", "value": "", "enabled": true, "frame": [167, 407.33, 68, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 429.67, 36, 20.33]},
+    {"kind": "button", "label": "New ID", "value": "", "enabled": true, "frame": [173.67, 452, 54.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Show or hide"],
+   "printed": [
+    "StateObjectOnce.body",
+    "Holder.init",
+    "make used 5",
+    "make unused 6",
+    "Holder.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 2", "value": "", "enabled": true, "frame": [167, 385, 68, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 407.33, 36, 20.33]},
+    {"kind": "button", "label": "New ID", "value": "", "enabled": true, "frame": [173.67, 429.67, 54.67, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 452, 99, 20.33]},
+    {"kind": "text", "label": "Model 5 value 0", "value": "", "enabled": true, "frame": [140.67, 474.33, 120.67, 20.33]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 496.67, 59, 20.33]}
+   ]
+  }
+ ]
+}

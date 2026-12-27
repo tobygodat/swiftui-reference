@@ -1,0 +1,238 @@
+{
+ "case": "AppStorageDefaults",
+ "scenario": "main",
+ "sourceSha256": "65b693e3544a962ccffd15fbb60419574229b2c51fc77a41a9f71922be67cf84",
+ "stepsSha256": "7477bdb871b5ebb45ec3e16fcad80cbcb8634d3f627e12465b0aa11bb1c3e18b",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:00:32Z", "seconds": 53.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "Reader.body 99",
+    "Other.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 7", "value": "", "enabled": true, "frame": [172, 306.83, 58, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 99", "value": "", "enabled": true, "frame": [161.33, 351.5, 79.33, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored unread", "value": "", "enabled": true, "frame": [146.83, 396.17, 108.33, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Read"],
+   "printed": [
+    "Reader.body 99"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 7", "value": "", "enabled": true, "frame": [172, 306.83, 58, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 99", "value": "", "enabled": true, "frame": [161.33, 351.5, 79.33, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored nil", "value": "", "enabled": true, "frame": [164.83, 396.17, 72.33, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [
+    "Reader.body 8"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 8", "value": "", "enabled": true, "frame": [171.5, 306.83, 59, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 8", "value": "", "enabled": true, "frame": [166.5, 351.5, 69, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored nil", "value": "", "enabled": true, "frame": [164.83, 396.17, 72.33, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Read"],
+   "printed": [
+    "Reader.body 8"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 8", "value": "", "enabled": true, "frame": [171.5, 306.83, 59, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 8", "value": "", "enabled": true, "frame": [166.5, 351.5, 69, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored 8", "value": "", "enabled": true, "frame": [168.17, 396.17, 65.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Set directly"],
+   "printed": [
+    "Reader.body 50"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 50", "value": "", "enabled": true, "frame": [166.5, 306.83, 69, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 50", "value": "", "enabled": true, "frame": [161.5, 351.5, 79, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored 8", "value": "", "enabled": true, "frame": [168.17, 396.17, 65.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Set text"],
+   "printed": [
+    "Reader.body 12"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 12", "value": "", "enabled": true, "frame": [168, 306.83, 66, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 12", "value": "", "enabled": true, "frame": [163.17, 351.5, 75.67, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored 8", "value": "", "enabled": true, "frame": [168.17, 396.17, 65.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Set word"],
+   "printed": [
+    "Reader.body 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 0", "value": "", "enabled": true, "frame": [171.5, 306.83, 59, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 0", "value": "", "enabled": true, "frame": [166.67, 351.5, 68.67, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored 8", "value": "", "enabled": true, "frame": [168.17, 396.17, 65.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Remove"],
+   "printed": [
+    "Reader.body 99"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 7", "value": "", "enabled": true, "frame": [172, 306.83, 58, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 99", "value": "", "enabled": true, "frame": [161.33, 351.5, 79.33, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored 8", "value": "", "enabled": true, "frame": [168.17, 396.17, 65.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Name"],
+   "printed": [
+    "Reader.body 99"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 7", "value": "", "enabled": true, "frame": [172, 306.83, 58, 20.33]},
+    {"kind": "text", "label": "Name set", "value": "", "enabled": true, "frame": [164.67, 329.17, 72.67, 20.33]},
+    {"kind": "text", "label": "Reader 99", "value": "", "enabled": true, "frame": [161.33, 351.5, 79.33, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored 8", "value": "", "enabled": true, "frame": [168.17, 396.17, 65.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "No name"],
+   "printed": [
+    "Reader.body 99"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Score 7", "value": "", "enabled": true, "frame": [172, 306.83, 58, 20.33]},
+    {"kind": "text", "label": "Name nil", "value": "", "enabled": true, "frame": [167.83, 329.17, 66.33, 20.33]},
+    {"kind": "text", "label": "Reader 99", "value": "", "enabled": true, "frame": [161.33, 351.5, 79.33, 20.33]},
+    {"kind": "text", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 373.83, 43.33, 20.33]},
+    {"kind": "text", "label": "Stored 8", "value": "", "enabled": true, "frame": [168.17, 396.17, 65.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 418.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 440.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Set directly", "value": "", "enabled": true, "frame": [158, 463, 86.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 485.33, 58.67, 20.33]},
+    {"kind": "button", "label": "Set word", "value": "", "enabled": true, "frame": [167.33, 507.67, 67.67, 20.33]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [170.33, 530, 61.33, 20.33]},
+    {"kind": "button", "label": "Name", "value": "", "enabled": true, "frame": [178.67, 552.33, 45, 20.33]},
+    {"kind": "button", "label": "No name", "value": "", "enabled": true, "frame": [167, 574.67, 68.33, 20.33]}
+   ]
+  }
+ ]
+}

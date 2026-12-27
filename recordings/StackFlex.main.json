@@ -1,0 +1,41 @@
+{
+ "case": "StackFlex",
+ "scenario": "main",
+ "sourceSha256": "1ad4b83e9b208a589a02d0860b4777c5731863cc055ca7922879828e6e603ea7",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:06:57Z", "seconds": 14.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "a flexible", "value": "", "enabled": true, "frame": [51, 326, 125, 20]},
+    {"kind": "element", "label": "a fixed 50", "value": "", "enabled": true, "frame": [176, 326, 50, 20]},
+    {"kind": "element", "label": "a flexible 2", "value": "", "enabled": true, "frame": [226, 326, 125, 20]},
+    {"kind": "element", "label": "b max 100", "value": "", "enabled": true, "frame": [38.67, 356, 75, 20]},
+    {"kind": "element", "label": "b min 100", "value": "", "enabled": true, "frame": [113.67, 356, 100, 20]},
+    {"kind": "element", "label": "c max 100", "value": "", "enabled": true, "frame": [43.67, 386, 75, 20]},
+    {"kind": "element", "label": "c 90 to 200", "value": "", "enabled": true, "frame": [118.67, 386, 90, 20]},
+    {"kind": "element", "label": "d min 80", "value": "", "enabled": true, "frame": [16, 416, 80, 20]},
+    {"kind": "element", "label": "d min 90", "value": "", "enabled": true, "frame": [96, 416, 90, 20]},
+    {"kind": "element", "label": "e default spacing", "value": "", "enabled": true, "frame": [51, 446, 96, 20]},
+    {"kind": "element", "label": "e default spacing 2", "value": "", "enabled": true, "frame": [155, 446, 96, 20]},
+    {"kind": "element", "label": "f before spacer", "value": "", "enabled": true, "frame": [51, 476, 30, 20]},
+    {"kind": "element", "label": "f after spacer", "value": "", "enabled": true, "frame": [221, 476, 30, 20]},
+    {"kind": "element", "label": "g max 40", "value": "", "enabled": true, "frame": [101, 506, 40, 20]},
+    {"kind": "element", "label": "g max 60", "value": "", "enabled": true, "frame": [141, 506, 60, 20]},
+    {"kind": "element", "label": "h tall", "value": "", "enabled": true, "frame": [51, 536, 20, 40]},
+    {"kind": "element", "label": "h short", "value": "", "enabled": true, "frame": [76, 566, 20, 10]}
+   ]
+  }
+ ]
+}

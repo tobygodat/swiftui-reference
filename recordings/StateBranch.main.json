@@ -1,0 +1,135 @@
+{
+ "case": "StateBranch",
+ "scenario": "main",
+ "sourceSha256": "69cf067a6dfceda7f2bac6a4fd04404fcf43b52824919788942d5623099fbcc3",
+ "stepsSha256": "e5f41cf08c6bc47a4fa3259eab4d5e3eef4d1a8bb13adac81034653d799864c7",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T03:10:13Z", "seconds": 195.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 396.33, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 0", "value": "", "enabled": true, "frame": [167, 418.5, 68, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 441, 88.33, 20.33]},
+    {"kind": "text", "label": "same 0", "value": "", "enabled": true, "frame": [173, 463.17, 56, 20.33]},
+    {"kind": "button", "label": "Add same", "value": "", "enabled": true, "frame": [163, 485.67, 76, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add branch"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 396.33, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 1", "value": "", "enabled": true, "frame": [168.5, 418.5, 65, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 441, 88.33, 20.33]},
+    {"kind": "text", "label": "same 0", "value": "", "enabled": true, "frame": [173, 463.17, 56, 20.33]},
+    {"kind": "button", "label": "Add same", "value": "", "enabled": true, "frame": [163, 485.67, 76, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add same"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 396.33, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 1", "value": "", "enabled": true, "frame": [168.5, 418.5, 65, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 441, 88.33, 20.33]},
+    {"kind": "text", "label": "same 1", "value": "", "enabled": true, "frame": [174.5, 463.17, 53, 20.33]},
+    {"kind": "button", "label": "Add same", "value": "", "enabled": true, "frame": [163, 485.67, 76, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Switch"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 374, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 0", "value": "", "enabled": true, "frame": [167, 396.17, 68, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 418.67, 88.33, 20.33]},
+    {"kind": "text", "label": "renamed 1", "value": "", "enabled": true, "frame": [161.5, 440.83, 79, 20.33]},
+    {"kind": "button", "label": "Add renamed", "value": "", "enabled": true, "frame": [150, 463, 102.33, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 485.5, 75.67, 20.33]},
+    {"kind": "button", "label": "Add optional", "value": "", "enabled": true, "frame": [153, 507.67, 96, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Add branch"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 374, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 1", "value": "", "enabled": true, "frame": [168.5, 396.17, 65, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 418.67, 88.33, 20.33]},
+    {"kind": "text", "label": "renamed 1", "value": "", "enabled": true, "frame": [161.5, 440.83, 79, 20.33]},
+    {"kind": "button", "label": "Add renamed", "value": "", "enabled": true, "frame": [150, 463, 102.33, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 485.5, 75.67, 20.33]},
+    {"kind": "button", "label": "Add optional", "value": "", "enabled": true, "frame": [153, 507.67, 96, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Add branch"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 374, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 2", "value": "", "enabled": true, "frame": [167.33, 396.17, 67.33, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 418.67, 88.33, 20.33]},
+    {"kind": "text", "label": "renamed 1", "value": "", "enabled": true, "frame": [161.5, 440.83, 79, 20.33]},
+    {"kind": "button", "label": "Add renamed", "value": "", "enabled": true, "frame": [150, 463, 102.33, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 485.5, 75.67, 20.33]},
+    {"kind": "button", "label": "Add optional", "value": "", "enabled": true, "frame": [153, 507.67, 96, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Add optional"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 374, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 2", "value": "", "enabled": true, "frame": [167.33, 396.17, 67.33, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 418.67, 88.33, 20.33]},
+    {"kind": "text", "label": "renamed 1", "value": "", "enabled": true, "frame": [161.5, 440.83, 79, 20.33]},
+    {"kind": "button", "label": "Add renamed", "value": "", "enabled": true, "frame": [150, 463, 102.33, 20.33]},
+    {"kind": "text", "label": "optional 1", "value": "", "enabled": true, "frame": [164.5, 485.5, 73, 20.33]},
+    {"kind": "button", "label": "Add optional", "value": "", "enabled": true, "frame": [153, 507.67, 96, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Switch"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 396.33, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 0", "value": "", "enabled": true, "frame": [167, 418.5, 68, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 441, 88.33, 20.33]},
+    {"kind": "text", "label": "same 1", "value": "", "enabled": true, "frame": [174.5, 463.17, 53, 20.33]},
+    {"kind": "button", "label": "Add same", "value": "", "enabled": true, "frame": [163, 485.67, 76, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Switch"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Switch", "value": "", "enabled": true, "frame": [175.33, 374, 51.33, 20.33]},
+    {"kind": "text", "label": "branch 0", "value": "", "enabled": true, "frame": [167, 396.17, 68, 20.33]},
+    {"kind": "button", "label": "Add branch", "value": "", "enabled": true, "frame": [157, 418.67, 88.33, 20.33]},
+    {"kind": "text", "label": "renamed 1", "value": "", "enabled": true, "frame": [161.5, 440.83, 79, 20.33]},
+    {"kind": "button", "label": "Add renamed", "value": "", "enabled": true, "frame": [150, 463, 102.33, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 485.5, 75.67, 20.33]},
+    {"kind": "button", "label": "Add optional", "value": "", "enabled": true, "frame": [153, 507.67, 96, 20.33]}
+   ]
+  }
+ ]
+}
