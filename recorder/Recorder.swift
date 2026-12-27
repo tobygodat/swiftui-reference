@@ -57,9 +57,11 @@ struct Node: Equatable {
                 let kind = traits.contains(.button) ? "button" : inBar ? "title"
                     : traits.contains(.staticText) ? "text" : traits.contains(.image) ? "image" : "element"
                 let selected = traits.contains(.selected) ? "selected" : ""
+                let value = object.accessibilityValue
+                let isSegment = (object as? UIView)?.superview is UISegmentedControl
                 var names: [String] = []
                 for action in actions where !names.contains(action.name) { names.append(action.name) }
-                found.append(Node(kind: kind, label: label, value: object.accessibilityValue ?? selected,
+                found.append(Node(kind: kind, label: label, value: isSegment && value?.isEmpty != false ? selected : value ?? selected,
                                   enabled: !traits.contains(.notEnabled),
                                   frame: window.convert(object.accessibilityFrame, from: window.screen.coordinateSpace),
                                   object: object, actions: actions, actionNames: names, cell: cell))
@@ -87,6 +89,10 @@ struct Node: Equatable {
                 found.append(Node(kind: "toggle", label: control.accessibilityLabel ?? "", value: value,
                                   enabled: control.isEnabled, frame: frame, object: control))
             }
+        }
+        for dots in shown(UIPageControl.self, in: window) where dots.numberOfPages > 0 {
+            found.append(Node(kind: "element", label: "page dots", value: dots.accessibilityValue ?? "\(dots.currentPage + 1) of \(dots.numberOfPages)",
+                              enabled: dots.isEnabled, frame: dots.convert(dots.bounds, to: window), object: dots))
         }
         for field in fields {
             found.append(Node(kind: "field", label: field.placeholder ?? "", value: field.text ?? "",
