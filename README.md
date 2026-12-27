@@ -54,7 +54,7 @@ Use `print` to record events, counts and values. Start a line with `~` when Appl
 
 Each file names the hashes of its source and steps, the Xcode, SDK, Swift, runtime and device, and the Swift language mode. A program that Swift 6 mode rejects is built in Swift 5 mode, and `swift6Errors` says why.
 
-Every step has the lines printed since the step before and the elements on the screen, top to bottom, with frames in points as `[x, y, width, height]`. `title` is text in a navigation bar, and `element` is anything else with an accessibility label. The navigation bar's back button is always labelled `Back`; its `value` is the label Apple gives it.
+Every step has the lines printed since the step before and the elements on the screen, top to bottom, with frames in points as `[x, y, width, height]`. `title` is text in a navigation bar, and `element` is anything else with an accessibility label. The navigation bar's back button is always labelled `Back`; its `value` is the label Apple gives it. Pressing it pops the navigation controller, because that button refuses an accessibility press.
 
 Only `volatile` may change between two runs of the same commit: the time, duration, run, commit and runner image. The run fails if anything else does.
 

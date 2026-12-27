@@ -11,7 +11,7 @@ func watch<P: Publisher>(_ name: String, _ publisher: P) -> AnyCancellable {
 }
 
 print("# subscribers of one subject")
-func send(_ value: Int) {
+@MainActor func send(_ value: Int) {
     print("send \(value)")
     subject.send(value)
 }

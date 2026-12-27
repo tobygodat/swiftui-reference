@@ -83,6 +83,11 @@ struct Node: Equatable {
         }
     }
 
+    func navigationController(in view: UIView) -> UINavigationController? {
+        if let bar = view as? UINavigationBar, bar.window != nil { return bar.delegate as? UINavigationController }
+        return view.subviews.lazy.compactMap { self.navigationController(in: $0) }.first
+    }
+
     func settle() async {
         try? await Task.sleep(for: .seconds(0.7))
         var last = autoreleasepool { nodes() }, same = 0
@@ -139,11 +144,11 @@ struct Node: Equatable {
                         control.sendActions(for: .touchUpInside)
                         return nil
                     }
-                    if command[1] == "Back", let stack = (inside as? UINavigationBar)?.delegate as? UINavigationController {
-                        stack.popViewController(animated: true)
-                        return nil
-                    }
                     view = inside.superview
+                }
+                if command[1] == "Back", let stack = navigationController(in: window) {
+                    stack.popViewController(animated: true)
+                    return nil
                 }
                 return "Activation refused by \(command[1]), \(type(of: hits[0].object!))"
             case "enter":
