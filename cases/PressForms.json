@@ -1,0 +1,26 @@
+{
+  "taps": [
+    ["press", "tap", "0.6"],
+    ["press", "tap", "1.5"],
+    ["touch", "tap then long"],
+    ["press", "tap then long", "0.8"],
+    ["touch", "long then tap"],
+    ["press", "long then tap", "0.8"],
+    ["touch", "child"],
+    ["drag", "child", "60 0"],
+    ["touch", "high"],
+    ["touch", "same"],
+    ["touch twice", "one inside two"],
+    ["touch", "one inside two"],
+    ["touch", "off inside"]
+  ],
+  "holds": [
+    ["tap", "Next"],
+    ["drag", "sequence", "60 20 0.4"],
+    ["press", "hold", "0.6"],
+    ["press", "hold", "0.1"],
+    ["press", "long parts", "0.1"],
+    ["press", "long parts", "0.8"],
+    ["drag", "drag", "60 20"]
+  ]
+}

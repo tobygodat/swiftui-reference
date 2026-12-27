@@ -1,0 +1,267 @@
+{
+ "case": "PressForms",
+ "scenario": "taps",
+ "sourceSha256": "c1792e92c4d82c67ed44cb6b93f79aebd2550cff546d8d483f0ccbe67ecbffa1",
+ "stepsSha256": "9c88c75e22764a700aac2523264f5e8b8b1a6d9540d224658212525fe68e3910",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T21:51:42Z", "seconds": 63.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52175777012", "commit": "9bef4ce78adc31befcad61d22950875e14774a8f", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["press", "tap", "0.6"],
+   "printed": [
+    "tap"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["press", "tap", "1.5"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "tap then long"],
+   "printed": [
+    "tap"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["press", "tap then long", "0.8"],
+   "printed": [
+    "long"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "long then tap"],
+   "printed": [
+    "tap"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["press", "long then tap", "0.8"],
+   "printed": [
+    "long"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["touch", "child"],
+   "printed": [
+    "child"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["drag", "child", "60 0"],
+   "printed": [
+    "parent starts",
+    "parent ends 60,0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["touch", "high"],
+   "printed": [
+    "high gesture"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["touch", "same"],
+   "printed": [
+    "same gesture",
+    "same button"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["touch twice", "one inside two"],
+   "printed": [
+    "two"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["touch", "one inside two"],
+   "printed": [
+    "one"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["touch", "off inside"],
+   "printed": [
+    "off inside"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155, 35.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 209, 24.67, 20.33]},
+    {"kind": "text", "label": "tap then long", "value": "", "enabled": true, "frame": [150.83, 283, 100.33, 20.33]},
+    {"kind": "text", "label": "long then tap", "value": "", "enabled": true, "frame": [150.83, 357, 100.33, 20.33]},
+    {"kind": "text", "label": "child", "value": "", "enabled": true, "frame": [182.83, 431, 36.33, 20.33]},
+    {"kind": "button", "label": "high", "value": "", "enabled": true, "frame": [184.67, 500, 33, 20.33]},
+    {"kind": "button", "label": "same", "value": "", "enabled": true, "frame": [180.33, 564, 41.33, 20.33]},
+    {"kind": "text", "label": "one inside two", "value": "", "enabled": true, "frame": [146.17, 633, 109.67, 20.33]},
+    {"kind": "text", "label": "off inside", "value": "", "enabled": false, "frame": [165.83, 707, 70.33, 20.33]}
+   ]
+  }
+ ]
+}

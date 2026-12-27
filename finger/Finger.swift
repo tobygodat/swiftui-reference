@@ -15,7 +15,7 @@ final class Finger: XCTestCase {
                 case "touch": place.tap()
                 case "touch twice": place.doubleTap()
                 case "press": place.press(forDuration: numbers[2])
-                case "drag": place.press(forDuration: 0, thenDragTo: place.withOffset(CGVector(dx: numbers[2], dy: numbers[3])))
+                case "drag": place.press(forDuration: numbers.count > 4 ? numbers[4] : 0, thenDragTo: place.withOffset(CGVector(dx: numbers[2], dy: numbers[3])))
                 default: break
                 }
                 try FileManager.default.removeItem(at: touch)
