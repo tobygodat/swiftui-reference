@@ -1,0 +1,33 @@
+{
+ "case": "LineEndings",
+ "scenario": "main",
+ "sourceSha256": "8ea753ab1a0e9ad4bcf0a4995ade491b7f3e9f2d497d6b22819b76b9c2950d46",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T22:51:35Z", "seconds": 16.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52182108319", "commit": "7d748ad1bd68aaddfc18d562a4441f8499a80bdd", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "windows", "value": "", "enabled": true, "frame": [181, 187.5, 40, 86.33]},
+    {"kind": "element", "label": "unix", "value": "", "enabled": true, "frame": [181, 283.83, 40, 86.33]},
+    {"kind": "element", "label": "lone return", "value": "", "enabled": true, "frame": [186.67, 380.17, 28.67, 42.33]},
+    {"kind": "element", "label": "lone newline", "value": "", "enabled": true, "frame": [186.67, 432.5, 28.67, 42.33]},
+    {"kind": "element", "label": "space", "value": "", "enabled": true, "frame": [170.67, 484.83, 60.67, 20.33]},
+    {"kind": "element", "label": "windows at the end", "value": "", "enabled": true, "frame": [186.67, 515.17, 28.67, 42.33]},
+    {"kind": "element", "label": "unix at the end", "value": "", "enabled": true, "frame": [186.67, 567.5, 28.67, 42.33]},
+    {"kind": "element", "label": "line separator", "value": "", "enabled": true, "frame": [186.67, 619.83, 28.67, 42.33]},
+    {"kind": "element", "label": "paragraph separator", "value": "", "enabled": true, "frame": [186.67, 672.17, 28.67, 42.33]}
+   ]
+  }
+ ]
+}

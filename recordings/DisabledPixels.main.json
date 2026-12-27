@@ -1,0 +1,56 @@
+{
+ "case": "DisabledPixels",
+ "scenario": "main",
+ "sourceSha256": "ef61d72cbf69293ade6a29abe274ad9c24a80b2549a96e65d6ed459d8e5e8a8d",
+ "stepsSha256": "c86dc3b323825cd927e6d0c8c551edf9a0d3364522a49557ffa0c62328c5a646",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T22:51:18Z", "seconds": 15.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52182108319", "commit": "7d748ad1bd68aaddfc18d562a4441f8499a80bdd", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 296, 38.67, 20.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": false, "frame": [145.67, 330.33, 110.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": false, "frame": [133.67, 378.67, 134.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": true, "frame": [133.67, 427, 134.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": false, "frame": [133.67, 475.33, 134.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": true, "frame": [133.67, 523.67, 134.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": false, "frame": [133.67, 572, 134.67, 34.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Read"],
+   "printed": [
+    "green off button e9e9eb",
+    "green off title color c2c2c5",
+    "green on button 34c759",
+    "green on title color ffffff",
+    "plain off button e9e9eb",
+    "plain off title color c2c2c5",
+    "plain on button 0088ff",
+    "plain on title color ffffff",
+    "red off button e9e9eb",
+    "red off title color c2c2c5"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 296, 38.67, 20.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": false, "frame": [145.67, 330.33, 110.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": false, "frame": [133.67, 378.67, 134.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": true, "frame": [133.67, 427, 134.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": false, "frame": [133.67, 475.33, 134.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": true, "frame": [133.67, 523.67, 134.67, 34.33]},
+    {"kind": "button", "label": "Place order", "value": "", "enabled": false, "frame": [133.67, 572, 134.67, 34.33]}
+   ]
+  }
+ ]
+}

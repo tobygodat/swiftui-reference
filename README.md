@@ -37,6 +37,7 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 
 1. Write `cases/Name.swift`. A program with a view is shown on screen; the last `struct …: View` in the file is the root, unless the file has its own `@main` app. A program without a view just runs and prints. Import anything in the iOS SDK.
 2. Write `cases/Name.json`: scenario names, each with a list of steps. A program without a view has `{"main": []}`.
+   A case that needs a font or another open file lists it in `cases/Name.files`, one `SHA-256 URL` on each line. The run downloads the files into the app; they are not kept here.
 3. Push it to a branch and open a pull request. The run fails because the recording is missing, and keeps it as the `recordings` artifact.
 4. Read the recording, copy it to `recordings/` and commit it. The next run checks that it repeats.
 
