@@ -1,0 +1,212 @@
+{
+ "case": "InputSkips",
+ "scenario": "main",
+ "sourceSha256": "65efd68317719651ae7ed65683cac6ade079f4f7fe6889a874cb2d6fc22032d3",
+ "stepsSha256": "27d4395567a54dbbf64c2e9158e3d524c386355420fa1341e9e5fb98d2ba9c97",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:16:05Z", "seconds": 34.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52085521947", "commit": "cfcd85454078f84c4bdec3340a65d519a37b6b8c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "InputSkips.body",
+    "TakesAction.Captures nothing.body",
+    "TakesAction.Captures self.body",
+    "TakesAction.Passed on.body",
+    "TakesAction.Captures box.body",
+    "TakesContent.body",
+    "TakesContent.body",
+    "TakesText.body",
+    "TakesPlain.body",
+    "TakesItem.body",
+    "TakesBox.body",
+    "TakesNothing.body",
+    "TakesBinding.body",
+    "HasInitialState.body",
+    "Same.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "The same long text, longer than fifteen bytes, 0", "value": "", "enabled": true, "frame": [21.5, 284.5, 359, 20.33]},
+    {"kind": "text", "label": "Plain 0", "value": "", "enabled": true, "frame": [175.33, 306.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Item 1", "value": "", "enabled": true, "frame": [178.33, 329.17, 45.33, 20.33]},
+    {"kind": "text", "label": "Box 0", "value": "", "enabled": true, "frame": [179.33, 351.5, 43.33, 20.33]},
+    {"kind": "text", "label": "Global 0", "value": "", "enabled": true, "frame": [169.33, 373.83, 63.33, 20.33]},
+    {"kind": "button", "label": "Unread binding", "value": "", "enabled": true, "frame": [142.67, 396, 116.67, 20.33]},
+    {"kind": "text", "label": "Started 0", "value": "", "enabled": true, "frame": [165.5, 418.5, 71, 20.33]},
+    {"kind": "text", "label": "Same 1", "value": "", "enabled": true, "frame": [173.5, 440.83, 55, 20.33]},
+    {"kind": "button", "label": "Captures nothing", "value": "", "enabled": true, "frame": [135.33, 463.33, 131.67, 20.33]},
+    {"kind": "button", "label": "Captures self", "value": "", "enabled": true, "frame": [150.33, 485.67, 101.33, 20.33]},
+    {"kind": "button", "label": "Passed on", "value": "", "enabled": true, "frame": [161.67, 508, 78.67, 20]},
+    {"kind": "button", "label": "Captures box", "value": "", "enabled": true, "frame": [150.33, 530, 101.67, 20.67]},
+    {"kind": "text", "label": "Fixed content", "value": "", "enabled": true, "frame": [149.33, 552.5, 103.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 575, 61.67, 20.33]},
+    {"kind": "text", "label": "Redraws 0, number 0", "value": "", "enabled": true, "frame": [120.17, 597.17, 161.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Captures nothing"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "The same long text, longer than fifteen bytes, 0", "value": "", "enabled": true, "frame": [21.5, 284.5, 359, 20.33]},
+    {"kind": "text", "label": "Plain 0", "value": "", "enabled": true, "frame": [175.33, 306.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Item 1", "value": "", "enabled": true, "frame": [178.33, 329.17, 45.33, 20.33]},
+    {"kind": "text", "label": "Box 0", "value": "", "enabled": true, "frame": [179.33, 351.5, 43.33, 20.33]},
+    {"kind": "text", "label": "Global 0", "value": "", "enabled": true, "frame": [169.33, 373.83, 63.33, 20.33]},
+    {"kind": "button", "label": "Unread binding", "value": "", "enabled": true, "frame": [142.67, 396, 116.67, 20.33]},
+    {"kind": "text", "label": "Started 0", "value": "", "enabled": true, "frame": [165.5, 418.5, 71, 20.33]},
+    {"kind": "text", "label": "Same 1", "value": "", "enabled": true, "frame": [173.5, 440.83, 55, 20.33]},
+    {"kind": "button", "label": "Captures nothing", "value": "", "enabled": true, "frame": [135.33, 463.33, 131.67, 20.33]},
+    {"kind": "button", "label": "Captures self", "value": "", "enabled": true, "frame": [150.33, 485.67, 101.33, 20.33]},
+    {"kind": "button", "label": "Passed on", "value": "", "enabled": true, "frame": [161.67, 508, 78.67, 20]},
+    {"kind": "button", "label": "Captures box", "value": "", "enabled": true, "frame": [150.33, 530, 101.67, 20.67]},
+    {"kind": "text", "label": "Fixed content", "value": "", "enabled": true, "frame": [149.33, 552.5, 103.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 575, 61.67, 20.33]},
+    {"kind": "text", "label": "Redraws 0, number 0", "value": "", "enabled": true, "frame": [120.17, 597.17, 161.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Captures box"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "The same long text, longer than fifteen bytes, 0", "value": "", "enabled": true, "frame": [21.5, 284.5, 359, 20.33]},
+    {"kind": "text", "label": "Plain 0", "value": "", "enabled": true, "frame": [175.33, 306.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Item 1", "value": "", "enabled": true, "frame": [178.33, 329.17, 45.33, 20.33]},
+    {"kind": "text", "label": "Box 0", "value": "", "enabled": true, "frame": [179.33, 351.5, 43.33, 20.33]},
+    {"kind": "text", "label": "Global 0", "value": "", "enabled": true, "frame": [169.33, 373.83, 63.33, 20.33]},
+    {"kind": "button", "label": "Unread binding", "value": "", "enabled": true, "frame": [142.67, 396, 116.67, 20.33]},
+    {"kind": "text", "label": "Started 0", "value": "", "enabled": true, "frame": [165.5, 418.5, 71, 20.33]},
+    {"kind": "text", "label": "Same 1", "value": "", "enabled": true, "frame": [173.5, 440.83, 55, 20.33]},
+    {"kind": "button", "label": "Captures nothing", "value": "", "enabled": true, "frame": [135.33, 463.33, 131.67, 20.33]},
+    {"kind": "button", "label": "Captures self", "value": "", "enabled": true, "frame": [150.33, 485.67, 101.33, 20.33]},
+    {"kind": "button", "label": "Passed on", "value": "", "enabled": true, "frame": [161.67, 508, 78.67, 20]},
+    {"kind": "button", "label": "Captures box", "value": "", "enabled": true, "frame": [150.33, 530, 101.67, 20.67]},
+    {"kind": "text", "label": "Fixed content", "value": "", "enabled": true, "frame": [149.33, 552.5, 103.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 575, 61.67, 20.33]},
+    {"kind": "text", "label": "Redraws 0, number 0", "value": "", "enabled": true, "frame": [120.17, 597.17, 161.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Captures self"],
+   "printed": [
+    "InputSkips.body",
+    "TakesText.body",
+    "TakesPlain.body",
+    "TakesItem.body",
+    "HasInitialState.body",
+    "Same.body",
+    "TakesAction.Captures self.body",
+    "TakesContent.body",
+    "TakesContent.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "The same long text, longer than fifteen bytes, 0", "value": "", "enabled": true, "frame": [21.5, 284.5, 359, 20.33]},
+    {"kind": "text", "label": "Plain 0", "value": "", "enabled": true, "frame": [175.33, 306.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Item 1", "value": "", "enabled": true, "frame": [178.33, 329.17, 45.33, 20.33]},
+    {"kind": "text", "label": "Box 0", "value": "", "enabled": true, "frame": [179.33, 351.5, 43.33, 20.33]},
+    {"kind": "text", "label": "Global 0", "value": "", "enabled": true, "frame": [169.33, 373.83, 63.33, 20.33]},
+    {"kind": "button", "label": "Unread binding", "value": "", "enabled": true, "frame": [142.67, 396, 116.67, 20.33]},
+    {"kind": "text", "label": "Started 0", "value": "", "enabled": true, "frame": [165.5, 418.5, 71, 20.33]},
+    {"kind": "text", "label": "Same 1", "value": "", "enabled": true, "frame": [173.5, 440.83, 55, 20.33]},
+    {"kind": "button", "label": "Captures nothing", "value": "", "enabled": true, "frame": [135.33, 463.33, 131.67, 20.33]},
+    {"kind": "button", "label": "Captures self", "value": "", "enabled": true, "frame": [150.33, 485.67, 101.33, 20.33]},
+    {"kind": "button", "label": "Passed on", "value": "", "enabled": true, "frame": [161.67, 508, 78.67, 20]},
+    {"kind": "button", "label": "Captures box", "value": "", "enabled": true, "frame": [150.33, 530, 101.67, 20.67]},
+    {"kind": "text", "label": "Fixed content", "value": "", "enabled": true, "frame": [149.33, 552.5, 103.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 575, 61.67, 20.33]},
+    {"kind": "text", "label": "Redraws 1, number 0", "value": "", "enabled": true, "frame": [121.5, 597.17, 159, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Captures self"],
+   "printed": [
+    "InputSkips.body",
+    "HasInitialState.body",
+    "TakesAction.Captures self.body",
+    "TakesContent.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "The same long text, longer than fifteen bytes, 0", "value": "", "enabled": true, "frame": [21.5, 284.5, 359, 20.33]},
+    {"kind": "text", "label": "Plain 0", "value": "", "enabled": true, "frame": [175.33, 306.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Item 1", "value": "", "enabled": true, "frame": [178.33, 329.17, 45.33, 20.33]},
+    {"kind": "text", "label": "Box 0", "value": "", "enabled": true, "frame": [179.33, 351.5, 43.33, 20.33]},
+    {"kind": "text", "label": "Global 0", "value": "", "enabled": true, "frame": [169.33, 373.83, 63.33, 20.33]},
+    {"kind": "button", "label": "Unread binding", "value": "", "enabled": true, "frame": [142.67, 396, 116.67, 20.33]},
+    {"kind": "text", "label": "Started 0", "value": "", "enabled": true, "frame": [165.5, 418.5, 71, 20.33]},
+    {"kind": "text", "label": "Same 1", "value": "", "enabled": true, "frame": [173.5, 440.83, 55, 20.33]},
+    {"kind": "button", "label": "Captures nothing", "value": "", "enabled": true, "frame": [135.33, 463.33, 131.67, 20.33]},
+    {"kind": "button", "label": "Captures self", "value": "", "enabled": true, "frame": [150.33, 485.67, 101.33, 20.33]},
+    {"kind": "button", "label": "Passed on", "value": "", "enabled": true, "frame": [161.67, 508, 78.67, 20]},
+    {"kind": "button", "label": "Captures box", "value": "", "enabled": true, "frame": [150.33, 530, 101.67, 20.67]},
+    {"kind": "text", "label": "Fixed content", "value": "", "enabled": true, "frame": [149.33, 552.5, 103.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 575, 61.67, 20.33]},
+    {"kind": "text", "label": "Redraws 2, number 0", "value": "", "enabled": true, "frame": [120.17, 597.17, 161.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Unread binding"],
+   "printed": [
+    "InputSkips.body",
+    "TakesBinding.body",
+    "TakesAction.Captures self.body",
+    "TakesContent.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "The same long text, longer than fifteen bytes, 0", "value": "", "enabled": true, "frame": [21.5, 284.5, 359, 20.33]},
+    {"kind": "text", "label": "Plain 0", "value": "", "enabled": true, "frame": [175.33, 306.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Item 1", "value": "", "enabled": true, "frame": [178.33, 329.17, 45.33, 20.33]},
+    {"kind": "text", "label": "Box 0", "value": "", "enabled": true, "frame": [179.33, 351.5, 43.33, 20.33]},
+    {"kind": "text", "label": "Global 0", "value": "", "enabled": true, "frame": [169.33, 373.83, 63.33, 20.33]},
+    {"kind": "button", "label": "Unread binding", "value": "", "enabled": true, "frame": [142.67, 396, 116.67, 20.33]},
+    {"kind": "text", "label": "Started 0", "value": "", "enabled": true, "frame": [165.5, 418.5, 71, 20.33]},
+    {"kind": "text", "label": "Same 1", "value": "", "enabled": true, "frame": [173.5, 440.83, 55, 20.33]},
+    {"kind": "button", "label": "Captures nothing", "value": "", "enabled": true, "frame": [135.33, 463.33, 131.67, 20.33]},
+    {"kind": "button", "label": "Captures self", "value": "", "enabled": true, "frame": [150.33, 485.67, 101.33, 20.33]},
+    {"kind": "button", "label": "Passed on", "value": "", "enabled": true, "frame": [161.67, 508, 78.67, 20]},
+    {"kind": "button", "label": "Captures box", "value": "", "enabled": true, "frame": [150.33, 530, 101.67, 20.67]},
+    {"kind": "text", "label": "Fixed content", "value": "", "enabled": true, "frame": [149.33, 552.5, 103.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 575, 61.67, 20.33]},
+    {"kind": "text", "label": "Redraws 2, number 1", "value": "", "enabled": true, "frame": [121.67, 597.17, 158.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Number"],
+   "printed": [
+    "InputSkips.body",
+    "TakesBinding.body",
+    "TakesAction.Captures self.body",
+    "TakesContent.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "The same long text, longer than fifteen bytes, 0", "value": "", "enabled": true, "frame": [21.5, 284.5, 359, 20.33]},
+    {"kind": "text", "label": "Plain 0", "value": "", "enabled": true, "frame": [175.33, 306.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Item 1", "value": "", "enabled": true, "frame": [178.33, 329.17, 45.33, 20.33]},
+    {"kind": "text", "label": "Box 0", "value": "", "enabled": true, "frame": [179.33, 351.5, 43.33, 20.33]},
+    {"kind": "text", "label": "Global 0", "value": "", "enabled": true, "frame": [169.33, 373.83, 63.33, 20.33]},
+    {"kind": "button", "label": "Unread binding", "value": "", "enabled": true, "frame": [142.67, 396, 116.67, 20.33]},
+    {"kind": "text", "label": "Started 0", "value": "", "enabled": true, "frame": [165.5, 418.5, 71, 20.33]},
+    {"kind": "text", "label": "Same 1", "value": "", "enabled": true, "frame": [173.5, 440.83, 55, 20.33]},
+    {"kind": "button", "label": "Captures nothing", "value": "", "enabled": true, "frame": [135.33, 463.33, 131.67, 20.33]},
+    {"kind": "button", "label": "Captures self", "value": "", "enabled": true, "frame": [150.33, 485.67, 101.33, 20.33]},
+    {"kind": "button", "label": "Passed on", "value": "", "enabled": true, "frame": [161.67, 508, 78.67, 20]},
+    {"kind": "button", "label": "Captures box", "value": "", "enabled": true, "frame": [150.33, 530, 101.67, 20.67]},
+    {"kind": "text", "label": "Fixed content", "value": "", "enabled": true, "frame": [149.33, 552.5, 103.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 575, 61.67, 20.33]},
+    {"kind": "text", "label": "Redraws 2, number 2", "value": "", "enabled": true, "frame": [120.5, 597.17, 161, 20.33]}
+   ]
+  }
+ ]
+}

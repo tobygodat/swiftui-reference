@@ -1,0 +1,14 @@
+{
+  "main": [
+    ["enter", "Name", "new"],
+    ["tap", "Unread"],
+    ["tap", "Plain only"],
+    ["tap", "Unread"],
+    ["tap", "Row 2: 0"],
+    ["tap", "Reverse"],
+    ["tap", "Unrelated 0"],
+    ["tap", "Open"],
+    ["tap", "Add in detail"],
+    ["tap", "Close"]
+  ]
+}

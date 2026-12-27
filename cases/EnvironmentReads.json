@@ -1,0 +1,7 @@
+{
+  "main": [
+    ["tap", "Other 0"],
+    ["tap", "Level up"],
+    ["tap", "Sign in"]
+  ]
+}
