@@ -4,6 +4,7 @@ simctl can only save a screen as a file, so it goes to a small disk made of memo
 """
 import struct
 import subprocess
+from collections import Counter
 from pathlib import Path
 
 
@@ -43,3 +44,13 @@ def color(bitmap, x, y):
     at = start + row * ((width * bits + 31) // 32 * 4) + x * bits // 8
     blue, green, red = bitmap[at:at + 3]
     return f"#{red:02x}{green:02x}{blue:02x}"
+
+
+def ink(bitmap, left, top, right, bottom):
+    """The color in the box that is furthest from its most common color, such as that of letters on a button."""
+    counts = Counter(color(bitmap, x, y) for y in range(top, bottom) for x in range(left, right))
+    if not counts or "none" in counts:
+        return "none"
+    parts = lambda name: [int(name[i:i + 2], 16) for i in (1, 3, 5)]
+    ground = parts(counts.most_common(1)[0][0])
+    return max(sorted(counts), key=lambda name: sum((a - b) ** 2 for a, b in zip(parts(name), ground)))

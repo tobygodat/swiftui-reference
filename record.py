@@ -7,7 +7,7 @@ from pathlib import Path
 from compare import settle_order
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "pictures"))
-from memory import Memory, color
+from memory import Memory, color, ink
 
 ROOT = Path(__file__).resolve().parent
 RUNTIME = os.environ.get("RUNTIME", "27.2")
@@ -135,7 +135,7 @@ def play(sim, program, steps, limit, finger, look=None, read=None):
             (finger / "screen").unlink()
         if read and (finger / "point").exists():
             start = time.time()
-            (finger / "color").write_text(read(*map(int, (finger / "point").read_text().split())))
+            (finger / "color").write_text(read([int(word) for word in (finger / "point").read_text().split()]))
             end += time.time() - start
             (finger / "point").unlink()
         if (documents / "result.json").exists():
@@ -169,7 +169,7 @@ def write(path, recording):
     lines = [f" {one(k)}: {one(v)}" for k, v in recording.items() if k != "steps"]
     steps = []
     for step in recording["steps"]:
-        fields = [f"   {one(k)}: {one(step[k])}" for k in ("step", "command", "error") if k in step]
+        fields = [f"   {one(k)}: {one(step[k])}" for k in ("step", "command", "error", "color") if k in step]
         for key in ("printed", "sometimes", "nodes"):
             if key not in step:
                 continue
@@ -256,7 +256,7 @@ def main():
                     look = lambda step: looker.look(step, device)
                 if memory is None and any(step[0] == "color" for step in steps):
                     memory = Memory()
-                read = lambda x, y: color(memory.screen(device, "bmp") or bytes(54), x, y)
+                read = lambda place: (color if len(place) == 2 else ink)(memory.screen(device, "bmp") or bytes(54), *place)
                 result = play(sim, program, steps, args.limit, folder, look, read)
                 if args.score:
                     looker.finish(result["steps"])

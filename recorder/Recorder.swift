@@ -360,21 +360,26 @@ struct Node: Equatable {
         }
     }
 
-    /// Asks record.py for the color of one pixel of the screen: beside the middle of the element, or that far from the top left corner of `screen`.
+    /// Asks record.py for a color of the simulator's screen. `color` takes one pixel, beside the middle of the element or that far from
+    /// the top left corner of `screen`. `ink` takes the color in the element's frame that differs most from its most common one.
     func color(_ command: [String]) async -> (error: String?, color: String?) {
         let numbers = command.dropFirst(2).flatMap { $0.split(separator: " ") }.compactMap { Double($0) }
-        guard command.count > 1, numbers.count == 2 || command.count == 2 && command[1] != "screen" else { return ("Malformed step", nil) }
-        var place = CGPoint.zero
+        let whole = command.count == 2 && command[1] == "screen", box = command[0] == "ink"
+        guard command.count > 1, !whole, numbers.count == (command.count == 3 ? 2 : 0), !box || command.count == 2 else { return ("Malformed step", nil) }
+        var frame = CGRect.zero
         if command[1] != "screen" {
             let hits = nodes().filter { $0.label == command[1] }
             guard hits.count == 1 else { return ("\(hits.count) elements named \(command[1])", nil) }
-            place = CGPoint(x: hits[0].frame.midX, y: hits[0].frame.midY)
+            frame = hits[0].frame
         }
-        if numbers.count == 2 { place = CGPoint(x: place.x + numbers[0], y: place.y + numbers[1]) }
-        let point = window.convert(place, to: window.screen.coordinateSpace), scale = window.screen.scale
-        let folder = URL(filePath: ProcessInfo.processInfo.environment["FINGER"]!)
+        frame = window.convert(frame, to: window.screen.coordinateSpace)
+        var places = [frame.midX, frame.midY]
+        if numbers.count == 2 { places = [places[0] + numbers[0], places[1] + numbers[1]] }
+        if box { places = [frame.minX, frame.minY, frame.maxX, frame.maxY] }
+        let folder = URL(filePath: ProcessInfo.processInfo.environment["FINGER"]!), scale = window.screen.scale
         let file = folder.appending(path: "point"), answer = folder.appending(path: "color")
-        do { try "\(Int(point.x * scale)) \(Int(point.y * scale))".write(to: file, atomically: true, encoding: .utf8) } catch { return ("\(error)", nil) }
+        let text = places.map { "\(Int($0 * scale))" }.joined(separator: " ")
+        do { try text.write(to: file, atomically: true, encoding: .utf8) } catch { return ("\(error)", nil) }
         for _ in 0..<3000 {
             try? await Task.sleep(for: .seconds(0.05))
             if !FileManager.default.fileExists(atPath: file.path) {
@@ -419,7 +424,7 @@ struct Node: Equatable {
         record(nil, nil)
         await look()
         for command in commands {
-            if command[0] == "color" {
+            if ["color", "ink"].contains(command[0]) {
                 let (error, color) = await color(command)
                 record(command, error, color: color)
                 if error != nil { break }

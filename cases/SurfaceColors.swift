@@ -41,7 +41,7 @@ struct SurfaceColors: View {
                     }
                     Color(red: 0.2, green: 0.5, blue: 0.8).frame(width: 200, height: 40).called("known 3380cc")
                     TextField("Street", text: $street).textFieldStyle(.roundedBorder).frame(width: 300)
-                    ProgressView(value: 0.3).frame(width: 300).called("progress")
+                    ProgressView(value: 0.3).frame(width: 300).accessibilityLabel("progress")
                     Toggle("Switch", isOn: .constant(false)).frame(width: 300)
                     List { Text("Grouped row") }.frame(height: 160)
                 } else {
