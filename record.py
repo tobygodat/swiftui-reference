@@ -168,6 +168,9 @@ def main():
         print(f"started the simulator in {time.time() - start:.0f} s", flush=True)
         for key in ("AccessibilityEnabled", "ApplicationAccessibilityEnabled"):
             out(*sim("spawn"), "defaults", "write", "com.apple.Accessibility", key, "-bool", "true")
+        first = next((program for program, _, _ in built.values() if program and program.suffix == ".app"), None)
+        if first:
+            play(sim, first, [], args.limit)  # accessibility is still loading when the first app starts
         for plan, (program, mode, rejected) in built.items():
             if program is None:
                 failed = True
