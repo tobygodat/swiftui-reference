@@ -79,20 +79,20 @@ def play(sim, program, steps, limit, finger):
             print(done.stderr[-3000:], file=sys.stderr)
         return {"steps": [step]}
     bundle = f"reference.{program.stem}"
-    subprocess.run([*sim("uninstall"), bundle], capture_output=True)
-    out(*sim("install"), program)
-    documents = Path(out(*sim("get_app_container"), bundle, "data")) / "Documents"
     start = time.time()
     for attempt in range(5):
         try:
-            out(*sim("launch"), bundle,
+            subprocess.run([*sim("uninstall"), bundle], capture_output=True, timeout=120)
+            out(*sim("install"), program, timeout=120)
+            documents = Path(out(*sim("get_app_container"), bundle, "data", timeout=120)) / "Documents"
+            out(*sim("launch"), bundle, timeout=120,
                 env={**os.environ, "SIMCTL_CHILD_TZ": "UTC", "SIMCTL_CHILD_STEPS": json.dumps(steps),
                      "SIMCTL_CHILD_FINGER": str(finger)})
             break
-        except subprocess.CalledProcessError:
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
             if attempt == 4:
                 raise
-            print(f"     the simulator does not know {program.stem} yet", flush=True)
+            print(f"     {program.stem} did not launch: {error.cmd[2]} {type(error).__name__}", flush=True)
             time.sleep(3)
     if time.time() - start > 30:
         print(f"     launching {program.stem} took {time.time() - start:.0f} s", flush=True)
