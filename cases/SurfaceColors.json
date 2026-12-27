@@ -1,0 +1,140 @@
+{
+  "controls": [
+    ["color", "known 3380cc"],
+    ["color", "screen", "200 860"],
+    ["color", "Street", "100 0"],
+    ["color", "Street", "100 -17.2"],
+    ["color", "Street", "100 -16.8"],
+    ["color", "Street", "100 -16.5"],
+    ["color", "Street", "100 -16.2"],
+    ["color", "Street", "100 -15.8"],
+    ["color", "progress", "100 0"],
+    ["color", "progress", "-120 0"],
+    ["color", "Switch", "128 0"],
+    ["color", "Switch", "145 0"],
+    ["color", "Grouped row", "100 0"],
+    ["color", "Grouped row", "0 60"]
+  ],
+  "controls-dark": [
+    ["tap", "Dark"],
+    ["color", "known 3380cc"],
+    ["color", "screen", "200 860"],
+    ["color", "Street", "100 0"],
+    ["color", "Street", "100 -17.2"],
+    ["color", "Street", "100 -16.8"],
+    ["color", "Street", "100 -16.5"],
+    ["color", "Street", "100 -16.2"],
+    ["color", "Street", "100 -15.8"],
+    ["color", "progress", "100 0"],
+    ["color", "progress", "-120 0"],
+    ["color", "Switch", "128 0"],
+    ["color", "Switch", "145 0"],
+    ["color", "Grouped row", "100 0"],
+    ["color", "Grouped row", "0 60"]
+  ],
+  "list-sheet": [
+    ["tap", "List sheet"],
+    ["color", "Sheet row", "100 0"],
+    ["color", "Sheet row", "0 100"],
+    ["color", "screen", "200 700"]
+  ],
+  "list-sheet-dark": [
+    ["tap", "Dark"],
+    ["tap", "List sheet"],
+    ["color", "Sheet row", "100 0"],
+    ["color", "Sheet row", "0 100"],
+    ["color", "screen", "200 700"]
+  ],
+  "plain-sheet": [
+    ["tap", "Plain sheet"],
+    ["color", "Plain content", "0 60"],
+    ["color", "screen", "200 800"],
+    ["color", "screen", "200 40"]
+  ],
+  "plain-sheet-dark": [
+    ["tap", "Dark"],
+    ["tap", "Plain sheet"],
+    ["color", "Plain content", "0 60"],
+    ["color", "screen", "200 800"],
+    ["color", "screen", "200 40"]
+  ],
+  "half-sheet": [
+    ["tap", "Half sheet"],
+    ["color", "Half content", "0 60"],
+    ["color", "Half content", "0 -60"],
+    ["color", "screen", "200 200"]
+  ],
+  "half-sheet-dark": [
+    ["tap", "Dark"],
+    ["tap", "Half sheet"],
+    ["color", "Half content", "0 60"],
+    ["color", "Half content", "0 -60"],
+    ["color", "screen", "200 200"]
+  ],
+  "alert": [
+    ["tap", "Alert"],
+    ["color", "Notice", "0 -16"],
+    ["color", "Notice", "0 16"],
+    ["color", "Notice", "100 0"],
+    ["color", "Fine", "60 0"],
+    ["color", "Message", "0 16"],
+    ["color", "screen", "200 200"]
+  ],
+  "alert-dark": [
+    ["tap", "Dark"],
+    ["tap", "Alert"],
+    ["color", "Notice", "0 -16"],
+    ["color", "Notice", "0 16"],
+    ["color", "Notice", "100 0"],
+    ["color", "Fine", "60 0"],
+    ["color", "Message", "0 16"],
+    ["color", "screen", "200 200"]
+  ],
+  "materials": [
+    ["tap", "white"],
+    ["color", "screen", "8 500"],
+    ["color", "ultra thin"],
+    ["color", "thin"],
+    ["color", "regular"],
+    ["color", "thick"],
+    ["color", "ultra thick"],
+    ["tap", "black"],
+    ["color", "screen", "8 500"],
+    ["color", "ultra thin"],
+    ["color", "thin"],
+    ["color", "regular"],
+    ["color", "thick"],
+    ["color", "ultra thick"],
+    ["tap", "blue"],
+    ["color", "screen", "8 500"],
+    ["color", "ultra thin"],
+    ["color", "thin"],
+    ["color", "regular"],
+    ["color", "thick"],
+    ["color", "ultra thick"]
+  ],
+  "materials-dark": [
+    ["tap", "Dark"],
+    ["tap", "white"],
+    ["color", "screen", "8 500"],
+    ["color", "ultra thin"],
+    ["color", "thin"],
+    ["color", "regular"],
+    ["color", "thick"],
+    ["color", "ultra thick"],
+    ["tap", "black"],
+    ["color", "screen", "8 500"],
+    ["color", "ultra thin"],
+    ["color", "thin"],
+    ["color", "regular"],
+    ["color", "thick"],
+    ["color", "ultra thick"],
+    ["tap", "blue"],
+    ["color", "screen", "8 500"],
+    ["color", "ultra thin"],
+    ["color", "thin"],
+    ["color", "regular"],
+    ["color", "thick"],
+    ["color", "ultra thick"]
+  ]
+}

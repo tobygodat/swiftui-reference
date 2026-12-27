@@ -1,11 +1,7 @@
-"""Look at the simulator's screen while record.py plays a case, and keep only scores.
-
-simctl can only save a screen as a file, so it goes to a small disk made of memory and is deleted once read.
-"""
+"""Look at the simulator's screen while record.py plays a case, and keep only scores."""
 import json
-import subprocess
-from pathlib import Path
 
+from memory import Memory
 from score import compare, reduce
 
 LIMITS = {1: "color", 2: "shape", 3: "color", 4: "position"}
@@ -17,9 +13,7 @@ class Looker:
         index = drawings / "index.json"
         self.index = json.loads(index.read_text()) if index.exists() and not self.checks else {"drawings": {}}
         self.scores, self.failed = {}, False
-        self.disk = subprocess.run(["hdiutil", "attach", "-nomount", "ram://131072"], check=True, capture_output=True, text=True).stdout.strip()
-        self.memory = Path(f"/Volumes/screens-{Path(self.disk).name}")
-        subprocess.run(["diskutil", "eraseVolume", "HFS+", self.memory.name, self.disk], check=True, capture_output=True)
+        self.memory = Memory()
 
     def knows(self, case):
         return self.checks or any(name.split(".")[0] == case for name in self.index["drawings"])
@@ -27,25 +21,13 @@ class Looker:
     def start(self, case, scenario):
         self.key, self.screens = f"{case}.{scenario}", {}
 
-    def look(self, step, command):
+    def look(self, step, device):
         if self.checks or f"{self.key}.{step}" in self.index["drawings"]:
-            if not self.memory.is_mount():
-                raise SystemExit("There is no disk of memory for the screen")
-            file = self.memory / "screen.png"
-            for _ in range(4):
-                try:
-                    subprocess.run([*command, str(file)], check=True, capture_output=True, timeout=30)
-                    self.screens[step] = reduce(file.read_bytes())
-                    return
-                except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
-                    print(f"     looking at step {step} failed: {type(error).__name__}", flush=True)
-                finally:
-                    file.unlink(missing_ok=True)
-            print(f"FAIL no picture of {self.key}.{step}", flush=True)
-            self.failed = True
-
-    def close(self):
-        subprocess.run(["hdiutil", "detach", "-force", self.disk], capture_output=True)
+            if picture := self.memory.screen(device, "png"):
+                self.screens[step] = reduce(picture)
+            else:
+                print(f"FAIL no picture of {self.key}.{step}", flush=True)
+                self.failed = True
 
     def finish(self, steps):
         nodes = {step["step"]: step["nodes"] for step in steps}

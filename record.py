@@ -6,6 +6,9 @@ from pathlib import Path
 
 from compare import settle_order
 
+sys.path.insert(0, str(Path(__file__).resolve().parent / "pictures"))
+from memory import Memory, color
+
 ROOT = Path(__file__).resolve().parent
 RUNTIME = os.environ.get("RUNTIME", "27.2")
 DEVICE = "iPhone-17-Pro"
@@ -94,7 +97,7 @@ def build(source, work, sdk):
     return folder / name, mode, rejected
 
 
-def play(sim, program, steps, limit, finger, look=None):
+def play(sim, program, steps, limit, finger, look=None, read=None):
     if program.suffix != ".app":
         if steps:
             raise SystemExit(f"{program.name} has no view, so its steps must be empty")
@@ -130,6 +133,11 @@ def play(sim, program, steps, limit, finger, look=None):
             look(int((finger / "screen").read_text()))
             end += time.time() - start
             (finger / "screen").unlink()
+        if read and (finger / "point").exists():
+            start = time.time()
+            (finger / "color").write_text(read(*map(int, (finger / "point").read_text().split())))
+            end += time.time() - start
+            (finger / "point").unlink()
         if (documents / "result.json").exists():
             return json.loads((documents / "result.json").read_text())
         time.sleep(0.2)
@@ -185,7 +193,6 @@ def main():
     if not plans or set(args.cases) - {p.stem for p in plans}:
         raise SystemExit("No steps file for " + (", ".join(args.cases) or str(args.steps)))
     if args.score:
-        sys.path.insert(0, str(ROOT / "pictures"))
         from look import Looker
         looker = Looker(ROOT / "drawings", args.steps)
         plans = [plan for plan in plans if looker.knows(plan.stem)]
@@ -217,7 +224,7 @@ def main():
     simctl = ["xcrun", "simctl"]
     device = out(*simctl, "create", "reference", f"com.apple.CoreSimulator.SimDeviceType.{DEVICE}", runtime["identifier"])
     sim = lambda verb: [*simctl, verb, device]
-    failed = False
+    failed, memory = False, None
     try:
         start = time.time()
         with ThreadPoolExecutor(3) as pool:
@@ -246,8 +253,11 @@ def main():
                 look = None
                 if args.score:
                     looker.start(plan.stem, scenario)
-                    look = lambda step: looker.look(step, [*simctl, "io", device, "screenshot", "--type=png"])
-                result = play(sim, program, steps, args.limit, folder, look)
+                    look = lambda step: looker.look(step, device)
+                if memory is None and any(step[0] == "color" for step in steps):
+                    memory = Memory()
+                read = lambda x, y: color(memory.screen(device, "bmp") or bytes(54), x, y)
+                result = play(sim, program, steps, args.limit, folder, look, read)
                 if args.score:
                     looker.finish(result["steps"])
                 for step in result["steps"]:
@@ -271,8 +281,9 @@ def main():
     finally:
         if finger:
             finger.kill()
-        if args.score:
-            looker.close()
+        for disk in [memory, looker.memory if args.score else None]:
+            if disk:
+                disk.close()
         subprocess.run(sim("shutdown"), capture_output=True)
         subprocess.run(sim("delete"), capture_output=True)
         shutil.rmtree(work, ignore_errors=True)

@@ -1,0 +1,31 @@
+{
+  "light": [
+    ["color", "Home", "-34 0"],
+    ["color", "Home", "34 0"],
+    ["color", "Home", "0 -22"],
+    ["color", "Search", "20 0"],
+    ["color", "Search", "0 -22"],
+    ["color", "Search", "0 22"],
+    ["color", "Lead", "0 0"],
+    ["color", "Lead", "0 14"],
+    ["color", "Lead", "0 -14"],
+    ["color", "Done", "0 12"],
+    ["color", "Done", "0 -12"],
+    ["color", "screen", "200 300"]
+  ],
+  "dark": [
+    ["tap", "Dark"],
+    ["color", "Home", "-34 0"],
+    ["color", "Home", "34 0"],
+    ["color", "Home", "0 -22"],
+    ["color", "Search", "20 0"],
+    ["color", "Search", "0 -22"],
+    ["color", "Search", "0 22"],
+    ["color", "Lead", "0 0"],
+    ["color", "Lead", "0 14"],
+    ["color", "Lead", "0 -14"],
+    ["color", "Done", "0 12"],
+    ["color", "Done", "0 -12"],
+    ["color", "screen", "200 300"]
+  ]
+}

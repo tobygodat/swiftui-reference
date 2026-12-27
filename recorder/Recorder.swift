@@ -194,11 +194,12 @@ struct Node: Equatable {
         return Array(lines.dropFirst(linesSeen))
     }
 
-    func record(_ command: [String]?, _ error: String?) {
+    func record(_ command: [String]?, _ error: String?, color: String? = nil) {
         autoreleasepool {
             var step: [String: Any] = ["step": steps.count, "printed": printed(), "nodes": nodes().map(\.json)]
             if let command { step["command"] = command }
             if let error { step["error"] = error }
+            if let color { step["color"] = color }
             steps.append(step)
         }
     }
@@ -359,6 +360,31 @@ struct Node: Equatable {
         }
     }
 
+    /// Asks record.py for the color of one pixel of the screen: beside the middle of the element, or that far from the top left corner of `screen`.
+    func color(_ command: [String]) async -> (error: String?, color: String?) {
+        let numbers = command.dropFirst(2).flatMap { $0.split(separator: " ") }.compactMap { Double($0) }
+        guard command.count > 1, numbers.count == 2 || command.count == 2 && command[1] != "screen" else { return ("Malformed step", nil) }
+        var place = CGPoint.zero
+        if command[1] != "screen" {
+            let hits = nodes().filter { $0.label == command[1] }
+            guard hits.count == 1 else { return ("\(hits.count) elements named \(command[1])", nil) }
+            place = CGPoint(x: hits[0].frame.midX, y: hits[0].frame.midY)
+        }
+        if numbers.count == 2 { place = CGPoint(x: place.x + numbers[0], y: place.y + numbers[1]) }
+        let point = window.convert(place, to: window.screen.coordinateSpace), scale = window.screen.scale
+        let folder = URL(filePath: ProcessInfo.processInfo.environment["FINGER"]!)
+        let file = folder.appending(path: "point"), answer = folder.appending(path: "color")
+        do { try "\(Int(point.x * scale)) \(Int(point.y * scale))".write(to: file, atomically: true, encoding: .utf8) } catch { return ("\(error)", nil) }
+        for _ in 0..<3000 {
+            try? await Task.sleep(for: .seconds(0.05))
+            if !FileManager.default.fileExists(atPath: file.path) {
+                let color = (try? String(contentsOf: answer, encoding: .utf8)) ?? "none"
+                return color == "none" ? ("No color there", nil) : (nil, color)
+            }
+        }
+        return ("No answer about a color", nil)
+    }
+
     /// Steps for a real finger, and how many numbers each takes.
     let fingerWords = ["touch": [0, 2], "touch twice": [0], "press": [1], "drag": [2, 3]]
 
@@ -393,6 +419,12 @@ struct Node: Equatable {
         record(nil, nil)
         await look()
         for command in commands {
+            if command[0] == "color" {
+                let (error, color) = await color(command)
+                record(command, error, color: color)
+                if error != nil { break }
+                continue
+            }
             let error = fingerWords[command[0]] == nil ? perform(command) : await touch(command)
             await settle()
             record(command, error)
