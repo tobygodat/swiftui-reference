@@ -1,0 +1,15 @@
+{
+  "main": [
+    ["scroll", "30"],
+    ["scroll", "300"],
+    ["scroll", "2000"],
+    ["scroll", "-3000"],
+    ["tap", "Next"],
+    ["scroll", "500"],
+    ["tap", "Go"],
+    ["tap", "Next"],
+    ["scroll", "250"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "main": [
+    ["select", "row 1"],
+    ["select", "row 1"],
+    ["tap", "Set 2"],
+    ["select", "row 3"],
+    ["tap", "Next"],
+    ["select", "row 1"],
+    ["tap", "Edit"],
+    ["select", "row 1"],
+    ["select", "row 3"],
+    ["select", "row 1"],
+    ["tap", "Done"],
+    ["tap", "Next"],
+    ["select", "tag 1"],
+    ["select", "no tag"],
+    ["select", "own id"],
+    ["tap", "button"],
+    ["select", "optional"],
+    ["tap", "link"],
+    ["tap", "Back"],
+    ["tap", "Next"],
+    ["select", "row 1"]
+  ]
+}

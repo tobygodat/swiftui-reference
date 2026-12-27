@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["action", "row x", "Trash"],
+    ["action", "row y", "Flag"],
+    ["action", "row z", "Pin"],
+    ["action", "plain", "Star"],
+    ["tap", "Move by code"],
+    ["tap", "Edit"],
+    ["tap", "Done"]
+  ]
+}

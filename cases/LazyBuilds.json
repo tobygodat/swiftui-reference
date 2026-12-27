@@ -1,0 +1,18 @@
+{
+  "main": [
+    ["tap", "v 1"],
+    ["scroll", "60"],
+    ["scroll", "400"],
+    ["scroll", "-460"],
+    ["tap", "Go"],
+    ["tap", "Top"],
+    ["tap", "Drop"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["scroll", "200"],
+    ["tap", "Next"],
+    ["scroll", "300"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ]
+}

@@ -8,14 +8,21 @@ struct Node: Equatable {
     var enabled: Bool
     var frame: CGRect
     var object: NSObject?
+    var actions: [UIAccessibilityCustomAction] = []
+    var actionNames: [String] = []
+    var cell: UICollectionViewCell?
 
     static func == (a: Node, b: Node) -> Bool {
         (a.kind, a.label, a.value, a.enabled, a.frame) == (b.kind, b.label, b.value, b.enabled, b.frame)
+            && a.actionNames == b.actionNames
     }
 
     var json: [String: Any] {
-        ["kind": kind, "label": label, "value": value, "enabled": enabled,
-         "frame": [frame.minX, frame.minY, frame.width, frame.height].map { (Double($0) * 100).rounded() / 100 }]
+        var row: [String: Any] = [
+            "kind": kind, "label": label, "value": value, "enabled": enabled,
+            "frame": [frame.minX, frame.minY, frame.width, frame.height].map { (Double($0) * 100).rounded() / 100 }]
+        if !actionNames.isEmpty { row["actions"] = actionNames }
+        return row
     }
 }
 
@@ -32,11 +39,13 @@ struct Node: Equatable {
     func nodes() -> [Node] {
         var found: [Node] = [], fields: [UITextField] = [], switches: [UISwitch] = []
         var seen = Set<ObjectIdentifier>(), kept: [NSObject] = []
-        func visit(_ object: NSObject, inBar: Bool) {
+        func visit(_ object: NSObject, inBar: Bool, cell: UICollectionViewCell?, actions: [UIAccessibilityCustomAction]) {
             guard seen.insert(ObjectIdentifier(object)).inserted else { return }
             kept.append(object)
             if object.accessibilityElementsHidden { return }
             var inBar = inBar
+            let cell = object as? UICollectionViewCell ?? cell
+            let actions = (cell == nil ? [] : actions) + (object.accessibilityCustomActions ?? [])
             if let view = object as? UIView {
                 if view.isHidden || view.alpha == 0 { return }
                 if let field = view as? UITextField { fields.append(field); return }
@@ -47,23 +56,25 @@ struct Node: Equatable {
                 let traits = object.accessibilityTraits
                 let kind = traits.contains(.button) ? "button" : inBar ? "title"
                     : traits.contains(.staticText) ? "text" : traits.contains(.image) ? "image" : "element"
-                let selected = kind == "button" && traits.contains(.selected) ? "selected" : ""
+                let selected = traits.contains(.selected) ? "selected" : ""
+                var names: [String] = []
+                for action in actions where !names.contains(action.name) { names.append(action.name) }
                 found.append(Node(kind: kind, label: label, value: object.accessibilityValue ?? selected,
                                   enabled: !traits.contains(.notEnabled),
                                   frame: window.convert(object.accessibilityFrame, from: window.screen.coordinateSpace),
-                                  object: object))
+                                  object: object, actions: actions, actionNames: names, cell: cell))
                 return
             }
-            for case let child as NSObject in object.accessibilityElements ?? [] { visit(child, inBar: inBar) }
+            for case let child as NSObject in object.accessibilityElements ?? [] { visit(child, inBar: inBar, cell: cell, actions: actions) }
             guard let view = object as? UIView else { return }
             let before = found.count + fields.count + switches.count
             for modal in view.subviews.reversed() where modal.accessibilityViewIsModal {
-                visit(modal, inBar: inBar)
+                visit(modal, inBar: inBar, cell: cell, actions: actions)
                 if found.count + fields.count + switches.count > before { return }
             }
-            view.subviews.forEach { visit($0, inBar: inBar) }
+            view.subviews.forEach { visit($0, inBar: inBar, cell: cell, actions: actions) }
         }
-        visit(window, inBar: false)
+        visit(window, inBar: false, cell: nil, actions: [])
         for control in switches {
             let frame = control.convert(control.bounds, to: window)
             let near = found.indices.filter { abs(found[$0].frame.midY - frame.midY) < 2 }
@@ -97,6 +108,40 @@ struct Node: Equatable {
         return view.subviews.lazy.compactMap { self.navigationController(in: $0) }.first
     }
 
+    func scrollView(in view: UIView) -> UIScrollView? {
+        if view.isHidden || view.alpha == 0 { return nil }
+        if let scroll = view as? UIScrollView, scroll.isScrollEnabled, limits(scroll).y != 0 || limits(scroll).x != 0 { return scroll }
+        return view.subviews.lazy.compactMap { self.scrollView(in: $0) }.first
+    }
+
+    func limits(_ scroll: UIScrollView) -> CGPoint {
+        let inset = scroll.adjustedContentInset
+        return CGPoint(x: max(0, scroll.contentSize.width + inset.left + inset.right - scroll.bounds.width),
+                       y: max(0, scroll.contentSize.height + inset.top + inset.bottom - scroll.bounds.height))
+    }
+
+    func select(_ path: IndexPath, in list: UICollectionView) {
+        let several = list.isEditing ? list.allowsMultipleSelectionDuringEditing : list.allowsMultipleSelection
+        guard list.isEditing ? list.allowsSelectionDuringEditing : list.allowsSelection,
+              list.delegate?.collectionView?(list, shouldHighlightItemAt: path) ?? true else { return }
+        let before = list.indexPathsForSelectedItems ?? []
+        if several, before.contains(path) {
+            guard list.delegate?.collectionView?(list, shouldDeselectItemAt: path) ?? true else { return }
+            list.deselectItem(at: path, animated: false)
+            list.delegate?.collectionView?(list, didDeselectItemAt: path)
+            return
+        }
+        guard list.delegate?.collectionView?(list, shouldSelectItemAt: path) ?? true else { return }
+        if !several {
+            for old in before where old != path {
+                list.deselectItem(at: old, animated: false)
+                list.delegate?.collectionView?(list, didDeselectItemAt: old)
+            }
+        }
+        list.selectItem(at: path, animated: false, scrollPosition: [])
+        list.delegate?.collectionView?(list, didSelectItemAt: path)
+    }
+
     func settle() async {
         try? await Task.sleep(for: .seconds(0.7))
         var last = autoreleasepool { nodes() }, same = 0
@@ -104,7 +149,7 @@ struct Node: Equatable {
             try? await Task.sleep(for: .seconds(0.1))
             let now = autoreleasepool { nodes() }
             same = now == last ? same + 1 : 0
-            if same == 3 { return }
+            if same == 10 { return }
             last = now
         }
     }
@@ -128,7 +173,7 @@ struct Node: Equatable {
     func perform(_ command: [String]) -> String? {
         autoreleasepool {
             let all = nodes(), shown = all.map { $0.kind == "field" && $0.value != "" ? $0.value : $0.label }
-            guard command.count == (["value", "enter"].contains(command[0]) ? 3 : 2) else { return "Malformed step" }
+            guard command.count == (["value", "enter", "action"].contains(command[0]) ? 3 : 2) else { return "Malformed step" }
             switch command[0] {
             case "expect":
                 return shown.contains(command[1]) ? nil : "Expected \"\(command[1])\", screen shows \(shown)"
@@ -160,6 +205,12 @@ struct Node: Equatable {
                     }
                     view = inside.superview
                 }
+                if let bar = navigationController(in: window)?.topViewController?.navigationItem,
+                   let item = (bar.leadingItemGroups + bar.trailingItemGroups).flatMap(\.barButtonItems)
+                       .first(where: { $0.title == command[1] }), let action = item.action {
+                    UIApplication.shared.sendAction(action, to: item.target, from: item, for: nil)
+                    return nil
+                }
                 if command[1] == "Back", let stack = navigationController(in: window) {
                     stack.popViewController(animated: true)
                     return nil
@@ -174,6 +225,40 @@ struct Node: Equatable {
                 field.selectAll(nil)
                 field.insertText(command[2])
                 field.resignFirstResponder()
+                return nil
+            case "scroll":
+                guard let points = Double(command[1]) else { return "Malformed step" }
+                guard let scroll = scrollView(in: window) else { return "Nothing on the screen can scroll" }
+                let far = limits(scroll), inset = scroll.adjustedContentInset
+                var offset = scroll.contentOffset
+                if far.y > 0 {
+                    offset.y = min(max(offset.y + points, -inset.top), far.y - inset.top)
+                } else {
+                    offset.x = min(max(offset.x + points, -inset.left), far.x - inset.left)
+                }
+                scroll.setContentOffset(offset, animated: false)
+                return nil
+            case "action":
+                let hits = all.filter { $0.label == command[1] }
+                guard hits.count == 1 else { return "\(hits.count) elements named \(command[1])" }
+                guard let action = hits[0].actions.first(where: { $0.name == command[2] }) else {
+                    return "\(command[1]) has the actions \(hits[0].actionNames)"
+                }
+                if let handler = action.actionHandler {
+                    return handler(action) ? nil : "\(command[2]) was refused"
+                }
+                guard let target = action.target as? NSObject else { return "\(command[2]) has no target" }
+                _ = target.perform(action.selector, with: action)
+                return nil
+            case "select":
+                let hits = all.filter { $0.label == command[1] }
+                guard hits.count == 1 else { return "\(hits.count) elements named \(command[1])" }
+                var outside = hits[0].cell?.superview
+                while let view = outside, !(view is UICollectionView) { outside = view.superview }
+                guard let list = outside as? UICollectionView, let path = hits[0].cell.flatMap({ list.indexPath(for: $0) }) else {
+                    return "\(command[1]) is not in a list row"
+                }
+                select(path, in: list)
                 return nil
             default:
                 return "Unknown step \(command[0])"

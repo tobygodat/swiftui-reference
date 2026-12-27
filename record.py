@@ -105,7 +105,7 @@ def play(sim, program, steps, limit):
 def write(path, recording):
     def one(value):
         return json.dumps(value, ensure_ascii=False)
-    order = ("kind", "label", "value", "enabled", "frame")
+    order = ("kind", "label", "value", "enabled", "frame", "actions")
     lines = [f" {one(k)}: {one(v)}" for k, v in recording.items() if k != "steps"]
     steps = []
     for step in recording["steps"]:
@@ -113,7 +113,7 @@ def write(path, recording):
         for key in ("printed", "sometimes", "nodes"):
             if key not in step:
                 continue
-            rows = ",\n".join(f"    {one({k: row[k] for k in order} if key == 'nodes' else row)}" for row in step[key])
+            rows = ",\n".join(f"    {one({k: row[k] for k in order if k in row} if key == 'nodes' else row)}" for row in step[key])
             fields.append(f"   {one(key)}: [" + (f"\n{rows}\n   ]" if rows else "]"))
         steps.append("  {\n" + ",\n".join(fields) + "\n  }")
     lines.append(' "steps": [\n' + ",\n".join(steps) + "\n ]")

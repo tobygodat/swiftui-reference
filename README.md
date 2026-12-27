@@ -47,6 +47,9 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 | `["expect", "2 prints"]` | Fails unless the text is on the screen |
 | `["absent", "2 prints"]` | Fails if the text is on the screen |
 | `["value", "Open", "on"]` | Fails unless the toggle or field has that value |
+| `["scroll", "300"]` | Moves the first scroll view that can scroll by that many points, within its limits |
+| `["action", "Row", "Delete"]` | Runs that accessibility action of the element, which is how VoiceOver reaches swipe actions |
+| `["select", "Row"]` | Selects the list row that holds the element, or deselects it where several can be selected |
 
 Use `print` to record events, counts and values. Start a line with `~` when Apple does not keep a fixed order: neighbouring `~` lines are sorted before they are saved or compared. Apple sometimes evaluates a `body` that it skips in another run. For a case about that, record it several times and join the runs with `python3 merge.py recordings run1 run2 run3`: lines only some runs printed go in `sometimes`, and a comparison accepts them or their absence. Otherwise print only the first evaluation, as `ListRows` does.
 
@@ -54,9 +57,9 @@ Use `print` to record events, counts and values. Start a line with `~` when Appl
 
 Each file names the hashes of its source and steps, the Xcode, SDK, Swift, runtime and device, and the Swift language mode. A program that Swift 6 mode rejects is built in Swift 5 mode, and `swift6Errors` says why.
 
-Every step has the lines printed since the step before and the elements on the screen, top to bottom, with frames in points as `[x, y, width, height]`. `title` is text in a navigation bar, and `element` is anything else with an accessibility label. The navigation bar's back button is always labelled `Back`; its `value` is the label Apple gives it. Pressing it pops the navigation controller, because that button refuses an accessibility press.
+Every step has the lines printed since the step before and the elements on the screen, top to bottom, with frames in points as `[x, y, width, height]`. `title` is text in a navigation bar, and `element` is anything else with an accessibility label. The navigation bar's back button is always labelled `Back`; its `value` is the label Apple gives it. Pressing it pops the navigation controller, because that button refuses an accessibility press. `EditButton` refuses it too, so the recorder runs the action of its bar button item.
 
-A tab, or any other selected button, has the value `selected`. Tabs also refuse an accessibility press, so the recorder sets the selected index of the tab bar controller instead. Pressing the tab that is already selected therefore does nothing here, which says nothing about a finger.
+A selected element, such as a tab or a list row, has the value `selected`. An element with accessibility actions of its own or of its list row lists their names in `actions`. `select` asks the list's delegate as a touch would, but it is not a touch. Tabs also refuse an accessibility press, so the recorder sets the selected index of the tab bar controller instead. Pressing the tab that is already selected therefore does nothing here, which says nothing about a finger.
 
 While a sheet, cover, alert or dialog is up, the recording leaves out what it hides from accessibility behind it.
 
