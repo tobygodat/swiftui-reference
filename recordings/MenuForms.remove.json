@@ -1,0 +1,67 @@
+{
+ "case": "MenuForms",
+ "scenario": "remove",
+ "sourceSha256": "a86dc3a20279eafe25380fb2021068e5f20155e478e88c6e1484da9157fbe08e",
+ "stepsSha256": "5aef51d165cb4a954d02aacf27d2922818eb320287ea6032a5817e3e7f097bf8",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T18:44:16Z", "seconds": 24.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52153054442", "commit": "c36ea701fcf29e2c35a0dcf10c42dc17a28f4df6", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last none", "value": "", "enabled": true, "frame": [163.67, 349.17, 74.67, 20.33]},
+    {"kind": "text", "label": "Size 1, off", "value": "", "enabled": true, "frame": [164.17, 385.5, 73.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 422, 30.67, 20.33]},
+    {"kind": "button", "label": "Options", "value": "", "enabled": true, "frame": [156, 458.33, 90, 22]},
+    {"kind": "button", "label": "Quick", "value": "", "enabled": true, "frame": [179, 496.33, 44, 20.33]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [189, 532.67, 24.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Note", "value": "", "enabled": true, "frame": [76, 432, 250, 42]},
+    {"kind": "button", "label": "Photo", "value": "", "enabled": true, "frame": [76, 474, 250, 42]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [76, 537, 250, 42]},
+    {"kind": "button", "label": "Never", "value": "", "enabled": false, "frame": [76, 579, 250, 42]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Remove"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last remove", "value": "", "enabled": true, "frame": [154.33, 349.17, 93.33, 20.33]},
+    {"kind": "text", "label": "Size 1, off", "value": "", "enabled": true, "frame": [164.17, 385.5, 73.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 422, 30.67, 20.33]},
+    {"kind": "button", "label": "Options", "value": "", "enabled": true, "frame": [156, 458.33, 90, 22]},
+    {"kind": "button", "label": "Quick", "value": "", "enabled": true, "frame": [179, 496.33, 44, 20.33]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [189, 532.67, 24.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["expect", "Last remove"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last remove", "value": "", "enabled": true, "frame": [154.33, 349.17, 93.33, 20.33]},
+    {"kind": "text", "label": "Size 1, off", "value": "", "enabled": true, "frame": [164.17, 385.5, 73.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 422, 30.67, 20.33]},
+    {"kind": "button", "label": "Options", "value": "", "enabled": true, "frame": [156, 458.33, 90, 22]},
+    {"kind": "button", "label": "Quick", "value": "", "enabled": true, "frame": [179, 496.33, 44, 20.33]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [189, 532.67, 24.33, 20.33]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "main": [
+    ["touch", "Plain"],
+    ["touch", "Row"],
+    ["touch", "Card"],
+    ["touch", "Inner"],
+    ["touch", "End"],
+    ["touch", "Outer"],
+    ["touch", "Deep"],
+    ["touch", "Twice"],
+    ["touch", "Button"],
+    ["touch", "Quiet"],
+    ["touch", "One, Two"],
+    ["touch", "Dot"],
+    ["touch", "Far card"],
+    ["touch", "Far inner"],
+    ["touch", "Far outer"],
+    ["touch", "Far deep"]
+  ]
+}

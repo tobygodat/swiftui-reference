@@ -43,6 +43,11 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 | Step | What it does |
 | --- | --- |
 | `["tap", "Add"]` | Presses the button or link, or switches the toggle, with that label |
+| `["touch", "Card"]` | Touches the middle of the element with that label with a real finger, sent by a UI test |
+| `["touch", "Card", "100 0"]` | Touches the point that many points right of and below its middle |
+| `["touch twice", "Card"]` | Touches it twice quickly |
+| `["press", "Card", "0.5"]` | Holds the finger there for that many seconds |
+| `["drag", "Card", "60 20"]` | Moves the finger from there by that many points right and down |
 | `["enter", "Street", "Avenue"]` | Replaces the text of the field with that placeholder, or the text editor with that label |
 | `["expect", "2 prints"]` | Fails unless the text is on the screen |
 | `["absent", "2 prints"]` | Fails if the text is on the screen |
@@ -71,7 +76,7 @@ Only `volatile` may change between two runs of the same commit: the time, durati
 ## Limits
 
 - Elements come from the accessibility tree. Colours, fonts, images, animation and shapes without a label are not recorded.
-- Buttons are pressed through accessibility, not touches. There is no keyboard, scrolling by finger or gesture.
+- `tap` presses through accessibility, which can differ from a finger. Use the four finger steps, `touch` to `drag`, for gestures, hit testing and menu items. Nothing types on the keyboard.
 - A screen is recorded once it stops changing, so nothing says how long a change took.
 - This is one device and one iOS version. An observation is not a promise by Apple.
 

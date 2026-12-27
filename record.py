@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 RUNTIME = os.environ.get("RUNTIME", "27.2")
 DEVICE = "iPhone-17-Pro"
 SDK = "iphonesimulator"
+FINGER = {"touch", "touch twice", "press", "drag"}
 MODULES = Path(tempfile.gettempdir()) / "swiftui-reference-modules"
 
 
@@ -66,7 +67,7 @@ def build(source, work, sdk):
     return folder / name, mode, rejected
 
 
-def play(sim, program, steps, limit):
+def play(sim, program, steps, limit, finger):
     if program.suffix != ".app":
         if steps:
             raise SystemExit(f"{program.name} has no view, so its steps must be empty")
@@ -85,7 +86,8 @@ def play(sim, program, steps, limit):
     for attempt in range(5):
         try:
             out(*sim("launch"), bundle,
-                env={**os.environ, "SIMCTL_CHILD_TZ": "UTC", "SIMCTL_CHILD_STEPS": json.dumps(steps)})
+                env={**os.environ, "SIMCTL_CHILD_TZ": "UTC", "SIMCTL_CHILD_STEPS": json.dumps(steps),
+                     "SIMCTL_CHILD_FINGER": str(finger)})
             break
         except subprocess.CalledProcessError:
             if attempt == 4:
@@ -102,6 +104,22 @@ def play(sim, program, steps, limit):
     printed = documents / "printed.txt"
     lines = printed.read_text().splitlines() if printed.exists() else []
     return {"steps": [{"step": 0, "printed": lines, "nodes": [], "error": f"no result after {limit} s"}]}
+
+
+def start_finger(device, folder):
+    """Run the UI test that touches the screen for `touch` steps, and return once it is ready."""
+    log = open(folder / "log.txt", "w")
+    finger = subprocess.Popen(
+        ["xcodebuild", "test", "-project", str(ROOT / "finger/Finger.xcodeproj"), "-scheme", "Finger",
+         "-destination", f"id={device}", "-derivedDataPath", str(folder / "build")],
+        stdout=log, stderr=subprocess.STDOUT, env={**os.environ, "TEST_RUNNER_FINGER": str(folder)})
+    end = time.time() + 600
+    while not (folder / "ready").exists():
+        if finger.poll() is not None or time.time() > end:
+            finger.kill()
+            raise SystemExit("The finger did not start\n" + (folder / "log.txt").read_text()[-6000:])
+        time.sleep(0.5)
+    return finger
 
 
 def write(path, recording):
@@ -153,9 +171,9 @@ def main():
     }
     print(environment, flush=True)
 
-    devices = work / "devices"
-    devices.mkdir()
-    simctl = ["xcrun", "simctl", "--set", str(devices)]
+    folder, finger = work / "finger", None
+    folder.mkdir()
+    simctl = ["xcrun", "simctl"]
     device = out(*simctl, "create", "reference", f"com.apple.CoreSimulator.SimDeviceType.{DEVICE}", runtime["identifier"])
     sim = lambda verb: [*simctl, verb, device]
     failed = False
@@ -172,14 +190,19 @@ def main():
             out(*sim("spawn"), "defaults", "write", "com.apple.Accessibility", key, "-bool", "true")
         first = next((program for program, _, _ in built.values() if program and program.suffix == ".app"), None)
         if first:
-            play(sim, first, [], args.limit)  # accessibility is still loading when the first app starts
-        for plan, (program, mode, rejected) in built.items():
+            play(sim, first, [], args.limit, folder)  # accessibility is still loading when the first app starts
+        touched = {plan for plan in plans if any(step[0] in FINGER for steps in json.loads(plan.read_text()).values() for step in steps)}
+        for plan, (program, mode, rejected) in sorted(built.items(), key=lambda item: item[0] in touched):
             if program is None:
                 failed = True
                 continue
+            if plan in touched and finger is None:
+                start = time.time()
+                finger = start_finger(device, folder)
+                print(f"started the finger in {time.time() - start:.0f} s", flush=True)
             for scenario, steps in json.loads(plan.read_text()).items():
                 start = time.time()
-                result = play(sim, program, steps, args.limit)
+                result = play(sim, program, steps, args.limit, folder)
                 for step in result["steps"]:
                     step["printed"] = settle_order(step["printed"])
                 seconds = round(time.time() - start, 1)
@@ -199,6 +222,8 @@ def main():
                 for step in errors:
                     print(f"     step {step['step']} {step.get('command')}: {step['error']}", flush=True)
     finally:
+        if finger:
+            finger.kill()
         subprocess.run(sim("shutdown"), capture_output=True)
         subprocess.run(sim("delete"), capture_output=True)
         shutil.rmtree(work, ignore_errors=True)

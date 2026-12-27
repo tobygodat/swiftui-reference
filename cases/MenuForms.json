@@ -11,5 +11,31 @@
   "primary": [
     ["tap", "Quick"],
     ["expect", "Last quick"]
+  ],
+  "button": [
+    ["touch", "Add"],
+    ["touch", "Note"],
+    ["expect", "Last note"]
+  ],
+  "remove": [
+    ["touch", "Add"],
+    ["touch", "Remove"],
+    ["expect", "Last remove"]
+  ],
+  "picker": [
+    ["touch", "Options"],
+    ["touch", "Large"],
+    ["expect", "Size 2, off"]
+  ],
+  "toggle": [
+    ["touch", "Options"],
+    ["touch", "Bold"],
+    ["expect", "Size 1, on"]
+  ],
+  "nested": [
+    ["touch", "Options"],
+    ["touch", "Inside"],
+    ["touch", "Deep"],
+    ["expect", "Last deep"]
   ]
 }

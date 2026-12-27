@@ -335,6 +335,27 @@ struct Node: Equatable {
         }
     }
 
+    /// Steps for a real finger, and how many numbers each takes.
+    let fingerWords = ["touch": [0, 2], "touch twice": [0], "press": [1], "drag": [2]]
+
+    /// Asks the UI test in `finger` to touch the element, and waits until it has.
+    func touch(_ command: [String]) async -> String? {
+        let numbers = command.dropFirst(2).flatMap { $0.split(separator: " ") }.compactMap { Double($0) }
+        guard command.count > 1, fingerWords[command[0]]!.contains(numbers.count) else { return "Malformed step" }
+        let hits = nodes().filter { $0.label == command[1] }
+        guard hits.count == 1 else { return "\(hits.count) elements named \(command[1])" }
+        let beside = command[0] == "touch" && !numbers.isEmpty ? CGPoint(x: numbers[0], y: numbers[1]) : .zero
+        let point = window.convert(CGPoint(x: hits[0].frame.midX + beside.x, y: hits[0].frame.midY + beside.y), to: window.screen.coordinateSpace)
+        let file = URL(filePath: ProcessInfo.processInfo.environment["FINGER"]!).appending(path: "touch")
+        let words = [command[0]] + ([Double(point.x), Double(point.y)] + numbers).map { "\($0)" }
+        do { try words.joined(separator: "|").write(to: file, atomically: true, encoding: .utf8) } catch { return "\(error)" }
+        for _ in 0..<600 {
+            try? await Task.sleep(for: .seconds(0.1))
+            if !FileManager.default.fileExists(atPath: file.path) { return nil }
+        }
+        return "No touch within a minute"
+    }
+
     func run() async {
         while window == nil {
             try? await Task.sleep(for: .seconds(0.1))
@@ -347,7 +368,7 @@ struct Node: Equatable {
         let commands = try! JSONDecoder().decode([[String]].self, from: input)
         record(nil, nil)
         for command in commands {
-            let error = perform(command)
+            let error = fingerWords[command[0]] == nil ? perform(command) : await touch(command)
             await settle()
             record(command, error)
             if error != nil { break }
