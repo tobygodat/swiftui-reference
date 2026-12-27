@@ -1,0 +1,6 @@
+{
+  "main": [
+    ["tap", "Wireless"],
+    ["touch", "More"]
+  ]
+}
