@@ -1,0 +1,17 @@
+{
+  "main": [
+    ["tap", "Choose"],
+    ["absent", "Cancel"],
+    ["tap", "Copy"],
+    ["tap", "Choose"],
+    ["tap", "Delete"],
+    ["tap", "Titled"],
+    ["absent", "Cancel"],
+    ["tap", "One"],
+    ["tap", "No cancel"],
+    ["tap", "Two"],
+    ["tap", "Sheet"],
+    ["absent", "Cancel"],
+    ["tap", "First"]
+  ]
+}

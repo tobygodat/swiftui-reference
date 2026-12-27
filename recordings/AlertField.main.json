@@ -1,0 +1,72 @@
+{
+ "case": "AlertField",
+ "scenario": "main",
+ "sourceSha256": "6253dbacaeec97a1bfcdd192a88943aadaba0734a3b451d772268866ee46418c",
+ "stepsSha256": "1a23cdf0d81e792914fd9c00aa7fdb47c41602abbc211d62d6188db691ffd90d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:44:47Z", "seconds": 72.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Name Ann", "value": "", "enabled": true, "frame": [161.33, 418.5, 79.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 441, 62, 20.33]},
+    {"kind": "button", "label": "Two fields", "value": "", "enabled": true, "frame": [162.67, 463.33, 77, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Rename"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Rename", "value": "", "enabled": true, "frame": [71, 218, 260, 20.33]},
+    {"kind": "text", "label": "Type a name.", "value": "", "enabled": true, "frame": [71, 245.67, 260, 18]},
+    {"kind": "field", "label": "Name", "value": "Ann", "enabled": true, "frame": [71, 287, 260, 35]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 348, 140, 48]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [205, 348, 140, 48]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Save"],
+   "printed": [
+    "save Ann"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Name Ann", "value": "", "enabled": true, "frame": [161.33, 418.5, 79.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 441, 62, 20.33]},
+    {"kind": "button", "label": "Two fields", "value": "", "enabled": true, "frame": [162.67, 463.33, 77, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Two fields"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Two", "value": "", "enabled": true, "frame": [71, 206.67, 260, 20.33]},
+    {"kind": "field", "label": "Name", "value": "Ann", "enabled": true, "frame": [71, 250, 260, 35]},
+    {"kind": "field", "label": "Note", "value": "", "enabled": true, "frame": [71, 298, 260, 35]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [57, 359, 288, 48]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Done"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Name Ann", "value": "", "enabled": true, "frame": [161.33, 418.5, 79.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 441, 62, 20.33]},
+    {"kind": "button", "label": "Two fields", "value": "", "enabled": true, "frame": [162.67, 463.33, 77, 20.33]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "case": "DialogForms",
+ "scenario": "main",
+ "sourceSha256": "7af689aaf387fd2711f04cf61a3a272ab310a78d57d849ac7c38b300fb00ab4d",
+ "stepsSha256": "ac648714ecd9a4263b4ccebbdf05591aa094c6e605d2cf866d1611d07a3645c7",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:46:30Z", "seconds": 28.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log none", "value": "", "enabled": true, "frame": [165.67, 396.17, 70.67, 20.33]},
+    {"kind": "button", "label": "Choose", "value": "", "enabled": true, "frame": [172, 418.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Titled", "value": "", "enabled": true, "frame": [179.67, 441, 43, 20.33]},
+    {"kind": "button", "label": "No cancel", "value": "", "enabled": true, "frame": [163, 463.33, 76, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 485.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Choose"],
+   "printed": [
+    "choose true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [97, 285.67, 208, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [97, 341.67, 208, 48]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["absent", "Cancel"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [97, 285.67, 208, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [97, 341.67, 208, 48]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Copy"],
+   "printed": [
+    "copy true",
+    "choose false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Log copy", "value": "", "enabled": true, "frame": [166, 396.17, 70, 20.33]},
+    {"kind": "button", "label": "Choose", "value": "", "enabled": true, "frame": [172, 418.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Titled", "value": "", "enabled": true, "frame": [179.67, 441, 43, 20.33]},
+    {"kind": "button", "label": "No cancel", "value": "", "enabled": true, "frame": [163, 463.33, 76, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 485.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Choose"],
+   "printed": [
+    "choose true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [97, 285.67, 208, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [97, 341.67, 208, 48]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Delete"],
+   "printed": [
+    "choose false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Log delete", "value": "", "enabled": true, "frame": [160.83, 396.17, 80.33, 20.33]},
+    {"kind": "button", "label": "Choose", "value": "", "enabled": true, "frame": [172, 418.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Titled", "value": "", "enabled": true, "frame": [179.67, 441, 43, 20.33]},
+    {"kind": "button", "label": "No cancel", "value": "", "enabled": true, "frame": [163, 463.33, 76, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 485.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Titled"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Shown title", "value": "", "enabled": true, "frame": [110.67, 297.67, 180, 20.33]},
+    {"kind": "text", "label": "A message", "value": "", "enabled": true, "frame": [110.67, 325.67, 180, 18]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [96.67, 364, 208, 48]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["absent", "Cancel"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Shown title", "value": "", "enabled": true, "frame": [110.67, 297.67, 180, 20.33]},
+    {"kind": "text", "label": "A message", "value": "", "enabled": true, "frame": [110.67, 325.67, 180, 18]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [96.67, 364, 208, 48]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "One"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log one", "value": "", "enabled": true, "frame": [170.33, 396.17, 61.33, 20.33]},
+    {"kind": "button", "label": "Choose", "value": "", "enabled": true, "frame": [172, 418.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Titled", "value": "", "enabled": true, "frame": [179.67, 441, 43, 20.33]},
+    {"kind": "button", "label": "No cancel", "value": "", "enabled": true, "frame": [163, 463.33, 76, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 485.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "No cancel"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [97, 330.33, 208, 48]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [97, 386.33, 208, 48]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Two"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log two", "value": "", "enabled": true, "frame": [170.67, 396.17, 60.67, 20.33]},
+    {"kind": "button", "label": "Choose", "value": "", "enabled": true, "frame": [172, 418.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Titled", "value": "", "enabled": true, "frame": [179.67, 441, 43, 20.33]},
+    {"kind": "button", "label": "No cancel", "value": "", "enabled": true, "frame": [163, 463.33, 76, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 485.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Sheet"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Sheet title", "value": "", "enabled": true, "frame": [111, 286.33, 180, 20.33]},
+    {"kind": "text", "label": "Sheet message", "value": "", "enabled": true, "frame": [111, 314.33, 180, 18]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [97, 352.67, 208, 48]},
+    {"kind": "button", "label": "Second", "value": "", "enabled": true, "frame": [97, 408.67, 208, 48]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["absent", "Cancel"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Sheet title", "value": "", "enabled": true, "frame": [111, 286.33, 180, 20.33]},
+    {"kind": "text", "label": "Sheet message", "value": "", "enabled": true, "frame": [111, 314.33, 180, 18]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [97, 352.67, 208, 48]},
+    {"kind": "button", "label": "Second", "value": "", "enabled": true, "frame": [97, 408.67, 208, 48]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "First"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log first", "value": "", "enabled": true, "frame": [169.83, 396.17, 62.33, 20.33]},
+    {"kind": "button", "label": "Choose", "value": "", "enabled": true, "frame": [172, 418.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Titled", "value": "", "enabled": true, "frame": [179.67, 441, 43, 20.33]},
+    {"kind": "button", "label": "No cancel", "value": "", "enabled": true, "frame": [163, 463.33, 76, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 485.67, 44.33, 20.33]}
+   ]
+  }
+ ]
+}

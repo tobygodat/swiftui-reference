@@ -1,0 +1,26 @@
+{
+  "modern": [
+    ["tap", "Ask"],
+    ["tap", "Delete"],
+    ["tap", "Ask"],
+    ["tap", "Cancel"],
+    ["tap", "Plain"],
+    ["tap", "OK"],
+    ["tap", "Naming"],
+    ["tap", "Save"],
+    ["tap", "Presenting"],
+    ["tap", "Use 7"],
+    ["tap", "Only delete"],
+    ["tap", "Remove"]
+  ],
+  "old": [
+    ["tap", "Old"],
+    ["tap", "Got it"],
+    ["tap", "Old two"],
+    ["tap", "No"],
+    ["tap", "Old two"],
+    ["tap", "Yes"],
+    ["tap", "Old item"],
+    ["tap", "OK"]
+  ]
+}

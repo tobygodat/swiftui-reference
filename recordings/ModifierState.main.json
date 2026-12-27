@@ -1,0 +1,192 @@
+{
+ "case": "ModifierState",
+ "scenario": "main",
+ "sourceSha256": "e4ab68ec0397327f0752a966d2b63dd5ff46795e18776abca3b4b46c48ebf34c",
+ "stepsSha256": "cb55dca66d3c07398d08f126474fadd266f79be083337a5bfa75b0c7f087a066",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:47:04Z", "seconds": 20.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "modifier plain",
+    "content",
+    "modifier padded",
+    "appear padded",
+    "appear plain"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 0", "value": "", "enabled": true, "frame": [166.83, 317.8, 68.33, 20.33]},
+    {"kind": "text", "label": "content 1", "value": "", "enabled": true, "frame": [165.83, 340.13, 70.33, 20.33]},
+    {"kind": "text", "label": "plain 0 true", "value": "", "enabled": true, "frame": [158.17, 362.46, 85.67, 20.33]},
+    {"kind": "button", "label": "Count plain", "value": "", "enabled": true, "frame": [157.67, 384.67, 86.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": true, "frame": [187, 431.77, 28, 20.33]},
+    {"kind": "text", "label": "padded 0 true", "value": "", "enabled": true, "frame": [147, 454.1, 108, 20.33]},
+    {"kind": "button", "label": "Count padded", "value": "", "enabled": true, "frame": [146.67, 476.33, 108.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [196.67, 519.2, 8.67, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 541.67, 36, 20.33]},
+    {"kind": "button", "label": "Wrap", "value": "", "enabled": true, "frame": [180.67, 564, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Count plain"],
+   "printed": [
+    "modifier plain"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 0", "value": "", "enabled": true, "frame": [166.83, 317.8, 68.33, 20.33]},
+    {"kind": "text", "label": "content 1", "value": "", "enabled": true, "frame": [165.83, 340.13, 70.33, 20.33]},
+    {"kind": "text", "label": "plain 1 true", "value": "", "enabled": true, "frame": [159.5, 362.46, 83, 20.33]},
+    {"kind": "button", "label": "Count plain", "value": "", "enabled": true, "frame": [157.67, 384.67, 86.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": true, "frame": [187, 431.77, 28, 20.33]},
+    {"kind": "text", "label": "padded 0 true", "value": "", "enabled": true, "frame": [147, 454.1, 108, 20.33]},
+    {"kind": "button", "label": "Count padded", "value": "", "enabled": true, "frame": [146.67, 476.33, 108.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [196.67, 519.2, 8.67, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 541.67, 36, 20.33]},
+    {"kind": "button", "label": "Wrap", "value": "", "enabled": true, "frame": [180.67, 564, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Count padded"],
+   "printed": [
+    "modifier padded"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 0", "value": "", "enabled": true, "frame": [166.83, 317.8, 68.33, 20.33]},
+    {"kind": "text", "label": "content 1", "value": "", "enabled": true, "frame": [165.83, 340.13, 70.33, 20.33]},
+    {"kind": "text", "label": "plain 1 true", "value": "", "enabled": true, "frame": [159.5, 362.46, 83, 20.33]},
+    {"kind": "button", "label": "Count plain", "value": "", "enabled": true, "frame": [157.67, 384.67, 86.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": true, "frame": [187, 431.77, 28, 20.33]},
+    {"kind": "text", "label": "padded 1 true", "value": "", "enabled": true, "frame": [148.5, 454.1, 105, 20.33]},
+    {"kind": "button", "label": "Count padded", "value": "", "enabled": true, "frame": [146.67, 476.33, 108.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [196.67, 519.2, 8.67, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 541.67, 36, 20.33]},
+    {"kind": "button", "label": "Wrap", "value": "", "enabled": true, "frame": [180.67, 564, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Pass"],
+   "printed": [
+    "content",
+    "modifier padded"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 317.8, 65.33, 20.33]},
+    {"kind": "text", "label": "content 1", "value": "", "enabled": true, "frame": [165.83, 340.13, 70.33, 20.33]},
+    {"kind": "text", "label": "plain 1 true", "value": "", "enabled": true, "frame": [159.5, 362.46, 83, 20.33]},
+    {"kind": "button", "label": "Count plain", "value": "", "enabled": true, "frame": [157.67, 384.67, 86.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": false, "frame": [187, 431.77, 28, 20.33]},
+    {"kind": "text", "label": "padded 1 false", "value": "", "enabled": false, "frame": [145.67, 454.1, 110.67, 20.33]},
+    {"kind": "button", "label": "Count padded", "value": "", "enabled": false, "frame": [146.67, 476.33, 108.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [196.67, 519.2, 8.67, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 541.67, 36, 20.33]},
+    {"kind": "button", "label": "Wrap", "value": "", "enabled": true, "frame": [180.67, 564, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Wrap"],
+   "printed": [
+    "modifier one",
+    "appear one"
+   ],
+   "sometimes": [
+    "content",
+    "modifier padded"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 295.46, 65.33, 20.33]},
+    {"kind": "text", "label": "content 1", "value": "", "enabled": true, "frame": [165.83, 317.8, 70.33, 20.33]},
+    {"kind": "text", "label": "plain 1 true", "value": "", "enabled": true, "frame": [159.5, 340.13, 83, 20.33]},
+    {"kind": "button", "label": "Count plain", "value": "", "enabled": true, "frame": [157.67, 362.33, 86.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": false, "frame": [187, 409.44, 28, 20.33]},
+    {"kind": "text", "label": "padded 1 false", "value": "", "enabled": false, "frame": [145.67, 431.77, 110.67, 20.33]},
+    {"kind": "button", "label": "Count padded", "value": "", "enabled": false, "frame": [146.67, 454, 108.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [196.67, 496.87, 8.67, 20.33]},
+    {"kind": "text", "label": "one 0 true", "value": "", "enabled": true, "frame": [162, 519.2, 78, 20.33]},
+    {"kind": "button", "label": "Count one", "value": "", "enabled": true, "frame": [161.67, 541.67, 79, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 564, 36, 20.33]},
+    {"kind": "button", "label": "Wrap", "value": "", "enabled": true, "frame": [180.67, 586.33, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Count one"],
+   "printed": [
+    "modifier one"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 295.46, 65.33, 20.33]},
+    {"kind": "text", "label": "content 1", "value": "", "enabled": true, "frame": [165.83, 317.8, 70.33, 20.33]},
+    {"kind": "text", "label": "plain 1 true", "value": "", "enabled": true, "frame": [159.5, 340.13, 83, 20.33]},
+    {"kind": "button", "label": "Count plain", "value": "", "enabled": true, "frame": [157.67, 362.33, 86.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": false, "frame": [187, 409.44, 28, 20.33]},
+    {"kind": "text", "label": "padded 1 false", "value": "", "enabled": false, "frame": [145.67, 431.77, 110.67, 20.33]},
+    {"kind": "button", "label": "Count padded", "value": "", "enabled": false, "frame": [146.67, 454, 108.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [196.67, 496.87, 8.67, 20.33]},
+    {"kind": "text", "label": "one 1 true", "value": "", "enabled": true, "frame": [163.33, 519.2, 75.33, 20.33]},
+    {"kind": "button", "label": "Count one", "value": "", "enabled": true, "frame": [161.67, 541.67, 79, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 564, 36, 20.33]},
+    {"kind": "button", "label": "Wrap", "value": "", "enabled": true, "frame": [180.67, 586.33, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Wrap"],
+   "printed": [],
+   "sometimes": [
+    "content",
+    "modifier padded"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 317.8, 65.33, 20.33]},
+    {"kind": "text", "label": "content 1", "value": "", "enabled": true, "frame": [165.83, 340.13, 70.33, 20.33]},
+    {"kind": "text", "label": "plain 1 true", "value": "", "enabled": true, "frame": [159.5, 362.46, 83, 20.33]},
+    {"kind": "button", "label": "Count plain", "value": "", "enabled": true, "frame": [157.67, 384.67, 86.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": false, "frame": [187, 431.77, 28, 20.33]},
+    {"kind": "text", "label": "padded 1 false", "value": "", "enabled": false, "frame": [145.67, 454.1, 110.67, 20.33]},
+    {"kind": "button", "label": "Count padded", "value": "", "enabled": false, "frame": [146.67, 476.33, 108.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [196.67, 519.2, 8.67, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 541.67, 36, 20.33]},
+    {"kind": "button", "label": "Wrap", "value": "", "enabled": true, "frame": [180.67, 564, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Wrap"],
+   "printed": [
+    "modifier one",
+    "appear one"
+   ],
+   "sometimes": [
+    "content",
+    "modifier padded"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 295.46, 65.33, 20.33]},
+    {"kind": "text", "label": "content 1", "value": "", "enabled": true, "frame": [165.83, 317.8, 70.33, 20.33]},
+    {"kind": "text", "label": "plain 1 true", "value": "", "enabled": true, "frame": [159.5, 340.13, 83, 20.33]},
+    {"kind": "button", "label": "Count plain", "value": "", "enabled": true, "frame": [157.67, 362.33, 86.67, 20.33]},
+    {"kind": "text", "label": "two", "value": "", "enabled": false, "frame": [187, 409.44, 28, 20.33]},
+    {"kind": "text", "label": "padded 1 false", "value": "", "enabled": false, "frame": [145.67, 431.77, 110.67, 20.33]},
+    {"kind": "button", "label": "Count padded", "value": "", "enabled": false, "frame": [146.67, 454, 108.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [196.67, 496.87, 8.67, 20.33]},
+    {"kind": "text", "label": "one 0 true", "value": "", "enabled": true, "frame": [162, 519.2, 78, 20.33]},
+    {"kind": "button", "label": "Count one", "value": "", "enabled": true, "frame": [161.67, 541.67, 79, 20.33]},
+    {"kind": "button", "label": "Pass", "value": "", "enabled": true, "frame": [183, 564, 36, 20.33]},
+    {"kind": "button", "label": "Wrap", "value": "", "enabled": true, "frame": [180.67, 586.33, 40.67, 20.33]}
+   ]
+  }
+ ]
+}

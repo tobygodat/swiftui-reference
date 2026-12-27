@@ -1,0 +1,63 @@
+{
+ "case": "EffectOrder",
+ "scenario": "main",
+ "sourceSha256": "7c2e56d12967f02b3e785f96ad34227dbb35bbfeeaecb8338fc12d5e2b0072ae",
+ "stepsSha256": "a00b5541fd686057358a349c44efa850f730f5c811e5af4319e180fbd5de2c33",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:46:43Z", "seconds": 12.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "preference parent 11",
+    "preference second 10",
+    "preference first 1",
+    "receive second 10",
+    "receive first 1",
+    "appear parent",
+    "change parent 1",
+    "receive parent 1",
+    "task parent",
+    "task second",
+    "change second 10",
+    "appear second",
+    "task first",
+    "change first 1",
+    "appear first"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "first 1", "value": "", "enabled": true, "frame": [180.33, 418.5, 41.33, 20.33]},
+    {"kind": "text", "label": "second 10", "value": "", "enabled": true, "frame": [161.83, 440.83, 78.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 463.33, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add"],
+   "printed": [
+    "preference parent 22",
+    "preference second 20",
+    "preference first 2",
+    "change second 20",
+    "receive second 20",
+    "change first 2",
+    "receive first 2",
+    "change parent 2",
+    "receive parent 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "first 2", "value": "", "enabled": true, "frame": [179, 418.5, 44, 20.33]},
+    {"kind": "text", "label": "second 20", "value": "", "enabled": true, "frame": [160.67, 440.83, 80.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 463.33, 30.67, 20.33]}
+   ]
+  }
+ ]
+}

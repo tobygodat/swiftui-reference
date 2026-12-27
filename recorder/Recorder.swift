@@ -35,6 +35,7 @@ struct Node: Equatable {
         func visit(_ object: NSObject, inBar: Bool) {
             guard seen.insert(ObjectIdentifier(object)).inserted else { return }
             kept.append(object)
+            if object.accessibilityElementsHidden { return }
             var inBar = inBar
             if let view = object as? UIView {
                 if view.isHidden || view.alpha == 0 { return }
@@ -46,13 +47,21 @@ struct Node: Equatable {
                 let traits = object.accessibilityTraits
                 let kind = traits.contains(.button) ? "button" : inBar ? "title"
                     : traits.contains(.staticText) ? "text" : traits.contains(.image) ? "image" : "element"
-                found.append(Node(kind: kind, label: label, value: object.accessibilityValue ?? "",
+                let selected = kind == "button" && traits.contains(.selected) ? "selected" : ""
+                found.append(Node(kind: kind, label: label, value: object.accessibilityValue ?? selected,
                                   enabled: !traits.contains(.notEnabled),
                                   frame: window.convert(object.accessibilityFrame, from: window.screen.coordinateSpace),
                                   object: object))
+                return
             }
             for case let child as NSObject in object.accessibilityElements ?? [] { visit(child, inBar: inBar) }
-            if let view = object as? UIView { view.subviews.forEach { visit($0, inBar: inBar) } }
+            guard let view = object as? UIView else { return }
+            let before = found.count + fields.count + switches.count
+            for modal in view.subviews.reversed() where modal.accessibilityViewIsModal {
+                visit(modal, inBar: inBar)
+                if found.count + fields.count + switches.count > before { return }
+            }
+            view.subviews.forEach { visit($0, inBar: inBar) }
         }
         visit(window, inBar: false)
         for control in switches {
@@ -142,6 +151,11 @@ struct Node: Equatable {
                 while let inside = view {
                     if let control = inside as? UIControl, control.allControlEvents.contains(.touchUpInside) {
                         control.sendActions(for: .touchUpInside)
+                        return nil
+                    }
+                    if let bar = inside as? UITabBar, let tabs = bar.delegate as? UITabBarController,
+                       let index = bar.items?.firstIndex(where: { $0.title == command[1] }) {
+                        tabs.selectedIndex = index
                         return nil
                     }
                     view = inside.superview

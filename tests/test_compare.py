@@ -62,6 +62,8 @@ class CompareTest(unittest.TestCase):
             return {"case": "A", "scenario": "main", "volatile": {}, "steps": [{"step": 0, "printed": list(lines), "nodes": []}]}
         merged = merge([run("a", "b", "c"), run("a", "c"), run("a", "d", "c")])["steps"][0]
         self.assertEqual((merged["printed"], merged["sometimes"]), (["a", "c"], ["b", "d"]))
+        merged = merge([run("~ a", "~ b", "~ b", "s", "z"), run("~ a", "s", "~ b", "z")])["steps"][0]
+        self.assertEqual((merged["printed"], merged["sometimes"]), (["~ a", "s", "z"], ["~ b", "~ b"]))
 
     def test_recordings_ignore_only_volatile(self):
         self.assertEqual(self.run_tool({**RECORDING, "volatile": {"seconds": 9}})[0], 0)

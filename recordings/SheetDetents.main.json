@@ -1,0 +1,113 @@
+{
+ "case": "SheetDetents",
+ "scenario": "main",
+ "sourceSha256": "d4937cced400e9c90308e45ac1b832a25687ca6ed3c1f40a6a8c62bb11082871",
+ "stepsSha256": "71a07a6ff12d98e400abf73da4b16d0118cfb298d8828b71173fcf2855b12846",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:49:23Z", "seconds": 24.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 407.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Fraction", "value": "", "enabled": true, "frame": [170, 429.67, 62.33, 20.33]},
+    {"kind": "button", "label": "Height", "value": "", "enabled": true, "frame": [175.67, 452, 50.67, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 474.33, 36, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Medium"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "medium", "value": "", "enabled": true, "frame": [171.55, 415.03, 58.89, 19.52]},
+    {"kind": "element", "label": "Fill", "value": "", "enabled": true, "frame": [8, 434.55, 386, 379.28]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 813.83, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Close"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 407.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Fraction", "value": "", "enabled": true, "frame": [170, 429.67, 62.33, 20.33]},
+    {"kind": "button", "label": "Height", "value": "", "enabled": true, "frame": [175.67, 452, 50.67, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 474.33, 36, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Fraction"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "fraction", "value": "", "enabled": true, "frame": [172.83, 609.31, 56.33, 19.52]},
+    {"kind": "element", "label": "Fill", "value": "", "enabled": true, "frame": [8, 628.83, 386, 185]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 813.83, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Close"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 407.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Fraction", "value": "", "enabled": true, "frame": [170, 429.67, 62.33, 20.33]},
+    {"kind": "button", "label": "Height", "value": "", "enabled": true, "frame": [175.67, 452, 50.67, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 474.33, 36, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Height"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "height", "value": "", "enabled": true, "frame": [177.96, 641.31, 46.09, 19.52]},
+    {"kind": "element", "label": "Fill", "value": "", "enabled": true, "frame": [8, 660.84, 386, 152.99]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 813.83, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Close"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 407.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Fraction", "value": "", "enabled": true, "frame": [170, 429.67, 62.33, 20.33]},
+    {"kind": "button", "label": "Height", "value": "", "enabled": true, "frame": [175.67, 452, 50.67, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 474.33, 36, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Both"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Sheet Grabber", "value": "Half screen", "enabled": true, "frame": [152.99, 411.19, 96.02, 23.04]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [184.2, 415.03, 33.61, 19.52]},
+    {"kind": "element", "label": "Fill", "value": "", "enabled": true, "frame": [8, 434.55, 386, 379.28]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 813.83, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Close"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 407.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Fraction", "value": "", "enabled": true, "frame": [170, 429.67, 62.33, 20.33]},
+    {"kind": "button", "label": "Height", "value": "", "enabled": true, "frame": [175.67, 452, 50.67, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 474.33, 36, 20.33]}
+   ]
+  }
+ ]
+}

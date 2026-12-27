@@ -1,0 +1,130 @@
+{
+ "case": "SheetBool",
+ "scenario": "main",
+ "sourceSha256": "918978bccb2afb689710ed75d35bf3056db7e7c7c4c3bcbaaad1787b1903934c",
+ "stepsSha256": "be402582257e92fb5df4ae1e6ae5d88872af5b1aed72588242bff8c52537133d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:48:58Z", "seconds": 113.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "root appear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root shared 0", "value": "", "enabled": true, "frame": [147.67, 429.67, 106.67, 20.33]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 452, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Open"],
+   "printed": [
+    "shown true",
+    "page appear",
+    "page task"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Page 0 shared 0 true true", "value": "", "enabled": true, "frame": [104, 396.17, 194, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Close by binding", "value": "", "enabled": true, "frame": [137.67, 441, 126.67, 20.33]},
+    {"kind": "button", "label": "Close by dismiss", "value": "", "enabled": true, "frame": [137.33, 463.33, 127.33, 20.33]},
+    {"kind": "button", "label": "Close by mode", "value": "", "enabled": true, "frame": [144.33, 485.67, 113.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Page 1 shared 1 true true", "value": "", "enabled": true, "frame": [106.83, 396.17, 188.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Close by binding", "value": "", "enabled": true, "frame": [137.67, 441, 126.67, 20.33]},
+    {"kind": "button", "label": "Close by dismiss", "value": "", "enabled": true, "frame": [137.33, 463.33, 127.33, 20.33]},
+    {"kind": "button", "label": "Close by mode", "value": "", "enabled": true, "frame": [144.33, 485.67, 113.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Close by binding"],
+   "printed": [
+    "binding set",
+    "shown false",
+    "onDismiss, shown false",
+    "page disappear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root shared 1", "value": "", "enabled": true, "frame": [149.17, 429.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 452, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Open"],
+   "printed": [
+    "shown true",
+    "page appear",
+    "page task"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Page 0 shared 1 true true", "value": "", "enabled": true, "frame": [105.5, 396.17, 191, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Close by binding", "value": "", "enabled": true, "frame": [137.67, 441, 126.67, 20.33]},
+    {"kind": "button", "label": "Close by dismiss", "value": "", "enabled": true, "frame": [137.33, 463.33, 127.33, 20.33]},
+    {"kind": "button", "label": "Close by mode", "value": "", "enabled": true, "frame": [144.33, 485.67, 113.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Close by dismiss"],
+   "printed": [
+    "dismiss called, shown false",
+    "shown false",
+    "onDismiss, shown false",
+    "page disappear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root shared 1", "value": "", "enabled": true, "frame": [149.17, 429.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 452, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Open"],
+   "printed": [
+    "shown true",
+    "page appear",
+    "page task"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Page 0 shared 1 true true", "value": "", "enabled": true, "frame": [105.5, 396.17, 191, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Close by binding", "value": "", "enabled": true, "frame": [137.67, 441, 126.67, 20.33]},
+    {"kind": "button", "label": "Close by dismiss", "value": "", "enabled": true, "frame": [137.33, 463.33, 127.33, 20.33]},
+    {"kind": "button", "label": "Close by mode", "value": "", "enabled": true, "frame": [144.33, 485.67, 113.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Close by mode"],
+   "printed": [
+    "mode called, shown false",
+    "shown false",
+    "onDismiss, shown false",
+    "page disappear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root shared 1", "value": "", "enabled": true, "frame": [149.17, 429.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 452, 41.67, 20.33]}
+   ]
+  }
+ ]
+}

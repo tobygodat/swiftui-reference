@@ -1,0 +1,12 @@
+{
+  "main": [
+    ["tap", "Medium"],
+    ["tap", "Close"],
+    ["tap", "Fraction"],
+    ["tap", "Close"],
+    ["tap", "Height"],
+    ["tap", "Close"],
+    ["tap", "Both"],
+    ["tap", "Close"]
+  ]
+}

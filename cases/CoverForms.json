@@ -1,0 +1,8 @@
+{
+  "main": [
+    ["tap", "Cover"],
+    ["tap", "Close"],
+    ["tap", "Popover"],
+    ["tap", "Close"]
+  ]
+}

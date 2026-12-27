@@ -8,7 +8,6 @@ Anything else that differs is an error.
 """
 import json, sys
 from collections import Counter
-from difflib import SequenceMatcher
 from pathlib import Path
 
 from compare import first_value_difference
@@ -16,8 +15,16 @@ from record import write
 
 
 def common(a, b):
-    blocks = SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks()
-    return [line for block in blocks for line in a[block.a:block.a + block.size]]
+    """The longest list of lines found in both in this order, keeping lines of fixed order before "~" lines."""
+    best = [[(0, 0, ())] * (len(b) + 1) for _ in range(len(a) + 1)]
+    for i, x in enumerate(a, 1):
+        for j, y in enumerate(b, 1):
+            best[i][j] = max(best[i - 1][j], best[i][j - 1], key=lambda found: found[:2])
+            if x == y:
+                fixed, length, lines = best[i - 1][j - 1]
+                together = (fixed + (not x.startswith("~")), length + 1, (*lines, x))
+                best[i][j] = max(together, best[i][j], key=lambda found: found[:2])
+    return list(best[-1][-1][2])
 
 
 def merge(runs):

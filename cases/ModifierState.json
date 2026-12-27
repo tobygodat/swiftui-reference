@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Count plain"],
+    ["tap", "Count padded"],
+    ["tap", "Pass"],
+    ["tap", "Wrap"],
+    ["tap", "Count one"],
+    ["tap", "Wrap"],
+    ["tap", "Wrap"]
+  ]
+}
