@@ -1,0 +1,43 @@
+{
+ "case": "RoundPixels",
+ "scenario": "main",
+ "sourceSha256": "20a90339e3ce8bffa54c5124ff804ee29ffb7c3507d4a41103fb7d9e26fcd7cb",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T22:51:54Z", "seconds": 18.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52182108319", "commit": "7d748ad1bd68aaddfc18d562a4441f8499a80bdd", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "clip rounded 32 19.9 27.8 31.8 34.7 37.0 39.0 40.8 42.2 43.4 44.5 45.4 46.2 46.7 47.3 47.8 47.9 48.0",
+    "corner radius 32 19.9 27.8 31.8 34.7 37.0 39.0 40.8 42.2 43.4 44.5 45.4 46.2 46.7 47.3 47.8 47.9 48.0",
+    "fill rounded 32 19.9 27.8 31.8 34.7 37.0 39.0 40.8 42.2 43.4 44.5 45.4 46.2 46.7 47.3 47.8 47.9 48.0",
+    "fill circular 32 22.0 27.9 31.8 34.7 37.0 39.0 40.8 42.2 43.4 44.5 45.4 46.2 46.7 47.3 47.8 47.9 48.0",
+    "clip rounded 17 19.9 27.8 31.8 34.7 37.0 39.0 40.8 42.2 43.4 44.5 45.4 46.2 46.7 47.3 47.8 47.9 48.0",
+    "clip rounded 14 25.6 32.5 36.0 38.6 40.6 42.3 43.6 44.8 45.7 46.4 46.9 47.4 47.7 47.9 48.0 48.0 48.0",
+    "capsule 19.9 27.8 31.8 34.7 37.0 39.0 40.8 42.2 43.4 44.5 45.4 46.2 46.7 47.3 47.8 47.9 48.0",
+    "capsule circular 22.0 27.9 31.8 34.7 37.0 39.0 40.8 42.2 43.4 44.5 45.4 46.2 46.7 47.3 47.8 47.9 48.0",
+    "ellipse 11.2 19.6 25.0 29.2 32.5 35.3 37.7 39.8 41.5 43.1 44.4 45.4 46.3 47.0 47.6 47.9 48.0"
+   ],
+   "nodes": [
+    {"kind": "element", "label": "clip rounded 32", "value": "", "enabled": true, "frame": [177, 258, 48, 34]},
+    {"kind": "element", "label": "corner radius 32", "value": "", "enabled": true, "frame": [177, 302, 48, 34]},
+    {"kind": "element", "label": "fill rounded 32", "value": "", "enabled": true, "frame": [177, 346, 48, 34]},
+    {"kind": "element", "label": "fill circular 32", "value": "", "enabled": true, "frame": [177, 390, 48, 34]},
+    {"kind": "element", "label": "clip rounded 17", "value": "", "enabled": true, "frame": [177, 434, 48, 34]},
+    {"kind": "element", "label": "clip rounded 14", "value": "", "enabled": true, "frame": [177, 478, 48, 34]},
+    {"kind": "element", "label": "capsule", "value": "", "enabled": true, "frame": [177, 522, 48, 34]},
+    {"kind": "element", "label": "capsule circular", "value": "", "enabled": true, "frame": [177, 566, 48, 34]},
+    {"kind": "element", "label": "ellipse", "value": "", "enabled": true, "frame": [177, 610, 48, 34]}
+   ]
+  }
+ ]
+}
