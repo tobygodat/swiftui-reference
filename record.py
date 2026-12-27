@@ -146,10 +146,13 @@ def main():
     parser.add_argument("--out", type=Path, default=ROOT / "recordings")
     parser.add_argument("--steps", type=Path, default=ROOT / "cases", help="folder with the steps files")
     parser.add_argument("--limit", type=int, default=240, help="seconds for one scenario")
+    parser.add_argument("--part", default="1/1", help="2/3 records the second third of the cases")
     args = parser.parse_args()
     plans = sorted(p for p in args.steps.glob("*.json") if not args.cases or p.stem in args.cases)
     if not plans or set(args.cases) - {p.stem for p in plans}:
         raise SystemExit("No steps file for " + (", ".join(args.cases) or str(args.steps)))
+    part, parts = map(int, args.part.split("/"))
+    plans = plans[part - 1::parts]
     unplanned = {p.stem for p in (ROOT / "cases").glob("*.swift")} - {p.stem for p in (ROOT / "cases").glob("*.json")}
     if unplanned:
         raise SystemExit("No steps file for " + ", ".join(sorted(unplanned)))
