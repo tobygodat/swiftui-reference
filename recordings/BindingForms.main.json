@@ -1,0 +1,154 @@
+{
+ "case": "BindingForms",
+ "scenario": "main",
+ "sourceSha256": "3930d41225f0855acee58d624b1c645ca0b885f9a60aa54141aeaa606efc4cfe",
+ "stepsSha256": "df1e0baff6666bd5c319a8dbf76e4df75e30daaa8c4ea01d1f164b2f428ddb66",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:49:33Z", "seconds": 65.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083165547", "commit": "55d2817a0cc073c539ccaa8c4a1ec3c8b027b867", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": " false afalse,bfalse nil", "value": "", "enabled": true, "frame": [120, 297.47, 162, 20.33]},
+    {"kind": "text", "label": "Model false", "value": "", "enabled": true, "frame": [157.17, 319.81, 87.67, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "off", "enabled": true, "frame": [0, 350.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 386.67, 402, 22]},
+    {"kind": "toggle", "label": "a done", "value": "off", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "toggle", "label": "b done", "value": "off", "enabled": true, "frame": [0, 452.67, 402, 28]},
+    {"kind": "toggle", "label": "Second", "value": "off", "enabled": true, "frame": [0, 488.67, 402, 28]},
+    {"kind": "button", "label": "Has note", "value": "", "enabled": true, "frame": [167, 523.33, 68, 20.33]},
+    {"kind": "button", "label": "Clear note", "value": "", "enabled": true, "frame": [162, 545.67, 78.33, 20.33]},
+    {"kind": "toggle", "label": "Model on", "value": "off", "enabled": true, "frame": [0, 576.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Flag"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": " true afalse,bfalse nil", "value": "", "enabled": true, "frame": [122.67, 297.47, 156.67, 20.33]},
+    {"kind": "text", "label": "Model false", "value": "", "enabled": true, "frame": [157.17, 319.81, 87.67, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 350.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 386.67, 402, 22]},
+    {"kind": "toggle", "label": "a done", "value": "off", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "toggle", "label": "b done", "value": "off", "enabled": true, "frame": [0, 452.67, 402, 28]},
+    {"kind": "toggle", "label": "Second", "value": "off", "enabled": true, "frame": [0, 488.67, 402, 28]},
+    {"kind": "button", "label": "Has note", "value": "", "enabled": true, "frame": [167, 523.33, 68, 20.33]},
+    {"kind": "button", "label": "Clear note", "value": "", "enabled": true, "frame": [162, 545.67, 78.33, 20.33]},
+    {"kind": "toggle", "label": "Model on", "value": "off", "enabled": true, "frame": [0, 576.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "b done"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": " true afalse,btrue nil", "value": "", "enabled": true, "frame": [125.5, 297.47, 151, 20.33]},
+    {"kind": "text", "label": "Model false", "value": "", "enabled": true, "frame": [157.17, 319.81, 87.67, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 350.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 386.67, 402, 22]},
+    {"kind": "toggle", "label": "a done", "value": "off", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "toggle", "label": "b done", "value": "on", "enabled": true, "frame": [0, 452.67, 402, 28]},
+    {"kind": "toggle", "label": "Second", "value": "on", "enabled": true, "frame": [0, 488.67, 402, 28]},
+    {"kind": "button", "label": "Has note", "value": "", "enabled": true, "frame": [167, 523.33, 68, 20.33]},
+    {"kind": "button", "label": "Clear note", "value": "", "enabled": true, "frame": [162, 545.67, 78.33, 20.33]},
+    {"kind": "toggle", "label": "Model on", "value": "off", "enabled": true, "frame": [0, 576.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["enter", "Name", "Ann"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ann true afalse,btrue nil", "value": "", "enabled": true, "frame": [110.5, 297.47, 181, 20.33]},
+    {"kind": "text", "label": "Model false", "value": "", "enabled": true, "frame": [157.17, 319.81, 87.67, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 350.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "Ann", "enabled": true, "frame": [0, 386.67, 402, 22]},
+    {"kind": "toggle", "label": "a done", "value": "off", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "toggle", "label": "b done", "value": "on", "enabled": true, "frame": [0, 452.67, 402, 28]},
+    {"kind": "toggle", "label": "Second", "value": "on", "enabled": true, "frame": [0, 488.67, 402, 28]},
+    {"kind": "button", "label": "Has note", "value": "", "enabled": true, "frame": [167, 523.33, 68, 20.33]},
+    {"kind": "button", "label": "Clear note", "value": "", "enabled": true, "frame": [162, 545.67, 78.33, 20.33]},
+    {"kind": "toggle", "label": "Model on", "value": "off", "enabled": true, "frame": [0, 576.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Second"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ann true afalse,bfalse nil", "value": "", "enabled": true, "frame": [107.67, 297.47, 186.67, 20.33]},
+    {"kind": "text", "label": "Model false", "value": "", "enabled": true, "frame": [157.17, 319.81, 87.67, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 350.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "Ann", "enabled": true, "frame": [0, 386.67, 402, 22]},
+    {"kind": "toggle", "label": "a done", "value": "off", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "toggle", "label": "b done", "value": "off", "enabled": true, "frame": [0, 452.67, 402, 28]},
+    {"kind": "toggle", "label": "Second", "value": "off", "enabled": true, "frame": [0, 488.67, 402, 28]},
+    {"kind": "button", "label": "Has note", "value": "", "enabled": true, "frame": [167, 523.33, 68, 20.33]},
+    {"kind": "button", "label": "Clear note", "value": "", "enabled": true, "frame": [162, 545.67, 78.33, 20.33]},
+    {"kind": "toggle", "label": "Model on", "value": "off", "enabled": true, "frame": [0, 576.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Has note"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ann true afalse,bfalse hi", "value": "", "enabled": true, "frame": [109.67, 286.31, 182.67, 20.33]},
+    {"kind": "text", "label": "Model false", "value": "", "enabled": true, "frame": [157.17, 308.64, 87.67, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 339.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "Ann", "enabled": true, "frame": [0, 375.67, 402, 22]},
+    {"kind": "toggle", "label": "a done", "value": "off", "enabled": true, "frame": [0, 405.67, 402, 28]},
+    {"kind": "toggle", "label": "b done", "value": "off", "enabled": true, "frame": [0, 441.67, 402, 28]},
+    {"kind": "toggle", "label": "Second", "value": "off", "enabled": true, "frame": [0, 477.67, 402, 28]},
+    {"kind": "text", "label": "Note hi", "value": "", "enabled": true, "frame": [173.67, 512.05, 54.67, 20.33]},
+    {"kind": "button", "label": "Has note", "value": "", "enabled": true, "frame": [167, 534.33, 68, 20.33]},
+    {"kind": "button", "label": "Clear note", "value": "", "enabled": true, "frame": [162, 556.67, 78.33, 20.33]},
+    {"kind": "toggle", "label": "Model on", "value": "off", "enabled": true, "frame": [0, 587.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Clear note"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ann true afalse,bfalse nil", "value": "", "enabled": true, "frame": [107.67, 297.47, 186.67, 20.33]},
+    {"kind": "text", "label": "Model false", "value": "", "enabled": true, "frame": [157.17, 319.81, 87.67, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 350.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "Ann", "enabled": true, "frame": [0, 386.67, 402, 22]},
+    {"kind": "toggle", "label": "a done", "value": "off", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "toggle", "label": "b done", "value": "off", "enabled": true, "frame": [0, 452.67, 402, 28]},
+    {"kind": "toggle", "label": "Second", "value": "off", "enabled": true, "frame": [0, 488.67, 402, 28]},
+    {"kind": "button", "label": "Has note", "value": "", "enabled": true, "frame": [167, 523.33, 68, 20.33]},
+    {"kind": "button", "label": "Clear note", "value": "", "enabled": true, "frame": [162, 545.67, 78.33, 20.33]},
+    {"kind": "toggle", "label": "Model on", "value": "off", "enabled": true, "frame": [0, 576.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Model on"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ann true afalse,bfalse nil", "value": "", "enabled": true, "frame": [107.67, 297.47, 186.67, 20.33]},
+    {"kind": "text", "label": "Model true", "value": "", "enabled": true, "frame": [159.83, 319.81, 82.33, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 350.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "Ann", "enabled": true, "frame": [0, 386.67, 402, 22]},
+    {"kind": "toggle", "label": "a done", "value": "off", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "toggle", "label": "b done", "value": "off", "enabled": true, "frame": [0, 452.67, 402, 28]},
+    {"kind": "toggle", "label": "Second", "value": "off", "enabled": true, "frame": [0, 488.67, 402, 28]},
+    {"kind": "button", "label": "Has note", "value": "", "enabled": true, "frame": [167, 523.33, 68, 20.33]},
+    {"kind": "button", "label": "Clear note", "value": "", "enabled": true, "frame": [162, 545.67, 78.33, 20.33]},
+    {"kind": "toggle", "label": "Model on", "value": "on", "enabled": true, "frame": [0, 576.67, 402, 28]}
+   ]
+  }
+ ]
+}

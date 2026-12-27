@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Flag"],
+    ["tap", "b done"],
+    ["enter", "Name", "Ann"],
+    ["tap", "Second"],
+    ["tap", "Has note"],
+    ["tap", "Clear note"],
+    ["tap", "Model on"]
+  ]
+}

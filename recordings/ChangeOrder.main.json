@@ -1,0 +1,160 @@
+{
+ "case": "ChangeOrder",
+ "scenario": "main",
+ "sourceSha256": "cab021f57cfd2e2246e680542b5a257d40422e80ebd27533f29bb9917516e2fe",
+ "stepsSha256": "84df3e67f6ae81b1d4c45a41b2a859187eba976fffd314c0af5e6339b16a5043",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:49:58Z", "seconds": 24.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083165547", "commit": "55d2817a0cc073c539ccaa8c4a1ec3c8b027b867", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "child initial, value 0",
+    "child appear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Value 0 chain 0 last none", "value": "", "enabled": true, "frame": [106, 362.67, 190, 20.33]},
+    {"kind": "text", "label": "Child 0 seen 0", "value": "", "enabled": true, "frame": [146.33, 385, 109.33, 20.33]},
+    {"kind": "text", "label": "Old 0", "value": "", "enabled": true, "frame": [180.33, 407.33, 41.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 429.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 452, 44.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 474.33, 43, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 496.67, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 519, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add"],
+   "printed": [
+    "one argument 1, captured 0",
+    "child initial, value 1",
+    "child 0 to 1",
+    "parent 0 to 1",
+    "both [0, 0] to [1, 0]"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Value 1 chain 0 last 0 1", "value": "", "enabled": true, "frame": [115.33, 362.67, 171.33, 20.33]},
+    {"kind": "text", "label": "Child 1 seen 1", "value": "", "enabled": true, "frame": [149.17, 385, 103.67, 20.33]},
+    {"kind": "text", "label": "Old 1", "value": "", "enabled": true, "frame": [181.67, 407.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 429.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 452, 44.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 474.33, 43, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 496.67, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 519, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Twice"],
+   "printed": [
+    "one argument 3, captured 1",
+    "child initial, value 3",
+    "child 1 to 3",
+    "parent 1 to 3",
+    "both [1, 0] to [3, 0]"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Value 3 chain 0 last 1 3", "value": "", "enabled": true, "frame": [114, 362.67, 174, 20.33]},
+    {"kind": "text", "label": "Child 3 seen 3", "value": "", "enabled": true, "frame": [146.5, 385, 109, 20.33]},
+    {"kind": "text", "label": "Old 3", "value": "", "enabled": true, "frame": [180.33, 407.33, 41.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 429.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 452, 44.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 474.33, 43, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 496.67, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 519, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Same"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Value 3 chain 0 last 1 3", "value": "", "enabled": true, "frame": [114, 362.67, 174, 20.33]},
+    {"kind": "text", "label": "Child 3 seen 3", "value": "", "enabled": true, "frame": [146.5, 385, 109, 20.33]},
+    {"kind": "text", "label": "Old 3", "value": "", "enabled": true, "frame": [180.33, 407.33, 41.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 429.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 452, 44.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 474.33, 43, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 496.67, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 519, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Show"],
+   "printed": [
+    "child initial, value 30",
+    "child appear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Value 3 chain 0 last 1 3", "value": "", "enabled": true, "frame": [114, 351.5, 174, 20.33]},
+    {"kind": "text", "label": "Child 3 seen 3", "value": "", "enabled": true, "frame": [146.5, 373.83, 109, 20.33]},
+    {"kind": "text", "label": "Old 3", "value": "", "enabled": true, "frame": [180.33, 396.17, 41.33, 20.33]},
+    {"kind": "text", "label": "Child 30 seen 30", "value": "", "enabled": true, "frame": [136.17, 418.5, 129.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 441, 30.67, 20]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 463, 44.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 485.33, 43, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 507.67, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 530, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Add"],
+   "printed": [
+    "one argument 4, captured 3",
+    "child initial, value 4",
+    "child 3 to 4",
+    "parent 3 to 4",
+    "both [3, 0] to [4, 0]",
+    "child initial, value 40",
+    "child 30 to 40"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Value 4 chain 0 last 3 4", "value": "", "enabled": true, "frame": [112.33, 351.5, 177.33, 20.33]},
+    {"kind": "text", "label": "Child 4 seen 4", "value": "", "enabled": true, "frame": [146.17, 373.83, 109.67, 20.33]},
+    {"kind": "text", "label": "Old 4", "value": "", "enabled": true, "frame": [180.17, 396.17, 41.67, 20.33]},
+    {"kind": "text", "label": "Child 40 seen 40", "value": "", "enabled": true, "frame": [135.83, 418.5, 130.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 441, 30.67, 20]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 463, 44.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 485.33, 43, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 507.67, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 530, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Chain"],
+   "printed": [
+    "chain 0 to 1",
+    "both [4, 0] to [4, 1]",
+    "chain 1 to 2",
+    "both [4, 1] to [4, 2]",
+    "chain 2 to 3",
+    "both [4, 2] to [4, 3]",
+    "chain 3 to 4",
+    "both [4, 3] to [4, 4]"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Value 4 chain 4 last 3 4", "value": "", "enabled": true, "frame": [112.17, 351.5, 177.67, 20.33]},
+    {"kind": "text", "label": "Child 4 seen 4", "value": "", "enabled": true, "frame": [146.17, 373.83, 109.67, 20.33]},
+    {"kind": "text", "label": "Old 4", "value": "", "enabled": true, "frame": [180.17, 396.17, 41.67, 20.33]},
+    {"kind": "text", "label": "Child 40 seen 40", "value": "", "enabled": true, "frame": [135.83, 418.5, 130.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 441, 30.67, 20]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 463, 44, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 485.33, 43, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 507.67, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 530, 43.67, 20.33]}
+   ]
+  }
+ ]
+}

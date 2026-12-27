@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Add outer"],
+    ["tap", "Add inner"],
+    ["tap", "Flip"],
+    ["tap", "Swap"],
+    ["tap", "Store"]
+  ]
+}

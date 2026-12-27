@@ -1,0 +1,152 @@
+{
+ "case": "PreferenceForms",
+ "scenario": "main",
+ "sourceSha256": "052006dd6e4c2b67e003591740438e787baf450081bacbed4a4b0b50134f8d36",
+ "stepsSha256": "4ad0699dcc0d8acb1ab1b0f8026b9d271e89b2a9c208c0e045781570afe2507a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:51:21Z", "seconds": 19.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083165547", "commit": "55d2817a0cc073c539ccaa8c4a1ec3c8b027b867", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "longest [written]",
+    "sum 136"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "one", "value": "", "enabled": true, "frame": [186.67, 351.5, 28.67, 20.33]},
+    {"kind": "text", "label": "changed", "value": "", "enabled": true, "frame": [167.83, 373.83, 66.33, 20.33]},
+    {"kind": "text", "label": "Longest topmost", "value": "", "enabled": true, "frame": [168.17, 362.83, 65.67, 42.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 396.17, 61.33, 20.33]},
+    {"kind": "text", "label": "over", "value": "", "enabled": true, "frame": [184.33, 418.5, 33.33, 20.33]},
+    {"kind": "text", "label": "top", "value": "", "enabled": true, "frame": [188.33, 418.5, 25.33, 20.33]},
+    {"kind": "text", "label": "writer", "value": "", "enabled": true, "frame": [179.17, 440.83, 43.67, 20.33]},
+    {"kind": "text", "label": "Sum 136 passes 0", "value": "", "enabled": true, "frame": [131.33, 463.17, 139.33, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 485.33, 35.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 507.67, 25.67, 20.33]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [182.33, 530, 37.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 552.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Hide"],
+   "printed": [
+    "sum 135"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "changed", "value": "", "enabled": true, "frame": [167.83, 362.67, 66.33, 20.33]},
+    {"kind": "text", "label": "Longest topmost", "value": "", "enabled": true, "frame": [168.17, 362.83, 65.67, 42.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 385, 61.33, 20.33]},
+    {"kind": "text", "label": "over", "value": "", "enabled": true, "frame": [184.33, 407.33, 33.33, 20.33]},
+    {"kind": "text", "label": "top", "value": "", "enabled": true, "frame": [188.33, 407.33, 25.33, 20.33]},
+    {"kind": "text", "label": "writer", "value": "", "enabled": true, "frame": [179.17, 429.67, 43.67, 20.33]},
+    {"kind": "text", "label": "Sum 135 passes 0", "value": "", "enabled": true, "frame": [131.5, 452, 139, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 496.67, 25.67, 20.33]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [182.33, 519, 37.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 541.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Set"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "changed", "value": "", "enabled": true, "frame": [167.83, 362.67, 66.33, 20.33]},
+    {"kind": "text", "label": "Longest topmost", "value": "", "enabled": true, "frame": [168.17, 362.83, 65.67, 42.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 385, 61.33, 20.33]},
+    {"kind": "text", "label": "over", "value": "", "enabled": true, "frame": [184.33, 407.33, 33.33, 20.33]},
+    {"kind": "text", "label": "top", "value": "", "enabled": true, "frame": [188.33, 407.33, 25.33, 20.33]},
+    {"kind": "text", "label": "writer", "value": "", "enabled": true, "frame": [179.17, 429.67, 43.67, 20.33]},
+    {"kind": "text", "label": "Sum 135 passes 0", "value": "", "enabled": true, "frame": [131.5, 452, 139, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 496.67, 25.67, 20.33]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [182.33, 519, 37.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 541.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Set"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "changed", "value": "", "enabled": true, "frame": [167.83, 362.67, 66.33, 20.33]},
+    {"kind": "text", "label": "Longest topmost", "value": "", "enabled": true, "frame": [168.17, 362.83, 65.67, 42.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 385, 61.33, 20.33]},
+    {"kind": "text", "label": "over", "value": "", "enabled": true, "frame": [184.33, 407.33, 33.33, 20.33]},
+    {"kind": "text", "label": "top", "value": "", "enabled": true, "frame": [188.33, 407.33, 25.33, 20.33]},
+    {"kind": "text", "label": "writer", "value": "", "enabled": true, "frame": [179.17, 429.67, 43.67, 20.33]},
+    {"kind": "text", "label": "Sum 135 passes 0", "value": "", "enabled": true, "frame": [131.5, 452, 139, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 496.67, 25.67, 20.33]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [182.33, 519, 37.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 541.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Drop"],
+   "printed": [
+    "longest []"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "changed", "value": "", "enabled": true, "frame": [167.83, 374.83, 66.33, 20.33]},
+    {"kind": "text", "label": "Longest topmost", "value": "", "enabled": true, "frame": [168.17, 375, 65.67, 42.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 397.17, 61.33, 20.33]},
+    {"kind": "text", "label": "over", "value": "", "enabled": true, "frame": [184.33, 419.5, 33.33, 20.33]},
+    {"kind": "text", "label": "top", "value": "", "enabled": true, "frame": [188.33, 419.5, 25.33, 20.33]},
+    {"kind": "text", "label": "Sum 135 passes 0", "value": "", "enabled": true, "frame": [131.5, 439.83, 139, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 462.33, 35.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 484.67, 25.67, 20.33]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [182.33, 507, 37.33, 20]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 529, 43, 20.67]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Drop"],
+   "printed": [
+    "longest [written]"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "changed", "value": "", "enabled": true, "frame": [167.83, 362.67, 66.33, 20.33]},
+    {"kind": "text", "label": "Longest topmost", "value": "", "enabled": true, "frame": [168.17, 362.83, 65.67, 42.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 385, 61.33, 20.33]},
+    {"kind": "text", "label": "over", "value": "", "enabled": true, "frame": [184.33, 407.33, 33.33, 20.33]},
+    {"kind": "text", "label": "top", "value": "", "enabled": true, "frame": [188.33, 407.33, 25.33, 20.33]},
+    {"kind": "text", "label": "writer", "value": "", "enabled": true, "frame": [179.17, 429.67, 43.67, 20.33]},
+    {"kind": "text", "label": "Sum 135 passes 0", "value": "", "enabled": true, "frame": [131.5, 452, 139, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 496.67, 25.67, 20.33]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [182.33, 519, 37.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 541.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Same"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "changed", "value": "", "enabled": true, "frame": [167.83, 362.67, 66.33, 20.33]},
+    {"kind": "text", "label": "Longest topmost", "value": "", "enabled": true, "frame": [168.17, 362.83, 65.67, 42.33]},
+    {"kind": "text", "label": "covered", "value": "", "enabled": true, "frame": [170.33, 385, 61.33, 20.33]},
+    {"kind": "text", "label": "over", "value": "", "enabled": true, "frame": [184.33, 407.33, 33.33, 20.33]},
+    {"kind": "text", "label": "top", "value": "", "enabled": true, "frame": [188.33, 407.33, 25.33, 20.33]},
+    {"kind": "text", "label": "writer", "value": "", "enabled": true, "frame": [179.17, 429.67, 43.67, 20.33]},
+    {"kind": "text", "label": "Sum 135 passes 1", "value": "", "enabled": true, "frame": [133, 452, 136, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 496.67, 25.67, 20.33]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [182.33, 519, 37.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 541.33, 43, 20.33]}
+   ]
+  }
+ ]
+}

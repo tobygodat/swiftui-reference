@@ -1,0 +1,93 @@
+{
+ "case": "EnvValues",
+ "scenario": "main",
+ "sourceSha256": "288b9d4d1511c7b1bbdf402c10e1ce6876210b1b01f2081852d7f4dbeb7dd92a",
+ "stepsSha256": "e4148e38d1dddd0f85788bf0d35b3e5819ab5431e2372bfdb0592daf36890700",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:50:28Z", "seconds": 13.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083165547", "commit": "55d2817a0cc073c539ccaa8c4a1ec3c8b027b867", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "plain 100 light true nil false false", "value": "", "enabled": true, "frame": [79.5, 318, 243, 20.33]},
+    {"kind": "text", "label": "set 1 light true nil false false", "value": "", "enabled": true, "frame": [96, 340.33, 210, 20.33]},
+    {"kind": "text", "label": "inner wins 5 light true nil false false", "value": "", "enabled": true, "frame": [68, 362.67, 266, 20.33]},
+    {"kind": "text", "label": "transform 17 light true nil false false", "value": "", "enabled": true, "frame": [66.17, 385, 269.67, 20.33]},
+    {"kind": "text", "label": "disabled 100 light false nil false false", "value": "", "enabled": false, "frame": [62.67, 407.33, 276.67, 20.33]},
+    {"kind": "text", "label": "scheme 100 dark true nil false false", "value": "", "enabled": true, "frame": [67, 429.67, 268, 20.33]},
+    {"kind": "text", "label": "lines 100 light true 2 false false", "value": "", "enabled": true, "frame": [83.83, 452, 234.33, 20.33]},
+    {"kind": "text", "label": "own 0 true true true true true 3.000000", "value": "", "enabled": true, "frame": [50.83, 474.33, 300.33, 20.33]},
+    {"kind": "text", "label": "Note none", "value": "", "enabled": true, "frame": [161.5, 496.67, 79, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 519, 36, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 541.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 563.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Dark"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "plain 100 dark true nil false false", "value": "", "enabled": true, "frame": [79, 318, 244, 20.33]},
+    {"kind": "text", "label": "set 1 dark true nil false false", "value": "", "enabled": true, "frame": [95.67, 340.33, 210.67, 20.33]},
+    {"kind": "text", "label": "inner wins 5 dark true nil false false", "value": "", "enabled": true, "frame": [67.67, 362.67, 266.67, 20.33]},
+    {"kind": "text", "label": "transform 17 dark true nil false false", "value": "", "enabled": true, "frame": [65.67, 385, 270.67, 20.33]},
+    {"kind": "text", "label": "disabled 100 dark false nil false false", "value": "", "enabled": false, "frame": [62.17, 407.33, 277.67, 20.33]},
+    {"kind": "text", "label": "scheme 100 dark true nil false false", "value": "", "enabled": true, "frame": [67, 429.67, 268, 20.33]},
+    {"kind": "text", "label": "lines 100 dark true 2 false false", "value": "", "enabled": true, "frame": [83.33, 452, 235.33, 20.33]},
+    {"kind": "text", "label": "own 0 true true true true true 3.000000", "value": "", "enabled": true, "frame": [50.83, 474.33, 300.33, 20.33]},
+    {"kind": "text", "label": "Note none", "value": "", "enabled": true, "frame": [161.5, 496.67, 79, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 519, 36, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 541.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 563.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "plain 200 dark true nil false false", "value": "", "enabled": true, "frame": [77.83, 318, 246.33, 20.33]},
+    {"kind": "text", "label": "set 2 dark true nil false false", "value": "", "enabled": true, "frame": [94.5, 340.33, 213, 20.33]},
+    {"kind": "text", "label": "inner wins 5 dark true nil false false", "value": "", "enabled": true, "frame": [67.67, 362.67, 266.67, 20.33]},
+    {"kind": "text", "label": "transform 17 dark true nil false false", "value": "", "enabled": true, "frame": [65.67, 385, 270.67, 20.33]},
+    {"kind": "text", "label": "disabled 200 dark false nil false false", "value": "", "enabled": false, "frame": [61, 407.33, 280, 20.33]},
+    {"kind": "text", "label": "scheme 200 dark true nil false false", "value": "", "enabled": true, "frame": [65.83, 429.67, 270.33, 20.33]},
+    {"kind": "text", "label": "lines 200 dark true 2 false false", "value": "", "enabled": true, "frame": [82.17, 452, 237.67, 20.33]},
+    {"kind": "text", "label": "own 0 true true true true true 3.000000", "value": "", "enabled": true, "frame": [50.83, 474.33, 300.33, 20.33]},
+    {"kind": "text", "label": "Note none", "value": "", "enabled": true, "frame": [161.5, 496.67, 79, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 519, 36, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 541.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 563.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Read"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "plain 200 dark true nil false false", "value": "", "enabled": true, "frame": [77.83, 318, 246.33, 20.33]},
+    {"kind": "text", "label": "set 2 dark true nil false false", "value": "", "enabled": true, "frame": [94.5, 340.33, 213, 20.33]},
+    {"kind": "text", "label": "inner wins 5 dark true nil false false", "value": "", "enabled": true, "frame": [67.67, 362.67, 266.67, 20.33]},
+    {"kind": "text", "label": "transform 17 dark true nil false false", "value": "", "enabled": true, "frame": [65.67, 385, 270.67, 20.33]},
+    {"kind": "text", "label": "disabled 200 dark false nil false false", "value": "", "enabled": false, "frame": [61, 407.33, 280, 20.33]},
+    {"kind": "text", "label": "scheme 200 dark true nil false false", "value": "", "enabled": true, "frame": [65.83, 429.67, 270.33, 20.33]},
+    {"kind": "text", "label": "lines 200 dark true 2 false false", "value": "", "enabled": true, "frame": [82.17, 452, 237.67, 20.33]},
+    {"kind": "text", "label": "own 0 true true true true true 3.000000", "value": "", "enabled": true, "frame": [50.83, 474.33, 300.33, 20.33]},
+    {"kind": "text", "label": "Note 0", "value": "", "enabled": true, "frame": [175.33, 496.67, 51.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 519, 36, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 541.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 563.67, 38.67, 20.33]}
+   ]
+  }
+ ]
+}

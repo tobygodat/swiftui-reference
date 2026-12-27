@@ -1,0 +1,137 @@
+{
+ "case": "EnvObjects",
+ "scenario": "main",
+ "sourceSha256": "c9724b5868e220acbbae567f3b79fa92ca8868d5093b5d68202791d149bdf04a",
+ "stepsSha256": "64b4ee3a599efe0bbb317a88625c527927234fadcd858afd6bc3e498389fc8ac",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:50:14Z", "seconds": 16.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083165547", "commit": "55d2817a0cc073c539ccaa8c4a1ec3c8b027b867", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A outer 0 false", "value": "", "enabled": true, "frame": [145.67, 275.72, 110.67, 20.33]},
+    {"kind": "toggle", "label": "A on", "value": "off", "enabled": true, "frame": [0, 306.67, 402, 28]},
+    {"kind": "text", "label": "B inner 0 false", "value": "", "enabled": true, "frame": [146.83, 341.13, 108.33, 20.33]},
+    {"kind": "toggle", "label": "B on", "value": "off", "enabled": true, "frame": [0, 372, 402, 28]},
+    {"kind": "text", "label": "C inner 0 false", "value": "", "enabled": true, "frame": [146.33, 406.54, 109.33, 20.33]},
+    {"kind": "toggle", "label": "C on", "value": "off", "enabled": true, "frame": [0, 437.67, 402, 28]},
+    {"kind": "text", "label": "in store 0", "value": "", "enabled": true, "frame": [165.5, 471.95, 71, 20.33]},
+    {"kind": "text", "label": "out store none", "value": "", "enabled": true, "frame": [145.83, 494.28, 110.33, 20.33]},
+    {"kind": "button", "label": "Add outer", "value": "", "enabled": true, "frame": [163.67, 516.67, 75, 20.33]},
+    {"kind": "button", "label": "Add inner", "value": "", "enabled": true, "frame": [164.67, 539, 73, 20.33]},
+    {"kind": "button", "label": "Flip", "value": "", "enabled": true, "frame": [187.67, 561.33, 27, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 583.67, 42, 20.33]},
+    {"kind": "button", "label": "Store", "value": "", "enabled": true, "frame": [180.67, 606, 41, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add outer"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A outer 1 false", "value": "", "enabled": true, "frame": [147.17, 275.72, 107.67, 20.33]},
+    {"kind": "toggle", "label": "A on", "value": "off", "enabled": true, "frame": [0, 306.67, 402, 28]},
+    {"kind": "text", "label": "B inner 0 false", "value": "", "enabled": true, "frame": [146.83, 341.13, 108.33, 20.33]},
+    {"kind": "toggle", "label": "B on", "value": "off", "enabled": true, "frame": [0, 372, 402, 28]},
+    {"kind": "text", "label": "C inner 0 false", "value": "", "enabled": true, "frame": [146.33, 406.54, 109.33, 20.33]},
+    {"kind": "toggle", "label": "C on", "value": "off", "enabled": true, "frame": [0, 437.67, 402, 28]},
+    {"kind": "text", "label": "in store 0", "value": "", "enabled": true, "frame": [165.5, 471.95, 71, 20.33]},
+    {"kind": "text", "label": "out store none", "value": "", "enabled": true, "frame": [145.83, 494.28, 110.33, 20.33]},
+    {"kind": "button", "label": "Add outer", "value": "", "enabled": true, "frame": [163.67, 516.67, 75, 20.33]},
+    {"kind": "button", "label": "Add inner", "value": "", "enabled": true, "frame": [164.67, 539, 73, 20.33]},
+    {"kind": "button", "label": "Flip", "value": "", "enabled": true, "frame": [187.67, 561.33, 27, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 583.67, 42, 20.33]},
+    {"kind": "button", "label": "Store", "value": "", "enabled": true, "frame": [180.67, 606, 41, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add inner"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A outer 1 false", "value": "", "enabled": true, "frame": [147.17, 275.72, 107.67, 20.33]},
+    {"kind": "toggle", "label": "A on", "value": "off", "enabled": true, "frame": [0, 306.67, 402, 28]},
+    {"kind": "text", "label": "B inner 1 false", "value": "", "enabled": true, "frame": [148.17, 341.13, 105.67, 20.33]},
+    {"kind": "toggle", "label": "B on", "value": "off", "enabled": true, "frame": [0, 372, 402, 28]},
+    {"kind": "text", "label": "C inner 1 false", "value": "", "enabled": true, "frame": [147.67, 406.54, 106.67, 20.33]},
+    {"kind": "toggle", "label": "C on", "value": "off", "enabled": true, "frame": [0, 437.67, 402, 28]},
+    {"kind": "text", "label": "in store 0", "value": "", "enabled": true, "frame": [165.5, 471.95, 71, 20.33]},
+    {"kind": "text", "label": "out store none", "value": "", "enabled": true, "frame": [145.83, 494.28, 110.33, 20.33]},
+    {"kind": "button", "label": "Add outer", "value": "", "enabled": true, "frame": [163.67, 516.67, 75, 20.33]},
+    {"kind": "button", "label": "Add inner", "value": "", "enabled": true, "frame": [164.67, 539, 73, 20.33]},
+    {"kind": "button", "label": "Flip", "value": "", "enabled": true, "frame": [187.67, 561.33, 27, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 583.67, 42, 20.33]},
+    {"kind": "button", "label": "Store", "value": "", "enabled": true, "frame": [180.67, 606, 41, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Flip"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A outer 1 false", "value": "", "enabled": true, "frame": [147.17, 275.72, 107.67, 20.33]},
+    {"kind": "toggle", "label": "A on", "value": "off", "enabled": true, "frame": [0, 306.67, 402, 28]},
+    {"kind": "text", "label": "B inner 1 true", "value": "", "enabled": true, "frame": [151, 341.13, 100, 20.33]},
+    {"kind": "toggle", "label": "B on", "value": "on", "enabled": true, "frame": [0, 372, 402, 28]},
+    {"kind": "text", "label": "C inner 1 true", "value": "", "enabled": true, "frame": [150.5, 406.54, 101, 20.33]},
+    {"kind": "toggle", "label": "C on", "value": "on", "enabled": true, "frame": [0, 437.67, 402, 28]},
+    {"kind": "text", "label": "in store 0", "value": "", "enabled": true, "frame": [165.5, 471.95, 71, 20.33]},
+    {"kind": "text", "label": "out store none", "value": "", "enabled": true, "frame": [145.83, 494.28, 110.33, 20.33]},
+    {"kind": "button", "label": "Add outer", "value": "", "enabled": true, "frame": [163.67, 516.67, 75, 20.33]},
+    {"kind": "button", "label": "Add inner", "value": "", "enabled": true, "frame": [164.67, 539, 73, 20.33]},
+    {"kind": "button", "label": "Flip", "value": "", "enabled": true, "frame": [187.67, 561.33, 27, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 583.67, 42, 20.33]},
+    {"kind": "button", "label": "Store", "value": "", "enabled": true, "frame": [180.67, 606, 41, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Swap"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A outer 1 false", "value": "", "enabled": true, "frame": [147.17, 275.72, 107.67, 20.33]},
+    {"kind": "toggle", "label": "A on", "value": "off", "enabled": true, "frame": [0, 306.67, 402, 28]},
+    {"kind": "text", "label": "B outer 1 false", "value": "", "enabled": true, "frame": [147.33, 341.13, 107.33, 20.33]},
+    {"kind": "toggle", "label": "B on", "value": "off", "enabled": true, "frame": [0, 372, 402, 28]},
+    {"kind": "text", "label": "C inner 1 true", "value": "", "enabled": true, "frame": [150.5, 406.54, 101, 20.33]},
+    {"kind": "toggle", "label": "C on", "value": "on", "enabled": true, "frame": [0, 437.67, 402, 28]},
+    {"kind": "text", "label": "in store 0", "value": "", "enabled": true, "frame": [165.5, 471.95, 71, 20.33]},
+    {"kind": "text", "label": "out store none", "value": "", "enabled": true, "frame": [145.83, 494.28, 110.33, 20.33]},
+    {"kind": "button", "label": "Add outer", "value": "", "enabled": true, "frame": [163.67, 516.67, 75, 20.33]},
+    {"kind": "button", "label": "Add inner", "value": "", "enabled": true, "frame": [164.67, 539, 73, 20.33]},
+    {"kind": "button", "label": "Flip", "value": "", "enabled": true, "frame": [187.67, 561.33, 27, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 583.67, 42, 20.33]},
+    {"kind": "button", "label": "Store", "value": "", "enabled": true, "frame": [180.67, 606, 41, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Store"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A outer 1 false", "value": "", "enabled": true, "frame": [147.17, 275.72, 107.67, 20.33]},
+    {"kind": "toggle", "label": "A on", "value": "off", "enabled": true, "frame": [0, 306.67, 402, 28]},
+    {"kind": "text", "label": "B outer 1 false", "value": "", "enabled": true, "frame": [147.33, 341.13, 107.33, 20.33]},
+    {"kind": "toggle", "label": "B on", "value": "off", "enabled": true, "frame": [0, 372, 402, 28]},
+    {"kind": "text", "label": "C inner 1 true", "value": "", "enabled": true, "frame": [150.5, 406.54, 101, 20.33]},
+    {"kind": "toggle", "label": "C on", "value": "on", "enabled": true, "frame": [0, 437.67, 402, 28]},
+    {"kind": "text", "label": "in store 1", "value": "", "enabled": true, "frame": [166.83, 471.95, 68.33, 20.33]},
+    {"kind": "text", "label": "out store none", "value": "", "enabled": true, "frame": [145.83, 494.28, 110.33, 20.33]},
+    {"kind": "button", "label": "Add outer", "value": "", "enabled": true, "frame": [163.67, 516.67, 75, 20.33]},
+    {"kind": "button", "label": "Add inner", "value": "", "enabled": true, "frame": [164.67, 539, 73, 20.33]},
+    {"kind": "button", "label": "Flip", "value": "", "enabled": true, "frame": [187.67, 561.33, 27, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 583.67, 42, 20.33]},
+    {"kind": "button", "label": "Store", "value": "", "enabled": true, "frame": [180.67, 606, 41, 20.33]}
+   ]
+  }
+ ]
+}

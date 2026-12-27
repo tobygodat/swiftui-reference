@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Add"],
+    ["tap", "Same"],
+    ["tap", "New"],
+    ["tap", "Add"],
+    ["tap", "Row"]
+  ]
+}

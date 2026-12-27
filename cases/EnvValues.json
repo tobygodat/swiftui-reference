@@ -1,0 +1,7 @@
+{
+  "main": [
+    ["tap", "Dark"],
+    ["tap", "Next"],
+    ["tap", "Read"]
+  ]
+}
