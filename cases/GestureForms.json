@@ -1,0 +1,29 @@
+{
+  "touches": [
+    ["touch", "tap"],
+    ["touch", "twice"],
+    ["touch twice", "twice"],
+    ["touch", "both"],
+    ["touch twice", "both"],
+    ["touch", "located"],
+    ["press", "long", "0.8"],
+    ["press", "long", "0.1"],
+    ["press", "long parts", "0.5"],
+    ["drag", "drag", "60 20"],
+    ["drag", "drag", "4 0"],
+    ["drag", "drag at once", "4 0"],
+    ["press", "hold", "0.6"]
+  ],
+  "nested": [
+    ["tap", "Next"],
+    ["touch", "child"],
+    ["touch", "high child"],
+    ["touch", "same child"],
+    ["touch", "button child"],
+    ["touch", "off"],
+    ["touch", "no hits"],
+    ["touch", "a gap"],
+    ["touch", "a gap", "100 0"],
+    ["touch", "a shape", "100 0"]
+  ]
+}

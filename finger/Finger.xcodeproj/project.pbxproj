@@ -1,0 +1,54 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		F1A6E000000000000000000C = {isa = PBXBuildFile; fileRef = F1A6E0000000000000000004; };
+		F1A6E0000000000000000004 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Finger.swift; sourceTree = "<group>"; };
+		F1A6E0000000000000000005 = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = Finger.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F1A6E0000000000000000003 = {isa = PBXGroup; children = (F1A6E0000000000000000005); name = Products; sourceTree = "<group>"; };
+		F1A6E0000000000000000002 = {isa = PBXGroup; children = (F1A6E0000000000000000004, F1A6E0000000000000000003); sourceTree = "<group>"; };
+		F1A6E0000000000000000006 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (F1A6E000000000000000000C); runOnlyForDeploymentPostprocessing = 0; };
+		F1A6E0000000000000000007 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F1A6E0000000000000000009;
+			buildPhases = (F1A6E0000000000000000006);
+			buildRules = ();
+			dependencies = ();
+			name = Finger;
+			productName = Finger;
+			productReference = F1A6E0000000000000000005;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		F1A6E0000000000000000001 = {
+			isa = PBXProject;
+			buildConfigurationList = F1A6E0000000000000000008;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = F1A6E0000000000000000002;
+			productRefGroup = F1A6E0000000000000000003;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (F1A6E0000000000000000007);
+		};
+		F1A6E000000000000000000A = {isa = XCBuildConfiguration; buildSettings = {SDKROOT = iphoneos; ONLY_ACTIVE_ARCH = YES; }; name = Debug; };
+		F1A6E000000000000000000B = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				PRODUCT_BUNDLE_IDENTIFIER = reference.finger;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F1A6E0000000000000000008 = {isa = XCConfigurationList; buildConfigurations = (F1A6E000000000000000000A); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+		F1A6E0000000000000000009 = {isa = XCConfigurationList; buildConfigurations = (F1A6E000000000000000000B); defaultConfigurationIsVisible = 0; defaultConfigurationName = Debug; };
+	};
+	rootObject = F1A6E0000000000000000001;
+}
