@@ -1,0 +1,7 @@
+{
+  "main": [
+    ["tap", "Set"],
+    ["enter", "Entry", "typed"],
+    ["tap", "Stop"]
+  ]
+}

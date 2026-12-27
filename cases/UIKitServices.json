@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Copy"],
+    ["tap", "Device"],
+    ["tap", "App"],
+    ["tap", "Can open"],
+    ["tap", "Open unknown"]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "main": [
+    ["tap", "Add"],
+    ["tap", "Toggle"],
+    ["tap", "Toggle"]
+  ]
+}

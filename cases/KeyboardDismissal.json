@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Send action"],
+    ["tap", "Focus"],
+    ["tap", "Send action"],
+    ["tap", "Focus"],
+    ["tap", "End editing"]
+  ]
+}
