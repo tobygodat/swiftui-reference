@@ -1,0 +1,17 @@
+{
+  "main": [
+    ["tap", "Plain"],
+    ["tap", "Result"],
+    ["tap", "Completion"],
+    ["tap", "Empty completion"],
+    ["tap", "No animation"],
+    ["tap", "Throws"],
+    ["tap", "Transaction"],
+    ["tap", "Show"],
+    ["expect", "moved in"],
+    ["tap", "Show"],
+    ["absent", "moved in"],
+    ["tap", "Bound"],
+    ["value", "Bound", "off"]
+  ]
+}

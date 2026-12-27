@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Faint button"],
+    ["tap", "Moved button"],
+    ["tap", "Next"]
+  ]
+}
