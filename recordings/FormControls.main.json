@@ -1,0 +1,139 @@
+{
+ "case": "FormControls",
+ "scenario": "main",
+ "sourceSha256": "e918871a87eebb72544f122514e9c662fc95038d31de881353358bce4d31fe44",
+ "stepsSha256": "508c4bd8ae5474d1ccb1ad9eb192f39d486811cc5b98395c9ce5d3fb7ff8c45e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T11:53:02Z", "seconds": 53.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52102228673", "commit": "6bcddfb0441deaeef99286f552b651e61c46f939", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Controls", "value": "", "enabled": true, "frame": [16, 119.67, 135.67, 40.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Fields", "value": "", "enabled": true, "frame": [16, 237.67, 370, 40.33]},
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [36, 293, 330, 22]},
+    {"kind": "toggle", "label": "Alerts", "value": "on", "enabled": true, "frame": [16, 330, 370, 52]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [16, 382, 370, 52]},
+    {"kind": "text", "label": "Custom, three", "value": "", "enabled": true, "frame": [16, 434, 370, 52]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [16, 486, 370, 52]},
+    {"kind": "button", "label": "Top, under", "value": "", "enabled": true, "frame": [16, 538, 370, 66.67]},
+    {"kind": "button", "label": "Count 2, Decrement", "value": "2", "enabled": true, "frame": [272, 614.67, 47, 32]},
+    {"kind": "button", "label": "Count 2, Increment", "value": "2", "enabled": true, "frame": [319, 614.67, 47, 32]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Alerts"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Controls", "value": "", "enabled": true, "frame": [16, 119.67, 135.67, 40.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Fields", "value": "", "enabled": true, "frame": [16, 237.67, 370, 40.33]},
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [36, 293, 330, 22]},
+    {"kind": "toggle", "label": "Alerts", "value": "off", "enabled": true, "frame": [16, 330, 370, 52]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [16, 382, 370, 52]},
+    {"kind": "text", "label": "Custom, three", "value": "", "enabled": true, "frame": [16, 434, 370, 52]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [16, 486, 370, 52]},
+    {"kind": "button", "label": "Top, under", "value": "", "enabled": true, "frame": [16, 538, 370, 66.67]},
+    {"kind": "button", "label": "Count 2, Decrement", "value": "2", "enabled": true, "frame": [272, 614.67, 47, 32]},
+    {"kind": "button", "label": "Count 2, Increment", "value": "2", "enabled": true, "frame": [319, 614.67, 47, 32]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["enter", "Name", "Ada"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Controls", "value": "", "enabled": true, "frame": [16, 119.67, 135.67, 40.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Fields", "value": "", "enabled": true, "frame": [16, 237.67, 370, 40.33]},
+    {"kind": "field", "label": "Name", "value": "Ada", "enabled": true, "frame": [36, 293, 330, 22]},
+    {"kind": "toggle", "label": "Alerts", "value": "off", "enabled": true, "frame": [16, 330, 370, 52]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [16, 382, 370, 52]},
+    {"kind": "text", "label": "Custom, three", "value": "", "enabled": true, "frame": [16, 434, 370, 52]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [16, 486, 370, 52]},
+    {"kind": "button", "label": "Top, under", "value": "", "enabled": true, "frame": [16, 538, 370, 66.67]},
+    {"kind": "button", "label": "Count 2, Decrement", "value": "2", "enabled": true, "frame": [272, 614.67, 47, 32]},
+    {"kind": "button", "label": "Count 2, Increment", "value": "2", "enabled": true, "frame": [319, 614.67, 47, 32]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "More"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Controls", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "text", "label": "More page", "value": "", "enabled": true, "frame": [160.17, 467.83, 81.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Back"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Controls", "value": "", "enabled": true, "frame": [16, 119.67, 135.67, 40.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Fields", "value": "", "enabled": true, "frame": [16, 237.67, 370, 40.33]},
+    {"kind": "field", "label": "Name", "value": "Ada", "enabled": true, "frame": [36, 293, 330, 22]},
+    {"kind": "toggle", "label": "Alerts", "value": "off", "enabled": true, "frame": [16, 330, 370, 52]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [16, 382, 370, 52]},
+    {"kind": "text", "label": "Custom, three", "value": "", "enabled": true, "frame": [16, 434, 370, 52]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [16, 486, 370, 52]},
+    {"kind": "button", "label": "Top, under", "value": "", "enabled": true, "frame": [16, 538, 370, 66.67]},
+    {"kind": "button", "label": "Count 2, Decrement", "value": "2", "enabled": true, "frame": [272, 614.67, 47, 32]},
+    {"kind": "button", "label": "Count 2, Increment", "value": "2", "enabled": true, "frame": [319, 614.67, 47, 32]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Controls", "value": "", "enabled": true, "frame": [16, 119.67, 135.67, 40.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Pickers", "value": "", "enabled": true, "frame": [16, 237.67, 370, 40.33]},
+    {"kind": "button", "label": "Menu, One", "value": "", "enabled": true, "frame": [36, 287, 330, 34.33]},
+    {"kind": "button", "label": "Link", "value": "One", "enabled": true, "frame": [16, 330, 370, 52]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [36, 397, 165, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [201, 397, 165, 32]},
+    {"kind": "text", "label": "Inline", "value": "", "enabled": true, "frame": [16, 460.33, 370, 40.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [16, 500.67, 370, 52]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [16, 552.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Controls", "value": "", "enabled": true, "frame": [16, 119.67, 135.67, 40.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "button", "label": "Group", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "button", "label": "Toggle group", "value": "", "enabled": true, "frame": [16, 272, 370, 52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Toggle group"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Controls", "value": "", "enabled": true, "frame": [16, 119.67, 135.67, 40.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "button", "label": "Group", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "text", "label": "Inside", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [16, 324, 370, 52]},
+    {"kind": "button", "label": "Toggle group", "value": "", "enabled": true, "frame": [16, 376, 370, 52]}
+   ]
+  }
+ ]
+}
