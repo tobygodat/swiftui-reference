@@ -1,0 +1,228 @@
+{
+ "case": "KeyboardToolbar",
+ "scenario": "main",
+ "sourceSha256": "3d9922e8e9faf02e4b27bb2f10477b3fd953636e116cf11350303a735eeb3dc0",
+ "stepsSha256": "50cfcdbcf1f8f676e799059dca4463f3b3691c38891c01ffbe60238cc009b3cb",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T16:01:22Z", "seconds": 61.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52133247755", "commit": "9df94c5688b198e9799ce739d639434c4ae5f144", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 377.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.04, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Look"],
+   "printed": [
+    "look Done none not found accessory view false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 377.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.04, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Focus"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 230.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 261.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 290, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 312.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 334.67, 64, 20.33]},
+    {"kind": "text", "label": "focused", "value": "", "enabled": true, "frame": [170.33, 357.04, 61.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Look"],
+   "printed": [
+    "look Done none not found accessory view true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 230.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 261.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 290, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 312.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 334.67, 64, 20.33]},
+    {"kind": "text", "label": "focused", "value": "", "enabled": true, "frame": [170.33, 357.04, 61.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Unfocus"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 377.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.04, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [
+    "appear hint plain"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 377.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.04, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Look"],
+   "printed": [
+    "look Done plain not found accessory view false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 377.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.04, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Focus"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 223.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 254.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 283, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 305.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 327.67, 64, 20.33]},
+    {"kind": "text", "label": "focused", "value": "", "enabled": true, "frame": [170.33, 350.04, 61.33, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Look"],
+   "printed": [
+    "look Done plain 195.67 504.00 98.67 36.00 accessory view true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 223.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 254.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 283, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 305.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 327.67, 64, 20.33]},
+    {"kind": "text", "label": "focused", "value": "", "enabled": true, "frame": [170.33, 350.04, 61.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Unfocus"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 377.67, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.04, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Next"],
+   "printed": [
+    "appear hint stack"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.05, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Look"],
+   "printed": [
+    "look Done stack not found accessory view false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.05, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Focus"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 254.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 283, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 305.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 327.67, 64, 20.33]},
+    {"kind": "text", "label": "focused", "value": "", "enabled": true, "frame": [170.33, 350.05, 61.33, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Look"],
+   "printed": [
+    "look Done stack 195.67 504.00 103.67 36.00 accessory view true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 254.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 283, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 305.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 327.67, 64, 20.33]},
+    {"kind": "text", "label": "focused", "value": "", "enabled": true, "frame": [170.33, 350.05, 61.33, 20.33]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Unfocus"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "field", "label": "Field", "value": "", "enabled": true, "frame": [0, 408.67, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 437, 46, 20.33]},
+    {"kind": "button", "label": "Look", "value": "", "enabled": true, "frame": [182.67, 459.33, 37, 20.33]},
+    {"kind": "button", "label": "Unfocus", "value": "", "enabled": true, "frame": [169, 481.67, 64, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 504.05, 90.67, 20.33]}
+   ]
+  }
+ ]
+}
