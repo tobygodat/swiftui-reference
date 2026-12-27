@@ -47,7 +47,7 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 | `["touch", "Card", "100 0"]` | Touches the point that many points right of and below its middle |
 | `["touch twice", "Card"]` | Touches it twice quickly |
 | `["press", "Card", "0.5"]` | Holds the finger there for that many seconds |
-| `["drag", "Card", "60 20"]` | Moves the finger from there by that many points right and down |
+| `["drag", "Card", "60 20"]` | Moves the finger from there by that many points right and down. A third number holds it still for that many seconds first |
 | `["enter", "Street", "Avenue"]` | Replaces the text of the field with that placeholder, or the text editor with that label |
 | `["expect", "2 prints"]` | Fails unless the text is on the screen |
 | `["absent", "2 prints"]` | Fails if the text is on the screen |
