@@ -1,0 +1,16 @@
+{
+  "main": [
+    ["expect", "Badge 1"],
+    ["expect", "Label 1"],
+    ["expect", "Loud !"],
+    ["expect", "?"],
+    ["expect", "Total 0"],
+    ["expect", "No"],
+    ["expect", "Fixed true"],
+    ["tap", "Add"],
+    ["expect", "Badge 2"],
+    ["expect", "Yes"],
+    ["tap", "Reset"],
+    ["expect", "Label 0"]
+  ]
+}

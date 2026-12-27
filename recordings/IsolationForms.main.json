@@ -1,0 +1,264 @@
+{
+ "case": "IsolationForms",
+ "scenario": "main",
+ "sourceSha256": "356517e04a2b253d89fb6b83e81907b9edcd9c3a2c1ecd614b0814e2edb79a1d",
+ "stepsSha256": "0c95d0098afa062429f8a19da89b9e39c9c2704fe7ecaa083b4022e59e4e8be8",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:37:25Z", "seconds": 32.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52145052118", "commit": "2bd2c89b471df73a9da113bf40446c1d637720f6", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 1", "value": "", "enabled": true, "frame": [170.5, 331, 61, 20.33]},
+    {"kind": "text", "label": "Label 1", "value": "", "enabled": true, "frame": [174.33, 353.33, 53.33, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["expect", "Badge 1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 1", "value": "", "enabled": true, "frame": [170.5, 331, 61, 20.33]},
+    {"kind": "text", "label": "Label 1", "value": "", "enabled": true, "frame": [174.33, 353.33, 53.33, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["expect", "Label 1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 1", "value": "", "enabled": true, "frame": [170.5, 331, 61, 20.33]},
+    {"kind": "text", "label": "Label 1", "value": "", "enabled": true, "frame": [174.33, 353.33, 53.33, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["expect", "Loud !"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 1", "value": "", "enabled": true, "frame": [170.5, 331, 61, 20.33]},
+    {"kind": "text", "label": "Label 1", "value": "", "enabled": true, "frame": [174.33, 353.33, 53.33, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["expect", "?"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 1", "value": "", "enabled": true, "frame": [170.5, 331, 61, 20.33]},
+    {"kind": "text", "label": "Label 1", "value": "", "enabled": true, "frame": [174.33, 353.33, 53.33, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["expect", "Total 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 1", "value": "", "enabled": true, "frame": [170.5, 331, 61, 20.33]},
+    {"kind": "text", "label": "Label 1", "value": "", "enabled": true, "frame": [174.33, 353.33, 53.33, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["expect", "No"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 1", "value": "", "enabled": true, "frame": [170.5, 331, 61, 20.33]},
+    {"kind": "text", "label": "Label 1", "value": "", "enabled": true, "frame": [174.33, 353.33, 53.33, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["expect", "Fixed true"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 1", "value": "", "enabled": true, "frame": [170.5, 331, 61, 20.33]},
+    {"kind": "text", "label": "Label 1", "value": "", "enabled": true, "frame": [174.33, 353.33, 53.33, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 2", "value": "", "enabled": true, "frame": [169.33, 331, 63.33, 20.33]},
+    {"kind": "text", "label": "Label 2", "value": "", "enabled": true, "frame": [173.17, 353.33, 55.67, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "Yes", "value": "", "enabled": true, "frame": [187.33, 465, 27.33, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["expect", "Badge 2"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 2", "value": "", "enabled": true, "frame": [169.33, 331, 63.33, 20.33]},
+    {"kind": "text", "label": "Label 2", "value": "", "enabled": true, "frame": [173.17, 353.33, 55.67, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "Yes", "value": "", "enabled": true, "frame": [187.33, 465, 27.33, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["expect", "Yes"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 2", "value": "", "enabled": true, "frame": [169.33, 331, 63.33, 20.33]},
+    {"kind": "text", "label": "Label 2", "value": "", "enabled": true, "frame": [173.17, 353.33, 55.67, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "Yes", "value": "", "enabled": true, "frame": [187.33, 465, 27.33, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Reset"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 0", "value": "", "enabled": true, "frame": [169.17, 331, 63.67, 20.33]},
+    {"kind": "text", "label": "Label 0", "value": "", "enabled": true, "frame": [173, 353.33, 56, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["expect", "Label 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Badge 0", "value": "", "enabled": true, "frame": [169.17, 331, 63.67, 20.33]},
+    {"kind": "text", "label": "Label 0", "value": "", "enabled": true, "frame": [173, 353.33, 56, 20.33]},
+    {"kind": "text", "label": "Loud !", "value": "", "enabled": true, "frame": [169.17, 375.67, 47.33, 20.33]},
+    {"kind": "text", "label": "?", "value": "", "enabled": true, "frame": [224.5, 375.67, 8.33, 20.33]},
+    {"kind": "text", "label": "Total 0", "value": "", "enabled": true, "frame": [175.17, 398, 51.67, 20.33]},
+    {"kind": "text", "label": "Done false", "value": "", "enabled": true, "frame": [160.5, 420.33, 81, 20.33]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [181.33, 442.67, 39.33, 20.33]},
+    {"kind": "text", "label": "No", "value": "", "enabled": true, "frame": [190, 465, 22, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 486.67, 18.67, 18]},
+    {"kind": "text", "label": "Fixed true", "value": "", "enabled": true, "frame": [163.33, 506, 75.33, 20.33]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 528.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 550.67, 30.67, 20.33]}
+   ]
+  }
+ ]
+}

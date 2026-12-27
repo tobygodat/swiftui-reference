@@ -46,6 +46,8 @@ def build(source, work, sdk):
                    "-sdk", sdk, "-module-name", f"Case{name}", "-module-cache-path", MODULES,
                    *flags, *files, "-o", folder / name]
         done = subprocess.run([str(c) for c in command], text=True, capture_output=True)
+        for line in dict.fromkeys(re.findall(rf"{name}\.swift:\d+:\d+: (?:warning|error): .*", done.stderr)):
+            print(f"     Swift {mode} mode: {line}", flush=True)
         if done.returncode == 0:
             break
         rejected = rejected or list(dict.fromkeys(re.findall(r"error: (.*)", done.stderr)))
