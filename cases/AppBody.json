@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Counter 0"],
+    ["tap", "Change state"],
+    ["tap", "Change shared"],
+    ["tap", "Change watched"],
+    ["tap", "Counter 1"],
+    ["tap", "Change all"],
+    ["tap", "Same state"]
+  ]
+}
