@@ -1,0 +1,128 @@
+{
+ "case": "PickerStyles",
+ "scenario": "main",
+ "sourceSha256": "d22faf666a2489e75ab621da109c6d40f8f9fb4741073c470185ae41f7c8b5ce",
+ "stepsSha256": "1071b0208240102129013465b15e24f84808654a2edf44b07b0bff30eaee82b3",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T21:48:49Z", "seconds": 35.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52174753471", "commit": "162b1f34d96b04e893dfebd4310da924062d52f1", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "size 2 step 0", "value": "", "enabled": true, "frame": [152.67, 405.17, 96.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 435.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Small", "value": "", "enabled": true, "frame": [16, 466, 123.33, 32]},
+    {"kind": "button", "label": "Medium", "value": "selected", "enabled": true, "frame": [139.33, 466, 123.33, 32]},
+    {"kind": "button", "label": "Extra large", "value": "", "enabled": true, "frame": [262.67, 466, 123.33, 32]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Small"],
+   "printed": [
+    "size 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "size 1 step 0", "value": "", "enabled": true, "frame": [153.83, 405.17, 94.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 435.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Small", "value": "selected", "enabled": true, "frame": [16, 466, 123.33, 32]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [139.33, 466, 123.33, 32]},
+    {"kind": "button", "label": "Extra large", "value": "", "enabled": true, "frame": [262.67, 466, 123.33, 32]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "size 1 step 1", "value": "", "enabled": true, "frame": [155.33, 403.5, 91.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 434, 35.67, 20.33]},
+    {"kind": "button", "label": "Size, Small", "value": "", "enabled": true, "frame": [160, 464.33, 82, 34.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "size 1 step 2", "value": "", "enabled": true, "frame": [154.17, 312.67, 93.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 343, 35.67, 20.33]},
+    {"kind": "text", "label": "Small", "value": "", "enabled": true, "frame": [176, 468.67, 50, 25.33]},
+    {"kind": "text", "label": "Small", "value": "", "enabled": true, "frame": [176, 468.67, 50, 25.33]},
+    {"kind": "text", "label": "Small", "value": "", "enabled": true, "frame": [176, 468.67, 50, 25.33]},
+    {"kind": "text", "label": "Medium", "value": "", "enabled": true, "frame": [163.83, 499.63, 74.33, 26.65]},
+    {"kind": "text", "label": "Medium", "value": "", "enabled": true, "frame": [163.83, 499.63, 74.33, 26.65]},
+    {"kind": "text", "label": "Extra large", "value": "", "enabled": true, "frame": [152.5, 536.41, 97, 31.35]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "size 1 step 3", "value": "", "enabled": true, "frame": [154, 312.67, 94, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 343, 35.67, 20.33]},
+    {"kind": "text", "label": "Small", "value": "", "enabled": true, "frame": [176, 468.67, 50, 25.33]},
+    {"kind": "text", "label": "Small", "value": "", "enabled": true, "frame": [176, 468.67, 50, 25.33]},
+    {"kind": "text", "label": "Small", "value": "", "enabled": true, "frame": [176, 468.67, 50, 25.33]},
+    {"kind": "text", "label": "Medium", "value": "", "enabled": true, "frame": [163.83, 499.63, 74.33, 26.65]},
+    {"kind": "text", "label": "Medium", "value": "", "enabled": true, "frame": [163.83, 499.63, 74.33, 26.65]},
+    {"kind": "text", "label": "Extra large", "value": "", "enabled": true, "frame": [152.5, 536.41, 97, 31.35]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "size 1 step 4", "value": "", "enabled": true, "frame": [153.83, 385.67, 94.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 416, 35.67, 20.33]},
+    {"kind": "button", "label": "Small", "value": "selected", "enabled": true, "frame": [16, 446.33, 123.33, 32]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [139.33, 446.33, 123.33, 32]},
+    {"kind": "button", "label": "Extra large", "value": "", "enabled": true, "frame": [262.67, 446.33, 123.33, 32]},
+    {"kind": "button", "label": "Small", "value": "selected", "enabled": true, "frame": [16, 485.33, 123.33, 32]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [139.33, 485.33, 123.33, 32]},
+    {"kind": "button", "label": "Extra large", "value": "", "enabled": true, "frame": [262.67, 485.33, 123.33, 32]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "size 1 step 5", "value": "", "enabled": true, "frame": [154, 78, 94, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 108.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Small", "value": "selected", "enabled": true, "frame": [44, 188.67, 104.67, 32]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [148.67, 188.67, 104.67, 32]},
+    {"kind": "button", "label": "Extra large", "value": "", "enabled": true, "frame": [253.33, 188.67, 104.67, 32]},
+    {"kind": "button", "label": "Size, Small", "value": "", "enabled": true, "frame": [44, 243.67, 314, 34.33]},
+    {"kind": "text", "label": "Size", "value": "", "enabled": true, "frame": [24, 304.33, 354, 40.33]},
+    {"kind": "button", "label": "Small", "value": "selected", "enabled": true, "frame": [24, 344.67, 354, 52]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [24, 396.67, 354, 52]},
+    {"kind": "button", "label": "Extra large", "value": "", "enabled": true, "frame": [24, 448.67, 354, 52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "size 1 step 6", "value": "", "enabled": true, "frame": [153.83, 405.17, 94.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 435.67, 35.67, 20.33]},
+    {"kind": "text", "label": "Beside", "value": "", "enabled": true, "frame": [71.17, 471.17, 51.67, 20.33]},
+    {"kind": "button", "label": "Small", "value": "selected", "enabled": true, "frame": [130.67, 466, 66.78, 32]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [197.44, 466, 66.78, 32]},
+    {"kind": "button", "label": "Extra large", "value": "", "enabled": true, "frame": [264.22, 466, 66.78, 32]}
+   ]
+  }
+ ]
+}
