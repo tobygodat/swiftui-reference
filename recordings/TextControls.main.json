@@ -1,0 +1,53 @@
+{
+ "case": "TextControls",
+ "scenario": "main",
+ "sourceSha256": "2e08dca8a4f8050968f471d8fea2e6050fbc5df22967a65e59a8fdb8091b5848",
+ "stepsSha256": "5dc0fa69834abea5eba562c40f0a019a18cf9c22e6baf0ec9fc8176688d1b318",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:35:20Z", "seconds": 12.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087739500", "commit": "8a6396238b90b2e94b799a8e53cbe18f8fc6f6da", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next page", "value": "", "enabled": true, "frame": [162, 227, 78, 20.33]},
+    {"kind": "button", "label": "Save changes", "value": "", "enabled": true, "frame": [148, 255.33, 106, 20.33]},
+    {"kind": "button", "label": "Create account", "value": "", "enabled": true, "frame": [130.67, 283.67, 140.67, 34.33]},
+    {"kind": "button", "label": "Continue", "value": "", "enabled": true, "frame": [154.67, 326, 92.67, 34.33]},
+    {"kind": "button", "label": "Not now", "value": "", "enabled": true, "frame": [164, 368.33, 74.33, 29.67]},
+    {"kind": "button", "label": "Watch the trailer", "value": "", "enabled": true, "frame": [117.33, 406, 167.67, 38]},
+    {"kind": "button", "label": "Get started", "value": "", "enabled": true, "frame": [140, 452, 122, 52.33]},
+    {"kind": "button", "label": "Full width", "value": "", "enabled": true, "frame": [16, 512.33, 370, 34.33]},
+    {"kind": "button", "label": "Add this long title to the reading list and tell everyone about it", "value": "", "enabled": true, "frame": [96.33, 554.67, 209.33, 78.33]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [90.67, 641, 76.67, 34.33]},
+    {"kind": "button", "label": "Send invitation", "value": "", "enabled": true, "frame": [175.33, 641, 136.33, 34.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next page"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next page", "value": "", "enabled": true, "frame": [162, 264.33, 78, 20.33]},
+    {"kind": "toggle", "label": "Weekly digest", "value": "on", "enabled": true, "frame": [16, 292.67, 370, 28]},
+    {"kind": "toggle", "label": "Send me a summary of everything that happened while I was away", "value": "on", "enabled": true, "frame": [16, 328.5, 370, 42.33]},
+    {"kind": "toggle", "label": "Compact", "value": "on", "enabled": true, "frame": [131.67, 379, 138.67, 28]},
+    {"kind": "field", "label": "Full name", "value": "", "enabled": true, "frame": [16, 415, 370, 22]},
+    {"kind": "field", "label": "Street and number", "value": "", "enabled": true, "frame": [16, 445, 370, 34]},
+    {"kind": "field", "label": "Zip code", "value": "", "enabled": true, "frame": [167.67, 487, 67, 22]},
+    {"kind": "text", "label": "42", "value": "", "enabled": true, "frame": [139.17, 516.83, 61, 57.33]},
+    {"kind": "text", "label": "minutes", "value": "", "enabled": true, "frame": [208.17, 548.17, 54.67, 18]},
+    {"kind": "text", "label": "New", "value": "", "enabled": true, "frame": [187.67, 586.17, 26.67, 14.33]},
+    {"kind": "text", "label": "Limited offer", "value": "", "enabled": true, "frame": [167.5, 618.5, 67, 13.33]}
+   ]
+  }
+ ]
+}
