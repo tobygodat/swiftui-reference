@@ -1,0 +1,97 @@
+{
+ "case": "TaskUse",
+ "scenario": "main",
+ "sourceSha256": "62afb3a7a316c6675286c5e1142231c39ac1b8204724eda94881e5a993fd64e6",
+ "stepsSha256": "ef870af67ac22ae054cefcf339a0d27d64b504dce01e20d36e99060c1b6fbd89",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:52:04Z", "seconds": 23.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083165547", "commit": "55d2817a0cc073c539ccaa8c4a1ec3c8b027b867", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "task begins, id 0",
+    "id 0 begins",
+    "appear",
+    "task ends",
+    "id 0 ends"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 0", "value": "", "enabled": true, "frame": [166.83, 385, 68.33, 20.33]},
+    {"kind": "text", "label": "Loader 0 loaded 0", "value": "", "enabled": true, "frame": [131.83, 407.33, 138.33, 20.33]},
+    {"kind": "text", "label": "Ran 1", "value": "", "enabled": true, "frame": [180.5, 429.67, 41, 20.33]},
+    {"kind": "button", "label": "Load", "value": "", "enabled": true, "frame": [182.33, 452, 37.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 496.67, 35.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Load"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 385, 65.33, 20.33]},
+    {"kind": "text", "label": "Loader 0 loaded 0", "value": "", "enabled": true, "frame": [131.83, 407.33, 138.33, 20.33]},
+    {"kind": "text", "label": "Ran 1", "value": "", "enabled": true, "frame": [180.5, 429.67, 41, 20.33]},
+    {"kind": "button", "label": "Load", "value": "", "enabled": true, "frame": [182.33, 452, 37.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 496.67, 35.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [
+    "id 1 begins",
+    "id 1 ends"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 385, 65.33, 20.33]},
+    {"kind": "text", "label": "Loader 1 loaded 1", "value": "", "enabled": true, "frame": [134.67, 407.33, 132.67, 20.33]},
+    {"kind": "text", "label": "Ran 1", "value": "", "enabled": true, "frame": [180.5, 429.67, 41, 20.33]},
+    {"kind": "button", "label": "Load", "value": "", "enabled": true, "frame": [182.33, 452, 37.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 496.67, 35.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Hide"],
+   "printed": [
+    "disappear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 407.33, 65.33, 20.33]},
+    {"kind": "button", "label": "Load", "value": "", "enabled": true, "frame": [182.33, 429.67, 37.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 452, 35.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Hide"],
+   "printed": [
+    "task begins, id 1",
+    "id 1 begins",
+    "appear",
+    "task ends",
+    "id 1 ends"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 385, 65.33, 20.33]},
+    {"kind": "text", "label": "Loader 1 loaded 1", "value": "", "enabled": true, "frame": [134.67, 407.33, 132.67, 20.33]},
+    {"kind": "text", "label": "Ran 1", "value": "", "enabled": true, "frame": [180.5, 429.67, 41, 20.33]},
+    {"kind": "button", "label": "Load", "value": "", "enabled": true, "frame": [182.33, 452, 37.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 496.67, 35.33, 20.33]}
+   ]
+  }
+ ]
+}

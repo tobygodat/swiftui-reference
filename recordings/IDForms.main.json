@@ -1,0 +1,127 @@
+{
+ "case": "IDForms",
+ "scenario": "main",
+ "sourceSha256": "5cb249705c0366abda62a49431b9dbff2b1182f8b429c5122c6ead529514200b",
+ "stepsSha256": "13def22998a85bcadd0a3667a48922eb33a497c8643e869d4ed03af3e30f4add",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:50:44Z", "seconds": 15.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083165547", "commit": "55d2817a0cc073c539ccaa8c4a1ec3c8b027b867", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear row 1",
+    "appear row 0",
+    "appear optional",
+    "appear inner"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 0", "value": "", "enabled": true, "frame": [166.83, 328.96, 68.33, 20.33]},
+    {"kind": "text", "label": "inner 0", "value": "", "enabled": true, "frame": [174.5, 375.94, 53, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 398.33, 30.67, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 441.04, 75.67, 20.33]},
+    {"kind": "text", "label": "row 0 0", "value": "", "enabled": true, "frame": [172.33, 463.37, 57.33, 20.33]},
+    {"kind": "text", "label": "row 1 0", "value": "", "enabled": true, "frame": [173.83, 485.7, 54.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 508, 43, 20.33]},
+    {"kind": "button", "label": "New", "value": "", "enabled": true, "frame": [184, 530.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [184.67, 552.67, 32.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Passes 0", "value": "", "enabled": true, "frame": [166.83, 328.96, 68.33, 20.33]},
+    {"kind": "text", "label": "inner 1", "value": "", "enabled": true, "frame": [176, 375.94, 50, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 398.33, 30.67, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 441.04, 75.67, 20.33]},
+    {"kind": "text", "label": "row 0 0", "value": "", "enabled": true, "frame": [172.33, 463.37, 57.33, 20.33]},
+    {"kind": "text", "label": "row 1 0", "value": "", "enabled": true, "frame": [173.83, 485.7, 54.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 508, 43, 20.33]},
+    {"kind": "button", "label": "New", "value": "", "enabled": true, "frame": [184, 530.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [184.67, 552.67, 32.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Same"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 328.96, 65.33, 20.33]},
+    {"kind": "text", "label": "inner 1", "value": "", "enabled": true, "frame": [176, 375.94, 50, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 398.33, 30.67, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 441.04, 75.67, 20.33]},
+    {"kind": "text", "label": "row 0 0", "value": "", "enabled": true, "frame": [172.33, 463.37, 57.33, 20.33]},
+    {"kind": "text", "label": "row 1 0", "value": "", "enabled": true, "frame": [173.83, 485.7, 54.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 508, 43, 20.33]},
+    {"kind": "button", "label": "New", "value": "", "enabled": true, "frame": [184, 530.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [184.67, 552.67, 32.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "New"],
+   "printed": [
+    "id ab",
+    "appear optional",
+    "appear inner",
+    "disappear inner",
+    "disappear optional"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 328.96, 65.33, 20.33]},
+    {"kind": "text", "label": "inner 0", "value": "", "enabled": true, "frame": [174.5, 375.94, 53, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 398.33, 30.67, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 441.04, 75.67, 20.33]},
+    {"kind": "text", "label": "row 0 0", "value": "", "enabled": true, "frame": [172.33, 463.37, 57.33, 20.33]},
+    {"kind": "text", "label": "row 1 0", "value": "", "enabled": true, "frame": [173.83, 485.7, 54.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 508, 43, 20.33]},
+    {"kind": "button", "label": "New", "value": "", "enabled": true, "frame": [184, 530.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [184.67, 552.67, 32.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 328.96, 65.33, 20.33]},
+    {"kind": "text", "label": "inner 1", "value": "", "enabled": true, "frame": [176, 375.94, 50, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 398.33, 30.67, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 441.04, 75.67, 20.33]},
+    {"kind": "text", "label": "row 0 0", "value": "", "enabled": true, "frame": [172.33, 463.37, 57.33, 20.33]},
+    {"kind": "text", "label": "row 1 0", "value": "", "enabled": true, "frame": [173.83, 485.7, 54.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 508, 43, 20.33]},
+    {"kind": "button", "label": "New", "value": "", "enabled": true, "frame": [184, 530.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [184.67, 552.67, 32.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Row"],
+   "printed": [
+    "appear row 2",
+    "disappear row 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Passes 1", "value": "", "enabled": true, "frame": [168.33, 328.96, 65.33, 20.33]},
+    {"kind": "text", "label": "inner 1", "value": "", "enabled": true, "frame": [176, 375.94, 50, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 398.33, 30.67, 20.33]},
+    {"kind": "text", "label": "optional 0", "value": "", "enabled": true, "frame": [163.17, 441.04, 75.67, 20.33]},
+    {"kind": "text", "label": "row 1 0", "value": "", "enabled": true, "frame": [173.83, 463.37, 54.33, 20.33]},
+    {"kind": "text", "label": "row 2 0", "value": "", "enabled": true, "frame": [172.67, 485.7, 56.67, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 508, 43, 20.33]},
+    {"kind": "button", "label": "New", "value": "", "enabled": true, "frame": [184, 530.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [184.67, 552.67, 32.67, 20.33]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+{
+ "case": "StorageTypes",
+ "scenario": "main",
+ "sourceSha256": "d6e38407b541e285a2d3e0d9e779764717d3c06bf20c1b443d0e4f587f18470d",
+ "stepsSha256": "1f5fa07e65f8f8ee5360d8963d65efea7445099dd7547cd96ed2d3d3db049aa6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T08:51:40Z", "seconds": 19.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083165547", "commit": "55d2817a0cc073c539ccaa8c4a1ec3c8b027b867", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "false 1.500000 none one 1 nil", "value": "", "enabled": true, "frame": [90.33, 341.13, 221.33, 20.33]},
+    {"kind": "text", "label": "https://example.com/a 2 true", "value": "", "enabled": true, "frame": [92.17, 363.46, 217.67, 20.33]},
+    {"kind": "text", "label": "Raw unread", "value": "", "enabled": true, "frame": [156.33, 385.8, 89.33, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "off", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 451.33, 59, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 473.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 496, 40, 20.33]},
+    {"kind": "button", "label": "Suite", "value": "", "enabled": true, "frame": [181.67, 518.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Bad mode", "value": "", "enabled": true, "frame": [162.33, 540.67, 77.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Change"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "true 2.250000 Ann two 9 4", "value": "", "enabled": true, "frame": [98, 341.13, 206, 20.33]},
+    {"kind": "text", "label": "https://example.com/b 1 true", "value": "", "enabled": true, "frame": [92.83, 363.46, 216.33, 20.33]},
+    {"kind": "text", "label": "Raw unread", "value": "", "enabled": true, "frame": [156.33, 385.8, 89.33, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 451.33, 59, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 473.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 496, 40, 20.33]},
+    {"kind": "button", "label": "Suite", "value": "", "enabled": true, "frame": [181.67, 518.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Bad mode", "value": "", "enabled": true, "frame": [162.33, 540.67, 77.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Read"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "true 2.250000 Ann two 9 4", "value": "", "enabled": true, "frame": [98, 341.13, 206, 20.33]},
+    {"kind": "text", "label": "https://example.com/b 1 true", "value": "", "enabled": true, "frame": [92.83, 363.46, 216.33, 20.33]},
+    {"kind": "text", "label": "Raw 1 2.25 Ann two 9 4", "value": "", "enabled": true, "frame": [112, 385.8, 178, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 451.33, 59, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 473.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 496, 40, 20.33]},
+    {"kind": "button", "label": "Suite", "value": "", "enabled": true, "frame": [181.67, 518.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Bad mode", "value": "", "enabled": true, "frame": [162.33, 540.67, 77.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Clear"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "true 2.250000 Ann one 9 nil", "value": "", "enabled": true, "frame": [94.33, 341.13, 213.33, 20.33]},
+    {"kind": "text", "label": "https://example.com/b 1 true", "value": "", "enabled": true, "frame": [92.83, 363.46, 216.33, 20.33]},
+    {"kind": "text", "label": "Raw 1 2.25 Ann two 9 4", "value": "", "enabled": true, "frame": [112, 385.8, 178, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 451.33, 59, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 473.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 496, 40, 20.33]},
+    {"kind": "button", "label": "Suite", "value": "", "enabled": true, "frame": [181.67, 518.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Bad mode", "value": "", "enabled": true, "frame": [162.33, 540.67, 77.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Suite"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "true 2.250000 Ann one 9 nil", "value": "", "enabled": true, "frame": [94.33, 341.13, 213.33, 20.33]},
+    {"kind": "text", "label": "https://example.com/b 1 false", "value": "", "enabled": true, "frame": [90, 363.46, 222, 20.33]},
+    {"kind": "text", "label": "Raw 1 2.25 Ann two 9 4", "value": "", "enabled": true, "frame": [112, 385.8, 178, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 451.33, 59, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 473.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 496, 40, 20.33]},
+    {"kind": "button", "label": "Suite", "value": "", "enabled": true, "frame": [181.67, 518.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Bad mode", "value": "", "enabled": true, "frame": [162.33, 540.67, 77.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Bad mode"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "true 2.250000 Ann one 9 nil", "value": "", "enabled": true, "frame": [94.33, 341.13, 213.33, 20.33]},
+    {"kind": "text", "label": "https://example.com/b 1 false", "value": "", "enabled": true, "frame": [90, 363.46, 222, 20.33]},
+    {"kind": "text", "label": "Raw 1 2.25 Ann two 9 4", "value": "", "enabled": true, "frame": [112, 385.8, 178, 20.33]},
+    {"kind": "toggle", "label": "Flag", "value": "on", "enabled": true, "frame": [0, 416.67, 402, 28]},
+    {"kind": "button", "label": "Change", "value": "", "enabled": true, "frame": [171.67, 451.33, 59, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 473.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 496, 40, 20.33]},
+    {"kind": "button", "label": "Suite", "value": "", "enabled": true, "frame": [181.67, 518.33, 38.67, 20.33]},
+    {"kind": "button", "label": "Bad mode", "value": "", "enabled": true, "frame": [162.33, 540.67, 77.33, 20.33]}
+   ]
+  }
+ ]
+}
