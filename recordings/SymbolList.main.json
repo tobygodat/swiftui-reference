@@ -1,0 +1,32 @@
+{
+ "case": "SymbolList",
+ "scenario": "main",
+ "sourceSha256": "f771385dfd27ae204d0c74423b474932b5640f0f41eda154e75a8fd27189471e",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:22:42Z", "seconds": 51.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52142353903", "commit": "c47ac9862ba611d46aacad69d60a9d55bf902030", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Star", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "text", "label": "Chevron", "value": "", "enabled": true, "frame": [16, 149, 370, 52]},
+    {"kind": "text", "label": "People", "value": "", "enabled": true, "frame": [16, 201, 370, 52]},
+    {"kind": "text", "label": "Large", "value": "", "enabled": true, "frame": [16, 253, 370, 63.67]},
+    {"kind": "image", "label": "stack star", "value": "", "enabled": true, "frame": [37.67, 333.67, 18.67, 18]},
+    {"kind": "text", "label": "Stack", "value": "", "enabled": true, "frame": [66, 332.5, 43, 20.33]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [16, 386, 370, 42.33]},
+    {"kind": "text", "label": "Footnote", "value": "", "enabled": true, "frame": [16, 428.33, 370, 52]}
+   ]
+  }
+ ]
+}

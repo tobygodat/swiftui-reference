@@ -24,8 +24,8 @@ struct Sizes: Layout {
     func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {}
 }
 
-extension Sizes where Self: Layout {
-    @MainActor static func show(_ title: String, _ change: @escaping (Image) -> some View) -> some View {
+extension Sizes {
+    @MainActor static func show<Content: View>(_ title: String, _ change: @escaping (Image) -> Content) -> some View {
         Sizes(title: title, names: samples) { ForEach(samples, id: \.self) { change(Image(systemName: $0)) } }
     }
 }
