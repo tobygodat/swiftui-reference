@@ -3,12 +3,13 @@ import SwiftUI
 struct Row: View {
     let number: Int
     @State private var marked = false
+    static var built = Set<Int>()
 
     var body: some View {
-        let _ = print("body \(number)")
+        let _ = Self.built.insert(number).inserted ? print("first body \(number)") : ()
         Button(marked ? "Row \(number) marked" : "Row \(number)") { marked = true }
             .onAppear { print("appear \(number)") }
-            .onDisappear { print("disappear \(number)") }
+            .onDisappear { print("~ disappear \(number)") }
     }
 }
 

@@ -4,6 +4,8 @@ import argparse, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tempf
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from compare import settle_order
+
 ROOT = Path(__file__).resolve().parent
 RUNTIME = os.environ.get("RUNTIME", "27.2")
 DEVICE = "iPhone-17-Pro"
@@ -76,7 +78,10 @@ def play(sim, program, steps, limit):
     subprocess.run([*sim("uninstall"), bundle], capture_output=True)
     out(*sim("install"), program)
     documents = Path(out(*sim("get_app_container"), bundle, "data")) / "Documents"
+    start = time.time()
     out(*sim("launch"), bundle, env={**os.environ, "SIMCTL_CHILD_TZ": "UTC", "SIMCTL_CHILD_STEPS": json.dumps(steps)})
+    if time.time() - start > 30:
+        print(f"     launching {program.stem} took {time.time() - start:.0f} s", flush=True)
     end = time.time() + limit
     while time.time() < end:
         if (documents / "result.json").exists():
@@ -156,6 +161,8 @@ def main():
             for scenario, steps in json.loads(plan.read_text()).items():
                 start = time.time()
                 result = play(sim, program, steps, args.limit)
+                for step in result["steps"]:
+                    step["printed"] = settle_order(step["printed"])
                 seconds = round(time.time() - start, 1)
                 recording = {
                     "case": plan.stem, "scenario": scenario,

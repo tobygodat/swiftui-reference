@@ -7,6 +7,7 @@ compare.py RECORDINGS OTHERS   two recordings, or two folders of them, apart fro
 Exit 0 when they agree, 1 when they differ, 2 when they cannot be compared.
 """
 import json, sys
+from itertools import groupby
 from pathlib import Path
 
 KINDS = ("text", "button", "toggle", "field")
@@ -65,8 +66,17 @@ def compare_trace(trace, recording):
     return None, f"{len(trace['frames'])} screens agree{note}"
 
 
+def settle_order(lines, text=lambda line: line):
+    """Sort each run of lines that start with "~": their order is not fixed."""
+    result = []
+    for loose, group in groupby(lines, lambda line: text(line).startswith("~")):
+        result += sorted(group, key=text) if loose else group
+    return result
+
+
 def compare_lines(lines, recording):
-    apple = [(s, line) for s in recording["steps"] for line in s["printed"]]
+    lines = settle_order(lines)
+    apple = settle_order([(s, line) for s in recording["steps"] for line in s["printed"]], lambda pair: pair[1])
     for index in range(max(len(lines), len(apple))):
         a = lines[index] if index < len(lines) else None
         step, b = apple[index] if index < len(apple) else (None, None)

@@ -45,6 +45,11 @@ class CompareTest(unittest.TestCase):
         code, text = self.run_tool("made 1\nmade 2\n")
         self.assertEqual((code, text), (1, "step 1 ['tap', 'Add'], printed line 2: Linux 'made 2', Apple 'added'\n"))
 
+    def test_loose_lines_match_in_any_order(self):
+        loose = {"stepsSha256": "x", "steps": [{"step": 0, "printed": ["a", "~ 1", "~ 2", "b"], "nodes": []}]}
+        self.assertEqual(self.run_tool("a\n~ 2\n~ 1\nb\n", loose)[0], 0)
+        self.assertEqual(self.run_tool("~ 2\na\n~ 1\nb\n", loose)[0], 1)
+
     def test_recordings_ignore_only_volatile(self):
         self.assertEqual(self.run_tool({**RECORDING, "volatile": {"seconds": 9}})[0], 0)
         self.assertEqual(self.run_tool({**RECORDING, "stepsSha256": "y"})[0], 1)

@@ -133,9 +133,19 @@ struct Node: Equatable {
                     return nil
                 }
                 if hits[0].object!.accessibilityActivate() { return nil }
-                guard let control = hits[0].object as? UIControl else { return "Activation refused by \(command[1])" }
-                control.sendActions(for: .touchUpInside)
-                return nil
+                var view = hits[0].object as? UIView
+                while let inside = view {
+                    if let control = inside as? UIControl, control.allControlEvents.contains(.touchUpInside) {
+                        control.sendActions(for: .touchUpInside)
+                        return nil
+                    }
+                    if command[1] == "Back", let stack = (inside as? UINavigationBar)?.delegate as? UINavigationController {
+                        stack.popViewController(animated: true)
+                        return nil
+                    }
+                    view = inside.superview
+                }
+                return "Activation refused by \(command[1]), \(type(of: hits[0].object!))"
             case "enter":
                 let hits = all.filter { $0.kind == "field" && $0.label == command[1] }
                 guard hits.count == 1, let field = hits[0].object as? UITextField else {

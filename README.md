@@ -1,3 +1,70 @@
 # swiftui-reference
 
-Small programs, and JSON recordings of what Apple's frameworks do when they run.
+Small Swift programs, and recordings of what Apple's frameworks do when those programs run. If you are writing a SwiftUI, Combine or Foundation replacement for another platform, you can check it against these recordings without a Mac.
+
+GitHub's Mac runner builds every program with Xcode, plays its steps in the iOS Simulator and writes JSON. This repository holds only our own programs and the text and numbers they produced: no Apple files and no screenshots.
+
+## Compare your trace
+
+You need Python 3 and nothing else.
+
+```sh
+python3 compare.py trace.json recordings/Studio.add.json
+python3 compare.py output.txt recordings/CombineOrder.main.json
+```
+
+The first form compares screens, the second compares printed lines. The command names the first difference:
+
+```
+step 0 start, item 4, label: Linux 'Made 0', Apple 'Made 2'
+```
+
+It exits 0 when they agree, 1 when they differ and 2 when it cannot compare them.
+
+A screen trace looks like this. Leave out steps that only check something if you like; every screen you include is compared with the same step number in the recording.
+
+```json
+{"completed": 1, "frames": [
+  {"step": 0, "tree": [{"kind": "column", "children": [
+    {"kind": "text", "title": "0 prints"},
+    {"kind": "button", "title": "Add"}]}]}
+]}
+```
+
+Text, buttons, toggles and fields are compared in order: kind, label, enabled state, and the value of toggles and fields. Frames and other kinds are in the recordings but are not compared.
+
+## Add a case
+
+1. Write `cases/Name.swift`. A program with a view is shown on screen; the last `struct …: View` in the file is the root, unless the file has its own `@main` app. A program without a view just runs and prints. Import anything in the iOS SDK.
+2. Write `cases/Name.json`: scenario names, each with a list of steps. A program without a view has `{"main": []}`.
+3. Push it to a branch and open a pull request. The run fails because the recording is missing, and keeps it as the `recordings` artifact.
+4. Read the recording, copy it to `recordings/` and commit it. The next run checks that it repeats.
+
+| Step | What it does |
+| --- | --- |
+| `["tap", "Add"]` | Presses the button or switches the toggle with that label |
+| `["enter", "Street", "Avenue"]` | Replaces the text of the field with that placeholder |
+| `["expect", "2 prints"]` | Fails unless the text is on the screen |
+| `["absent", "2 prints"]` | Fails if the text is on the screen |
+| `["value", "Open", "on"]` | Fails unless the toggle or field has that value |
+
+Use `print` to record events, counts and values. Start a line with `~` when Apple does not keep a fixed order: neighbouring `~` lines are sorted before they are saved or compared.
+
+## Read a recording
+
+Each file names the hashes of its source and steps, the Xcode, SDK, Swift, runtime and device, and the Swift language mode. A program that Swift 6 mode rejects is built in Swift 5 mode, and `swift6Errors` says why.
+
+Every step has the lines printed since the step before and the elements on the screen, top to bottom, with frames in points as `[x, y, width, height]`. `title` is text in a navigation bar, and `element` is anything else with an accessibility label. The navigation bar's back button is always labelled `Back`; its `value` is the label Apple gives it.
+
+Only `volatile` may change between two runs of the same commit: the time, duration, run, commit and runner image. The run fails if anything else does.
+
+## Limits
+
+- Elements come from the accessibility tree. Colours, fonts, images, animation and shapes without a label are not recorded.
+- Buttons are pressed through accessibility, not touches. There is no keyboard, scrolling by finger or gesture.
+- A screen is recorded once it stops changing, so nothing says how long a change took.
+- This is one device and one iOS version. An observation is not a promise by Apple.
+
+## Run it on your own Mac
+
+`python3 record.py Studio --out new` needs Xcode with the iOS 27.2 runtime. It makes its own simulator and deletes it afterwards. Set `RUNTIME` for another iOS version.
