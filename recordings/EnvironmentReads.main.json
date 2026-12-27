@@ -1,0 +1,84 @@
+{
+ "case": "EnvironmentReads",
+ "scenario": "main",
+ "sourceSha256": "540d1d5d16026b4238580d16705a2a3792804045efbebb9c330345e2eec178d7",
+ "stepsSha256": "28ca009d64b1409942b717f1ea586172d3d17cad8a8c2bc526a502b5b232dd41",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:15:30Z", "seconds": 82.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52085521947", "commit": "cfcd85454078f84c4bdec3340a65d519a37b6b8c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "EnvironmentReads.body",
+    "Between.body",
+    "ReadsLevel.body",
+    "IgnoresLevel.body",
+    "ReadsSession.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Level 1", "value": "", "enabled": true, "frame": [175.33, 385, 51.33, 20.33]},
+    {"kind": "text", "label": "Ignores", "value": "", "enabled": true, "frame": [172.5, 407.33, 57, 20.33]},
+    {"kind": "text", "label": "User none", "value": "", "enabled": true, "frame": [161.83, 429.67, 78.33, 20.33]},
+    {"kind": "button", "label": "Level up", "value": "", "enabled": true, "frame": [169.33, 452, 63.33, 20.33]},
+    {"kind": "button", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 474.33, 58, 20.33]},
+    {"kind": "button", "label": "Sign in", "value": "", "enabled": true, "frame": [175.33, 496.67, 51.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Other 0"],
+   "printed": [
+    "EnvironmentReads.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Level 1", "value": "", "enabled": true, "frame": [175.33, 385, 51.33, 20.33]},
+    {"kind": "text", "label": "Ignores", "value": "", "enabled": true, "frame": [172.5, 407.33, 57, 20.33]},
+    {"kind": "text", "label": "User none", "value": "", "enabled": true, "frame": [161.83, 429.67, 78.33, 20.33]},
+    {"kind": "button", "label": "Level up", "value": "", "enabled": true, "frame": [169.33, 452, 63.33, 20.33]},
+    {"kind": "button", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 474.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Sign in", "value": "", "enabled": true, "frame": [175.33, 496.67, 51.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Level up"],
+   "printed": [
+    "EnvironmentReads.body",
+    "ReadsLevel.body",
+    "IgnoresLevel.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Level 2", "value": "", "enabled": true, "frame": [174, 385, 54, 20.33]},
+    {"kind": "text", "label": "Ignores", "value": "", "enabled": true, "frame": [172.5, 407.33, 57, 20.33]},
+    {"kind": "text", "label": "User none", "value": "", "enabled": true, "frame": [161.83, 429.67, 78.33, 20.33]},
+    {"kind": "button", "label": "Level up", "value": "", "enabled": true, "frame": [169.33, 452, 63.33, 20.33]},
+    {"kind": "button", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 474.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Sign in", "value": "", "enabled": true, "frame": [175.33, 496.67, 51.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Sign in"],
+   "printed": [
+    "EnvironmentReads.body",
+    "ReadsSession.body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Level 2", "value": "", "enabled": true, "frame": [174, 385, 54, 20.33]},
+    {"kind": "text", "label": "Ignores", "value": "", "enabled": true, "frame": [172.5, 407.33, 57, 20.33]},
+    {"kind": "text", "label": "User Ann", "value": "", "enabled": true, "frame": [165.83, 429.67, 70.33, 20.33]},
+    {"kind": "button", "label": "Level up", "value": "", "enabled": true, "frame": [169.33, 452, 63.33, 20.33]},
+    {"kind": "button", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 474.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Sign in", "value": "", "enabled": true, "frame": [175.33, 496.67, 51.33, 20.33]}
+   ]
+  }
+ ]
+}
