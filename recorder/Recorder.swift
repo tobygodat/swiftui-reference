@@ -153,6 +153,11 @@ struct Node: Equatable {
                         control.sendActions(for: .touchUpInside)
                         return nil
                     }
+                    if let bar = inside as? UITabBar, let tabs = bar.delegate as? UITabBarController,
+                       let index = bar.items?.firstIndex(where: { $0.title == command[1] }) {
+                        tabs.selectedIndex = index
+                        return nil
+                    }
                     view = inside.superview
                 }
                 if command[1] == "Back", let stack = navigationController(in: window) {

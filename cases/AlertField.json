@@ -1,0 +1,8 @@
+{
+  "main": [
+    ["tap", "Rename"],
+    ["tap", "Save"],
+    ["tap", "Two fields"],
+    ["tap", "Done"]
+  ]
+}

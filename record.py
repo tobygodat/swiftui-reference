@@ -80,7 +80,16 @@ def play(sim, program, steps, limit):
     out(*sim("install"), program)
     documents = Path(out(*sim("get_app_container"), bundle, "data")) / "Documents"
     start = time.time()
-    out(*sim("launch"), bundle, env={**os.environ, "SIMCTL_CHILD_TZ": "UTC", "SIMCTL_CHILD_STEPS": json.dumps(steps)})
+    for attempt in range(5):
+        try:
+            out(*sim("launch"), bundle,
+                env={**os.environ, "SIMCTL_CHILD_TZ": "UTC", "SIMCTL_CHILD_STEPS": json.dumps(steps)})
+            break
+        except subprocess.CalledProcessError:
+            if attempt == 4:
+                raise
+            print(f"     the simulator does not know {program.stem} yet", flush=True)
+            time.sleep(3)
     if time.time() - start > 30:
         print(f"     launching {program.stem} took {time.time() - start:.0f} s", flush=True)
     end = time.time() + limit
