@@ -1,0 +1,19 @@
+{
+  "forward": [
+    ["drag", "leaf 1", "-190 0"],
+    ["drag", "leaf 2", "-190 0"],
+    ["drag", "leaf 3", "190 0"],
+    ["drag", "leaf 2", "190 0"]
+  ],
+  "jump": [
+    ["tap", "Third"],
+    ["drag", "leaf 3", "-190 0"],
+    ["drag", "leaf 4", "190 0"]
+  ],
+  "middle": [
+    ["tap", "Third"],
+    ["tap", "Again"],
+    ["drag", "leaf 3", "-190 0"],
+    ["drag", "leaf 4", "190 0"]
+  ]
+}
