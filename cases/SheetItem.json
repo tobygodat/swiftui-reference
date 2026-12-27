@@ -1,0 +1,12 @@
+{
+  "main": [
+    ["tap", "Open 1"],
+    ["tap", "Add"],
+    ["tap", "To 2"],
+    ["tap", "Add"],
+    ["tap", "Nested"],
+    ["tap", "Close nested"],
+    ["tap", "None"],
+    ["tap", "Both"]
+  ]
+}

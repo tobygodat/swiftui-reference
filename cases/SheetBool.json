@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Open"],
+    ["tap", "Add"],
+    ["tap", "Close by binding"],
+    ["tap", "Open"],
+    ["tap", "Close by dismiss"],
+    ["tap", "Open"],
+    ["tap", "Close by mode"]
+  ]
+}

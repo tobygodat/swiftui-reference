@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Add home"],
+    ["tap", "Search"],
+    ["tap", "Add search"],
+    ["tap", "Home"],
+    ["tap", "Go to third"],
+    ["tap", "Go nowhere"],
+    ["tap", "Home"]
+  ]
+}

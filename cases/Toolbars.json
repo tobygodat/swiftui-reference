@@ -1,0 +1,12 @@
+{
+  "main": [
+    ["tap", "Lead"],
+    ["tap", "Trail"],
+    ["tap", "Bottom"],
+    ["tap", "Bare"],
+    ["tap", "Push"],
+    ["tap", "Back"],
+    ["tap", "Sheet"],
+    ["tap", "Done"]
+  ]
+}
