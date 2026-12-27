@@ -2,6 +2,8 @@ import json, subprocess, sys, tempfile, unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+from merge import merge
 
 
 def node(kind, label, value="", enabled=True):
@@ -49,6 +51,17 @@ class CompareTest(unittest.TestCase):
         loose = {"stepsSha256": "x", "steps": [{"step": 0, "printed": ["a", "~ 1", "~ 2", "b"], "nodes": []}]}
         self.assertEqual(self.run_tool("a\n~ 2\n~ 1\nb\n", loose)[0], 0)
         self.assertEqual(self.run_tool("~ 2\na\n~ 1\nb\n", loose)[0], 1)
+
+    def test_lines_apple_prints_only_sometimes(self):
+        varies = {"stepsSha256": "x", "steps": [{"step": 0, "printed": ["a", "b"], "sometimes": ["b", "c"], "nodes": []}]}
+        for text, code in (("a\nb\n", 0), ("a\nc\nb\nb\n", 0), ("a\nb\nb\nb\n", 1), ("b\na\n", 1), ("a\nc\n", 1)):
+            self.assertEqual(self.run_tool(text, varies)[0], code, text)
+
+    def test_merge_keeps_what_every_run_printed(self):
+        def run(*lines):
+            return {"case": "A", "scenario": "main", "volatile": {}, "steps": [{"step": 0, "printed": list(lines), "nodes": []}]}
+        merged = merge([run("a", "b", "c"), run("a", "c"), run("a", "d", "c")])["steps"][0]
+        self.assertEqual((merged["printed"], merged["sometimes"]), (["a", "c"], ["b", "d"]))
 
     def test_recordings_ignore_only_volatile(self):
         self.assertEqual(self.run_tool({**RECORDING, "volatile": {"seconds": 9}})[0], 0)
