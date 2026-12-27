@@ -1,0 +1,21 @@
+name: record
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: record-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  tools:
+    runs-on: xcode-27
+    timeout-minutes: 10
+    steps:
+      - run: |
+          sw_vers
+          xcodebuild -version
+          xcrun --sdk iphonesimulator --show-sdk-version
+          swift --version
+          xcrun simctl list runtimes
+          xcrun simctl list devicetypes | grep iPhone | tail -12
