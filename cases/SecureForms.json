@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["enter", "Password", "secret"],
+    ["tap", "Show"],
+    ["tap", "Show"],
+    ["tap", "Clear"],
+    ["enter", "Saved", "x y"]
+  ]
+}

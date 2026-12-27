@@ -1,0 +1,7 @@
+{
+  "main": [
+    ["enter", "Find fruit", "p"],
+    ["enter", "Find fruit", "pl"],
+    ["tap", "Stop"]
+  ]
+}

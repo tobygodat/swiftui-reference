@@ -1,0 +1,10 @@
+{
+  "main": [
+    ["tap", "One"],
+    ["tap", "Two"],
+    ["tap", "Three"],
+    ["tap", "Five, 7"],
+    ["tap", "Six"],
+    ["tap", "Seven, Trigger"]
+  ]
+}

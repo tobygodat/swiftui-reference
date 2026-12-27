@@ -1,0 +1,78 @@
+{
+ "case": "SearchForms",
+ "scenario": "main",
+ "sourceSha256": "ed3dc4e4417b912e68666afe4541d95aa6b25352c493b273289c94b19ba1a32b",
+ "stepsSha256": "90a03d72f505f31133b745b26326274594dea354d08321186af541084cb14f1f",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:47:16Z", "seconds": 20.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52146111624", "commit": "7d525b1f706dc47eecef6f7ffdd383ef28ed2b91", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Fruit", "value": "", "enabled": true, "frame": [182.67, 73.67, 36.67, 20.67]},
+    {"kind": "field", "label": "Find fruit", "value": "", "enabled": true, "frame": [16, 116, 370, 44]},
+    {"kind": "text", "label": "Browsing", "value": "", "enabled": true, "frame": [16, 170, 370, 52]},
+    {"kind": "text", "label": "Apple", "value": "", "enabled": true, "frame": [16, 222, 370, 52]},
+    {"kind": "text", "label": "Pear", "value": "", "enabled": true, "frame": [16, 274, 370, 52]},
+    {"kind": "text", "label": "Plum", "value": "", "enabled": true, "frame": [16, 326, 370, 52]},
+    {"kind": "button", "label": "Stop", "value": "", "enabled": true, "frame": [16, 378, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["enter", "Find fruit", "p"],
+   "printed": [
+    "query p"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Find fruit", "value": "p", "enabled": true, "frame": [16, 62, 315, 44]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [342, 62, 44, 44]},
+    {"kind": "text", "label": "Searching", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Apple", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "text", "label": "Pear", "value": "", "enabled": true, "frame": [16, 255, 370, 52]},
+    {"kind": "text", "label": "Plum", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "button", "label": "Stop", "value": "", "enabled": true, "frame": [16, 359, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["enter", "Find fruit", "pl"],
+   "printed": [
+    "query pl"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Find fruit", "value": "pl", "enabled": true, "frame": [16, 62, 315, 44]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [342, 62, 44, 44]},
+    {"kind": "text", "label": "Searching", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Apple", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "text", "label": "Plum", "value": "", "enabled": true, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Stop", "value": "", "enabled": true, "frame": [16, 307, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Stop"],
+   "printed": [
+    "query "
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Fruit", "value": "", "enabled": true, "frame": [16, 119.67, 73, 40.67]},
+    {"kind": "field", "label": "Find fruit", "value": "", "enabled": true, "frame": [16, 168, 370, 44]},
+    {"kind": "text", "label": "Browsing", "value": "", "enabled": true, "frame": [16, 222, 370, 52]},
+    {"kind": "text", "label": "Apple", "value": "", "enabled": true, "frame": [16, 274, 370, 52]},
+    {"kind": "text", "label": "Pear", "value": "", "enabled": true, "frame": [16, 326, 370, 52]},
+    {"kind": "text", "label": "Plum", "value": "", "enabled": true, "frame": [16, 378, 370, 52]},
+    {"kind": "button", "label": "Stop", "value": "", "enabled": true, "frame": [16, 430, 370, 52]}
+   ]
+  }
+ ]
+}

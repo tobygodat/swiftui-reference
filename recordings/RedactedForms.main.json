@@ -1,0 +1,39 @@
+{
+ "case": "RedactedForms",
+ "scenario": "main",
+ "sourceSha256": "b68966f60349200aa68affd7a07ec725b2ea44d7e9327237d7804c11cf6acbee",
+ "stepsSha256": "220ee2296655589a0a8345570b947feb2e515f381af94a03736530928822ba49",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:46:55Z", "seconds": 29.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52146111624", "commit": "7d525b1f706dc47eecef6f7ffdd383ef28ed2b91", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Kept", "value": "", "enabled": true, "frame": [183.33, 407.5, 35.33, 20.33]},
+    {"kind": "toggle", "label": "Loading", "value": "on", "enabled": true, "frame": [0, 502.33, 402, 28]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Loading"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Title of the story", "value": "", "enabled": true, "frame": [104, 371.33, 194, 33.67]},
+    {"kind": "text", "label": "Kept", "value": "", "enabled": true, "frame": [183.33, 407, 35.33, 20.33]},
+    {"kind": "image", "label": "Star", "value": "", "enabled": true, "frame": [191.67, 428.67, 18.67, 18]},
+    {"kind": "button", "label": "Count 0", "value": "", "enabled": true, "frame": [170.67, 448, 61, 20.33]},
+    {"kind": "text", "label": "Real", "value": "", "enabled": true, "frame": [184.67, 470.33, 32.67, 20.33]},
+    {"kind": "toggle", "label": "Loading", "value": "off", "enabled": true, "frame": [0, 502.67, 402, 28]}
+   ]
+  }
+ ]
+}

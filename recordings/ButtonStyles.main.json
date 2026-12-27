@@ -1,0 +1,122 @@
+{
+ "case": "ButtonStyles",
+ "scenario": "main",
+ "sourceSha256": "5f5fbcd353b0df1247e31cdb0acb36e235fd01e865c230ea4cf37d0c6fb386a1",
+ "stepsSha256": "95f1edf2478395d6538d516df7666c92967bcfaa030887f63421a2b7d4834164",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:57:46Z", "seconds": 38.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52147891653", "commit": "b555fcdb382abf5b96edc718af60cc229bbe5ab7", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 0", "value": "", "enabled": true, "frame": [170.5, 291.01, 61, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [161.33, 323.33, 79.67, 40.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [161.33, 375.67, 79.33, 40.33]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [155, 428, 92.33, 40.33]},
+    {"kind": "button", "label": "Four, 7", "value": "", "enabled": true, "frame": [1.67, 480.83, 400.33, 20.83]},
+    {"kind": "button", "label": "Five, 7", "value": "", "enabled": true, "frame": [0, 513.66, 402, 20.33]},
+    {"kind": "button", "label": "Six", "value": "", "enabled": true, "frame": [189.67, 535.99, 22.67, 20.33]},
+    {"kind": "button", "label": "Seven, Trigger", "value": "", "enabled": true, "frame": [174, 568.33, 54.33, 42.67]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "One"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 291.01, 58, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [161.33, 323.33, 79.67, 40.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [161.33, 375.67, 79.33, 40.33]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [155, 428, 92.33, 40.33]},
+    {"kind": "button", "label": "Four, 7", "value": "", "enabled": true, "frame": [1.67, 480.83, 400.33, 20.83]},
+    {"kind": "button", "label": "Five, 7", "value": "", "enabled": true, "frame": [0, 513.66, 402, 20.33]},
+    {"kind": "button", "label": "Six", "value": "", "enabled": true, "frame": [189.67, 535.99, 22.67, 20.33]},
+    {"kind": "button", "label": "Seven, Trigger", "value": "", "enabled": true, "frame": [174, 568.33, 54.33, 42.67]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Two"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 3", "value": "", "enabled": true, "frame": [170.67, 291.01, 60.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [161.33, 323.33, 79.67, 40.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": false, "frame": [161.33, 375.67, 79.33, 40.33]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [155, 428, 92.33, 40.33]},
+    {"kind": "button", "label": "Four, 7", "value": "", "enabled": true, "frame": [1.67, 480.83, 400.33, 20.83]},
+    {"kind": "button", "label": "Five, 7", "value": "", "enabled": true, "frame": [0, 513.66, 402, 20.33]},
+    {"kind": "button", "label": "Six", "value": "", "enabled": true, "frame": [189.67, 535.99, 22.67, 20.33]},
+    {"kind": "button", "label": "Seven, Trigger", "value": "", "enabled": true, "frame": [174, 568.33, 54.33, 42.67]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Three"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 6", "value": "", "enabled": true, "frame": [170.5, 291.01, 61, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [161.33, 323.33, 79.67, 40.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": false, "frame": [161.33, 375.67, 79.33, 40.33]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [155, 428, 92.33, 40.33]},
+    {"kind": "button", "label": "Four, 7", "value": "", "enabled": true, "frame": [1.67, 480.83, 400.33, 20.83]},
+    {"kind": "button", "label": "Five, 7", "value": "", "enabled": true, "frame": [0, 513.66, 402, 20.33]},
+    {"kind": "button", "label": "Six", "value": "", "enabled": true, "frame": [189.67, 535.99, 22.67, 20.33]},
+    {"kind": "button", "label": "Seven, Trigger", "value": "", "enabled": true, "frame": [174, 568.33, 54.33, 42.67]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Five, 7"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 11", "value": "", "enabled": true, "frame": [168.33, 291.01, 65.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [161.33, 323.33, 79.67, 40.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": false, "frame": [161.33, 375.67, 79.33, 40.33]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [155, 428, 92.33, 40.33]},
+    {"kind": "button", "label": "Four, 7", "value": "", "enabled": true, "frame": [1.67, 480.83, 400.33, 20.83]},
+    {"kind": "button", "label": "Five, 7", "value": "", "enabled": true, "frame": [0, 513.66, 402, 20.33]},
+    {"kind": "button", "label": "Six", "value": "", "enabled": true, "frame": [189.67, 535.99, 22.67, 20.33]},
+    {"kind": "button", "label": "Seven, Trigger", "value": "", "enabled": true, "frame": [174, 568.33, 54.33, 42.67]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Six"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 17", "value": "", "enabled": true, "frame": [167.33, 291.01, 67.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [161.33, 323.33, 79.67, 40.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": false, "frame": [161.33, 375.67, 79.33, 40.33]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [155, 428, 92.33, 40.33]},
+    {"kind": "button", "label": "Four, 7", "value": "", "enabled": true, "frame": [1.67, 480.83, 400.33, 20.83]},
+    {"kind": "button", "label": "Five, 7", "value": "", "enabled": true, "frame": [0, 513.66, 402, 20.33]},
+    {"kind": "button", "label": "Six", "value": "", "enabled": true, "frame": [189.67, 535.99, 22.67, 20.33]},
+    {"kind": "button", "label": "Seven, Trigger", "value": "", "enabled": true, "frame": [174, 568.33, 54.33, 42.67]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Seven, Trigger"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 24", "value": "", "enabled": true, "frame": [165.67, 291.01, 70.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [161.33, 323.33, 79.67, 40.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": false, "frame": [161.33, 375.67, 79.33, 40.33]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [155, 428, 92.33, 40.33]},
+    {"kind": "button", "label": "Four, 7", "value": "", "enabled": true, "frame": [1.67, 480.83, 400.33, 20.83]},
+    {"kind": "button", "label": "Five, 7", "value": "", "enabled": true, "frame": [0, 513.66, 402, 20.33]},
+    {"kind": "button", "label": "Six", "value": "", "enabled": true, "frame": [189.67, 535.99, 22.67, 20.33]},
+    {"kind": "button", "label": "Seven, Trigger", "value": "", "enabled": true, "frame": [174, 568.33, 54.33, 42.67]}
+   ]
+  }
+ ]
+}
