@@ -1,7 +1,7 @@
 {
  "case": "AppearOrder",
  "scenario": "main",
- "sourceSha256": "519a0a2ab272dbd66b5871639bc887711b7b4a269bc115436ff31b0bbba44858",
+ "sourceSha256": "a9b0fb8f6d65159664e14e25fc8851f171c8a71e3766b8df4d0e0b426dd527ee",
  "stepsSha256": "9d6a85d432a61c083db64835fcc19e5209d4135fd9247213001ba355b6e03616",
  "xcode": "27.3 (27C47)",
  "sdk": "iphonesimulator27.3",
@@ -12,7 +12,7 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T04:17:34Z", "seconds": 45.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52054862502", "commit": "55df848dbb9d1c4d3a3ac7995c80714c69eefc43", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T05:51:05Z", "seconds": 39.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52064184980", "commit": "135fd4f6d9d43d5ba488d9c07d6e7218ef8c00f6", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,
@@ -27,7 +27,7 @@
     "body item 2",
     "body item 3",
     "body no",
-    "body loader empty",
+    "first body loader empty",
     "body one",
     "appear root",
     "appear far",
@@ -46,7 +46,7 @@
     "appear b",
     "appear a",
     "appear row",
-    "body loader loaded"
+    "first body loader loaded"
    ],
    "nodes": [
     {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 215.67, 42, 20.33]},
