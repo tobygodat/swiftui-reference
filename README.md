@@ -56,6 +56,10 @@ Each file names the hashes of its source and steps, the Xcode, SDK, Swift, runti
 
 Every step has the lines printed since the step before and the elements on the screen, top to bottom, with frames in points as `[x, y, width, height]`. `title` is text in a navigation bar, and `element` is anything else with an accessibility label. The navigation bar's back button is always labelled `Back`; its `value` is the label Apple gives it. Pressing it pops the navigation controller, because that button refuses an accessibility press.
 
+A tab, or any other selected button, has the value `selected`. Tabs also refuse an accessibility press, so the recorder sets the selected index of the tab bar controller instead. Pressing the tab that is already selected therefore does nothing here, which says nothing about a finger.
+
+While a sheet, cover, alert or dialog is up, the recording leaves out what it hides from accessibility behind it.
+
 Only `volatile` may change between two runs of the same commit: the time, duration, run, commit and runner image. The run fails if anything else does.
 
 ## Limits

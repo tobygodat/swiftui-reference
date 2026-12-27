@@ -1,0 +1,202 @@
+{
+ "case": "AlertForms",
+ "scenario": "modern",
+ "sourceSha256": "8643351fbb37b76a765a519dfe0e5ea1ee1b5055a75bb2b7e4305796b7d495aa",
+ "stepsSha256": "5a2d55ae31f23b976509893274faf8d1edb739359ef73b36202029d6d2076da8",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:45:26Z", "seconds": 38.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log none", "value": "", "enabled": true, "frame": [165.67, 351.5, 70.67, 20.33]},
+    {"kind": "button", "label": "Ask", "value": "", "enabled": true, "frame": [187, 374, 28.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 396.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Naming", "value": "", "enabled": true, "frame": [171.67, 418.67, 59, 20.33]},
+    {"kind": "button", "label": "Presenting", "value": "", "enabled": true, "frame": [160.33, 441, 81.67, 20]},
+    {"kind": "button", "label": "Only delete", "value": "", "enabled": true, "frame": [157.67, 463, 86.67, 20.33]},
+    {"kind": "button", "label": "Old", "value": "", "enabled": true, "frame": [187.67, 485.33, 26.67, 20.33]},
+    {"kind": "button", "label": "Old two", "value": "", "enabled": true, "frame": [171.67, 507.67, 59, 20.33]},
+    {"kind": "button", "label": "Old item", "value": "", "enabled": true, "frame": [169, 530, 64, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Ask"],
+   "printed": [
+    "ask true"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Really?", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "It cannot be undone.", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Delete"],
+   "printed": [
+    "delete, ask true",
+    "ask false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Log deleted", "value": "", "enabled": true, "frame": [155.83, 351.5, 90.33, 20.33]},
+    {"kind": "button", "label": "Ask", "value": "", "enabled": true, "frame": [187, 374, 28.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 396.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Naming", "value": "", "enabled": true, "frame": [171.67, 418.67, 59, 20.33]},
+    {"kind": "button", "label": "Presenting", "value": "", "enabled": true, "frame": [160.33, 441, 81.67, 20]},
+    {"kind": "button", "label": "Only delete", "value": "", "enabled": true, "frame": [157.67, 463, 86.67, 20.33]},
+    {"kind": "button", "label": "Old", "value": "", "enabled": true, "frame": [187.67, 485.33, 26.67, 20.33]},
+    {"kind": "button", "label": "Old two", "value": "", "enabled": true, "frame": [171.67, 507.67, 59, 20.33]},
+    {"kind": "button", "label": "Old item", "value": "", "enabled": true, "frame": [169, 530, 64, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Ask"],
+   "printed": [
+    "ask true"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Really?", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "It cannot be undone.", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Cancel"],
+   "printed": [
+    "cancel, ask true",
+    "ask false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Log cancelled", "value": "", "enabled": true, "frame": [148.17, 351.5, 105.67, 20.33]},
+    {"kind": "button", "label": "Ask", "value": "", "enabled": true, "frame": [187, 374, 28.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 396.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Naming", "value": "", "enabled": true, "frame": [171.67, 418.67, 59, 20.33]},
+    {"kind": "button", "label": "Presenting", "value": "", "enabled": true, "frame": [160.33, 441, 81.67, 20]},
+    {"kind": "button", "label": "Only delete", "value": "", "enabled": true, "frame": [157.67, 463, 86.67, 20.33]},
+    {"kind": "button", "label": "Old", "value": "", "enabled": true, "frame": [187.67, 485.33, 26.67, 20.33]},
+    {"kind": "button", "label": "Old two", "value": "", "enabled": true, "frame": [171.67, 507.67, 59, 20.33]},
+    {"kind": "button", "label": "Old item", "value": "", "enabled": true, "frame": [169, 530, 64, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Plain"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Plain title", "value": "", "enabled": true, "frame": [71, 409.67, 260, 20.33]},
+    {"kind": "button", "label": "OK", "value": "", "enabled": true, "frame": [57, 450, 288, 48]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "OK"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log cancelled", "value": "", "enabled": true, "frame": [148.17, 351.5, 105.67, 20.33]},
+    {"kind": "button", "label": "Ask", "value": "", "enabled": true, "frame": [187, 374, 28.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 396.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Naming", "value": "", "enabled": true, "frame": [171.67, 418.67, 59, 20.33]},
+    {"kind": "button", "label": "Presenting", "value": "", "enabled": true, "frame": [160.33, 441, 81.67, 20]},
+    {"kind": "button", "label": "Only delete", "value": "", "enabled": true, "frame": [157.67, 463, 86.67, 20.33]},
+    {"kind": "button", "label": "Old", "value": "", "enabled": true, "frame": [187.67, 485.33, 26.67, 20.33]},
+    {"kind": "button", "label": "Old two", "value": "", "enabled": true, "frame": [171.67, 507.67, 59, 20.33]},
+    {"kind": "button", "label": "Old item", "value": "", "enabled": true, "frame": [169, 530, 64, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Naming"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [71, 409.67, 260, 20.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [57, 450, 140, 48]},
+    {"kind": "button", "label": "Later", "value": "", "enabled": true, "frame": [205, 450, 140, 48]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Save"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log saved", "value": "", "enabled": true, "frame": [162.17, 351.5, 77.67, 20.33]},
+    {"kind": "button", "label": "Ask", "value": "", "enabled": true, "frame": [187, 374, 28.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 396.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Naming", "value": "", "enabled": true, "frame": [171.67, 418.67, 59, 20.33]},
+    {"kind": "button", "label": "Presenting", "value": "", "enabled": true, "frame": [160.33, 441, 81.67, 20]},
+    {"kind": "button", "label": "Only delete", "value": "", "enabled": true, "frame": [157.67, 463, 86.67, 20.33]},
+    {"kind": "button", "label": "Old", "value": "", "enabled": true, "frame": [187.67, 485.33, 26.67, 20.33]},
+    {"kind": "button", "label": "Old two", "value": "", "enabled": true, "frame": [171.67, 507.67, 59, 20.33]},
+    {"kind": "button", "label": "Old item", "value": "", "enabled": true, "frame": [169, 530, 64, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Presenting"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Number", "value": "", "enabled": true, "frame": [71, 397, 260, 20.33]},
+    {"kind": "text", "label": "Got 7", "value": "", "enabled": true, "frame": [71, 424.67, 260, 18]},
+    {"kind": "button", "label": "Use 7", "value": "", "enabled": true, "frame": [57, 463, 288, 48]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Use 7"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log used 7", "value": "", "enabled": true, "frame": [159.17, 351.5, 83.67, 20.33]},
+    {"kind": "button", "label": "Ask", "value": "", "enabled": true, "frame": [187, 374, 28.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 396.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Naming", "value": "", "enabled": true, "frame": [171.67, 418.67, 59, 20.33]},
+    {"kind": "button", "label": "Presenting", "value": "", "enabled": true, "frame": [160.33, 441, 81.67, 20]},
+    {"kind": "button", "label": "Only delete", "value": "", "enabled": true, "frame": [157.67, 463, 86.67, 20.33]},
+    {"kind": "button", "label": "Old", "value": "", "enabled": true, "frame": [187.67, 485.33, 26.67, 20.33]},
+    {"kind": "button", "label": "Old two", "value": "", "enabled": true, "frame": [171.67, 507.67, 59, 20.33]},
+    {"kind": "button", "label": "Old item", "value": "", "enabled": true, "frame": [169, 530, 64, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Only delete"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Only", "value": "", "enabled": true, "frame": [71, 409.67, 260, 20.33]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 450, 140, 48]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [205, 450, 140, 48]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Remove"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log removed", "value": "", "enabled": true, "frame": [151.33, 351.5, 99.33, 20.33]},
+    {"kind": "button", "label": "Ask", "value": "", "enabled": true, "frame": [187, 374, 28.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 396.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Naming", "value": "", "enabled": true, "frame": [171.67, 418.67, 59, 20.33]},
+    {"kind": "button", "label": "Presenting", "value": "", "enabled": true, "frame": [160.33, 441, 81.67, 20]},
+    {"kind": "button", "label": "Only delete", "value": "", "enabled": true, "frame": [157.67, 463, 86.67, 20.33]},
+    {"kind": "button", "label": "Old", "value": "", "enabled": true, "frame": [187.67, 485.33, 26.67, 20.33]},
+    {"kind": "button", "label": "Old two", "value": "", "enabled": true, "frame": [171.67, 507.67, 59, 20.33]},
+    {"kind": "button", "label": "Old item", "value": "", "enabled": true, "frame": [169, 530, 64, 20.33]}
+   ]
+  }
+ ]
+}

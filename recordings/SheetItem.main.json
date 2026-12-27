@@ -1,0 +1,129 @@
+{
+ "case": "SheetItem",
+ "scenario": "main",
+ "sourceSha256": "49f394e836203335339d5e2b3083b48acd0721730c7010cb312632b8cd254ba7",
+ "stepsSha256": "62e8e1d22e0a46afb36dbcbab1fb001386fd714584924ad1afb73aef8a7c9163",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:49:43Z", "seconds": 19.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Root nil", "value": "", "enabled": true, "frame": [172.5, 407.33, 57, 20.33]},
+    {"kind": "button", "label": "Open 1", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 452, 36, 20.33]},
+    {"kind": "text", "label": "anchor", "value": "", "enabled": true, "frame": [174.5, 474.33, 53, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Open 1"],
+   "printed": [
+    "appear 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Item 1 count 0", "value": "", "enabled": true, "frame": [147.17, 396.17, 107.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "To 2", "value": "", "enabled": true, "frame": [184.67, 441, 32.67, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 463.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 485.67, 55, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Item 1 count 1", "value": "", "enabled": true, "frame": [148.5, 396.17, 105, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "To 2", "value": "", "enabled": true, "frame": [184.67, 441, 32.67, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 463.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 485.67, 55, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "To 2"],
+   "printed": [
+    "onDismiss false",
+    "disappear 1",
+    "appear 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Item 2 count 0", "value": "", "enabled": true, "frame": [146, 396.17, 110, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "To 2", "value": "", "enabled": true, "frame": [184.67, 441, 32.67, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 463.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 485.67, 55, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Item 2 count 1", "value": "", "enabled": true, "frame": [147.33, 396.17, 107.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "To 2", "value": "", "enabled": true, "frame": [184.67, 441, 32.67, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 463.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 485.67, 55, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Nested"],
+   "printed": [
+    "nested appear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Nested in 2", "value": "", "enabled": true, "frame": [157.67, 434.67, 86.67, 20.33]},
+    {"kind": "button", "label": "Close nested", "value": "", "enabled": true, "frame": [151.33, 457, 99.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Close nested"],
+   "printed": [
+    "nested dismissed"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Item 2 count 1", "value": "", "enabled": true, "frame": [147.33, 396.17, 107.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 418.67, 30.67, 20.33]},
+    {"kind": "button", "label": "To 2", "value": "", "enabled": true, "frame": [184.67, 441, 32.67, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 463.33, 40.67, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 485.67, 55, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "None"],
+   "printed": [
+    "onDismiss true",
+    "disappear 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root nil", "value": "", "enabled": true, "frame": [172.5, 407.33, 57, 20.33]},
+    {"kind": "button", "label": "Open 1", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 452, 36, 20.33]},
+    {"kind": "text", "label": "anchor", "value": "", "enabled": true, "frame": [174.5, 474.33, 53, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Both"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Sheet a false", "value": "", "enabled": true, "frame": [152, 440.83, 98, 20.33]}
+   ]
+  }
+ ]
+}

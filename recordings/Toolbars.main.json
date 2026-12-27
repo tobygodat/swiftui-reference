@@ -1,0 +1,144 @@
+{
+ "case": "Toolbars",
+ "scenario": "main",
+ "sourceSha256": "03a23cf15301e1eea212ba59b6a62481425d12a6c4d90b523c36ac9e584b8bcd",
+ "stepsSha256": "00257334c3c0e08b2e9066e3c64f49ab29d026c805655e6d6fff1f27d6723183",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:50:43Z", "seconds": 24.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Principal", "value": "", "enabled": true, "frame": [167, 73.83, 67.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [268.67, 66, 50, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [334.67, 66, 47.33, 36]},
+    {"kind": "text", "label": "Log none", "value": "", "enabled": true, "frame": [165.67, 419.5, 70.67, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 442, 38, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 464.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Bottom", "value": "", "enabled": true, "frame": [161.33, 804, 79.33, 36]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Lead"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Principal", "value": "", "enabled": true, "frame": [167, 73.83, 67.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [268.67, 66, 50, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [334.67, 66, 47.33, 36]},
+    {"kind": "text", "label": "Log lead", "value": "", "enabled": true, "frame": [168.5, 419.5, 65, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 442, 38, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 464.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Bottom", "value": "", "enabled": true, "frame": [161.33, 804, 79.33, 36]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Trail"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Principal", "value": "", "enabled": true, "frame": [167, 73.83, 67.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [268.67, 66, 50, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [334.67, 66, 47.33, 36]},
+    {"kind": "text", "label": "Log trail", "value": "", "enabled": true, "frame": [170.33, 419.5, 61.33, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 442, 38, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 464.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Bottom", "value": "", "enabled": true, "frame": [161.33, 804, 79.33, 36]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Bottom"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Principal", "value": "", "enabled": true, "frame": [167, 73.83, 67.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [268.67, 66, 50, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [334.67, 66, 47.33, 36]},
+    {"kind": "text", "label": "Log bottom", "value": "", "enabled": true, "frame": [157.17, 419.5, 87.67, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 442, 38, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 464.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Bottom", "value": "", "enabled": true, "frame": [161.33, 804, 79.33, 36]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Bare"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Principal", "value": "", "enabled": true, "frame": [167, 73.83, 67.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [268.67, 66, 50, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [334.67, 66, 47.33, 36]},
+    {"kind": "text", "label": "Log bare", "value": "", "enabled": true, "frame": [167.5, 419.5, 67, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 442, 38, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 464.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Bottom", "value": "", "enabled": true, "frame": [161.33, 804, 79.33, 36]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Push"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Bars", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Second", "value": "", "enabled": true, "frame": [170.67, 73.67, 60.33, 20.67]},
+    {"kind": "button", "label": "Second item", "value": "", "enabled": true, "frame": [260.33, 66, 121.67, 36]},
+    {"kind": "text", "label": "Pushed", "value": "", "enabled": true, "frame": [172.33, 467.83, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Back"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Principal", "value": "", "enabled": true, "frame": [167, 73.83, 67.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [268.67, 66, 50, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [334.67, 66, 47.33, 36]},
+    {"kind": "text", "label": "Log bare", "value": "", "enabled": true, "frame": [167.5, 419.5, 67, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 442, 38, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 464.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Bottom", "value": "", "enabled": true, "frame": [161.33, 804, 79.33, 36]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Sheet"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [20, 82, 78, 36]},
+    {"kind": "title", "label": "Form", "value": "", "enabled": true, "frame": [180.33, 89.67, 41.33, 20.67]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [316.33, 82, 65.67, 36]},
+    {"kind": "text", "label": "Form body", "value": "", "enabled": true, "frame": [159.83, 475.83, 82.33, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Done"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Principal", "value": "", "enabled": true, "frame": [167, 73.83, 67.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [268.67, 66, 50, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [334.67, 66, 47.33, 36]},
+    {"kind": "text", "label": "Log done", "value": "", "enabled": true, "frame": [165.33, 419.5, 71.33, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 442, 38, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 464.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Bottom", "value": "", "enabled": true, "frame": [161.33, 804, 79.33, 36]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "case": "TabsPlain",
+ "scenario": "main",
+ "sourceSha256": "777cd6da51c66243ade5853be55edea0d44ce09c9a63e65d25df43756c8cc5ec",
+ "stepsSha256": "1fa3c4ac2fca1ec9cae1597f1594ab3ad9466afc430dc3398266059d0434b29e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:50:19Z", "seconds": 17.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear 1"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "First", "value": "", "enabled": true, "frame": [16, 119.67, 71, 40.67]},
+    {"kind": "text", "label": "Page 1 count 0", "value": "", "enabled": true, "frame": [144.67, 458.17, 112.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 480.67, 30.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [154, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Two"],
+   "printed": [
+    "appear 2",
+    "disappear 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Page 2 count 0", "value": "", "enabled": true, "frame": [143.5, 405.17, 115, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 427.67, 30.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "selected", "enabled": true, "frame": [154, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Page 2 count 1", "value": "", "enabled": true, "frame": [145, 405.17, 112, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 427.67, 30.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "selected", "enabled": true, "frame": [154, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "One"],
+   "printed": [
+    "appear 1",
+    "disappear 2"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "First", "value": "", "enabled": true, "frame": [16, 119.67, 71, 40.67]},
+    {"kind": "text", "label": "Page 1 count 0", "value": "", "enabled": true, "frame": [144.67, 458.17, 112.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 480.67, 30.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [154, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Two"],
+   "printed": [
+    "appear 2",
+    "disappear 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Page 2 count 1", "value": "", "enabled": true, "frame": [145, 405.17, 112, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 427.67, 30.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "selected", "enabled": true, "frame": [154, 795, 94, 54]}
+   ]
+  }
+ ]
+}

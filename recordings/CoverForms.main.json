@@ -1,0 +1,76 @@
+{
+ "case": "CoverForms",
+ "scenario": "main",
+ "sourceSha256": "7a03a9f65e9b3421f9bdeb5ea29b9747ca3842b54c553007945ce5dd029d1915",
+ "stepsSha256": "ff8d79b1574179a2262575e6c3033fd8d07c7954c171b2661d5660214d2e86c1",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:46:02Z", "seconds": 14.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "root appear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root", "value": "", "enabled": true, "frame": [183.17, 418.5, 35.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 441, 45, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 463.33, 63, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Cover"],
+   "printed": [
+    "appear cover"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "cover", "value": "", "enabled": true, "frame": [179.83, 429.67, 42.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Close"],
+   "printed": [
+    "cover dismissed",
+    "disappear cover"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root", "value": "", "enabled": true, "frame": [183.17, 418.5, 35.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 441, 45, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 463.33, 63, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Popover"],
+   "printed": [
+    "appear popover"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "popover", "value": "", "enabled": true, "frame": [169.67, 429.67, 62.67, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Close"],
+   "printed": [
+    "disappear popover"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root", "value": "", "enabled": true, "frame": [183.17, 418.5, 35.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 441, 45, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 463.33, 63, 20.33]}
+   ]
+  }
+ ]
+}

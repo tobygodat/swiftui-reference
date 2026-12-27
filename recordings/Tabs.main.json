@@ -1,0 +1,170 @@
+{
+ "case": "Tabs",
+ "scenario": "main",
+ "sourceSha256": "57f964cea1514cc190f3b9beeee7b26d36fd23d9e627040c4d974a9d7b531bf9",
+ "stepsSha256": "f0fc2ee13f023092c9f073d2288c2d3e64d28a46e68088de2cea59d5d0b3ee3c",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:50:02Z", "seconds": 19.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52087814688", "commit": "0b4beffe50829070c606b070bc97daaa456dc83c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "~body home",
+    "appear home",
+    "task home"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "home page 0", "value": "", "enabled": true, "frame": [151, 382.83, 100, 20.33]},
+    {"kind": "button", "label": "Add home", "value": "", "enabled": true, "frame": [162, 405.33, 78, 20.33]},
+    {"kind": "button", "label": "Go to third", "value": "", "enabled": true, "frame": [160.67, 427.67, 81, 20.33]},
+    {"kind": "button", "label": "Go nowhere", "value": "", "enabled": true, "frame": [155.33, 450, 91.67, 20]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add home"],
+   "printed": [
+    "~body home"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "home page 1", "value": "", "enabled": true, "frame": [152.33, 382.83, 97.33, 20.33]},
+    {"kind": "button", "label": "Add home", "value": "", "enabled": true, "frame": [162, 405.33, 78, 20.33]},
+    {"kind": "button", "label": "Go to third", "value": "", "enabled": true, "frame": [160.67, 427.67, 81, 20.33]},
+    {"kind": "button", "label": "Go nowhere", "value": "", "enabled": true, "frame": [155.33, 450, 91.67, 20]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Search"],
+   "printed": [
+    "~body home",
+    "selection search",
+    "appear search",
+    "task search",
+    "disappear home"
+   ],
+   "sometimes": [
+    "~body search",
+    "~body search"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "search page 0", "value": "", "enabled": true, "frame": [146.83, 382.83, 108.33, 20.33]},
+    {"kind": "button", "label": "Add search", "value": "", "enabled": true, "frame": [158, 405.33, 86.33, 20.33]},
+    {"kind": "button", "label": "Go to third", "value": "", "enabled": true, "frame": [160.67, 427.67, 81, 20.33]},
+    {"kind": "button", "label": "Go nowhere", "value": "", "enabled": true, "frame": [155.33, 450, 91.67, 20]},
+    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "selected", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Add search"],
+   "printed": [
+    "~body search"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "search page 1", "value": "", "enabled": true, "frame": [148.17, 382.83, 105.67, 20.33]},
+    {"kind": "button", "label": "Add search", "value": "", "enabled": true, "frame": [158, 405.33, 86.33, 20.33]},
+    {"kind": "button", "label": "Go to third", "value": "", "enabled": true, "frame": [160.67, 427.67, 81, 20.33]},
+    {"kind": "button", "label": "Go nowhere", "value": "", "enabled": true, "frame": [155.33, 450, 91.67, 20]},
+    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "selected", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Home"],
+   "printed": [
+    "~body home",
+    "~body search",
+    "selection home",
+    "appear home",
+    "task home",
+    "disappear search"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "home page 1", "value": "", "enabled": true, "frame": [152.33, 382.83, 97.33, 20.33]},
+    {"kind": "button", "label": "Add home", "value": "", "enabled": true, "frame": [162, 405.33, 78, 20.33]},
+    {"kind": "button", "label": "Go to third", "value": "", "enabled": true, "frame": [160.67, 427.67, 81, 20.33]},
+    {"kind": "button", "label": "Go nowhere", "value": "", "enabled": true, "frame": [155.33, 450, 91.67, 20]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Go to third"],
+   "printed": [
+    "~body home",
+    "~body search",
+    "selection third",
+    "~body third",
+    "appear third",
+    "task third",
+    "disappear home"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "third page 0", "value": "", "enabled": true, "frame": [155, 382.83, 92, 20.33]},
+    {"kind": "button", "label": "Add third", "value": "", "enabled": true, "frame": [166, 405.33, 70, 20.33]},
+    {"kind": "button", "label": "Go to third", "value": "", "enabled": true, "frame": [160.67, 427.67, 81, 20.33]},
+    {"kind": "button", "label": "Go nowhere", "value": "", "enabled": true, "frame": [155.33, 450, 91.67, 20]},
+    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Third", "value": "selected", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Go nowhere"],
+   "printed": [
+    "~body home",
+    "~body search",
+    "~body third",
+    "selection nowhere",
+    "appear home",
+    "task home",
+    "disappear third"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "home page 1", "value": "", "enabled": true, "frame": [152.33, 382.83, 97.33, 20.33]},
+    {"kind": "button", "label": "Add home", "value": "", "enabled": true, "frame": [162, 405.33, 78, 20.33]},
+    {"kind": "button", "label": "Go to third", "value": "", "enabled": true, "frame": [160.67, 427.67, 81, 20.33]},
+    {"kind": "button", "label": "Go nowhere", "value": "", "enabled": true, "frame": [155.33, 450, 91.67, 20]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Home"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "home page 1", "value": "", "enabled": true, "frame": [152.33, 382.83, 97.33, 20.33]},
+    {"kind": "button", "label": "Add home", "value": "", "enabled": true, "frame": [162, 405.33, 78, 20.33]},
+    {"kind": "button", "label": "Go to third", "value": "", "enabled": true, "frame": [160.67, 427.67, 81, 20.33]},
+    {"kind": "button", "label": "Go nowhere", "value": "", "enabled": true, "frame": [155.33, 450, 91.67, 20]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  }
+ ]
+}
