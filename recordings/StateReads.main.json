@@ -1,0 +1,399 @@
+{
+ "case": "StateReads",
+ "scenario": "main",
+ "sourceSha256": "d51466532c78efba5e4236710990c5cdc1728b70518558ee3cff3fa93247fa69",
+ "stepsSha256": "f87811dd6ccc2a9515ba3eb5f0f5f136bd8cdedc0599c159f336537f5dcc8cfc",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T09:17:03Z", "seconds": 31.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52085521947", "commit": "cfcd85454078f84c4bdec3340a65d519a37b6b8c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "StateReads.body",
+    "Passes.body",
+    "ReadsBinding.body",
+    "Own.body",
+    "Sometimes.body",
+    "EqualState.body",
+    "Custom.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "start", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "off", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read start", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 0", "value": "", "enabled": true, "frame": [176.33, 350.33, 49.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 0", "value": "", "enabled": true, "frame": [172.67, 417.22, 56.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 0", "value": "", "enabled": true, "frame": [164, 551.22, 74, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 0", "value": "", "enabled": true, "frame": [126, 618.33, 150, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["enter", "Name", "new"],
+   "printed": [
+    "ReadsBinding.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "new", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "off", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read new", "value": "", "enabled": true, "frame": [163.67, 327.88, 74.67, 20.33]},
+    {"kind": "button", "label": "Own 0", "value": "", "enabled": true, "frame": [176.33, 350.33, 49.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 0", "value": "", "enabled": true, "frame": [172.67, 417.22, 56.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 0", "value": "", "enabled": true, "frame": [164, 551.22, 74, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 0", "value": "", "enabled": true, "frame": [126, 618.33, 150, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Switch"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "new", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read new", "value": "", "enabled": true, "frame": [163.67, 327.88, 74.67, 20.33]},
+    {"kind": "button", "label": "Own 0", "value": "", "enabled": true, "frame": [176.33, 350.33, 49.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 0", "value": "", "enabled": true, "frame": [172.67, 417.22, 56.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 0", "value": "", "enabled": true, "frame": [164, 551.22, 74, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 0", "value": "", "enabled": true, "frame": [126, 618.33, 150, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Set text"],
+   "printed": [
+    "ReadsBinding.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 0", "value": "", "enabled": true, "frame": [176.33, 350.33, 49.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 0", "value": "", "enabled": true, "frame": [172.67, 417.22, 56.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 0", "value": "", "enabled": true, "frame": [164, 551.22, 74, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 0", "value": "", "enabled": true, "frame": [126, 618.33, 150, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Set number"],
+   "printed": [
+    "StateReads.body",
+    "Passes.body",
+    "ReadsBinding.body",
+    "Own.body",
+    "Sometimes.body",
+    "EqualState.body",
+    "Custom.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 0", "value": "", "enabled": true, "frame": [176.33, 350.33, 49.67, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 0", "value": "", "enabled": true, "frame": [172.67, 417.22, 56.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Own 0"],
+   "printed": [
+    "Own.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 0", "value": "", "enabled": true, "frame": [172.67, 417.22, 56.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Own same"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 0", "value": "", "enabled": true, "frame": [172.67, 417.22, 56.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Hide"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 0", "value": "", "enabled": true, "frame": [172.67, 417.22, 56.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Change value"],
+   "printed": [
+    "Sometimes.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "Value 1", "value": "", "enabled": true, "frame": [174.17, 417.22, 53.67, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Stop reading"],
+   "printed": [
+    "Sometimes.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "No value", "value": "", "enabled": true, "frame": [167.83, 417.22, 66.33, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Change value"],
+   "printed": [
+    "Sometimes.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "No value", "value": "", "enabled": true, "frame": [167.83, 417.22, 66.33, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Change value"],
+   "printed": [
+    "Sometimes.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "No value", "value": "", "enabled": true, "frame": [167.83, 417.22, 66.33, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named first", "value": "", "enabled": true, "frame": [156.67, 484.22, 88.67, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Rename"],
+   "printed": [
+    "EqualState.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "No value", "value": "", "enabled": true, "frame": [167.83, 417.22, 66.33, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named second", "value": "", "enabled": true, "frame": [143.33, 484.22, 115.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 0", "value": "", "enabled": true, "frame": [142.33, 529, 117.67, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Redraw equal 0"],
+   "printed": [
+    "EqualState.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "No value", "value": "", "enabled": true, "frame": [167.83, 417.22, 66.33, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named second", "value": "", "enabled": true, "frame": [143.33, 484.22, 115.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 1", "value": "", "enabled": true, "frame": [143.67, 529, 115, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 0, actions 1", "value": "", "enabled": true, "frame": [127.33, 618.33, 147.33, 20.33]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Redraw 0, actions 1"],
+   "printed": [
+    "StateReads.body",
+    "Custom.body"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "set 1", "enabled": true, "frame": [0, 263.33, 402, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 293.33, 402, 28]},
+    {"kind": "text", "label": "Read set 1", "value": "", "enabled": true, "frame": [161.83, 327.88, 78.33, 20.33]},
+    {"kind": "button", "label": "Own 1", "value": "", "enabled": true, "frame": [177.67, 350.33, 47, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 372.67, 35.33, 20.33]},
+    {"kind": "button", "label": "Own same", "value": "", "enabled": true, "frame": [161, 395, 80.33, 20.33]},
+    {"kind": "text", "label": "No value", "value": "", "enabled": true, "frame": [167.83, 417.22, 66.33, 20.33]},
+    {"kind": "button", "label": "Change value", "value": "", "enabled": true, "frame": [149.33, 439.67, 103.67, 20.33]},
+    {"kind": "button", "label": "Stop reading", "value": "", "enabled": true, "frame": [152.33, 462, 97.33, 20.33]},
+    {"kind": "text", "label": "Named second", "value": "", "enabled": true, "frame": [143.33, 484.22, 115.33, 20.33]},
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [170, 506.67, 62, 20.33]},
+    {"kind": "button", "label": "Redraw equal 1", "value": "", "enabled": true, "frame": [143.67, 529, 115, 20.33]},
+    {"kind": "text", "label": "Custom 1", "value": "", "enabled": true, "frame": [165.33, 551.22, 71.33, 20.33]},
+    {"kind": "button", "label": "Set text", "value": "", "enabled": true, "frame": [171.67, 573.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Set number", "value": "", "enabled": true, "frame": [156.67, 596, 88.67, 20.33]},
+    {"kind": "button", "label": "Redraw 1, actions 1", "value": "", "enabled": true, "frame": [128.67, 618.33, 144.67, 20.33]}
+   ]
+  }
+ ]
+}

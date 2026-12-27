@@ -1,0 +1,10 @@
+{
+  "main": [
+    ["tap", "Captures nothing"],
+    ["tap", "Captures box"],
+    ["tap", "Captures self"],
+    ["tap", "Captures self"],
+    ["tap", "Unread binding"],
+    ["tap", "Number"]
+  ]
+}
