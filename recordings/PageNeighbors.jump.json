@@ -1,0 +1,79 @@
+{
+ "case": "PageNeighbors",
+ "scenario": "jump",
+ "sourceSha256": "c8ef02696addc674b0f3a258693d318ef306c6626585c4cae33d87f4a8bd0ef4",
+ "stepsSha256": "652bb4c7efb553eee7ad64fc71426b8ba201172283d240e7707f2a7967788a1a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T22:56:08Z", "seconds": 41.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52182602944", "commit": "dd0cc3fceac0197c2c289539ae855a91603cf78d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 1", "value": "", "enabled": true, "frame": [176, 62, 50, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [156, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [203.67, 82.33, 42.67, 20.33]},
+    {"kind": "text", "label": "leaf 1", "value": "", "enabled": true, "frame": [181.17, 461.17, 39.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "1 of 5", "enabled": true, "frame": [0, 802.33, 402, 25.67]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Third"],
+   "printed": [
+    "page 3",
+    "disappear 1",
+    "appear 3"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 3", "value": "", "enabled": true, "frame": [174.5, 62, 53, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [156, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [203.67, 82.33, 42.67, 20.33]},
+    {"kind": "text", "label": "leaf 3", "value": "", "enabled": true, "frame": [179.67, 461.17, 42.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "3 of 5", "enabled": true, "frame": [0, 802.33, 402, 25.67]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["drag", "leaf 3", "-190 0"],
+   "printed": [
+    "appear 4",
+    "page 4",
+    "disappear 3"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 4", "value": "", "enabled": true, "frame": [174.5, 62, 53, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [156, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [203.67, 82.33, 42.67, 20.33]},
+    {"kind": "text", "label": "leaf 4", "value": "", "enabled": true, "frame": [179.5, 461.17, 43, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "4 of 5", "enabled": true, "frame": [0, 802.33, 402, 25.67]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["drag", "leaf 4", "190 0"],
+   "printed": [
+    "appear 3",
+    "page 3",
+    "disappear 4"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 3", "value": "", "enabled": true, "frame": [174.5, 62, 53, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [156, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [203.67, 82.33, 42.67, 20.33]},
+    {"kind": "text", "label": "leaf 3", "value": "", "enabled": true, "frame": [179.67, 461.17, 42.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "3 of 5", "enabled": true, "frame": [0, 802.33, 402, 25.67]}
+   ]
+  }
+ ]
+}
