@@ -1,0 +1,18 @@
+{
+  "main": [
+    ["enter", "Name", "new"],
+    ["tap", "Switch"],
+    ["tap", "Set text"],
+    ["tap", "Set number"],
+    ["tap", "Own 0"],
+    ["tap", "Own same"],
+    ["tap", "Hide"],
+    ["tap", "Change value"],
+    ["tap", "Stop reading"],
+    ["tap", "Change value"],
+    ["tap", "Change value"],
+    ["tap", "Rename"],
+    ["tap", "Redraw equal 0"],
+    ["tap", "Redraw 0, actions 1"]
+  ]
+}
