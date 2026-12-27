@@ -1,0 +1,22 @@
+{
+  "steps": [
+    ["slide", "Volume", "0.5"],
+    ["slide", "Heat", "0.4125"],
+    ["slide", "Speed", "0.7"],
+    ["slide", "Speed", "0.95"],
+    ["slide", "Tens", "0.4889"],
+    ["slide", "Tens", "1"],
+    ["slide", "Far", "0.3"],
+    ["slide", "Float", "0.3"]
+  ],
+  "voiceover": [
+    ["adjust", "Volume", "up"],
+    ["adjust", "Speed", "up"],
+    ["adjust", "Speed", "down"],
+    ["adjust", "Heat", "up"],
+    ["adjust", "Tens", "up"]
+  ],
+  "frames": [
+    ["tap", "Next"]
+  ]
+}
