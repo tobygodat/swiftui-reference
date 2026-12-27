@@ -1,0 +1,189 @@
+{
+ "case": "ListEdits",
+ "scenario": "main",
+ "sourceSha256": "5d2f249c3b63228226fcc46b22fd771fc78eac7114787b1a8373ad6852eee92e",
+ "stepsSha256": "fe57ae9a3375c29df531d4fe7ad080bc77c153a79e2a5e7be05b12220e83b012",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T11:09:01Z", "seconds": 29.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52098371639", "commit": "08190b8f579c0e34aa0c5e0ea95db4cccdaa7fee", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "text", "label": "Log none", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Edit", "value": "", "enabled": true, "frame": [16, 220.67, 370, 40.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 261, 370, 52]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 313, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 365, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 417, 370, 52]},
+    {"kind": "text", "label": "Ed", "value": "", "enabled": true, "frame": [16, 469, 370, 52]},
+    {"kind": "text", "label": "Swipe", "value": "", "enabled": true, "frame": [16, 538.33, 370, 40.33]},
+    {"kind": "text", "label": "row x", "value": "", "enabled": true, "frame": [16, 578.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row y", "value": "", "enabled": true, "frame": [16, 630.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row z", "value": "", "enabled": true, "frame": [16, 682.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "plain", "value": "", "enabled": true, "frame": [16, 734.67, 370, 52], "actions": ["Star"]},
+    {"kind": "button", "label": "Move by code", "value": "", "enabled": true, "frame": [16, 821.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["action", "row x", "Trash"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "text", "label": "Log trash x", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Edit", "value": "", "enabled": true, "frame": [16, 220.67, 370, 40.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 261, 370, 52]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 313, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 365, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 417, 370, 52]},
+    {"kind": "text", "label": "Ed", "value": "", "enabled": true, "frame": [16, 469, 370, 52]},
+    {"kind": "text", "label": "Swipe", "value": "", "enabled": true, "frame": [16, 538.33, 370, 40.33]},
+    {"kind": "text", "label": "row x", "value": "", "enabled": true, "frame": [16, 578.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row y", "value": "", "enabled": true, "frame": [16, 630.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row z", "value": "", "enabled": true, "frame": [16, 682.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "plain", "value": "", "enabled": true, "frame": [16, 734.67, 370, 52], "actions": ["Star"]},
+    {"kind": "button", "label": "Move by code", "value": "", "enabled": true, "frame": [16, 821.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["action", "row y", "Flag"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "text", "label": "Log flag y", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Edit", "value": "", "enabled": true, "frame": [16, 220.67, 370, 40.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 261, 370, 52]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 313, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 365, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 417, 370, 52]},
+    {"kind": "text", "label": "Ed", "value": "", "enabled": true, "frame": [16, 469, 370, 52]},
+    {"kind": "text", "label": "Swipe", "value": "", "enabled": true, "frame": [16, 538.33, 370, 40.33]},
+    {"kind": "text", "label": "row x", "value": "", "enabled": true, "frame": [16, 578.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row y", "value": "", "enabled": true, "frame": [16, 630.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row z", "value": "", "enabled": true, "frame": [16, 682.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "plain", "value": "", "enabled": true, "frame": [16, 734.67, 370, 52], "actions": ["Star"]},
+    {"kind": "button", "label": "Move by code", "value": "", "enabled": true, "frame": [16, 821.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["action", "row z", "Pin"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "text", "label": "Log pin z", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Edit", "value": "", "enabled": true, "frame": [16, 220.67, 370, 40.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 261, 370, 52]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 313, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 365, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 417, 370, 52]},
+    {"kind": "text", "label": "Ed", "value": "", "enabled": true, "frame": [16, 469, 370, 52]},
+    {"kind": "text", "label": "Swipe", "value": "", "enabled": true, "frame": [16, 538.33, 370, 40.33]},
+    {"kind": "text", "label": "row x", "value": "", "enabled": true, "frame": [16, 578.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row y", "value": "", "enabled": true, "frame": [16, 630.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row z", "value": "", "enabled": true, "frame": [16, 682.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "plain", "value": "", "enabled": true, "frame": [16, 734.67, 370, 52], "actions": ["Star"]},
+    {"kind": "button", "label": "Move by code", "value": "", "enabled": true, "frame": [16, 821.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["action", "plain", "Star"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "text", "label": "Log icon", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Edit", "value": "", "enabled": true, "frame": [16, 220.67, 370, 40.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 261, 370, 52]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 313, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 365, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 417, 370, 52]},
+    {"kind": "text", "label": "Ed", "value": "", "enabled": true, "frame": [16, 469, 370, 52]},
+    {"kind": "text", "label": "Swipe", "value": "", "enabled": true, "frame": [16, 538.33, 370, 40.33]},
+    {"kind": "text", "label": "row x", "value": "", "enabled": true, "frame": [16, 578.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row y", "value": "", "enabled": true, "frame": [16, 630.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row z", "value": "", "enabled": true, "frame": [16, 682.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "plain", "value": "", "enabled": true, "frame": [16, 734.67, 370, 52], "actions": ["Star"]},
+    {"kind": "button", "label": "Move by code", "value": "", "enabled": true, "frame": [16, 821.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Move by code"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "text", "label": "Log icon", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Edit", "value": "", "enabled": true, "frame": [16, 220.67, 370, 40.33]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 261, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 313, 370, 52]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 365, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 417, 370, 52]},
+    {"kind": "text", "label": "Ed", "value": "", "enabled": true, "frame": [16, 469, 370, 52]},
+    {"kind": "text", "label": "Swipe", "value": "", "enabled": true, "frame": [16, 538.33, 370, 40.33]},
+    {"kind": "text", "label": "row x", "value": "", "enabled": true, "frame": [16, 578.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row y", "value": "", "enabled": true, "frame": [16, 630.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row z", "value": "", "enabled": true, "frame": [16, 682.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "plain", "value": "", "enabled": true, "frame": [16, 734.67, 370, 52], "actions": ["Star"]},
+    {"kind": "button", "label": "Move by code", "value": "", "enabled": true, "frame": [16, 821.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Edit"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "text", "label": "Log icon", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Edit", "value": "", "enabled": true, "frame": [16, 220.67, 370, 40.33]},
+    {"kind": "text", "label": "Remove, Bo", "value": "", "enabled": true, "frame": [16, 261, 370, 52]},
+    {"kind": "button", "label": "Reorder Bo", "value": "", "enabled": true, "frame": [340.5, 265, 27, 44]},
+    {"kind": "text", "label": "Remove, Di", "value": "", "enabled": true, "frame": [16, 313, 370, 52]},
+    {"kind": "text", "label": "Remove, Ada", "value": "", "enabled": true, "frame": [16, 365, 370, 52]},
+    {"kind": "button", "label": "Reorder Ada", "value": "", "enabled": true, "frame": [340.5, 369, 27, 44]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 417, 370, 52]},
+    {"kind": "button", "label": "Reorder Cy", "value": "", "enabled": true, "frame": [340.5, 421, 27, 44]},
+    {"kind": "text", "label": "Remove, Ed", "value": "", "enabled": true, "frame": [16, 469, 370, 52]},
+    {"kind": "button", "label": "Reorder Ed", "value": "", "enabled": true, "frame": [340.5, 473, 27, 44]},
+    {"kind": "text", "label": "Swipe", "value": "", "enabled": true, "frame": [16, 538.33, 370, 40.33]},
+    {"kind": "text", "label": "Remove, row x", "value": "", "enabled": true, "frame": [16, 578.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "Remove, row y", "value": "", "enabled": true, "frame": [16, 630.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "Remove, row z", "value": "", "enabled": true, "frame": [16, 682.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "plain", "value": "", "enabled": true, "frame": [16, 734.67, 370, 52], "actions": ["Star"]},
+    {"kind": "button", "label": "Move by code", "value": "", "enabled": true, "frame": [16, 821.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Done"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "text", "label": "Log icon", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "text", "label": "Edit", "value": "", "enabled": true, "frame": [16, 220.67, 370, 40.33]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 261, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 313, 370, 52]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 365, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 417, 370, 52]},
+    {"kind": "text", "label": "Ed", "value": "", "enabled": true, "frame": [16, 469, 370, 52]},
+    {"kind": "text", "label": "Swipe", "value": "", "enabled": true, "frame": [16, 538.33, 370, 40.33]},
+    {"kind": "text", "label": "row x", "value": "", "enabled": true, "frame": [16, 578.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row y", "value": "", "enabled": true, "frame": [16, 630.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "row z", "value": "", "enabled": true, "frame": [16, 682.67, 370, 52], "actions": ["Pin", "Flag", "Trash"]},
+    {"kind": "text", "label": "plain", "value": "", "enabled": true, "frame": [16, 734.67, 370, 52], "actions": ["Star"]},
+    {"kind": "button", "label": "Move by code", "value": "", "enabled": true, "frame": [16, 821.67, 370, 52]}
+   ]
+  }
+ ]
+}
