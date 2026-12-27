@@ -1,0 +1,18 @@
+{
+  "main": [
+    ["tap", "Look"],
+    ["tap", "Focus"],
+    ["tap", "Look"],
+    ["tap", "Unfocus"],
+    ["tap", "Next"],
+    ["tap", "Look"],
+    ["tap", "Focus"],
+    ["tap", "Look"],
+    ["tap", "Unfocus"],
+    ["tap", "Next"],
+    ["tap", "Look"],
+    ["tap", "Focus"],
+    ["tap", "Look"],
+    ["tap", "Unfocus"]
+  ]
+}
