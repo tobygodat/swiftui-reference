@@ -42,13 +42,16 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 
 | Step | What it does |
 | --- | --- |
-| `["tap", "Add"]` | Presses the button or switches the toggle with that label |
-| `["enter", "Street", "Avenue"]` | Replaces the text of the field with that placeholder |
+| `["tap", "Add"]` | Presses the button or link, or switches the toggle, with that label |
+| `["enter", "Street", "Avenue"]` | Replaces the text of the field with that placeholder, or the text editor with that label |
 | `["expect", "2 prints"]` | Fails unless the text is on the screen |
 | `["absent", "2 prints"]` | Fails if the text is on the screen |
 | `["value", "Open", "on"]` | Fails unless the toggle or field has that value |
 | `["scroll", "300"]` | Moves the first scroll view that can scroll by that many points, within its limits |
 | `["action", "Row", "Delete"]` | Runs that accessibility action of the element, which is how VoiceOver reaches swipe actions |
+| `["slide", "Speed", "0.7"]` | Moves the slider with that label to that part of its track, 0 to 1, with the events of a finger |
+| `["adjust", "Speed", "up"]` | Raises or lowers (`"down"`) a slider as VoiceOver does, or steps a stepper once |
+| `["pick", "Day", "1790300000"]` | Sets the date picker in the row of that label to that second since 1970 |
 | `["select", "Row"]` | Selects the list row that holds the element, or deselects it where several can be selected |
 
 Use `print` to record events, counts and values. Start a line with `~` when Apple does not keep a fixed order: neighbouring `~` lines are sorted before they are saved or compared. Apple sometimes evaluates a `body` that it skips in another run. For a case about that, record it several times and join the runs with `python3 merge.py recordings run1 run2 run3`: lines only some runs printed go in `sometimes`, and a comparison accepts them or their absence. Otherwise print only the first evaluation, as `ListRows` does.

@@ -1,0 +1,69 @@
+{
+ "case": "EditorForms",
+ "scenario": "main",
+ "sourceSha256": "4ba8cf3588267a9508559f8cecbbac3de22c21729c3c2b0eaf498e345747955b",
+ "stepsSha256": "29216526eb9cd7d75ac8fa1a1853abe21a9e4188af2674a720edee72d0d7b131",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:43:40Z", "seconds": 21.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52146111624", "commit": "7d525b1f706dc47eecef6f7ffdd383ef28ed2b91", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Lines 2", "value": "", "enabled": true, "frame": [173.67, 62, 54.67, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "First line\nSecond line", "enabled": true, "frame": [0, 94.33, 402, 120]},
+    {"kind": "element", "label": "Empty", "value": "", "enabled": true, "frame": [101, 226.33, 200, 60]},
+    {"kind": "element", "label": "Constant", "value": "Fixed", "enabled": true, "frame": [0, 298.33, 402, 421]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 787.33, 43.33, 20.33]},
+    {"kind": "text", "label": "Empty holds ", "value": "", "enabled": true, "frame": [151.5, 819.67, 99, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["enter", "Notes", "a\nb\nc"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Lines 3", "value": "", "enabled": true, "frame": [173.5, 62, 55, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "a\nb\nc", "enabled": true, "frame": [0, 94.33, 402, 120]},
+    {"kind": "element", "label": "Empty", "value": "", "enabled": true, "frame": [101, 226.33, 200, 60]},
+    {"kind": "element", "label": "Constant", "value": "Fixed", "enabled": true, "frame": [0, 298.33, 402, 399]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 787.33, 43.33, 20.33]},
+    {"kind": "text", "label": "Empty holds ", "value": "", "enabled": true, "frame": [151.5, 819.67, 99, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["enter", "Empty", "typed"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Lines 3", "value": "", "enabled": true, "frame": [173.5, 62, 55, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "a\nb\nc", "enabled": true, "frame": [0, 94.33, 402, 120]},
+    {"kind": "element", "label": "Empty", "value": "typed", "enabled": true, "frame": [101, 226.33, 200, 60]},
+    {"kind": "element", "label": "Constant", "value": "Fixed", "enabled": true, "frame": [0, 298.33, 402, 399]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 787.33, 43.33, 20.33]},
+    {"kind": "text", "label": "Empty holds typed", "value": "", "enabled": true, "frame": [129.67, 819.67, 142.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Reset"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Lines 1", "value": "", "enabled": true, "frame": [174.83, 62, 52.33, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "One", "enabled": true, "frame": [0, 94.33, 402, 120]},
+    {"kind": "element", "label": "Empty", "value": "typed", "enabled": true, "frame": [101, 226.33, 200, 60]},
+    {"kind": "element", "label": "Constant", "value": "Fixed", "enabled": true, "frame": [0, 298.33, 402, 422.67]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 787.33, 43.33, 20.33]},
+    {"kind": "text", "label": "Empty holds typed", "value": "", "enabled": true, "frame": [129.67, 819.67, 142.67, 20.33]}
+   ]
+  }
+ ]
+}

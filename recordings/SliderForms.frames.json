@@ -1,0 +1,57 @@
+{
+ "case": "SliderForms",
+ "scenario": "frames",
+ "sourceSha256": "e7506b877f2250f71fed7a19e34a28a468f9f93424f0d1e945919b3ee67e45fb",
+ "stepsSha256": "083898d66d3eaee95ce2ce71619dcdab23c19b6c724e95fdd8af8fed1359a379",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:46:30Z", "seconds": 28.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52146161289", "commit": "0a9cccad420ce9ea8801efcf4c421d53819b80d0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.250000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "25%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 40.000000", "value": "", "enabled": true, "frame": [126.67, 322.5, 148.67, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "40", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 3.400000", "value": "", "enabled": true, "frame": [128.67, 397.83, 144.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "3.4", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 0.000000", "value": "", "enabled": true, "frame": [143.17, 473.17, 115.67, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "5", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 12.000000", "value": "", "enabled": true, "frame": [127.83, 548.5, 146.33, 20.33]},
+    {"kind": "element", "label": "Far", "value": "10", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 296, 35.67, 20.33]},
+    {"kind": "text", "label": "0", "value": "", "enabled": true, "frame": [0, 333.5, 10.33, 20.33]},
+    {"kind": "element", "label": "c labels", "value": "", "enabled": true, "frame": [0, 328.33, 402, 31]},
+    {"kind": "element", "label": "Labels", "value": "40", "enabled": true, "frame": [18.33, 328.33, 354.67, 31]},
+    {"kind": "text", "label": "80", "value": "", "enabled": true, "frame": [381, 333.5, 21, 20.33]},
+    {"kind": "element", "label": "d narrow", "value": "", "enabled": true, "frame": [141, 371.33, 120, 31]},
+    {"kind": "element", "label": "e ideal", "value": "", "enabled": true, "frame": [201, 414.17, 0, 31]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [0, 462.5, 32.67, 20.33]},
+    {"kind": "element", "label": "f in a row", "value": "", "enabled": true, "frame": [40.67, 457.33, 361.33, 31]},
+    {"kind": "element", "label": "g off", "value": "", "enabled": true, "frame": [0, 500.33, 402, 31]},
+    {"kind": "element", "label": "h padded", "value": "", "enabled": true, "frame": [0, 543.33, 402, 63]}
+   ]
+  }
+ ]
+}

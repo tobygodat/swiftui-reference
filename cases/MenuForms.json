@@ -1,0 +1,15 @@
+{
+  "closed": [
+    ["expect", "Last none"]
+  ],
+  "add": [
+    ["tap", "Add"]
+  ],
+  "options": [
+    ["tap", "Options"]
+  ],
+  "primary": [
+    ["tap", "Quick"],
+    ["expect", "Last quick"]
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "main": [
+    ["enter", "Notes", "a\nb\nc"],
+    ["enter", "Empty", "typed"],
+    ["tap", "Reset"]
+  ]
+}

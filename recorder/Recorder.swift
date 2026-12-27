@@ -120,6 +120,19 @@ struct Node: Equatable {
                        y: max(0, scroll.contentSize.height + inset.top + inset.bottom - scroll.bounds.height))
     }
 
+    func shown<Kind: UIView>(_ kind: Kind.Type, in view: UIView) -> [Kind] {
+        if view.isHidden || view.alpha == 0 { return [] }
+        if let found = view as? Kind { return [found] }
+        return view.subviews.flatMap { shown(kind, in: $0) }
+    }
+
+    /// The control whose middle is nearest the middle of the element, in the same row.
+    func control<Kind: UIView>(_ kind: Kind.Type, beside node: Node) -> Kind? {
+        shown(kind, in: window).map { ($0, $0.convert($0.bounds, to: window)) }
+            .filter { abs($0.1.midY - node.frame.midY) < max($0.1.height, node.frame.height) / 2 }
+            .min { abs($0.1.midY - node.frame.midY) < abs($1.1.midY - node.frame.midY) }?.0
+    }
+
     func select(_ path: IndexPath, in list: UICollectionView) {
         let several = list.isEditing ? list.allowsMultipleSelectionDuringEditing : list.allowsMultipleSelection
         guard list.isEditing ? list.allowsSelectionDuringEditing : list.allowsSelection,
@@ -142,13 +155,21 @@ struct Node: Equatable {
         list.delegate?.collectionView?(list, didSelectItemAt: path)
     }
 
+    /// iOS sometimes adds the two buttons of a stepper to accessibility after the rest of the screen.
+    func steppersReady(_ nodes: [Node]) -> Bool {
+        shown(UIStepper.self, in: window).allSatisfy { stepper in
+            let frame = stepper.convert(stepper.bounds, to: window)
+            return nodes.contains { $0.kind == "button" && $0.frame.intersects(frame) }
+        }
+    }
+
     func settle() async {
         try? await Task.sleep(for: .seconds(0.7))
         var last = autoreleasepool { nodes() }, same = 0
         for _ in 0..<40 {
             try? await Task.sleep(for: .seconds(0.1))
             let now = autoreleasepool { nodes() }
-            same = now == last ? same + 1 : 0
+            same = now == last && steppersReady(now) ? same + 1 : 0
             if same == 10 { return }
             last = now
         }
@@ -173,7 +194,7 @@ struct Node: Equatable {
     func perform(_ command: [String]) -> String? {
         autoreleasepool {
             let all = nodes(), shown = all.map { $0.kind == "field" && $0.value != "" ? $0.value : $0.label }
-            guard command.count == (["value", "enter", "action"].contains(command[0]) ? 3 : 2) else { return "Malformed step" }
+            guard command.count == (["value", "enter", "action", "slide", "adjust", "pick"].contains(command[0]) ? 3 : 2) else { return "Malformed step" }
             switch command[0] {
             case "expect":
                 return shown.contains(command[1]) ? nil : "Expected \"\(command[1])\", screen shows \(shown)"
@@ -184,7 +205,8 @@ struct Node: Equatable {
                 guard hits.count == 1 else { return "\(hits.count) controls named \(command[1])" }
                 return hits[0].value == command[2] ? nil : "Expected \"\(command[2])\", got \"\(hits[0].value)\""
             case "tap":
-                let hits = all.filter { $0.label == command[1] && $0.enabled && ["button", "toggle"].contains($0.kind) }
+                let hits = all.filter { $0.label == command[1] && $0.enabled
+                    && (["button", "toggle"].contains($0.kind) || $0.object?.accessibilityTraits.contains(.link) == true) }
                 guard hits.count == 1 else { return "\(hits.count) enabled controls named \(command[1])" }
                 if let control = hits[0].object as? UISwitch {
                     control.setOn(!control.isOn, animated: false)
@@ -217,6 +239,14 @@ struct Node: Equatable {
                 }
                 return "Activation refused by \(command[1]), \(type(of: hits[0].object!))"
             case "enter":
+                let editors = all.filter { $0.kind != "field" && $0.label == command[1] }
+                if editors.count == 1, let editor = editors[0].object as? UITextView ?? control(UITextView.self, beside: editors[0]) {
+                    editor.becomeFirstResponder()
+                    editor.selectAll(nil)
+                    editor.insertText(command[2])
+                    editor.resignFirstResponder()
+                    return nil
+                }
                 let hits = all.filter { $0.kind == "field" && $0.label == command[1] }
                 guard hits.count == 1, let field = hits[0].object as? UITextField else {
                     return "\(hits.count) fields named \(command[1])"
@@ -259,6 +289,45 @@ struct Node: Equatable {
                     return "\(command[1]) is not in a list row"
                 }
                 select(path, in: list)
+                return nil
+            case "slide":
+                let hits = all.filter { $0.label == command[1] && $0.kind == "element" }
+                guard hits.count == 1, let value = Float(command[2]) else { return "\(hits.count) sliders named \(command[1])" }
+                guard let slider = hits[0].object as? UISlider ?? control(UISlider.self, beside: hits[0]) else {
+                    return "\(command[1]) is no UISlider but \(type(of: hits[0].object!))"
+                }
+                slider.sendActions(for: .touchDown)
+                slider.setValue(slider.minimumValue + value * (slider.maximumValue - slider.minimumValue), animated: false)
+                slider.sendActions(for: .valueChanged)
+                slider.sendActions(for: .touchUpInside)
+                return nil
+            case "adjust":
+                guard ["up", "down"].contains(command[2]) else { return "Malformed step" }
+                let up = command[2] == "up"
+                let hits = all.filter { $0.label == command[1] && $0.object?.accessibilityTraits.contains(.adjustable) == true }
+                if hits.isEmpty {
+                    let half = "\(command[1]), \(up ? "Increment" : "Decrement")"
+                    let halves = all.filter { $0.label == half && $0.enabled }
+                    guard halves.count == 1 else { return "\(halves.count) enabled controls named \(half)" }
+                    guard let stepper = control(UIStepper.self, beside: halves[0]) else { return "\(half) is in no UIStepper" }
+                    let next = stepper.value + (up ? stepper.stepValue : -stepper.stepValue)
+                    stepper.sendActions(for: .touchDown)
+                    if stepper.minimumValue...stepper.maximumValue ~= next {
+                        stepper.value = next
+                        stepper.sendActions(for: .valueChanged)
+                    }
+                    stepper.sendActions(for: .touchUpInside)
+                    return nil
+                }
+                guard hits.count == 1, let object = hits[0].object else { return "\(hits.count) adjustable elements named \(command[1])" }
+                if up { object.accessibilityIncrement() } else { object.accessibilityDecrement() }
+                return nil
+            case "pick":
+                let hits = all.filter { $0.label == command[1] }
+                guard hits.count == 1, let seconds = Double(command[2]) else { return "\(hits.count) elements named \(command[1])" }
+                guard let picker = control(UIDatePicker.self, beside: hits[0]) else { return "No date picker beside \(command[1])" }
+                picker.setDate(Date(timeIntervalSince1970: seconds), animated: false)
+                picker.sendActions(for: .valueChanged)
                 return nil
             default:
                 return "Unknown step \(command[0])"

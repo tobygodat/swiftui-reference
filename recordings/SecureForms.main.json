@@ -1,0 +1,119 @@
+{
+ "case": "SecureForms",
+ "scenario": "main",
+ "sourceSha256": "9ce4e8a467c2c4da05ba68fe12d3dba39f82a0169d256685979e5f91711a4488",
+ "stepsSha256": "855c1afd652133022ff552e2c58ed8a444b0629cc465b2349dc233e7bd9f343b",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:49:56Z", "seconds": 160.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52146111624", "commit": "7d525b1f706dc47eecef6f7ffdd383ef28ed2b91", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Has 0 characters", "value": "", "enabled": true, "frame": [136.17, 282.5, 129.67, 20.33]},
+    {"kind": "field", "label": "Password", "value": "", "enabled": true, "frame": [0, 315, 402, 21]},
+    {"kind": "field", "label": "Saved", "value": "abc", "enabled": true, "frame": [0, 348, 402, 34]},
+    {"kind": "field", "label": "Prompted", "value": "", "enabled": true, "frame": [0, 394, 402, 21]},
+    {"kind": "field", "label": "Labelled", "value": "", "enabled": true, "frame": [0, 427, 402, 21]},
+    {"kind": "field", "label": "Token", "value": "", "enabled": true, "frame": [0, 460, 402, 21]},
+    {"kind": "toggle", "label": "Show", "value": "off", "enabled": true, "frame": [0, 493, 402, 27.67]},
+    {"kind": "field", "label": "Plain prompt", "value": "abc", "enabled": true, "frame": [0, 532.67, 402, 22]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 566.67, 40, 20.33]},
+    {"kind": "text", "label": "Saved abc", "value": "", "enabled": true, "frame": [161.33, 599.17, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["enter", "Password", "secret"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Has 6 characters", "value": "", "enabled": true, "frame": [136, 283, 130, 20.33]},
+    {"kind": "field", "label": "Password", "value": "secret", "enabled": true, "frame": [0, 315.33, 402, 22]},
+    {"kind": "field", "label": "Saved", "value": "abc", "enabled": true, "frame": [0, 349.33, 402, 34]},
+    {"kind": "field", "label": "Prompted", "value": "secret", "enabled": true, "frame": [0, 395.33, 402, 20.33]},
+    {"kind": "field", "label": "Labelled", "value": "secret", "enabled": true, "frame": [0, 427.67, 402, 20.33]},
+    {"kind": "field", "label": "Token", "value": "secret", "enabled": true, "frame": [0, 460, 402, 20.33]},
+    {"kind": "toggle", "label": "Show", "value": "off", "enabled": true, "frame": [0, 492.33, 402, 28]},
+    {"kind": "field", "label": "Plain prompt", "value": "abc", "enabled": true, "frame": [0, 532.33, 402, 22]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 566.33, 40, 20.33]},
+    {"kind": "text", "label": "Saved abc", "value": "", "enabled": true, "frame": [161.33, 598.67, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Show"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Has 6 characters", "value": "", "enabled": true, "frame": [136, 282.17, 130, 20.33]},
+    {"kind": "field", "label": "Password", "value": "secret", "enabled": true, "frame": [0, 314.67, 402, 22]},
+    {"kind": "field", "label": "Saved", "value": "abc", "enabled": true, "frame": [0, 348.67, 402, 34]},
+    {"kind": "field", "label": "Prompted", "value": "secret", "enabled": true, "frame": [0, 394.67, 402, 20.33]},
+    {"kind": "field", "label": "Labelled", "value": "secret", "enabled": true, "frame": [0, 427, 402, 20.33]},
+    {"kind": "field", "label": "Token", "value": "secret", "enabled": true, "frame": [0, 459.33, 402, 22]},
+    {"kind": "toggle", "label": "Show", "value": "on", "enabled": true, "frame": [0, 493.33, 402, 27.67]},
+    {"kind": "field", "label": "Plain prompt", "value": "abc", "enabled": true, "frame": [0, 533, 402, 22]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 567, 40, 20.67]},
+    {"kind": "text", "label": "Saved abc", "value": "", "enabled": true, "frame": [161.33, 599.5, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Show"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Has 6 characters", "value": "", "enabled": true, "frame": [136, 283, 130, 20.33]},
+    {"kind": "field", "label": "Password", "value": "secret", "enabled": true, "frame": [0, 315.33, 402, 22]},
+    {"kind": "field", "label": "Saved", "value": "abc", "enabled": true, "frame": [0, 349.33, 402, 34]},
+    {"kind": "field", "label": "Prompted", "value": "secret", "enabled": true, "frame": [0, 395.33, 402, 20.33]},
+    {"kind": "field", "label": "Labelled", "value": "secret", "enabled": true, "frame": [0, 427.67, 402, 20.33]},
+    {"kind": "field", "label": "Token", "value": "secret", "enabled": true, "frame": [0, 460, 402, 20.33]},
+    {"kind": "toggle", "label": "Show", "value": "off", "enabled": true, "frame": [0, 492.33, 402, 28]},
+    {"kind": "field", "label": "Plain prompt", "value": "abc", "enabled": true, "frame": [0, 532.33, 402, 22]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 566.33, 40, 20.33]},
+    {"kind": "text", "label": "Saved abc", "value": "", "enabled": true, "frame": [161.33, 598.67, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Clear"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Has 0 characters", "value": "", "enabled": true, "frame": [136.17, 282.5, 129.67, 20.33]},
+    {"kind": "field", "label": "Password", "value": "", "enabled": true, "frame": [0, 315, 402, 21]},
+    {"kind": "field", "label": "Saved", "value": "abc", "enabled": true, "frame": [0, 348, 402, 34]},
+    {"kind": "field", "label": "Prompted", "value": "", "enabled": true, "frame": [0, 394, 402, 21]},
+    {"kind": "field", "label": "Labelled", "value": "", "enabled": true, "frame": [0, 427, 402, 21]},
+    {"kind": "field", "label": "Token", "value": "", "enabled": true, "frame": [0, 460, 402, 21]},
+    {"kind": "toggle", "label": "Show", "value": "off", "enabled": true, "frame": [0, 493, 402, 27.67]},
+    {"kind": "field", "label": "Plain prompt", "value": "abc", "enabled": true, "frame": [0, 532.67, 402, 22]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 566.67, 40, 20.33]},
+    {"kind": "text", "label": "Saved abc", "value": "", "enabled": true, "frame": [161.33, 599.17, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["enter", "Saved", "x y"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Has 0 characters", "value": "", "enabled": true, "frame": [136.17, 282.5, 129.67, 20.33]},
+    {"kind": "field", "label": "Password", "value": "", "enabled": true, "frame": [0, 315, 402, 21]},
+    {"kind": "field", "label": "Saved", "value": "x y", "enabled": true, "frame": [0, 348, 402, 34]},
+    {"kind": "field", "label": "Prompted", "value": "", "enabled": true, "frame": [0, 394, 402, 21]},
+    {"kind": "field", "label": "Labelled", "value": "", "enabled": true, "frame": [0, 427, 402, 21]},
+    {"kind": "field", "label": "Token", "value": "", "enabled": true, "frame": [0, 460, 402, 21]},
+    {"kind": "toggle", "label": "Show", "value": "off", "enabled": true, "frame": [0, 493, 402, 27.67]},
+    {"kind": "field", "label": "Plain prompt", "value": "x y", "enabled": true, "frame": [0, 532.67, 402, 22]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 566.67, 40, 20.33]},
+    {"kind": "text", "label": "Saved x y", "value": "", "enabled": true, "frame": [164.5, 599.17, 73, 20.33]}
+   ]
+  }
+ ]
+}

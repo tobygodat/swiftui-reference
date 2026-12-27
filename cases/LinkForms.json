@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Site"],
+    ["tap", "Guide"],
+    ["tap", "Mail, a@example.com"],
+    ["tap", "Styled"],
+    ["tap", "Inner"]
+  ]
+}

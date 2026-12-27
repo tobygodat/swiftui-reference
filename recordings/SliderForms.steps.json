@@ -1,0 +1,227 @@
+{
+ "case": "SliderForms",
+ "scenario": "steps",
+ "sourceSha256": "e7506b877f2250f71fed7a19e34a28a468f9f93424f0d1e945919b3ee67e45fb",
+ "stepsSha256": "083898d66d3eaee95ce2ce71619dcdab23c19b6c724e95fdd8af8fed1359a379",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:45:36Z", "seconds": 30.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52146161289", "commit": "0a9cccad420ce9ea8801efcf4c421d53819b80d0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.250000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "25%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 40.000000", "value": "", "enabled": true, "frame": [126.67, 322.5, 148.67, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "40", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 3.400000", "value": "", "enabled": true, "frame": [128.67, 397.83, 144.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "3.4", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 0.000000", "value": "", "enabled": true, "frame": [143.17, 473.17, 115.67, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "5", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 12.000000", "value": "", "enabled": true, "frame": [127.83, 548.5, 146.33, 20.33]},
+    {"kind": "element", "label": "Far", "value": "10", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["slide", "Volume", "0.5"],
+   "printed": [
+    "plain editing true at 0.25",
+    "plain editing false at 0.5",
+    "plain 0.25 to 0.5"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.500000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "50%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 40.000000", "value": "", "enabled": true, "frame": [126.67, 322.5, 148.67, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "40", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 3.400000", "value": "", "enabled": true, "frame": [128.67, 397.83, 144.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "3.4", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 0.000000", "value": "", "enabled": true, "frame": [143.17, 473.17, 115.67, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "5", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 12.000000", "value": "", "enabled": true, "frame": [127.83, 548.5, 146.33, 20.33]},
+    {"kind": "element", "label": "Far", "value": "10", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["slide", "Heat", "0.4125"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.500000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "50%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 33.000000", "value": "", "enabled": true, "frame": [126.83, 322.5, 148.33, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "33", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 3.400000", "value": "", "enabled": true, "frame": [128.67, 397.83, 144.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "3.4", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 0.000000", "value": "", "enabled": true, "frame": [143.17, 473.17, 115.67, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "5", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 12.000000", "value": "", "enabled": true, "frame": [127.83, 548.5, 146.33, 20.33]},
+    {"kind": "element", "label": "Far", "value": "10", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["slide", "Speed", "0.7"],
+   "printed": [
+    "stepped editing true",
+    "stepped editing false",
+    "stepped 3.4 to 6.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.500000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "50%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 33.000000", "value": "", "enabled": true, "frame": [126.83, 322.5, 148.33, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "33", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 6.000000", "value": "", "enabled": true, "frame": [128.83, 397.83, 144.33, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "6", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 0.000000", "value": "", "enabled": true, "frame": [143.17, 473.17, 115.67, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "5", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 12.000000", "value": "", "enabled": true, "frame": [127.83, 548.5, 146.33, 20.33]},
+    {"kind": "element", "label": "Far", "value": "10", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["slide", "Speed", "0.95"],
+   "printed": [
+    "stepped editing true",
+    "stepped editing false",
+    "stepped 6.0 to 10.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.500000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "50%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 33.000000", "value": "", "enabled": true, "frame": [126.83, 322.5, 148.33, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "33", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 10.000000", "value": "", "enabled": true, "frame": [125.17, 397.83, 151.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "10", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 0.000000", "value": "", "enabled": true, "frame": [143.17, 473.17, 115.67, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "5", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 12.000000", "value": "", "enabled": true, "frame": [127.83, 548.5, 146.33, 20.33]},
+    {"kind": "element", "label": "Far", "value": "10", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["slide", "Tens", "0.4889"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.500000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "50%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 33.000000", "value": "", "enabled": true, "frame": [126.83, 322.5, 148.33, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "33", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 10.000000", "value": "", "enabled": true, "frame": [125.17, 397.83, 151.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "10", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 25.000000", "value": "", "enabled": true, "frame": [138.33, 473.17, 125.33, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "25", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 12.000000", "value": "", "enabled": true, "frame": [127.83, 548.5, 146.33, 20.33]},
+    {"kind": "element", "label": "Far", "value": "10", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["slide", "Tens", "1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.500000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "50%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 33.000000", "value": "", "enabled": true, "frame": [126.83, 322.5, 148.33, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "33", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 10.000000", "value": "", "enabled": true, "frame": [125.17, 397.83, 151.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "10", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 45.000000", "value": "", "enabled": true, "frame": [138, 473.17, 126, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "45", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 12.000000", "value": "", "enabled": true, "frame": [127.83, 548.5, 146.33, 20.33]},
+    {"kind": "element", "label": "Far", "value": "10", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["slide", "Far", "0.3"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.500000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "50%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 33.000000", "value": "", "enabled": true, "frame": [126.83, 322.5, 148.33, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "33", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 10.000000", "value": "", "enabled": true, "frame": [125.17, 397.83, 151.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "10", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 45.000000", "value": "", "enabled": true, "frame": [138, 473.17, 126, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "45", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 3.000000", "value": "", "enabled": true, "frame": [131.5, 548.5, 139, 20.33]},
+    {"kind": "element", "label": "Far", "value": "3", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.500000", "value": "", "enabled": true, "frame": [142.5, 623.83, 117, 20.33]},
+    {"kind": "element", "label": "Float", "value": "50%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["slide", "Float", "0.3"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 215, 35.67, 20.33]},
+    {"kind": "text", "label": "Plain 0.500000", "value": "", "enabled": true, "frame": [143, 247.17, 116, 20.33]},
+    {"kind": "element", "label": "Volume", "value": "50%", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [0, 279.67, 402, 31]},
+    {"kind": "text", "label": "Ranged 33.000000", "value": "", "enabled": true, "frame": [126.83, 322.5, 148.33, 20.33]},
+    {"kind": "element", "label": "Heat", "value": "33", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "element", "label": "b ranged", "value": "", "enabled": true, "frame": [0, 355, 402, 31]},
+    {"kind": "text", "label": "Stepped 10.000000", "value": "", "enabled": true, "frame": [125.17, 397.83, 151.67, 20.33]},
+    {"kind": "element", "label": "Speed", "value": "10", "enabled": true, "frame": [0, 430.33, 402, 31]},
+    {"kind": "text", "label": "Tens 45.000000", "value": "", "enabled": true, "frame": [138, 473.17, 126, 20.33]},
+    {"kind": "element", "label": "Tens", "value": "45", "enabled": true, "frame": [0, 505.67, 402, 31]},
+    {"kind": "text", "label": "Outside 3.000000", "value": "", "enabled": true, "frame": [131.5, 548.5, 139, 20.33]},
+    {"kind": "element", "label": "Far", "value": "3", "enabled": true, "frame": [0, 581, 402, 31]},
+    {"kind": "text", "label": "Float 0.300000", "value": "", "enabled": true, "frame": [142.33, 623.83, 117.33, 20.33]},
+    {"kind": "element", "label": "Float", "value": "30%", "enabled": true, "frame": [0, 656.33, 402, 31]}
+   ]
+  }
+ ]
+}

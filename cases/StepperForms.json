@@ -1,0 +1,16 @@
+{
+  "main": [
+    ["adjust", "Plain", "up"],
+    ["adjust", "Ranged", "up"],
+    ["adjust", "Ranged", "up"],
+    ["adjust", "Stepped", "up"],
+    ["adjust", "Stepped", "up"],
+    ["adjust", "Stepped", "down"],
+    ["adjust", "Amount", "down"],
+    ["adjust", "Amount", "down"],
+    ["adjust", "Amount", "down"],
+    ["adjust", "Own", "up"],
+    ["adjust", "Own", "down"],
+    ["tap", "Next"]
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "main": [
+    ["pick", "Day", "1790300000"],
+    ["pick", "Time", "1790003600"],
+    ["pick", "Limited", "1789000000"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ],
+  "frames": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ]
+}

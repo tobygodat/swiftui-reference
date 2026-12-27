@@ -1,0 +1,103 @@
+{
+ "case": "LinkForms",
+ "scenario": "main",
+ "sourceSha256": "fd4621023ccc49e060076edc0688af78a1a857853a7f5d0126293b04be5fe296",
+ "stepsSha256": "c84e7abe698e3fec8c004d3ae4f470ae541cb2addc98be52ea026c98fa052a39",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:44:05Z", "seconds": 24.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52146111624", "commit": "7d525b1f706dc47eecef6f7ffdd383ef28ed2b91", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Opened nothing", "value": "", "enabled": true, "frame": [139.67, 328.67, 122.67, 20.33]},
+    {"kind": "element", "label": "Site", "value": "", "enabled": true, "frame": [139.67, 361, 29.33, 20.33]},
+    {"kind": "element", "label": "Guide", "value": "", "enabled": true, "frame": [139.67, 393.33, 75.67, 20.33]},
+    {"kind": "element", "label": "Mail, a@example.com", "value": "", "enabled": true, "frame": [139.67, 425.67, 92.67, 36.67]},
+    {"kind": "element", "label": "Off", "value": "", "enabled": false, "frame": [139.67, 474.33, 24.33, 20.33]},
+    {"kind": "element", "label": "Styled", "value": "", "enabled": true, "frame": [139.67, 506.67, 72.33, 34.33]},
+    {"kind": "element", "label": "Inner", "value": "", "enabled": true, "frame": [139.67, 553, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Site"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Opened 1 https://example.com/a", "value": "", "enabled": true, "frame": [78.33, 328.67, 245.33, 20.33]},
+    {"kind": "element", "label": "Site", "value": "", "enabled": true, "frame": [78.33, 361, 29.33, 20.33]},
+    {"kind": "element", "label": "Guide", "value": "", "enabled": true, "frame": [78.33, 393.33, 75.67, 20.33]},
+    {"kind": "element", "label": "Mail, a@example.com", "value": "", "enabled": true, "frame": [78.33, 425.67, 92.67, 36.67]},
+    {"kind": "element", "label": "Off", "value": "", "enabled": false, "frame": [78.33, 474.33, 24.33, 20.33]},
+    {"kind": "element", "label": "Styled", "value": "", "enabled": true, "frame": [78.33, 506.67, 72.33, 34.33]},
+    {"kind": "element", "label": "Inner", "value": "", "enabled": true, "frame": [78.33, 553, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Guide"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Opened 2 https://example.com/b", "value": "", "enabled": true, "frame": [76.5, 328.67, 249, 20.33]},
+    {"kind": "element", "label": "Site", "value": "", "enabled": true, "frame": [76.67, 361, 29.33, 20.33]},
+    {"kind": "element", "label": "Guide", "value": "", "enabled": true, "frame": [76.67, 393.33, 75.67, 20.33]},
+    {"kind": "element", "label": "Mail, a@example.com", "value": "", "enabled": true, "frame": [76.67, 425.67, 92.33, 36.67]},
+    {"kind": "element", "label": "Off", "value": "", "enabled": false, "frame": [76.67, 474.33, 24.33, 20.33]},
+    {"kind": "element", "label": "Styled", "value": "", "enabled": true, "frame": [76.67, 506.67, 72, 34.33]},
+    {"kind": "element", "label": "Inner", "value": "", "enabled": true, "frame": [76.67, 553, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Mail, a@example.com"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Opened 3 mailto:a@example.com", "value": "", "enabled": true, "frame": [73, 328.67, 256, 20.33]},
+    {"kind": "element", "label": "Site", "value": "", "enabled": true, "frame": [73, 361, 29.33, 20.33]},
+    {"kind": "element", "label": "Guide", "value": "", "enabled": true, "frame": [73, 393.33, 75.67, 20.33]},
+    {"kind": "element", "label": "Mail, a@example.com", "value": "", "enabled": true, "frame": [73, 425.67, 92.67, 36.67]},
+    {"kind": "element", "label": "Off", "value": "", "enabled": false, "frame": [73, 474.33, 24.33, 20.33]},
+    {"kind": "element", "label": "Styled", "value": "", "enabled": true, "frame": [73, 506.67, 72.33, 34.33]},
+    {"kind": "element", "label": "Inner", "value": "", "enabled": true, "frame": [73, 553, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Styled"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Opened 4 https://example.com/a", "value": "", "enabled": true, "frame": [76.67, 328.67, 248.67, 20.33]},
+    {"kind": "element", "label": "Site", "value": "", "enabled": true, "frame": [76.67, 361, 29.33, 20.33]},
+    {"kind": "element", "label": "Guide", "value": "", "enabled": true, "frame": [76.67, 393.33, 75.67, 20.33]},
+    {"kind": "element", "label": "Mail, a@example.com", "value": "", "enabled": true, "frame": [76.67, 425.67, 92.67, 36.67]},
+    {"kind": "element", "label": "Off", "value": "", "enabled": false, "frame": [76.67, 474.33, 24.33, 20.33]},
+    {"kind": "element", "label": "Styled", "value": "", "enabled": true, "frame": [76.67, 506.67, 72.33, 34.33]},
+    {"kind": "element", "label": "Inner", "value": "", "enabled": true, "frame": [76.67, 553, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Inner"],
+   "printed": [
+    "inner https://example.com/a"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Opened 4 https://example.com/a", "value": "", "enabled": true, "frame": [76.67, 328.67, 248.67, 20.33]},
+    {"kind": "element", "label": "Site", "value": "", "enabled": true, "frame": [76.67, 361, 29.33, 20.33]},
+    {"kind": "element", "label": "Guide", "value": "", "enabled": true, "frame": [76.67, 393.33, 75.67, 20.33]},
+    {"kind": "element", "label": "Mail, a@example.com", "value": "", "enabled": true, "frame": [76.67, 425.67, 92.67, 36.67]},
+    {"kind": "element", "label": "Off", "value": "", "enabled": false, "frame": [76.67, 474.33, 24.33, 20.33]},
+    {"kind": "element", "label": "Styled", "value": "", "enabled": true, "frame": [76.67, 506.67, 72.33, 34.33]},
+    {"kind": "element", "label": "Inner", "value": "", "enabled": true, "frame": [76.67, 553, 38.67, 20.33]}
+   ]
+  }
+ ]
+}
