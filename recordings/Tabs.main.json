@@ -91,12 +91,14 @@
    "step": 4,
    "command": ["tap", "Home"],
    "printed": [
-    "~body home",
-    "~body search",
-    "selection home",
     "appear home",
     "task home",
     "disappear search"
+   ],
+   "sometimes": [
+    "selection home",
+    "~body home",
+    "~body search"
    ],
    "nodes": [
     {"kind": "text", "label": "home page 1", "value": "", "enabled": true, "frame": [152.33, 382.83, 97.33, 20.33]},

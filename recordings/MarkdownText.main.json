@@ -1,0 +1,81 @@
+{
+ "case": "MarkdownText",
+ "scenario": "main",
+ "sourceSha256": "48bca4f2a55b8c5fdc767e6f6c7dc576f3d6ce1cffcde491c84eb1963ba4ca70",
+ "stepsSha256": "a44190c87390934319d6034781f5c2fff54b099a80d6be29a752f23398b68376",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T15:37:21Z", "seconds": 36.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52130313482", "commit": "283e9ed0dcc92f021772de45f7bcec8cd92e35e0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [131, 320.33, 35.67, 20.33]},
+    {"kind": "text", "label": "55°", "value": "", "enabled": true, "frame": [130.83, 344.67, 28, 20.33]},
+    {"kind": "text", "label": "a & b", "value": "", "enabled": true, "frame": [130.83, 369, 39.33, 20.33]},
+    {"kind": "text", "label": "bold and slanted", "value": "", "enabled": true, "frame": [130.83, 393.33, 128, 20.33]},
+    {"kind": "text", "label": "code", "value": "", "enabled": true, "frame": [130.83, 417.67, 42.33, 20.33]},
+    {"kind": "text", "label": "gone", "value": "", "enabled": true, "frame": [130.83, 442, 38.33, 20.33]},
+    {"kind": "text", "label": "link", "value": "", "enabled": true, "frame": [130.83, 466.33, 26, 20.33]},
+    {"kind": "text", "label": "1. one\n2. two", "value": "", "enabled": true, "frame": [130.83, 490.67, 46.33, 42.33]},
+    {"kind": "text", "label": "2 * 3 * 4", "value": "", "enabled": true, "frame": [130.83, 537, 63.33, 20.33]},
+    {"kind": "text", "label": "snake_case_name", "value": "", "enabled": true, "frame": [130.83, 561.33, 140.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [98.67, 320.33, 35.33, 20.33]},
+    {"kind": "text", "label": "55&deg;", "value": "", "enabled": true, "frame": [98.5, 344.67, 65.67, 20.33]},
+    {"kind": "text", "label": "a &amp; b", "value": "", "enabled": true, "frame": [98.5, 369, 77.33, 20.33]},
+    {"kind": "text", "label": "**bold** and *slanted*", "value": "", "enabled": true, "frame": [98.5, 393.33, 172, 20.33]},
+    {"kind": "text", "label": "`code`", "value": "", "enabled": true, "frame": [98.5, 417.67, 54.33, 20.33]},
+    {"kind": "text", "label": "~~gone~~", "value": "", "enabled": true, "frame": [98.5, 442, 79.67, 20.33]},
+    {"kind": "text", "label": "[link](https://example.com)", "value": "", "enabled": true, "frame": [98.5, 466.33, 205, 20.33]},
+    {"kind": "text", "label": "1. one\n2. two", "value": "", "enabled": true, "frame": [98.5, 490.67, 46.33, 42.33]},
+    {"kind": "text", "label": "2 * 3 * 4", "value": "", "enabled": true, "frame": [98.5, 537, 63.33, 20.33]},
+    {"kind": "text", "label": "snake_case_name", "value": "", "enabled": true, "frame": [98.5, 561.33, 140.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [98.67, 320.33, 35.33, 20.33]},
+    {"kind": "text", "label": "55&deg;", "value": "", "enabled": true, "frame": [98.5, 344.67, 65.67, 20.33]},
+    {"kind": "text", "label": "a &amp; b", "value": "", "enabled": true, "frame": [98.5, 369, 77.33, 20.33]},
+    {"kind": "text", "label": "**bold** and *slanted*", "value": "", "enabled": true, "frame": [98.5, 393.33, 172, 20.33]},
+    {"kind": "text", "label": "`code`", "value": "", "enabled": true, "frame": [98.5, 417.67, 54.33, 20.33]},
+    {"kind": "text", "label": "~~gone~~", "value": "", "enabled": true, "frame": [98.5, 442, 79.67, 20.33]},
+    {"kind": "text", "label": "[link](https://example.com)", "value": "", "enabled": true, "frame": [98.5, 466.33, 205, 20.33]},
+    {"kind": "text", "label": "1. one\n2. two", "value": "", "enabled": true, "frame": [98.5, 490.67, 46.33, 42.33]},
+    {"kind": "text", "label": "2 * 3 * 4", "value": "", "enabled": true, "frame": [98.5, 537, 63.33, 20.33]},
+    {"kind": "text", "label": "snake_case_name", "value": "", "enabled": true, "frame": [98.5, 561.33, 140.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [167, 379.67, 35.67, 20.33]},
+    {"kind": "text", "label": "a*b* °", "value": "", "enabled": true, "frame": [166.83, 403.84, 47.33, 20.33]},
+    {"kind": "button", "label": "Save °", "value": "", "enabled": true, "frame": [167, 428.33, 50.33, 20.33]},
+    {"kind": "text", "label": "Save", "value": "", "enabled": true, "frame": [168.67, 453.49, 66.5, 20.33]},
+    {"kind": "text", "label": "Save", "value": "", "enabled": true, "frame": [166.83, 477.83, 38.33, 20.33]},
+    {"kind": "text", "label": "Save", "value": "", "enabled": true, "frame": [166.83, 502.16, 37, 20.33]}
+   ]
+  }
+ ]
+}
