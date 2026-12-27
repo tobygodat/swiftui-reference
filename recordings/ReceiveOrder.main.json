@@ -1,0 +1,202 @@
+{
+ "case": "ReceiveOrder",
+ "scenario": "main",
+ "sourceSha256": "0a24ea3b6c7c5c873a796c66ef52d36a2f9aed71b0f9d8fc6f5c0739c6c49dd6",
+ "stepsSha256": "ff6fd24bae007ecd27163d1205d37602f6d2f49f57e3ddd19dc95d1ed66eb64d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T05:14:40Z", "seconds": 74.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52060545176", "commit": "a9631a8442e31a367de3c4c7195f7f61142ff8d1", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "body parent",
+    "body child",
+    "text received 0, property is 0",
+    "fixed Just 7",
+    "Just total 0",
+    "parent appeared",
+    "child received 10",
+    "child appeared",
+    "text appeared, before onReceive",
+    "text appeared, after onReceive"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last none, total 0", "value": "", "enabled": true, "frame": [135, 385, 132, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 407.33, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 429.67, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 452, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]},
+    {"kind": "text", "label": "Child", "value": "", "enabled": true, "frame": [181.5, 496.67, 39, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Count"],
+   "printed": [
+    "count",
+    "count ends",
+    "text received 1, property is 1",
+    "body parent",
+    "fixed Just 7",
+    "Just total 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last none, total 1", "value": "", "enabled": true, "frame": [136.33, 385, 129.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 407.33, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 429.67, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 452, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]},
+    {"kind": "text", "label": "Child", "value": "", "enabled": true, "frame": [181.5, 496.67, 39, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["expect", "Last none, total 1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last none, total 1", "value": "", "enabled": true, "frame": [136.33, 385, 129.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 407.33, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 429.67, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 452, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]},
+    {"kind": "text", "label": "Child", "value": "", "enabled": true, "frame": [181.5, 496.67, 39, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Event"],
+   "printed": [
+    "event",
+    "event ends",
+    "parent received a",
+    "parent received b",
+    "body parent",
+    "fixed Just 7",
+    "Just total 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last b, total 1", "value": "", "enabled": true, "frame": [150.33, 385, 101.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 407.33, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 429.67, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 452, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]},
+    {"kind": "text", "label": "Child", "value": "", "enabled": true, "frame": [181.5, 496.67, 39, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["expect", "Last b, total 1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last b, total 1", "value": "", "enabled": true, "frame": [150.33, 385, 101.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 407.33, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 429.67, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 452, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]},
+    {"kind": "text", "label": "Child", "value": "", "enabled": true, "frame": [181.5, 496.67, 39, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Current"],
+   "printed": [
+    "current",
+    "current ends",
+    "child received 11"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last b, total 1", "value": "", "enabled": true, "frame": [150.33, 385, 101.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 407.33, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 429.67, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 452, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]},
+    {"kind": "text", "label": "Child", "value": "", "enabled": true, "frame": [181.5, 496.67, 39, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Show or hide"],
+   "printed": [
+    "body parent",
+    "fixed Just 7",
+    "Just total 1",
+    "child disappeared"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last b, total 1", "value": "", "enabled": true, "frame": [150.33, 396.17, 101.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 418.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 441, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 463.33, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 485.67, 99, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["absent", "Child"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last b, total 1", "value": "", "enabled": true, "frame": [150.33, 396.17, 101.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 418.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 441, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 463.33, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 485.67, 99, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Current"],
+   "printed": [
+    "current",
+    "current ends"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last b, total 1", "value": "", "enabled": true, "frame": [150.33, 396.17, 101.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 418.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 441, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 463.33, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 485.67, 99, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Show or hide"],
+   "printed": [
+    "body parent",
+    "body child",
+    "fixed Just 7",
+    "Just total 1",
+    "child received 11",
+    "child appeared"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last b, total 1", "value": "", "enabled": true, "frame": [150.33, 385, 101.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 407.33, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 429.67, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 452, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]},
+    {"kind": "text", "label": "Child", "value": "", "enabled": true, "frame": [181.5, 496.67, 39, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["expect", "Child"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last b, total 1", "value": "", "enabled": true, "frame": [150.33, 385, 101.33, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 407.33, 46.33, 20.33]},
+    {"kind": "button", "label": "Event", "value": "", "enabled": true, "frame": [179.67, 429.67, 42.67, 20.33]},
+    {"kind": "button", "label": "Current", "value": "", "enabled": true, "frame": [172, 452, 58, 20.33]},
+    {"kind": "button", "label": "Show or hide", "value": "", "enabled": true, "frame": [151.67, 474.33, 99, 20.33]},
+    {"kind": "text", "label": "Child", "value": "", "enabled": true, "frame": [181.5, 496.67, 39, 20.33]}
+   ]
+  }
+ ]
+}
