@@ -11,8 +11,9 @@ struct Mark: View {
 
 struct Loader: View {
     @State private var text = "empty"
+    static var seen = Set<String>()
     var body: some View {
-        let _ = print("body loader \(text)")
+        let _ = Self.seen.insert(text).inserted ? print("first body loader \(text)") : ()
         Text("loader \(text)").onAppear { print("load"); text = "loaded" }
     }
 }

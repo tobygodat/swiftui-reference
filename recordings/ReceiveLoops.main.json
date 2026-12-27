@@ -1,0 +1,246 @@
+{
+ "case": "ReceiveLoops",
+ "scenario": "main",
+ "sourceSha256": "f6ef8360d8d01a57943bc7b1543b211c2a7c67a9438efa8f3d1ddaabf15e885f",
+ "stepsSha256": "67fd091ec021d00f8442dfc9cc7770226bf2a8f269b5d4a3f1ad646bb853c9c4",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T05:27:45Z", "seconds": 46.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52062017492", "commit": "c14226054079526aa20a9b5483dda458a963f9bd", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "body",
+    "number 0, property is 0",
+    "hidden 1",
+    "sequence 1",
+    "sequence 2",
+    "sequence 3",
+    "draft a1b2",
+    "body",
+    "hidden 2",
+    "sequence 1",
+    "sequence 2",
+    "sequence 3",
+    "draft 12"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Draft 12", "value": "", "enabled": true, "frame": [170.83, 362.67, 60.33, 20.33]},
+    {"kind": "text", "label": "Shown 0", "value": "", "enabled": true, "frame": [167.83, 385, 66.33, 20.33]},
+    {"kind": "text", "label": "Model 0, idle", "value": "", "enabled": true, "frame": [152.33, 407.33, 97.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["expect", "Draft 12"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Draft 12", "value": "", "enabled": true, "frame": [170.83, 362.67, 60.33, 20.33]},
+    {"kind": "text", "label": "Shown 0", "value": "", "enabled": true, "frame": [167.83, 385, 66.33, 20.33]},
+    {"kind": "text", "label": "Model 0, idle", "value": "", "enabled": true, "frame": [152.33, 407.33, 97.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Letters"],
+   "printed": [
+    "body",
+    "hidden 3",
+    "sequence 1",
+    "sequence 2",
+    "sequence 3",
+    "draft 9z8",
+    "body",
+    "hidden 4",
+    "sequence 1",
+    "sequence 2",
+    "sequence 3",
+    "draft 98"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 0", "value": "", "enabled": true, "frame": [167.83, 385, 66.33, 20.33]},
+    {"kind": "text", "label": "Model 0, idle", "value": "", "enabled": true, "frame": [152.33, 407.33, 97.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["expect", "Draft 98"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 0", "value": "", "enabled": true, "frame": [167.83, 385, 66.33, 20.33]},
+    {"kind": "text", "label": "Model 0, idle", "value": "", "enabled": true, "frame": [152.33, 407.33, 97.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Redraw"],
+   "printed": [
+    "redraw ends",
+    "body",
+    "hidden 5",
+    "sequence 1",
+    "sequence 2",
+    "sequence 3",
+    "draft 98"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 1", "value": "", "enabled": true, "frame": [169.33, 385, 63.33, 20.33]},
+    {"kind": "text", "label": "Model 0, idle", "value": "", "enabled": true, "frame": [152.33, 407.33, 97.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["expect", "Shown 1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 1", "value": "", "enabled": true, "frame": [169.33, 385, 63.33, 20.33]},
+    {"kind": "text", "label": "Model 0, idle", "value": "", "enabled": true, "frame": [152.33, 407.33, 97.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Number"],
+   "printed": [
+    "first set",
+    "number ends",
+    "will change, number is 6",
+    "number 5, property is 6",
+    "will change, number is 6",
+    "number 6, property is 6",
+    "body",
+    "hidden 6",
+    "sequence 1",
+    "sequence 2",
+    "sequence 3",
+    "draft 98"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 1", "value": "", "enabled": true, "frame": [169.33, 385, 63.33, 20.33]},
+    {"kind": "text", "label": "Model 6, idle", "value": "", "enabled": true, "frame": [152.33, 407.33, 97.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["expect", "Model 6, idle"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 1", "value": "", "enabled": true, "frame": [169.33, 385, 63.33, 20.33]},
+    {"kind": "text", "label": "Model 6, idle", "value": "", "enabled": true, "frame": [152.33, 407.33, 97.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Send"],
+   "printed": [
+    "send ends",
+    "sent 1 begins",
+    "sent 1 ends",
+    "sent 2 begins",
+    "sent 2 ends",
+    "sent 3 begins",
+    "sent 3 ends",
+    "body",
+    "hidden 7",
+    "sequence 1",
+    "sequence 2",
+    "sequence 3",
+    "draft 98"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 1", "value": "", "enabled": true, "frame": [169.33, 385, 63.33, 20.33]},
+    {"kind": "text", "label": "Model 6, sent", "value": "", "enabled": true, "frame": [149.33, 407.33, 103.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["expect", "Model 6, sent"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 1", "value": "", "enabled": true, "frame": [169.33, 385, 63.33, 20.33]},
+    {"kind": "text", "label": "Model 6, sent", "value": "", "enabled": true, "frame": [149.33, 407.33, 103.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Same"],
+   "printed": [
+    "same ends"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Draft 98", "value": "", "enabled": true, "frame": [169.17, 362.67, 63.67, 20.33]},
+    {"kind": "text", "label": "Shown 1", "value": "", "enabled": true, "frame": [169.33, 385, 63.33, 20.33]},
+    {"kind": "text", "label": "Model 6, sent", "value": "", "enabled": true, "frame": [149.33, 407.33, 103.33, 20.33]},
+    {"kind": "button", "label": "Letters", "value": "", "enabled": true, "frame": [174.33, 429.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Redraw", "value": "", "enabled": true, "frame": [172.33, 452, 57.33, 20.33]},
+    {"kind": "button", "label": "Number", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 496.67, 39.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 519, 43, 20.33]}
+   ]
+  }
+ ]
+}

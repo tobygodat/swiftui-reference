@@ -48,7 +48,7 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 | `["absent", "2 prints"]` | Fails if the text is on the screen |
 | `["value", "Open", "on"]` | Fails unless the toggle or field has that value |
 
-Use `print` to record events, counts and values. Start a line with `~` when Apple does not keep a fixed order: neighbouring `~` lines are sorted before they are saved or compared.
+Use `print` to record events, counts and values. Start a line with `~` when Apple does not keep a fixed order: neighbouring `~` lines are sorted before they are saved or compared. Apple sometimes evaluates a `body` more often than it needs to. If a count changes between runs, print only the first evaluation, as `ListRows` does.
 
 ## Read a recording
 
