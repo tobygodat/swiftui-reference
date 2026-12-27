@@ -1,0 +1,1 @@
+{"main": [["expect", "Draft 12"], ["tap", "Letters"], ["expect", "Draft 98"], ["tap", "Redraw"], ["expect", "Shown 1"], ["tap", "Number"], ["expect", "Model 6, idle"], ["tap", "Send"], ["expect", "Model 6, sent"], ["tap", "Same"]]}
