@@ -104,7 +104,7 @@ struct Node: Equatable {
             try? await Task.sleep(for: .seconds(0.1))
             let now = autoreleasepool { nodes() }
             same = now == last ? same + 1 : 0
-            if same == 3 { return }
+            if same == 10 { return }
             last = now
         }
     }

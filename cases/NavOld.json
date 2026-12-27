@@ -1,0 +1,16 @@
+{
+  "main": [
+    ["tap", "Lead"],
+    ["tap", "Trail"],
+    ["tap", "Active link"],
+    ["tap", "Dismiss"],
+    ["tap", "Activate"],
+    ["tap", "Back"],
+    ["tap", "One"],
+    ["tap", "Dismiss"],
+    ["tap", "Choose 2"],
+    ["tap", "Back"],
+    ["tap", "Plain"],
+    ["tap", "Back"]
+  ]
+}
