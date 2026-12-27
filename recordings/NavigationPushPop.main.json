@@ -12,7 +12,7 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T03:04:33Z", "seconds": 29.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T03:59:29Z", "seconds": 23.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52052488680", "commit": "738e310625229a9d6a0d7815cb4892abc16f35ef", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,
@@ -48,8 +48,7 @@
     "disappear root, path [1]"
    ],
    "nodes": [
-    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
-    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
     {"kind": "title", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 119.67, 135.33, 40.67]},
     {"kind": "text", "label": "Detail 1 count 0", "value": "", "enabled": true, "frame": [142, 460.33, 118, 20.33]},
     {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
@@ -62,8 +61,7 @@
    "command": ["tap", "Add"],
    "printed": [],
    "nodes": [
-    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
-    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
     {"kind": "title", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 119.67, 135.33, 40.67]},
     {"kind": "text", "label": "Detail 1 count 1", "value": "", "enabled": true, "frame": [143.5, 460.33, 115, 20.33]},
     {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
@@ -80,8 +78,7 @@
     "disappear 1, path [1, 1]"
    ],
    "nodes": [
-    {"kind": "button", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
-    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "button", "label": "Back", "value": "Screen 1", "enabled": true, "frame": [16, 62, 44, 44]},
     {"kind": "title", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 119.67, 135.33, 40.67]},
     {"kind": "text", "label": "Detail 1 count 0", "value": "", "enabled": true, "frame": [142, 460.33, 118, 20.33]},
     {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
@@ -114,8 +111,7 @@
     "disappear root, path [1]"
    ],
    "nodes": [
-    {"kind": "button", "label": "Home", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
-    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
     {"kind": "title", "label": "Screen 1", "value": "", "enabled": true, "frame": [16, 119.67, 135.33, 40.67]},
     {"kind": "text", "label": "Detail 1 count 0", "value": "", "enabled": true, "frame": [142, 460.33, 118, 20.33]},
     {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},
@@ -150,8 +146,7 @@
     "disappear root, path [1, 2, 3]"
    ],
    "nodes": [
-    {"kind": "button", "label": "Screen 2", "value": "", "enabled": true, "frame": [16, 62, 44, 44]},
-    {"kind": "button", "label": "Back", "value": "", "enabled": false, "frame": [16, 72.67, 44, 23]},
+    {"kind": "button", "label": "Back", "value": "Screen 2", "enabled": true, "frame": [16, 62, 44, 44]},
     {"kind": "title", "label": "Screen 3", "value": "", "enabled": true, "frame": [16, 119.67, 140.33, 40.67]},
     {"kind": "text", "label": "Detail 3 count 0", "value": "", "enabled": true, "frame": [140.67, 460.33, 120.67, 20.33]},
     {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 482.67, 30.67, 20.33]},

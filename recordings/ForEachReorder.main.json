@@ -12,7 +12,7 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T03:01:18Z", "seconds": 21.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52046969439", "commit": "4a43f35ec9f2edc3ea3f772e7c86eb10d24ddb98", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T03:56:34Z", "seconds": 23.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52052488680", "commit": "738e310625229a9d6a0d7815cb4892abc16f35ef", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,
