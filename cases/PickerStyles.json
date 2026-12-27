@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["touch", "Small"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ]
+}

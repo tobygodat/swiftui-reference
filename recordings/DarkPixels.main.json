@@ -12,7 +12,7 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T17:11:52Z", "seconds": 63.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52142095469", "commit": "88f0149efd7fe892aafc18e6931ca11f23d0fa30", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T21:41:41Z", "seconds": 75.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52174753471", "commit": "162b1f34d96b04e893dfebd4310da924062d52f1", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,
@@ -125,7 +125,7 @@
     {"kind": "field", "label": "", "value": "", "enabled": true, "frame": [101, 499.33, 200, 34]},
     {"kind": "button", "label": "Decrement", "value": "1", "enabled": true, "frame": [154, 613.33, 47, 32]},
     {"kind": "button", "label": "Increment", "value": "1", "enabled": true, "frame": [201, 613.33, 47, 32]},
-    {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [81, 651.33, 80, 32]},
+    {"kind": "button", "label": "  ", "value": "selected", "enabled": true, "frame": [81, 651.33, 80, 32]},
     {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [161, 651.33, 80, 32]},
     {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [241, 651.33, 80, 32]}
    ]
@@ -178,7 +178,7 @@
     {"kind": "field", "label": "", "value": "", "enabled": true, "frame": [101, 499.33, 200, 34]},
     {"kind": "button", "label": "Decrement", "value": "1", "enabled": true, "frame": [154, 613.33, 47, 32]},
     {"kind": "button", "label": "Increment", "value": "1", "enabled": true, "frame": [201, 613.33, 47, 32]},
-    {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [81, 651.33, 80, 32]},
+    {"kind": "button", "label": "  ", "value": "selected", "enabled": true, "frame": [81, 651.33, 80, 32]},
     {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [161, 651.33, 80, 32]},
     {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [241, 651.33, 80, 32]}
    ]
@@ -201,7 +201,7 @@
     {"kind": "field", "label": "", "value": "", "enabled": true, "frame": [101, 499.33, 200, 34]},
     {"kind": "button", "label": "Decrement", "value": "1", "enabled": true, "frame": [154, 613.33, 47, 32]},
     {"kind": "button", "label": "Increment", "value": "1", "enabled": true, "frame": [201, 613.33, 47, 32]},
-    {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [81, 651.33, 80, 32]},
+    {"kind": "button", "label": "  ", "value": "selected", "enabled": true, "frame": [81, 651.33, 80, 32]},
     {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [161, 651.33, 80, 32]},
     {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [241, 651.33, 80, 32]}
    ]
@@ -254,7 +254,7 @@
     {"kind": "field", "label": "", "value": "", "enabled": true, "frame": [101, 499.33, 200, 34]},
     {"kind": "button", "label": "Decrement", "value": "1", "enabled": true, "frame": [154, 613.33, 47, 32]},
     {"kind": "button", "label": "Increment", "value": "1", "enabled": true, "frame": [201, 613.33, 47, 32]},
-    {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [81, 651.33, 80, 32]},
+    {"kind": "button", "label": "  ", "value": "selected", "enabled": true, "frame": [81, 651.33, 80, 32]},
     {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [161, 651.33, 80, 32]},
     {"kind": "button", "label": "  ", "value": "", "enabled": true, "frame": [241, 651.33, 80, 32]}
    ]

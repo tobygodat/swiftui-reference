@@ -12,7 +12,7 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T11:53:02Z", "seconds": 53.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52102228673", "commit": "6bcddfb0441deaeef99286f552b651e61c46f939", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T21:42:15Z", "seconds": 34.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52174753471", "commit": "162b1f34d96b04e893dfebd4310da924062d52f1", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,
@@ -104,7 +104,7 @@
     {"kind": "text", "label": "Pickers", "value": "", "enabled": true, "frame": [16, 237.67, 370, 40.33]},
     {"kind": "button", "label": "Menu, One", "value": "", "enabled": true, "frame": [36, 287, 330, 34.33]},
     {"kind": "button", "label": "Link", "value": "One", "enabled": true, "frame": [16, 330, 370, 52]},
-    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [36, 397, 165, 32]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 397, 165, 32]},
     {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [201, 397, 165, 32]},
     {"kind": "text", "label": "Inline", "value": "", "enabled": true, "frame": [16, 460.33, 370, 40.33]},
     {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [16, 500.67, 370, 52]},

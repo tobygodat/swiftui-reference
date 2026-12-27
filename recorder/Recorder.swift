@@ -88,6 +88,18 @@ struct Node: Equatable {
                                   enabled: control.isEnabled, frame: frame, object: control))
             }
         }
+        for control in shown(UISegmentedControl.self, in: window) {
+            let frame = control.convert(control.bounds, to: window)
+            let segments = found.indices.filter { frame.contains(CGPoint(x: found[$0].frame.midX, y: found[$0].frame.midY)) }
+                .sorted { found[$0].frame.minX < found[$1].frame.minX }
+            if segments.count == control.numberOfSegments, segments.indices.contains(control.selectedSegmentIndex) {
+                found[segments[control.selectedSegmentIndex]].value = "selected"
+            }
+        }
+        for dots in shown(UIPageControl.self, in: window) where dots.numberOfPages > 0 {
+            found.append(Node(kind: "element", label: "page dots", value: "\(dots.currentPage + 1) of \(dots.numberOfPages)",
+                              enabled: dots.isEnabled, frame: dots.convert(dots.bounds, to: window), object: dots))
+        }
         for field in fields {
             found.append(Node(kind: "field", label: field.placeholder ?? "", value: field.text ?? "",
                               enabled: field.isEnabled, frame: field.convert(field.bounds, to: window), object: field))
