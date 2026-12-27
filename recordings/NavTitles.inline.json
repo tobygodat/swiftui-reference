@@ -1,0 +1,164 @@
+{
+ "case": "NavTitles",
+ "scenario": "inline",
+ "sourceSha256": "7d61da5b6c4f3cac855f4bdb454824c7bde295fde72d1aba21dfb97291cb4852",
+ "stepsSha256": "5b6d09a558dc32734d09451b3bd1833f5538036d046f10c06a5ddf9adc5bd83e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T10:46:25Z", "seconds": 26.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52095461453", "commit": "8f55e1106e05daa09e66c8bc6be4a4162b95675f", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 119.67, 94.33, 40.67]},
+    {"kind": "button", "label": "auto", "value": "", "enabled": true, "frame": [184, 168, 34, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 188.33, 38, 20.33]},
+    {"kind": "button", "label": "inline", "value": "", "enabled": true, "frame": [181.33, 208.67, 39.67, 20.33]},
+    {"kind": "button", "label": "untitled", "value": "", "enabled": true, "frame": [172.33, 229, 57.67, 20.33]},
+    {"kind": "button", "label": "hidden back", "value": "", "enabled": true, "frame": [154.33, 249.33, 93.33, 20.33]},
+    {"kind": "button", "label": "hidden bar", "value": "", "enabled": true, "frame": [160.33, 269.67, 81.67, 20.33]},
+    {"kind": "button", "label": "toolbar hidden", "value": "", "enabled": true, "frame": [146, 290, 110.33, 20.33]},
+    {"kind": "button", "label": "two", "value": "", "enabled": true, "frame": [187, 310.33, 28, 20.33]},
+    {"kind": "button", "label": "two inner", "value": "", "enabled": true, "frame": [166, 330.67, 70.33, 20.33]},
+    {"kind": "button", "label": "list", "value": "", "enabled": true, "frame": [190, 351, 22, 20.33]},
+    {"kind": "button", "label": "plain list", "value": "", "enabled": true, "frame": [170, 371.33, 62.33, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [184.67, 391.67, 33, 20.33]},
+    {"kind": "button", "label": "Mode", "value": "", "enabled": true, "frame": [179.33, 412, 43.33, 20.33]},
+    {"kind": "element", "label": "root box", "value": "", "enabled": true, "frame": [0, 432.33, 402, 377.67]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 815, 40, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Mode"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [177.33, 73.67, 47.33, 20.67]},
+    {"kind": "button", "label": "auto", "value": "", "enabled": true, "frame": [184, 116, 34, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 136.33, 38, 20.33]},
+    {"kind": "button", "label": "inline", "value": "", "enabled": true, "frame": [181.33, 156.67, 39.67, 20.33]},
+    {"kind": "button", "label": "untitled", "value": "", "enabled": true, "frame": [172.33, 177, 57.67, 20.33]},
+    {"kind": "button", "label": "hidden back", "value": "", "enabled": true, "frame": [154.33, 197.33, 93.33, 20.33]},
+    {"kind": "button", "label": "hidden bar", "value": "", "enabled": true, "frame": [160.33, 217.67, 81.67, 20.33]},
+    {"kind": "button", "label": "toolbar hidden", "value": "", "enabled": true, "frame": [146, 238, 110.33, 20.33]},
+    {"kind": "button", "label": "two", "value": "", "enabled": true, "frame": [187, 258.33, 28, 20.33]},
+    {"kind": "button", "label": "two inner", "value": "", "enabled": true, "frame": [166, 278.67, 70.33, 20.33]},
+    {"kind": "button", "label": "list", "value": "", "enabled": true, "frame": [190, 299, 22, 20.33]},
+    {"kind": "button", "label": "plain list", "value": "", "enabled": true, "frame": [170, 319.33, 62.33, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [184.67, 339.67, 33, 20.33]},
+    {"kind": "button", "label": "Mode", "value": "", "enabled": true, "frame": [179.33, 360, 43.33, 20.33]},
+    {"kind": "element", "label": "root box", "value": "", "enabled": true, "frame": [0, 380.33, 402, 429.67]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 815, 40, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "auto"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Auto", "value": "", "enabled": true, "frame": [182.33, 73.67, 37.33, 20.67]},
+    {"kind": "element", "label": "auto box", "value": "", "enabled": true, "frame": [0, 116, 402, 694]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 815, 40, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Clear"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [177.33, 73.67, 47.33, 20.67]},
+    {"kind": "button", "label": "auto", "value": "", "enabled": true, "frame": [184, 116, 34, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 136.33, 38, 20.33]},
+    {"kind": "button", "label": "inline", "value": "", "enabled": true, "frame": [181.33, 156.67, 39.67, 20.33]},
+    {"kind": "button", "label": "untitled", "value": "", "enabled": true, "frame": [172.33, 177, 57.67, 20.33]},
+    {"kind": "button", "label": "hidden back", "value": "", "enabled": true, "frame": [154.33, 197.33, 93.33, 20.33]},
+    {"kind": "button", "label": "hidden bar", "value": "", "enabled": true, "frame": [160.33, 217.67, 81.67, 20.33]},
+    {"kind": "button", "label": "toolbar hidden", "value": "", "enabled": true, "frame": [146, 238, 110.33, 20.33]},
+    {"kind": "button", "label": "two", "value": "", "enabled": true, "frame": [187, 258.33, 28, 20.33]},
+    {"kind": "button", "label": "two inner", "value": "", "enabled": true, "frame": [166, 278.67, 70.33, 20.33]},
+    {"kind": "button", "label": "list", "value": "", "enabled": true, "frame": [190, 299, 22, 20.33]},
+    {"kind": "button", "label": "plain list", "value": "", "enabled": true, "frame": [170, 319.33, 62.33, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [184.67, 339.67, 33, 20.33]},
+    {"kind": "button", "label": "Mode", "value": "", "enabled": true, "frame": [179.33, 360, 43.33, 20.33]},
+    {"kind": "element", "label": "root box", "value": "", "enabled": true, "frame": [0, 380.33, 402, 429.67]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 815, 40, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "large"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Large", "value": "", "enabled": true, "frame": [16, 119.67, 90, 40.67]},
+    {"kind": "element", "label": "large box", "value": "", "enabled": true, "frame": [0, 168, 402, 642]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 815, 40, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Clear"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [177.33, 73.67, 47.33, 20.67]},
+    {"kind": "button", "label": "auto", "value": "", "enabled": true, "frame": [184, 116, 34, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 136.33, 38, 20.33]},
+    {"kind": "button", "label": "inline", "value": "", "enabled": true, "frame": [181.33, 156.67, 39.67, 20.33]},
+    {"kind": "button", "label": "untitled", "value": "", "enabled": true, "frame": [172.33, 177, 57.67, 20.33]},
+    {"kind": "button", "label": "hidden back", "value": "", "enabled": true, "frame": [154.33, 197.33, 93.33, 20.33]},
+    {"kind": "button", "label": "hidden bar", "value": "", "enabled": true, "frame": [160.33, 217.67, 81.67, 20.33]},
+    {"kind": "button", "label": "toolbar hidden", "value": "", "enabled": true, "frame": [146, 238, 110.33, 20.33]},
+    {"kind": "button", "label": "two", "value": "", "enabled": true, "frame": [187, 258.33, 28, 20.33]},
+    {"kind": "button", "label": "two inner", "value": "", "enabled": true, "frame": [166, 278.67, 70.33, 20.33]},
+    {"kind": "button", "label": "list", "value": "", "enabled": true, "frame": [190, 299, 22, 20.33]},
+    {"kind": "button", "label": "plain list", "value": "", "enabled": true, "frame": [170, 319.33, 62.33, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [184.67, 339.67, 33, 20.33]},
+    {"kind": "button", "label": "Mode", "value": "", "enabled": true, "frame": [179.33, 360, 43.33, 20.33]},
+    {"kind": "element", "label": "root box", "value": "", "enabled": true, "frame": [0, 380.33, 402, 429.67]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 815, 40, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "untitled"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "element", "label": "untitled box", "value": "", "enabled": true, "frame": [0, 116, 402, 694]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 815, 40, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Clear"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [177.33, 73.67, 47.33, 20.67]},
+    {"kind": "button", "label": "auto", "value": "", "enabled": true, "frame": [184, 116, 34, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 136.33, 38, 20.33]},
+    {"kind": "button", "label": "inline", "value": "", "enabled": true, "frame": [181.33, 156.67, 39.67, 20.33]},
+    {"kind": "button", "label": "untitled", "value": "", "enabled": true, "frame": [172.33, 177, 57.67, 20.33]},
+    {"kind": "button", "label": "hidden back", "value": "", "enabled": true, "frame": [154.33, 197.33, 93.33, 20.33]},
+    {"kind": "button", "label": "hidden bar", "value": "", "enabled": true, "frame": [160.33, 217.67, 81.67, 20.33]},
+    {"kind": "button", "label": "toolbar hidden", "value": "", "enabled": true, "frame": [146, 238, 110.33, 20.33]},
+    {"kind": "button", "label": "two", "value": "", "enabled": true, "frame": [187, 258.33, 28, 20.33]},
+    {"kind": "button", "label": "two inner", "value": "", "enabled": true, "frame": [166, 278.67, 70.33, 20.33]},
+    {"kind": "button", "label": "list", "value": "", "enabled": true, "frame": [190, 299, 22, 20.33]},
+    {"kind": "button", "label": "plain list", "value": "", "enabled": true, "frame": [170, 319.33, 62.33, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [184.67, 339.67, 33, 20.33]},
+    {"kind": "button", "label": "Mode", "value": "", "enabled": true, "frame": [179.33, 360, 43.33, 20.33]},
+    {"kind": "element", "label": "root box", "value": "", "enabled": true, "frame": [0, 380.33, 402, 429.67]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 815, 40, 20.33]}
+   ]
+  }
+ ]
+}

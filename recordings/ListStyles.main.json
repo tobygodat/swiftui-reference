@@ -1,0 +1,214 @@
+{
+ "case": "ListStyles",
+ "scenario": "main",
+ "sourceSha256": "9ee217226e6cb44a3b87f38354e3966a75b4be03fb6ac1d6b6a742e5846cdd90",
+ "stepsSha256": "7b34ce761bc80489781b6ad3672db9dc5f48e1ef76cb1f024c48e06fee7ae86a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T10:40:36Z", "seconds": 22.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52095461453", "commit": "8f55e1106e05daa09e66c8bc6be4a4162b95675f", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Loose", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "text", "label": "Title", "value": "", "enabled": true, "frame": [16, 206.67, 370, 40.33]},
+    {"kind": "text", "label": "A", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "B", "value": "", "enabled": true, "frame": [16, 299, 370, 52]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [16, 368.33, 370, 40.33]},
+    {"kind": "text", "label": "C", "value": "", "enabled": true, "frame": [16, 408.67, 370, 52]},
+    {"kind": "text", "label": "Footer", "value": "", "enabled": true, "frame": [16, 460.67, 370, 29.67]},
+    {"kind": "text", "label": "D", "value": "", "enabled": true, "frame": [16, 508, 370, 52]},
+    {"kind": "text", "label": "A footer that is long enough to need a second line on this phone, as many settings screens have", "value": "", "enabled": true, "frame": [16, 560, 370, 45.67]},
+    {"kind": "text", "label": "E", "value": "", "enabled": true, "frame": [16, 623, 370, 52]},
+    {"kind": "text", "label": "Last", "value": "", "enabled": true, "frame": [16, 710, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Loose", "value": "", "enabled": true, "frame": [0, 102, 402, 52]},
+    {"kind": "text", "label": "Title", "value": "", "enabled": true, "frame": [0, 176, 402, 40.33]},
+    {"kind": "text", "label": "A", "value": "", "enabled": true, "frame": [0, 216.33, 402, 52]},
+    {"kind": "text", "label": "B", "value": "", "enabled": true, "frame": [0, 268.33, 402, 52]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [0, 342.33, 402, 40.33]},
+    {"kind": "text", "label": "C", "value": "", "enabled": true, "frame": [0, 382.67, 402, 52]},
+    {"kind": "text", "label": "Footer", "value": "", "enabled": true, "frame": [0, 434.67, 402, 52]},
+    {"kind": "text", "label": "D", "value": "", "enabled": true, "frame": [0, 486.67, 402, 52]},
+    {"kind": "text", "label": "A footer that is long enough to need a second line on this phone, as many settings screens have", "value": "", "enabled": true, "frame": [0, 538.67, 402, 94.33]},
+    {"kind": "text", "label": "E", "value": "", "enabled": true, "frame": [0, 633, 402, 52]},
+    {"kind": "text", "label": "Last", "value": "", "enabled": true, "frame": [0, 685, 402, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Loose", "value": "", "enabled": true, "frame": [0, 102, 402, 52]},
+    {"kind": "text", "label": "Title", "value": "", "enabled": true, "frame": [0, 176, 402, 40.33]},
+    {"kind": "text", "label": "A", "value": "", "enabled": true, "frame": [0, 216.33, 402, 52]},
+    {"kind": "text", "label": "B", "value": "", "enabled": true, "frame": [0, 268.33, 402, 52]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [0, 342.33, 402, 40.33]},
+    {"kind": "text", "label": "C", "value": "", "enabled": true, "frame": [0, 382.67, 402, 52]},
+    {"kind": "text", "label": "Footer", "value": "", "enabled": true, "frame": [0, 434.67, 402, 29.67]},
+    {"kind": "text", "label": "D", "value": "", "enabled": true, "frame": [0, 464.33, 402, 52]},
+    {"kind": "text", "label": "A footer that is long enough to need a second line on this phone, as many settings screens have", "value": "", "enabled": true, "frame": [0, 516.33, 402, 45.67]},
+    {"kind": "text", "label": "E", "value": "", "enabled": true, "frame": [0, 562, 402, 52]},
+    {"kind": "text", "label": "Last", "value": "", "enabled": true, "frame": [0, 614, 402, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Loose", "value": "", "enabled": true, "frame": [0, 137, 402, 52]},
+    {"kind": "text", "label": "Title", "value": "", "enabled": true, "frame": [0, 206.67, 402, 40.33]},
+    {"kind": "text", "label": "A", "value": "", "enabled": true, "frame": [0, 247, 402, 52]},
+    {"kind": "text", "label": "B", "value": "", "enabled": true, "frame": [0, 299, 402, 52]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [0, 368.33, 402, 40.33]},
+    {"kind": "text", "label": "C", "value": "", "enabled": true, "frame": [0, 408.67, 402, 52]},
+    {"kind": "text", "label": "Footer", "value": "", "enabled": true, "frame": [0, 460.67, 402, 29.67]},
+    {"kind": "text", "label": "D", "value": "", "enabled": true, "frame": [0, 508, 402, 52]},
+    {"kind": "text", "label": "A footer that is long enough to need a second line on this phone, as many settings screens have", "value": "", "enabled": true, "frame": [0, 560, 402, 45.67]},
+    {"kind": "text", "label": "E", "value": "", "enabled": true, "frame": [0, 623, 402, 52]},
+    {"kind": "text", "label": "Last", "value": "", "enabled": true, "frame": [0, 710, 402, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Loose", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "text", "label": "Title", "value": "", "enabled": true, "frame": [16, 206.67, 370, 40.33]},
+    {"kind": "text", "label": "A", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "B", "value": "", "enabled": true, "frame": [16, 299, 370, 52]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [16, 368.33, 370, 40.33]},
+    {"kind": "text", "label": "C", "value": "", "enabled": true, "frame": [16, 408.67, 370, 52]},
+    {"kind": "text", "label": "Footer", "value": "", "enabled": true, "frame": [16, 460.67, 370, 29.67]},
+    {"kind": "text", "label": "D", "value": "", "enabled": true, "frame": [16, 508, 370, 52]},
+    {"kind": "text", "label": "A footer that is long enough to need a second line on this phone, as many settings screens have", "value": "", "enabled": true, "frame": [16, 560, 370, 45.67]},
+    {"kind": "text", "label": "E", "value": "", "enabled": true, "frame": [16, 623, 370, 52]},
+    {"kind": "text", "label": "Last", "value": "", "enabled": true, "frame": [16, 710, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Loose", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "text", "label": "Title", "value": "", "enabled": true, "frame": [16, 206.67, 370, 40.33]},
+    {"kind": "text", "label": "A", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "B", "value": "", "enabled": true, "frame": [16, 299, 370, 52]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [16, 368.33, 370, 40.33]},
+    {"kind": "text", "label": "C", "value": "", "enabled": true, "frame": [16, 408.67, 370, 52]},
+    {"kind": "text", "label": "Footer", "value": "", "enabled": true, "frame": [16, 460.67, 370, 29.67]},
+    {"kind": "text", "label": "D", "value": "", "enabled": true, "frame": [16, 508, 370, 52]},
+    {"kind": "text", "label": "A footer that is long enough to need a second line on this phone, as many settings screens have", "value": "", "enabled": true, "frame": [16, 560, 370, 45.67]},
+    {"kind": "text", "label": "E", "value": "", "enabled": true, "frame": [16, 623, 370, 52]},
+    {"kind": "text", "label": "Last", "value": "", "enabled": true, "frame": [16, 710, 370, 52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Loose", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "text", "label": "Title", "value": "", "enabled": true, "frame": [16, 206.67, 370, 40.33]},
+    {"kind": "text", "label": "A", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "B", "value": "", "enabled": true, "frame": [16, 299, 370, 52]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [16, 368.33, 370, 40.33]},
+    {"kind": "text", "label": "C", "value": "", "enabled": true, "frame": [16, 408.67, 370, 52]},
+    {"kind": "text", "label": "Footer", "value": "", "enabled": true, "frame": [16, 460.67, 370, 29.67]},
+    {"kind": "text", "label": "D", "value": "", "enabled": true, "frame": [16, 508, 370, 52]},
+    {"kind": "text", "label": "A footer that is long enough to need a second line on this phone, as many settings screens have", "value": "", "enabled": true, "frame": [16, 560, 370, 45.67]},
+    {"kind": "text", "label": "E", "value": "", "enabled": true, "frame": [16, 623, 370, 52]},
+    {"kind": "text", "label": "Last", "value": "", "enabled": true, "frame": [16, 710, 370, 52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Loose", "value": "", "enabled": true, "frame": [0, 102, 402, 50.33]},
+    {"kind": "text", "label": "Title", "value": "", "enabled": true, "frame": [0, 174.33, 402, 40.33]},
+    {"kind": "text", "label": "A", "value": "", "enabled": true, "frame": [0, 214.67, 402, 50.33]},
+    {"kind": "text", "label": "B", "value": "", "enabled": true, "frame": [0, 265, 402, 50.33]},
+    {"kind": "text", "label": "Header", "value": "", "enabled": true, "frame": [0, 337.33, 402, 40.33]},
+    {"kind": "text", "label": "C", "value": "", "enabled": true, "frame": [0, 377.67, 402, 50.33]},
+    {"kind": "text", "label": "Footer", "value": "", "enabled": true, "frame": [0, 428, 402, 50.33]},
+    {"kind": "text", "label": "D", "value": "", "enabled": true, "frame": [0, 478.33, 402, 50.33]},
+    {"kind": "text", "label": "A footer that is long enough to need a second line on this phone, as many settings screens have", "value": "", "enabled": true, "frame": [0, 528.67, 402, 94.33]},
+    {"kind": "text", "label": "E", "value": "", "enabled": true, "frame": [0, 623, 402, 50.33]},
+    {"kind": "text", "label": "Last", "value": "", "enabled": true, "frame": [0, 673.33, 402, 50.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Compact", "value": "", "enabled": true, "frame": [16, 102, 370, 40.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 142.33, 370, 52]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [16, 206.33, 370, 52]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Ten", "value": "", "enabled": true, "frame": [16, 102, 370, 40.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 142.33, 370, 52]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [16, 204.33, 370, 52]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [16, 224, 370, 52]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Raised", "value": "", "enabled": true, "frame": [16, 102, 370, 44]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 146, 370, 52]},
+    {"kind": "text", "label": "loose", "value": "", "enabled": true, "frame": [16, 233, 370, 52]},
+    {"kind": "text", "label": "Next", "value": "", "enabled": true, "frame": [16, 302.67, 370, 40.33]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [16, 343, 370, 52]}
+   ]
+  }
+ ]
+}
