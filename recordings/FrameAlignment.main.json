@@ -1,0 +1,46 @@
+{
+ "case": "FrameAlignment",
+ "scenario": "main",
+ "sourceSha256": "f9e3c1f41ea7ed02ad152383b90959f8bee084f60770c05510a9f4bc5b7da428",
+ "stepsSha256": "56e321f7b5a09e335655e256b857e7229fa8ac4ef3959af015cec292eb483b0e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T04:18:34Z", "seconds": 13.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52054862502", "commit": "55df848dbb9d1c4d3a3ac7995c80714c69eefc43", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "a topLeading", "value": "", "enabled": true, "frame": [60, 236, 20, 10]},
+    {"kind": "element", "label": "a center", "value": "", "enabled": true, "frame": [20, 251, 20, 10]},
+    {"kind": "element", "label": "a overflow leading", "value": "", "enabled": true, "frame": [180, 251, 90, 10]},
+    {"kind": "element", "label": "a bottomTrailing", "value": "", "enabled": true, "frame": [160, 266, 20, 10]},
+    {"kind": "element", "label": "b fills", "value": "", "enabled": true, "frame": [0, 286, 402, 10]},
+    {"kind": "element", "label": "b fixed leading", "value": "", "enabled": true, "frame": [0, 306, 30, 10]},
+    {"kind": "element", "label": "b fixed trailing", "value": "", "enabled": true, "frame": [372, 326, 30, 10]},
+    {"kind": "element", "label": "c max 50 of fixed 30", "value": "", "enabled": true, "frame": [20, 346, 30, 10]},
+    {"kind": "element", "label": "c marker", "value": "", "enabled": true, "frame": [50, 346, 10, 10]},
+    {"kind": "element", "label": "d min 50 of fixed 30", "value": "", "enabled": true, "frame": [20, 366, 30, 10]},
+    {"kind": "element", "label": "d marker", "value": "", "enabled": true, "frame": [50, 366, 10, 10]},
+    {"kind": "element", "label": "e min 20 of fixed 30", "value": "", "enabled": true, "frame": [0, 386, 30, 10]},
+    {"kind": "element", "label": "e min 40 max 60", "value": "", "enabled": true, "frame": [30, 386, 60, 10]},
+    {"kind": "element", "label": "e ideal 25", "value": "", "enabled": true, "frame": [90, 386, 25, 10]},
+    {"kind": "element", "label": "e marker", "value": "", "enabled": true, "frame": [115, 386, 10, 10]},
+    {"kind": "element", "label": "f half", "value": "", "enabled": true, "frame": [0, 406, 181, 10]},
+    {"kind": "element", "label": "f half 2", "value": "", "enabled": true, "frame": [181, 406, 181, 10]},
+    {"kind": "element", "label": "f fixed", "value": "", "enabled": true, "frame": [362, 406, 40, 10]},
+    {"kind": "text", "label": "g text", "value": "", "enabled": true, "frame": [0, 425.83, 43.33, 20.33]},
+    {"kind": "text", "label": "h text", "value": "", "enabled": true, "frame": [0, 485.83, 43, 20.33]},
+    {"kind": "text", "label": "i text", "value": "", "enabled": true, "frame": [73, 526.17, 37, 20.33]},
+    {"kind": "text", "label": "j text", "value": "", "enabled": true, "frame": [93, 596.17, 37, 20.33]}
+   ]
+  }
+ ]
+}

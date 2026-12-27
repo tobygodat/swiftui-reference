@@ -1,0 +1,29 @@
+{
+ "case": "FrameFill",
+ "scenario": "main",
+ "sourceSha256": "9c1dfaefe832223918f349bb9a27ab3466e63a477d35b1a0576ce6251f9c3fa6",
+ "stepsSha256": "56e321f7b5a09e335655e256b857e7229fa8ac4ef3959af015cec292eb483b0e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T04:18:47Z", "seconds": 12.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52054862502", "commit": "55df848dbb9d1c4d3a3ac7995c80714c69eefc43", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "top", "value": "", "enabled": true, "frame": [188.33, 62, 25.33, 20.33]},
+    {"kind": "text", "label": "bottom", "value": "", "enabled": true, "frame": [347, 468.33, 55, 20.33]},
+    {"kind": "element", "label": "max 100", "value": "", "enabled": true, "frame": [0, 488.67, 402, 100]},
+    {"kind": "element", "label": "min 150", "value": "", "enabled": true, "frame": [0, 588.67, 402, 213.33]},
+    {"kind": "element", "label": "fixed", "value": "", "enabled": true, "frame": [0, 810, 402, 30]}
+   ]
+  }
+ ]
+}

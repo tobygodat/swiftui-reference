@@ -1,0 +1,45 @@
+{
+ "case": "FontStyles",
+ "scenario": "main",
+ "sourceSha256": "882008b65947257a60aa5be3333d36edbb11d3500eb98cecfce49ff361fd0e20",
+ "stepsSha256": "56e321f7b5a09e335655e256b857e7229fa8ac4ef3959af015cec292eb483b0e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T04:18:20Z", "seconds": 12.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52054862502", "commit": "55df848dbb9d1c4d3a3ac7995c80714c69eefc43", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "largeTitle", "value": "", "enabled": true, "frame": [136.17, 210, 129.67, 40.67]},
+    {"kind": "text", "label": "title", "value": "", "enabled": true, "frame": [178.67, 250.67, 44.67, 33.67]},
+    {"kind": "text", "label": "title2", "value": "", "enabled": true, "frame": [177, 284.33, 48, 26.33]},
+    {"kind": "text", "label": "title3", "value": "", "enabled": true, "frame": [178.67, 310.67, 44.67, 24]},
+    {"kind": "text", "label": "headline", "value": "", "enabled": true, "frame": [167.17, 334.67, 67.67, 20.33]},
+    {"kind": "text", "label": "subheadline", "value": "", "enabled": true, "frame": [159.5, 355, 83, 18]},
+    {"kind": "text", "label": "body", "value": "", "enabled": true, "frame": [181.67, 373, 38.67, 20.33]},
+    {"kind": "text", "label": "callout", "value": "", "enabled": true, "frame": [176.83, 393.33, 48.33, 19.33]},
+    {"kind": "text", "label": "footnote", "value": "", "enabled": true, "frame": [175.33, 412.67, 51.33, 15.67]},
+    {"kind": "text", "label": "caption", "value": "", "enabled": true, "frame": [179.83, 428.33, 42.33, 14.33]},
+    {"kind": "text", "label": "caption2", "value": "", "enabled": true, "frame": [178, 442.67, 46, 13.33]},
+    {"kind": "text", "label": "system 10", "value": "", "enabled": true, "frame": [176.67, 456, 48.67, 12]},
+    {"kind": "text", "label": "system 15", "value": "", "enabled": true, "frame": [166.67, 468, 68.67, 18]},
+    {"kind": "text", "label": "system 20", "value": "", "enabled": true, "frame": [155.33, 486, 91.33, 24]},
+    {"kind": "text", "label": "system 40", "value": "", "enabled": true, "frame": [110.5, 510, 181, 48]},
+    {"kind": "text", "label": "rounded body", "value": "", "enabled": true, "frame": [149.17, 558, 103.67, 20.33]},
+    {"kind": "text", "label": "mono body", "value": "", "enabled": true, "frame": [153.67, 578.33, 94.67, 20.33]},
+    {"kind": "text", "label": "missing custom 20", "value": "", "enabled": true, "frame": [118.17, 598.67, 165.67, 23]},
+    {"kind": "text", "label": "inner", "value": "", "enabled": true, "frame": [186.67, 621.67, 28.67, 14.33]},
+    {"kind": "text", "label": "inherits", "value": "", "enabled": true, "frame": [156.5, 636, 89, 33.67]},
+    {"kind": "text", "label": "own", "value": "", "enabled": true, "frame": [185.17, 671.67, 31.67, 20.33]}
+   ]
+  }
+ ]
+}

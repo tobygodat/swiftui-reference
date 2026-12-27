@@ -1,0 +1,43 @@
+{
+ "case": "ZStackLayout",
+ "scenario": "main",
+ "sourceSha256": "c7f0489acfbe19d9374c65dfede9e74c89a2fc8a30fefdfc35712fdefb3e7b07",
+ "stepsSha256": "56e321f7b5a09e335655e256b857e7229fa8ac4ef3959af015cec292eb483b0e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T04:20:00Z", "seconds": 14.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52054862502", "commit": "55df848dbb9d1c4d3a3ac7995c80714c69eefc43", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "b small", "value": "", "enabled": true, "frame": [70, 62, 20, 10]},
+    {"kind": "element", "label": "a big", "value": "", "enabled": true, "frame": [0, 62, 60, 40]},
+    {"kind": "element", "label": "a small", "value": "", "enabled": true, "frame": [20, 77, 20, 10]},
+    {"kind": "element", "label": "b big", "value": "", "enabled": true, "frame": [70, 62, 60, 40]},
+    {"kind": "element", "label": "c big", "value": "", "enabled": true, "frame": [140, 62, 60, 40]},
+    {"kind": "element", "label": "d tall", "value": "", "enabled": true, "frame": [235, 62, 10, 40]},
+    {"kind": "element", "label": "c small", "value": "", "enabled": true, "frame": [180, 92, 20, 10]},
+    {"kind": "element", "label": "d wide", "value": "", "enabled": true, "frame": [210, 92, 60, 10]},
+    {"kind": "element", "label": "e fill", "value": "", "enabled": true, "frame": [0, 112, 200, 40]},
+    {"kind": "text", "label": "e text", "value": "", "enabled": true, "frame": [78.67, 121.83, 42.67, 20.33]},
+    {"kind": "element", "label": "f fill", "value": "", "enabled": true, "frame": [0, 162, 402, 40]},
+    {"kind": "text", "label": "f three words", "value": "", "enabled": true, "frame": [301.33, 171.83, 100.67, 20.33]},
+    {"kind": "text", "label": "f one", "value": "", "enabled": true, "frame": [363.33, 171.83, 38.67, 20.33]},
+    {"kind": "text", "label": "g row", "value": "", "enabled": true, "frame": [0, 224, 42.33, 20.33]},
+    {"kind": "text", "label": "g first", "value": "", "enabled": true, "frame": [12, 224, 44, 20.33]},
+    {"kind": "text", "label": "g end", "value": "", "enabled": true, "frame": [358.67, 224, 43.33, 20.33]},
+    {"kind": "element", "label": "h after empty", "value": "", "enabled": true, "frame": [0, 276.33, 20, 10]},
+    {"kind": "text", "label": "i text", "value": "", "enabled": true, "frame": [182.5, 558, 37, 20.33]},
+    {"kind": "element", "label": "i safe area ignored", "value": "", "enabled": true, "frame": [0, 296.33, 402, 577.67]}
+   ]
+  }
+ ]
+}

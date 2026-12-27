@@ -1,0 +1,198 @@
+{
+ "case": "ObservedModels",
+ "scenario": "main",
+ "sourceSha256": "b0d8f3d04f49397acb4aaa7ffcb717ef38fab0d5ae4e6dfee05eb30cb154e99d",
+ "stepsSha256": "4a00c7c6d909f8be9b6a71fd4cd70fd4f7bb8756a06e38d591b4f998b929eedc",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T04:19:13Z", "seconds": 26.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52054862502", "commit": "55df848dbb9d1c4d3a3ac7995c80714c69eefc43", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "make a",
+    "make b",
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a 0 start", "value": "", "enabled": true, "frame": [169.5, 337.3, 63, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "off", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "start", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is off", "value": "", "enabled": true, "frame": [182.17, 455.04, 37.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add child"],
+   "printed": [
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a 1 start", "value": "", "enabled": true, "frame": [170.83, 337.3, 60.33, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "off", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "start", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is off", "value": "", "enabled": true, "frame": [182.17, 455.04, 37.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Switch"],
+   "printed": [
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a 1 start", "value": "", "enabled": true, "frame": [170.83, 337.3, 60.33, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "start", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is on", "value": "", "enabled": true, "frame": [183, 455.04, 36, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["enter", "Name", "new"],
+   "printed": [
+    "make fresh",
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a 1 new", "value": "", "enabled": true, "frame": [172.67, 337.3, 56.67, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "new", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is on", "value": "", "enabled": true, "frame": [183, 455.04, 36, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Add from parent"],
+   "printed": [
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a 11 new", "value": "", "enabled": true, "frame": [168.83, 337.3, 64.33, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "new", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is on", "value": "", "enabled": true, "frame": [183, 455.04, 36, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Swap"],
+   "printed": [
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "b 0 start", "value": "", "enabled": true, "frame": [168.83, 337.3, 64.33, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "off", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "start", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is off", "value": "", "enabled": true, "frame": [182.17, 455.04, 37.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Add child"],
+   "printed": [
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "b 1 start", "value": "", "enabled": true, "frame": [170.33, 337.3, 61.33, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "off", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "start", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is off", "value": "", "enabled": true, "frame": [182.17, 455.04, 37.67, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Swap"],
+   "printed": [
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a 11 new", "value": "", "enabled": true, "frame": [168.83, 337.3, 64.33, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "new", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is on", "value": "", "enabled": true, "frame": [183, 455.04, 36, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Fresh 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "a 11 new", "value": "", "enabled": true, "frame": [168.83, 337.3, 64.33, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "new", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is on", "value": "", "enabled": true, "frame": [183, 455.04, 36, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 0", "value": "", "enabled": true, "frame": [165.33, 499.67, 71.67, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 1", "value": "", "enabled": true, "frame": [174, 544.33, 54.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Redraw 0"],
+   "printed": [
+    "make fresh"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a 11 new", "value": "", "enabled": true, "frame": [168.83, 337.3, 64.33, 20.33]},
+    {"kind": "button", "label": "Add child", "value": "", "enabled": true, "frame": [165.33, 359.67, 71.33, 20.33]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [0, 390.67, 402, 28]},
+    {"kind": "field", "label": "Name", "value": "new", "enabled": true, "frame": [0, 426.67, 402, 22]},
+    {"kind": "text", "label": "is on", "value": "", "enabled": true, "frame": [183, 455.04, 36, 20.33]},
+    {"kind": "button", "label": "Swap", "value": "", "enabled": true, "frame": [180, 477.33, 42, 20.33]},
+    {"kind": "button", "label": "Redraw 1", "value": "", "enabled": true, "frame": [166.67, 499.67, 69, 20.33]},
+    {"kind": "button", "label": "Add from parent", "value": "", "enabled": true, "frame": [139, 522, 124, 20.33]},
+    {"kind": "button", "label": "Fresh 0", "value": "", "enabled": true, "frame": [172.33, 544.33, 57.33, 20.33]}
+   ]
+  }
+ ]
+}

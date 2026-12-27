@@ -1,0 +1,47 @@
+{
+ "case": "BackgroundLayers",
+ "scenario": "main",
+ "sourceSha256": "65d72b3c7723213fa8c53a1ff2cc384798e4719bd7ccba5d5f72048ff11be232",
+ "stepsSha256": "56e321f7b5a09e335655e256b857e7229fa8ac4ef3959af015cec292eb483b0e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T04:18:05Z", "seconds": 13.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52054862502", "commit": "55df848dbb9d1c4d3a3ac7995c80714c69eefc43", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "a text", "value": "", "enabled": true, "frame": [0, 233.17, 42.33, 20.33]},
+    {"kind": "element", "label": "a behind", "value": "", "enabled": true, "frame": [0, 233.33, 42.33, 20.33]},
+    {"kind": "element", "label": "b behind", "value": "", "enabled": true, "frame": [0, 267.67, 63.33, 40.33]},
+    {"kind": "text", "label": "b text", "value": "", "enabled": true, "frame": [10, 277.5, 43.33, 20.33]},
+    {"kind": "text", "label": "c text", "value": "", "enabled": true, "frame": [10, 331.83, 42.33, 20.33]},
+    {"kind": "element", "label": "c behind", "value": "", "enabled": true, "frame": [10, 332, 42.33, 20.33]},
+    {"kind": "element", "label": "d outer", "value": "", "enabled": true, "frame": [0, 376.33, 75.33, 52.33]},
+    {"kind": "element", "label": "d inner", "value": "", "enabled": true, "frame": [6, 382.33, 63.33, 40.33]},
+    {"kind": "text", "label": "d text", "value": "", "enabled": true, "frame": [16, 392.17, 43.33, 20.33]},
+    {"kind": "element", "label": "e small", "value": "", "enabled": true, "frame": [0, 442.67, 10, 5]},
+    {"kind": "text", "label": "e a long text", "value": "", "enabled": true, "frame": [0, 442.5, 93, 20.33]},
+    {"kind": "text", "label": "f a long text", "value": "", "enabled": true, "frame": [0, 476.83, 89.67, 20.33]},
+    {"kind": "element", "label": "f trailing", "value": "", "enabled": true, "frame": [79.67, 484.67, 10, 5]},
+    {"kind": "element", "label": "g larger", "value": "", "enabled": true, "frame": [-25, 506.33, 60, 30]},
+    {"kind": "text", "label": "g", "value": "", "enabled": true, "frame": [0, 511.17, 10, 20.33]},
+    {"kind": "text", "label": "h a long text", "value": "", "enabled": true, "frame": [0, 545.5, 93.33, 20.33]},
+    {"kind": "text", "label": "h one", "value": "", "enabled": true, "frame": [25.5, 545.5, 42.33, 20.33]},
+    {"kind": "element", "label": "h two", "value": "", "enabled": true, "frame": [44.33, 553, 5, 5]},
+    {"kind": "element", "label": "i behind", "value": "", "enabled": true, "frame": [0, 580, 402, 20.33]},
+    {"kind": "text", "label": "i text", "value": "", "enabled": true, "frame": [182.5, 579.83, 37, 20.33]},
+    {"kind": "text", "label": "j text", "value": "", "enabled": true, "frame": [182.5, 614.17, 37, 20.33]},
+    {"kind": "element", "label": "j behind", "value": "", "enabled": true, "frame": [182.67, 614.33, 37, 20.33]},
+    {"kind": "text", "label": "k circle", "value": "", "enabled": true, "frame": [0, 648.5, 42, 20.5]}
+   ]
+  }
+ ]
+}

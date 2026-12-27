@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent
 RUNTIME = os.environ.get("RUNTIME", "27.2")
 DEVICE = "iPhone-17-Pro"
 SDK = "iphonesimulator"
+MODULES = Path(tempfile.gettempdir()) / "swiftui-reference-modules"
 
 
 def out(*args, **kw):
@@ -42,7 +43,7 @@ def build(source, work, sdk):
     rejected = []
     for mode in (6, 5):
         command = ["xcrun", "--sdk", SDK, "swiftc", "-swift-version", mode, "-target", f"arm64-apple-ios{RUNTIME}-simulator",
-                   "-sdk", sdk, "-module-name", f"Case{name}", "-module-cache-path", work / "modules",
+                   "-sdk", sdk, "-module-name", f"Case{name}", "-module-cache-path", MODULES,
                    *flags, *files, "-o", folder / name]
         done = subprocess.run([str(c) for c in command], text=True, capture_output=True)
         if done.returncode == 0:
