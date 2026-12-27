@@ -1,0 +1,119 @@
+{
+ "case": "PathValues",
+ "scenario": "main",
+ "sourceSha256": "dc45ff91eb5f794324d8b1477b693aa7bd1311c0046ecb87eab641a701cc25ad",
+ "stepsSha256": "f26c78737faa882f6646c9b736331290e024d7a7dc367e0077b01bf87cb9b8ce",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T19:30:47Z", "seconds": 29.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52159149115", "commit": "9154175d7ad4fdf9c38ba6a46274d2cee8c0ffb5", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "shape in 0.0 0.0 100.0 50.0",
+    "stroke in 0.0 0.0 402.0 30.0",
+    "canvas 341.0 60.0",
+    "ideal in 0.0 0.0 402.0 10.0",
+    "shape in 0.0 0.0 100.0 50.0",
+    "stroke in 0.0 0.0 402.0 30.0",
+    "ideal in 0.0 0.0 402.0 10.0",
+    "shape in 0.0 0.0 100.0 50.0",
+    "stroke in 0.0 0.0 402.0 30.0",
+    "ideal in 0.0 0.0 402.0 10.0",
+    "shape in 0.0 0.0 100.0 50.0",
+    "stroke in 0.0 0.0 402.0 30.0",
+    "ideal in 0.0 0.0 402.0 10.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "button", "label": "Grow", "value": "", "enabled": true, "frame": [181, 90.33, 40.33, 20.33]},
+    {"kind": "element", "label": "path", "value": "", "enabled": true, "frame": [0, 118.67, 402, 469.33]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [151, 596, 100, 50]},
+    {"kind": "element", "label": "stroke", "value": "", "enabled": true, "frame": [-2, 652, 406, 34]},
+    {"kind": "element", "label": "canvas", "value": "", "enabled": true, "frame": [0, 692, 341, 60]},
+    {"kind": "text", "label": "beside", "value": "", "enabled": true, "frame": [351, 711.83, 51, 20.33]},
+    {"kind": "element", "label": "ideal", "value": "", "enabled": true, "frame": [0, 760, 402, 10]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Print"],
+   "printed": [
+    "nothing: empty true, box inf inf 0.00 0.00, at none, holds 50 50 false, even odd false",
+    "nothing: inf inf m inf inf l inf inf l inf inf l h",
+    "move: empty false, box 5.00 6.00 0.00 0.00, at 5.00 6.00, holds 50 50 false, even odd false",
+    "move: 5 6 m",
+    "line: empty false, box 5.00 6.00 4.00 3.50, at 9.00 9.50, holds 50 50 false, even odd false",
+    "line: 5 6 m 9 9.5 l",
+    "line first: empty false, box 9.00 9.00 0.00 0.00, at none, holds 50 50 false, even odd false",
+    "line first: ",
+    "closed: empty false, box 10.00 10.00 80.00 80.00, at 10.00 10.00, holds 50 50 true, even odd true",
+    "closed: 10 10 m 90 10 l 50 90 l h",
+    "curve: empty false, box 0.00 12.50 100.00 37.50, at 100.00 50.00, holds 50 50 false, even odd false",
+    "curve: 0 50 m 0 0 100 0 100 50 c",
+    "quad: empty false, box 0.00 25.00 100.00 25.00, at 100.00 50.00, holds 50 50 false, even odd false",
+    "quad: 0 50 m 50 0 100 50 q",
+    "arc: empty false, box 50.00 50.00 30.00 30.00, at 50.00 80.00, holds 50 50 false, even odd false",
+    "arc: 80 50 m 80 66.5685 66.5685 80 50 80 c",
+    "arc back: empty false, box 20.00 20.00 60.00 60.00, at 50.00 80.00, holds 50 50 true, even odd true",
+    "arc back: 80 50 m 80 33.4315 66.5685 20 50 20 c 33.4315 20 20 33.4315 20 50 c 20 66.5685 33.4315 80 50 80 c",
+    "rect: empty false, box 20.00 20.00 60.00 40.00, at 20.00 20.00, holds 50 50 true, even odd true",
+    "rect: 20 20 m 80 20 l 80 60 l 20 60 l h",
+    "ellipse: empty false, box 20.00 20.00 60.00 40.00, at 80.00 40.00, holds 50 50 true, even odd true",
+    "ellipse: 80 40 m 80 51.0457 66.5685 60 50 60 c 33.4315 60 20 51.0457 20 40 c 20 28.9543 33.4315 20 50 20 c 66.5685 20 80 28.9543 80 40 c h",
+    "rounded: empty false, box 20.00 20.00 60.00 40.00, at 80.00 40.00, holds 50 50 true, even odd true",
+    "rounded: 80 40 m 80 44.7134 l 80 49.1151 80 51.3159 79.2509 53.6851 c 78.3094 56.2718 76.2718 58.3094 73.6851 59.2509 c 71.3159 60 69.1151 60 64.7134 60 c 35.2866 60 l 30.8849 60 28.6841 60 26.3149 59.2509 c 23.7282 58.3094 21.6906 56.2718 20.7491 53.6851 c 20 51.3159 20 49.1151 20 44.7134 c 20 35.2866 l 20 30.8849 20 28.6841 20.7491 26.3149 c 21.6906 23.7282 23.7282 21.6906 26.3149 20.7491 c 28.6841 20 30.8849 20 35.2866 20 c 64.7134 20 l 69.1151 20 71.3159 20 73.6851 20.7491 c 76.2718 21.6906 78.3094 23.7282 79.2509 26.3149 c 80 28.6841 80 30.8849 80 35.2866 c h",
+    "twice: empty false, box 20.00 20.00 60.00 40.00, at 20.00 20.00, holds 50 50 true, even odd false",
+    "twice: 20 20 m 80 20 l 80 60 l 20 60 l h 20 20 m 80 20 l 80 60 l 20 60 l h",
+    "moved: empty false, box 25.00 25.00 60.00 40.00, at 25.00 25.00, holds 50 50 true, even odd true",
+    "moved: 25 25 m 85 25 l 85 65 l 25 65 l h",
+    "trimmed: empty false, box 20.00 20.00 60.00 40.00, at 80.00 60.00, holds 50 50 false, even odd false",
+    "trimmed: 20 20 m 80 20 l 80 60 l",
+    "stroked: empty false, box 15.00 15.00 70.00 50.00, at 20.00 15.00, holds 50 50 false, even odd false",
+    "stroked: 20 25 m 80 25 l 75 20 l 75 60 l 80 55 l 20 55 l 25 60 l 25 20 l 20 25 l h 20 15 m 15 15 l 15 20 l 15 60 l 15 65 l 20 65 l 80 65 l 85 65 l 85 60 l 85 20 l 85 15 l 80 15 l 20 15 l h",
+    "circle: empty false, box 30.00 20.00 40.00 40.00, at 70.00 40.00, holds 50 50 true, even odd true",
+    "circle: 70 40 m 70 51.0457 61.0457 60 50 60 c 38.9543 60 30 51.0457 30 40 c 30 28.9543 38.9543 20 50 20 c 61.0457 20 70 28.9543 70 40 c h",
+    "capsule: empty false, box 20.00 20.00 60.00 40.00, at 80.00 40.00, holds 50 50 true, even odd true",
+    "capsule: 80 40 m 80 40 l 80 40.8 80 43.6 78.5018 47.3701 c 76.6188 52.5435 72.5435 56.6188 67.3701 58.5018 c 62.6844 60 58.3695 60 50 60 c 50 60 l 41.6305 60 37.3156 60 32.6299 58.5018 c 27.4565 56.6188 23.3812 52.5435 21.4982 47.3701 c 20 43.6 20 40.8 20 40 c 20 40 l 20 39.2 20 36.4 21.4982 32.6299 c 23.3812 27.4565 27.4565 23.3812 32.6299 21.4982 c 37.3156 20 41.6305 20 50 20 c 50 20 l 58.3695 20 62.6844 20 67.3701 21.4982 c 72.5435 23.3812 76.6188 27.4565 78.5018 32.6299 c 80 36.4 80 39.2 80 40 c h",
+    "same true false",
+    "elements 6"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "button", "label": "Grow", "value": "", "enabled": true, "frame": [181, 90.33, 40.33, 20.33]},
+    {"kind": "element", "label": "path", "value": "", "enabled": true, "frame": [0, 118.67, 402, 469.33]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [151, 596, 100, 50]},
+    {"kind": "element", "label": "stroke", "value": "", "enabled": true, "frame": [-2, 652, 406, 34]},
+    {"kind": "element", "label": "canvas", "value": "", "enabled": true, "frame": [0, 692, 341, 60]},
+    {"kind": "text", "label": "beside", "value": "", "enabled": true, "frame": [351, 711.83, 51, 20.33]},
+    {"kind": "element", "label": "ideal", "value": "", "enabled": true, "frame": [0, 760, 402, 10]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Grow"],
+   "printed": [
+    "shape in 0.0 0.0 200.0 50.0",
+    "ideal in 0.0 0.0 402.0 10.0",
+    "shape in 0.0 0.0 200.0 50.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "button", "label": "Grow", "value": "", "enabled": true, "frame": [181, 90.33, 40.33, 20.33]},
+    {"kind": "element", "label": "path", "value": "", "enabled": true, "frame": [0, 118.67, 402, 469.33]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 596, 200, 50]},
+    {"kind": "element", "label": "stroke", "value": "", "enabled": true, "frame": [-2, 652, 406, 34]},
+    {"kind": "element", "label": "canvas", "value": "", "enabled": true, "frame": [0, 692, 341, 60]},
+    {"kind": "text", "label": "beside", "value": "", "enabled": true, "frame": [351, 711.83, 51, 20.33]},
+    {"kind": "element", "label": "ideal", "value": "", "enabled": true, "frame": [0, 760, 402, 10]}
+   ]
+  }
+ ]
+}
