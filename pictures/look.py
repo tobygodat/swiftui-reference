@@ -32,11 +32,17 @@ class Looker:
             if not self.memory.is_mount():
                 raise SystemExit("There is no disk of memory for the screen")
             file = self.memory / "screen.png"
-            try:
-                subprocess.run([*command, str(file)], check=True, capture_output=True, timeout=60)
-                self.screens[step] = reduce(file.read_bytes())
-            finally:
-                file.unlink(missing_ok=True)
+            for _ in range(4):
+                try:
+                    subprocess.run([*command, str(file)], check=True, capture_output=True, timeout=30)
+                    self.screens[step] = reduce(file.read_bytes())
+                    return
+                except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
+                    print(f"     looking at step {step} failed: {type(error).__name__}", flush=True)
+                finally:
+                    file.unlink(missing_ok=True)
+            print(f"FAIL no picture of {self.key}.{step}", flush=True)
+            self.failed = True
 
     def close(self):
         subprocess.run(["hdiutil", "detach", "-force", self.disk], capture_output=True)
@@ -69,7 +75,7 @@ class Looker:
             print(f"     check {step}: screen {found[step]['screen']['score']}, worst {worst}", flush=True)
         for problem in problems:
             print("FAIL " + problem, flush=True)
-        self.failed = bool(problems)
+        self.failed = self.failed or bool(problems)
 
     def write(self, path, environment):
         path.parent.mkdir(parents=True, exist_ok=True)

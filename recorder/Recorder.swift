@@ -353,7 +353,10 @@ struct Node: Equatable {
         guard environment["LOOK"] != nil else { return }
         let file = URL(filePath: environment["FINGER"]!).appending(path: "screen")
         try! "\(steps.count - 1)".write(to: file, atomically: true, encoding: .utf8)
-        for _ in 0..<1200 where FileManager.default.fileExists(atPath: file.path) { try? await Task.sleep(for: .seconds(0.05)) }
+        for _ in 0..<6000 {
+            if !FileManager.default.fileExists(atPath: file.path) { return }
+            try? await Task.sleep(for: .seconds(0.05))
+        }
     }
 
     /// Steps for a real finger, and how many numbers each takes.

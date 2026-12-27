@@ -104,7 +104,9 @@ def play(sim, program, steps, limit, finger, look=None):
     end = time.time() + limit
     while time.time() < end:
         if look and (finger / "screen").exists():
+            start = time.time()
             look(int((finger / "screen").read_text()))
+            end += time.time() - start
             (finger / "screen").unlink()
         if (documents / "result.json").exists():
             return json.loads((documents / "result.json").read_text())
