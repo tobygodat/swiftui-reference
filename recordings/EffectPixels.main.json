@@ -1,7 +1,7 @@
 {
  "case": "EffectPixels",
  "scenario": "main",
- "sourceSha256": "21705fe12e0e63d936099ff6c5deadd8a753f2ae641e103953047f0486eb4e7c",
+ "sourceSha256": "773579d83f292fab44c38eb954f9cdd73c55a5cccd0d21a8a7e670dbf0aa76e7",
  "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
  "xcode": "27.3 (27C47)",
  "sdk": "iphonesimulator27.3",
@@ -12,7 +12,7 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T08:50:19Z", "seconds": 10.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083191668", "commit": "73eb0d9f64a9006c434262a553807c751fdd22fe", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T16:48:53Z", "seconds": 25.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52139337665", "commit": "0c6a18fc04e93428d6dc775f05727174e941b51e", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,

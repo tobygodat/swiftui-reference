@@ -1,7 +1,7 @@
 {
  "case": "TextSides",
  "scenario": "main",
- "sourceSha256": "237b37ab90e39119638f7a1230a606888b7583408f5ab60ef537a03859c96fcf",
+ "sourceSha256": "62983608aba8e77c1993d8c12cba2169ede3d73e0aaa0feb87cf4edffe65a1f6",
  "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
  "xcode": "27.3 (27C47)",
  "sdk": "iphonesimulator27.3",
@@ -12,7 +12,7 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T08:52:24Z", "seconds": 16.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52083191668", "commit": "73eb0d9f64a9006c434262a553807c751fdd22fe", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T16:49:52Z", "seconds": 17.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52139337665", "commit": "0c6a18fc04e93428d6dc775f05727174e941b51e", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,
