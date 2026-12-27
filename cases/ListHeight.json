@@ -1,0 +1,8 @@
+{
+  "main": [
+    ["tap", "Twenty rows"],
+    ["tap", "Two rows"],
+    ["tap", "Change style"],
+    ["tap", "Twenty rows"]
+  ]
+}

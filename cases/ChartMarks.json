@@ -1,0 +1,6 @@
+{
+  "main": [
+    ["tap", "Add Thu"],
+    ["tap", "Lines"]
+  ]
+}

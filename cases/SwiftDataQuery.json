@@ -1,0 +1,12 @@
+{
+  "main": [
+    ["tap", "Insert"],
+    ["tap", "Insert"],
+    ["tap", "Save"],
+    ["tap", "Raise last rank"],
+    ["tap", "Rename"],
+    ["tap", "Save"],
+    ["tap", "Delete first"],
+    ["tap", "Roll back"]
+  ]
+}

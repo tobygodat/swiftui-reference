@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Text"],
+    ["tap", "Unrelated"],
+    ["tap", "Disable"],
+    ["tap", "Show or hide"],
+    ["tap", "Show or hide"]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "main": [
+    ["tap", "Add x"],
+    ["tap", "Add y"],
+    ["tap", "Add y"],
+    ["tap", "Add i-x"],
+    ["tap", "Reverse"],
+    ["tap", "Insert"],
+    ["tap", "Remove y"],
+    ["tap", "Append y"]
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "main": [
+    ["tap", "Add to root"],
+    ["tap", "Open 1"],
+    ["tap", "Add"],
+    ["tap", "Push same"],
+    ["tap", "Pop to root"],
+    ["tap", "Open 1"],
+    ["tap", "Pop to root"],
+    ["tap", "Open 1, 2, 3"],
+    ["tap", "Pop to root"]
+  ],
+  "back": [
+    ["tap", "Open 1"],
+    ["tap", "Add"],
+    ["tap", "Back"],
+    ["tap", "Open 1"]
+  ]
+}

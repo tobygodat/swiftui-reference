@@ -1,0 +1,8 @@
+{
+  "main": [
+    ["tap", "Row 2"],
+    ["tap", "Insert 0"],
+    ["tap", "Go to 100"],
+    ["tap", "Go to 1"]
+  ]
+}

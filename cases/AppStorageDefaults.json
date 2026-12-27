@@ -1,0 +1,13 @@
+{
+  "main": [
+    ["tap", "Read"],
+    ["tap", "Add"],
+    ["tap", "Read"],
+    ["tap", "Set directly"],
+    ["tap", "Set text"],
+    ["tap", "Set word"],
+    ["tap", "Remove"],
+    ["tap", "Name"],
+    ["tap", "No name"]
+  ]
+}

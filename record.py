@@ -45,10 +45,10 @@ def build(source, work, sdk):
         done = subprocess.run([str(c) for c in command], text=True, capture_output=True)
         if done.returncode == 0:
             break
-        errors = list(dict.fromkeys(re.findall(r"error: (.*)", done.stderr)))
-        if mode == 5:
-            raise SystemExit(f"{name} does not compile:\n{done.stderr}")
-        rejected = errors
+        rejected = rejected or list(dict.fromkeys(re.findall(r"error: (.*)", done.stderr)))
+    else:
+        print(f"FAIL {name} does not compile\n{done.stderr}", flush=True)
+        return None, mode, rejected
     if is_view(text):
         app = work / f"{name}.app"
         app.mkdir()
@@ -90,12 +90,13 @@ def play(sim, program, steps, limit):
 def write(path, recording):
     def one(value):
         return json.dumps(value, ensure_ascii=False)
+    order = ("kind", "label", "value", "enabled", "frame")
     lines = [f" {one(k)}: {one(v)}" for k, v in recording.items() if k != "steps"]
     steps = []
     for step in recording["steps"]:
         fields = [f"   {one(k)}: {one(step[k])}" for k in ("step", "command", "error") if k in step]
         for key in ("printed", "nodes"):
-            rows = ",\n".join(f"    {one(row)}" for row in step[key])
+            rows = ",\n".join(f"    {one({k: row[k] for k in order} if key == 'nodes' else row)}" for row in step[key])
             fields.append(f"   {one(key)}: [" + (f"\n{rows}\n   ]" if rows else "]"))
         steps.append("  {\n" + ",\n".join(fields) + "\n  }")
     lines.append(' "steps": [\n' + ",\n".join(steps) + "\n ]")
@@ -107,11 +108,14 @@ def main():
     parser.add_argument("cases", nargs="*", help="case names; all of them by default")
     parser.add_argument("--out", type=Path, default=ROOT / "recordings")
     parser.add_argument("--steps", type=Path, default=ROOT / "cases", help="folder with the steps files")
-    parser.add_argument("--limit", type=int, default=120, help="seconds for one scenario")
+    parser.add_argument("--limit", type=int, default=240, help="seconds for one scenario")
     args = parser.parse_args()
     plans = sorted(p for p in args.steps.glob("*.json") if not args.cases or p.stem in args.cases)
     if not plans or set(args.cases) - {p.stem for p in plans}:
         raise SystemExit("No steps file for " + (", ".join(args.cases) or str(args.steps)))
+    unplanned = {p.stem for p in (ROOT / "cases").glob("*.swift")} - {p.stem for p in (ROOT / "cases").glob("*.json")}
+    if unplanned:
+        raise SystemExit("No steps file for " + ", ".join(sorted(unplanned)))
     args.out.mkdir(parents=True, exist_ok=True)
 
     work = Path(tempfile.mkdtemp())
@@ -146,6 +150,9 @@ def main():
         for key in ("AccessibilityEnabled", "ApplicationAccessibilityEnabled"):
             out(*sim("spawn"), "defaults", "write", "com.apple.Accessibility", key, "-bool", "true")
         for plan, (program, mode, rejected) in built.items():
+            if program is None:
+                failed = True
+                continue
             for scenario, steps in json.loads(plan.read_text()).items():
                 start = time.time()
                 result = play(sim, program, steps, args.limit)

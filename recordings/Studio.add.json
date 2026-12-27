@@ -1,0 +1,94 @@
+{
+ "case": "Studio",
+ "scenario": "add",
+ "sourceSha256": "f71f25d3399eebc23cf15a9e310abea2888f0175e8057048d385adaba0880325",
+ "stepsSha256": "9fbfa73f155db550aeb0a9ec72fea79009e708c014337dbbd52427baaf0cb4de",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 5,
+ "swift6Errors": ["memberwise initializer for 'PrintDesk' cannot be both nonisolated and main actor-isolated"],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T02:50:44Z", "seconds": 31.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52045730050", "commit": "29876669ea006a02af0a6228b2b73c43a7818540", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"frame": [161.33, 379.83, 79.33, 20.33], "kind": "text", "enabled": true, "value": "", "label": "Edition 07"},
+    {"frame": [140, 418.17, 122, 40.67], "enabled": true, "label": "0 prints", "kind": "text", "value": ""},
+    {"frame": [109.33, 477.33, 80.67, 44.33], "value": "", "kind": "button", "enabled": true, "label": "Add"},
+    {"label": "Clear", "value": "", "frame": [202, 477, 91, 45.33], "kind": "button", "enabled": true}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["expect", "0 prints"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Edition 07", "enabled": true, "frame": [161.33, 379.83, 79.33, 20.33], "value": ""},
+    {"kind": "text", "value": "", "enabled": true, "frame": [140, 418.17, 122, 40.67], "label": "0 prints"},
+    {"frame": [109.33, 477.33, 80.67, 44.33], "kind": "button", "label": "Add", "enabled": true, "value": ""},
+    {"kind": "button", "label": "Clear", "enabled": true, "frame": [202, 477, 91, 45.33], "value": ""}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "enabled": true, "value": "", "label": "Edition 07", "frame": [161.33, 379.83, 79.33, 20.33]},
+    {"value": "", "kind": "text", "enabled": true, "frame": [143, 418.17, 116, 40.67], "label": "1 prints"},
+    {"label": "Add", "enabled": true, "frame": [109.33, 477.33, 80.67, 44.33], "value": "", "kind": "button"},
+    {"enabled": true, "value": "", "kind": "button", "frame": [202, 477, 91, 45.33], "label": "Clear"}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"value": "", "label": "Edition 07", "kind": "text", "enabled": true, "frame": [161.33, 379.83, 79.33, 20.33]},
+    {"label": "2 prints", "value": "", "enabled": true, "frame": [140.83, 418.17, 120.33, 40.67], "kind": "text"},
+    {"label": "Add", "value": "", "enabled": true, "kind": "button", "frame": [109.33, 477.33, 80.67, 44.33]},
+    {"frame": [202, 477, 91, 45.33], "label": "Clear", "enabled": true, "value": "", "kind": "button"}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["expect", "2 prints"],
+   "printed": [],
+   "nodes": [
+    {"value": "", "enabled": true, "label": "Edition 07", "frame": [161.33, 379.83, 79.33, 20.33], "kind": "text"},
+    {"frame": [140.83, 418.17, 120.33, 40.67], "value": "", "label": "2 prints", "kind": "text", "enabled": true},
+    {"enabled": true, "frame": [109.33, 477.33, 80.67, 44.33], "value": "", "kind": "button", "label": "Add"},
+    {"kind": "button", "enabled": true, "value": "", "frame": [202, 477, 91, 45.33], "label": "Clear"}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Clear"],
+   "printed": [],
+   "nodes": [
+    {"label": "Edition 07", "value": "", "enabled": true, "kind": "text", "frame": [161.33, 379.83, 79.33, 20.33]},
+    {"enabled": true, "frame": [140, 418.17, 122, 40.67], "kind": "text", "label": "0 prints", "value": ""},
+    {"kind": "button", "enabled": true, "frame": [109.33, 477.33, 80.67, 44.33], "label": "Add", "value": ""},
+    {"enabled": true, "frame": [202, 477, 91, 45.33], "label": "Clear", "kind": "button", "value": ""}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["expect", "0 prints"],
+   "printed": [],
+   "nodes": [
+    {"value": "", "enabled": true, "kind": "text", "label": "Edition 07", "frame": [161.33, 379.83, 79.33, 20.33]},
+    {"label": "0 prints", "value": "", "frame": [140, 418.17, 122, 40.67], "enabled": true, "kind": "text"},
+    {"label": "Add", "kind": "button", "value": "", "frame": [109.33, 477.33, 80.67, 44.33], "enabled": true},
+    {"label": "Clear", "frame": [202, 477, 91, 45.33], "value": "", "enabled": true, "kind": "button"}
+   ]
+  }
+ ]
+}

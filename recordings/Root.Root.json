@@ -1,0 +1,374 @@
+{
+ "case": "Root",
+ "scenario": "Root",
+ "sourceSha256": "8d1b6fc19563d95395b1236e4fcf569470a87d78819505527305ae1abb0a8efb",
+ "stepsSha256": "30bb2add60fd220071b1a1a288902b00c4cda01eb3a4be739f105bf646cd6a2c",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T02:50:13Z", "seconds": 36.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52045730050", "commit": "29876669ea006a02af0a6228b2b73c43a7818540", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"value": "", "label": "Office #1 0 posts, 0 notices", "kind": "text", "enabled": true, "frame": [96.83, 299.47, 208.33, 20.33]},
+    {"kind": "text", "value": "", "label": "Created 2", "frame": [163.5, 321.81, 75, 20.33], "enabled": true},
+    {"value": "", "kind": "button", "label": "Reverse", "enabled": true, "frame": [170.67, 344, 61, 20.33]},
+    {"label": "Remove", "kind": "button", "value": "", "enabled": true, "frame": [170.33, 366.33, 61.33, 20.33]},
+    {"kind": "button", "label": "Check release", "frame": [147, 388.67, 108, 20.33], "enabled": true, "value": ""},
+    {"enabled": true, "kind": "button", "frame": [171.67, 411, 58.67, 20.33], "label": "Restore", "value": ""},
+    {"value": "", "label": "East #4 0 posts, 0 notices", "frame": [102.17, 433.47, 197.67, 20.33], "kind": "text", "enabled": true},
+    {"enabled": true, "frame": [165.67, 455.67, 71, 20.33], "kind": "button", "value": "", "label": "Post East"},
+    {"kind": "toggle", "enabled": true, "frame": [0, 486.67, 402, 28], "value": "off", "label": "Open East"},
+    {"label": "West #3 0 posts, 0 notices", "value": "", "kind": "text", "frame": [99.17, 521.22, 203.67, 20.33], "enabled": true},
+    {"value": "", "enabled": true, "label": "Post West", "kind": "button", "frame": [162.67, 543.67, 77, 20.33]},
+    {"kind": "toggle", "label": "Open West", "frame": [0, 574.67, 402, 28], "value": "off", "enabled": true}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["expect", "Office #1 0 posts, 0 notices"],
+   "printed": [],
+   "nodes": [
+    {"label": "Office #1 0 posts, 0 notices", "enabled": true, "frame": [96.83, 299.47, 208.33, 20.33], "kind": "text", "value": ""},
+    {"value": "", "kind": "text", "frame": [163.5, 321.81, 75, 20.33], "enabled": true, "label": "Created 2"},
+    {"value": "", "label": "Reverse", "enabled": true, "frame": [170.67, 344, 61, 20.33], "kind": "button"},
+    {"label": "Remove", "frame": [170.33, 366.33, 61.33, 20.33], "value": "", "kind": "button", "enabled": true},
+    {"enabled": true, "label": "Check release", "value": "", "kind": "button", "frame": [147, 388.67, 108, 20.33]},
+    {"enabled": true, "kind": "button", "label": "Restore", "frame": [171.67, 411, 58.67, 20.33], "value": ""},
+    {"frame": [102.17, 433.47, 197.67, 20.33], "value": "", "kind": "text", "enabled": true, "label": "East #4 0 posts, 0 notices"},
+    {"value": "", "frame": [165.67, 455.67, 71, 20.33], "label": "Post East", "kind": "button", "enabled": true},
+    {"label": "Open East", "enabled": true, "value": "off", "frame": [0, 486.67, 402, 28], "kind": "toggle"},
+    {"value": "", "frame": [99.17, 521.22, 203.67, 20.33], "kind": "text", "label": "West #3 0 posts, 0 notices", "enabled": true},
+    {"enabled": true, "frame": [162.67, 543.67, 77, 20.33], "kind": "button", "value": "", "label": "Post West"},
+    {"kind": "toggle", "value": "off", "label": "Open West", "enabled": true, "frame": [0, 574.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["expect", "East #4 0 posts, 0 notices"],
+   "printed": [],
+   "nodes": [
+    {"label": "Office #1 0 posts, 0 notices", "kind": "text", "frame": [96.83, 299.47, 208.33, 20.33], "value": "", "enabled": true},
+    {"kind": "text", "label": "Created 2", "value": "", "enabled": true, "frame": [163.5, 321.81, 75, 20.33]},
+    {"frame": [170.67, 344, 61, 20.33], "kind": "button", "label": "Reverse", "enabled": true, "value": ""},
+    {"frame": [170.33, 366.33, 61.33, 20.33], "kind": "button", "label": "Remove", "enabled": true, "value": ""},
+    {"label": "Check release", "enabled": true, "value": "", "frame": [147, 388.67, 108, 20.33], "kind": "button"},
+    {"value": "", "enabled": true, "label": "Restore", "frame": [171.67, 411, 58.67, 20.33], "kind": "button"},
+    {"kind": "text", "frame": [102.17, 433.47, 197.67, 20.33], "label": "East #4 0 posts, 0 notices", "enabled": true, "value": ""},
+    {"kind": "button", "enabled": true, "label": "Post East", "frame": [165.67, 455.67, 71, 20.33], "value": ""},
+    {"frame": [0, 486.67, 402, 28], "value": "off", "enabled": true, "label": "Open East", "kind": "toggle"},
+    {"enabled": true, "frame": [99.17, 521.22, 203.67, 20.33], "kind": "text", "label": "West #3 0 posts, 0 notices", "value": ""},
+    {"value": "", "frame": [162.67, 543.67, 77, 20.33], "enabled": true, "kind": "button", "label": "Post West"},
+    {"label": "Open West", "value": "off", "frame": [0, 574.67, 402, 28], "enabled": true, "kind": "toggle"}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Post East"],
+   "printed": [],
+   "nodes": [
+    {"frame": [96.83, 299.47, 208.33, 20.33], "value": "", "label": "Office #1 0 posts, 0 notices", "kind": "text", "enabled": true},
+    {"enabled": true, "kind": "text", "label": "Created 2", "value": "", "frame": [163.5, 321.81, 75, 20.33]},
+    {"enabled": true, "kind": "button", "value": "", "label": "Reverse", "frame": [170.67, 344, 61, 20.33]},
+    {"frame": [170.33, 366.33, 61.33, 20.33], "value": "", "enabled": true, "kind": "button", "label": "Remove"},
+    {"enabled": true, "kind": "button", "frame": [147, 388.67, 108, 20.33], "label": "Check release", "value": ""},
+    {"kind": "button", "value": "", "label": "Restore", "frame": [171.67, 411, 58.67, 20.33], "enabled": true},
+    {"label": "East #4 1 posts, 0 notices", "enabled": true, "value": "", "frame": [103.5, 433.47, 195, 20.33], "kind": "text"},
+    {"label": "Post East", "enabled": true, "kind": "button", "frame": [165.67, 455.67, 71, 20.33], "value": ""},
+    {"kind": "toggle", "value": "off", "label": "Open East", "enabled": true, "frame": [0, 486.67, 402, 28]},
+    {"enabled": true, "label": "West #3 0 posts, 0 notices", "value": "", "frame": [99.17, 521.22, 203.67, 20.33], "kind": "text"},
+    {"frame": [162.67, 543.67, 77, 20.33], "label": "Post West", "kind": "button", "enabled": true, "value": ""},
+    {"value": "off", "frame": [0, 574.67, 402, 28], "label": "Open West", "kind": "toggle", "enabled": true}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Open East"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "enabled": true, "value": "", "frame": [96.83, 299.47, 208.33, 20.33], "label": "Office #1 0 posts, 0 notices"},
+    {"value": "", "label": "Created 2", "kind": "text", "enabled": true, "frame": [163.5, 321.81, 75, 20.33]},
+    {"label": "Reverse", "frame": [170.67, 344, 61, 20.33], "kind": "button", "value": "", "enabled": true},
+    {"value": "", "enabled": true, "kind": "button", "label": "Remove", "frame": [170.33, 366.33, 61.33, 20.33]},
+    {"label": "Check release", "enabled": true, "value": "", "frame": [147, 388.67, 108, 20.33], "kind": "button"},
+    {"frame": [171.67, 411, 58.67, 20.33], "kind": "button", "enabled": true, "label": "Restore", "value": ""},
+    {"enabled": true, "kind": "text", "label": "East #4 1 posts, 0 notices", "value": "", "frame": [103.5, 433.47, 195, 20.33]},
+    {"label": "Post East", "enabled": true, "kind": "button", "value": "", "frame": [165.67, 455.67, 71, 20.33]},
+    {"label": "Open East", "value": "on", "enabled": true, "frame": [0, 486.67, 402, 28], "kind": "toggle"},
+    {"frame": [99.17, 521.22, 203.67, 20.33], "label": "West #3 0 posts, 0 notices", "enabled": true, "value": "", "kind": "text"},
+    {"value": "", "kind": "button", "label": "Post West", "enabled": true, "frame": [162.67, 543.67, 77, 20.33]},
+    {"kind": "toggle", "enabled": true, "value": "off", "label": "Open West", "frame": [0, 574.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Reverse"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Office #1 0 posts, 0 notices", "enabled": true, "value": "", "frame": [96.83, 299.47, 208.33, 20.33]},
+    {"label": "Created 4", "value": "", "enabled": true, "kind": "text", "frame": [163.17, 321.81, 75.67, 20.33]},
+    {"enabled": true, "kind": "button", "label": "Reverse", "value": "", "frame": [170.67, 344, 61, 20.33]},
+    {"value": "", "frame": [170.33, 366.33, 61.33, 20.33], "enabled": true, "kind": "button", "label": "Remove"},
+    {"frame": [147, 388.67, 108, 20.33], "label": "Check release", "value": "", "kind": "button", "enabled": true},
+    {"kind": "button", "label": "Restore", "frame": [171.67, 411, 58.67, 20.33], "enabled": true, "value": ""},
+    {"value": "", "frame": [99.17, 433.47, 203.67, 20.33], "label": "West #3 0 posts, 0 notices", "kind": "text", "enabled": true},
+    {"kind": "button", "value": "", "label": "Post West", "enabled": true, "frame": [162.67, 455.67, 77, 20.33]},
+    {"enabled": true, "frame": [0, 486.67, 402, 28], "kind": "toggle", "value": "off", "label": "Open West"},
+    {"frame": [103.5, 521.22, 195, 20.33], "kind": "text", "enabled": true, "value": "", "label": "East #4 1 posts, 0 notices"},
+    {"kind": "button", "label": "Post East", "enabled": true, "frame": [165.67, 543.67, 71, 20.33], "value": ""},
+    {"value": "on", "enabled": true, "frame": [0, 574.67, 402, 28], "kind": "toggle", "label": "Open East"}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Post East"],
+   "printed": [],
+   "nodes": [
+    {"value": "", "enabled": true, "label": "Office #1 0 posts, 0 notices", "kind": "text", "frame": [96.83, 299.47, 208.33, 20.33]},
+    {"kind": "text", "frame": [163.17, 321.81, 75.67, 20.33], "label": "Created 4", "enabled": true, "value": ""},
+    {"kind": "button", "frame": [170.67, 344, 61, 20.33], "value": "", "label": "Reverse", "enabled": true},
+    {"enabled": true, "value": "", "label": "Remove", "kind": "button", "frame": [170.33, 366.33, 61.33, 20.33]},
+    {"kind": "button", "label": "Check release", "frame": [147, 388.67, 108, 20.33], "value": "", "enabled": true},
+    {"frame": [171.67, 411, 58.67, 20.33], "kind": "button", "label": "Restore", "value": "", "enabled": true},
+    {"value": "", "frame": [99.17, 433.47, 203.67, 20.33], "label": "West #3 0 posts, 0 notices", "kind": "text", "enabled": true},
+    {"frame": [162.67, 455.67, 77, 20.33], "enabled": true, "label": "Post West", "value": "", "kind": "button"},
+    {"enabled": true, "frame": [0, 486.67, 402, 28], "label": "Open West", "kind": "toggle", "value": "off"},
+    {"value": "", "enabled": true, "frame": [102.33, 521.22, 197.33, 20.33], "kind": "text", "label": "East #4 2 posts, 0 notices"},
+    {"kind": "button", "label": "Post East", "frame": [165.67, 543.67, 71, 20.33], "value": "", "enabled": true},
+    {"kind": "toggle", "enabled": true, "frame": [0, 574.67, 402, 28], "label": "Open East", "value": "on"}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["expect", "East #4 2 posts, 0 notices"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Office #1 0 posts, 0 notices", "value": "", "frame": [96.83, 299.47, 208.33, 20.33], "enabled": true},
+    {"kind": "text", "value": "", "label": "Created 4", "frame": [163.17, 321.81, 75.67, 20.33], "enabled": true},
+    {"kind": "button", "label": "Reverse", "value": "", "enabled": true, "frame": [170.67, 344, 61, 20.33]},
+    {"label": "Remove", "frame": [170.33, 366.33, 61.33, 20.33], "kind": "button", "enabled": true, "value": ""},
+    {"kind": "button", "label": "Check release", "value": "", "enabled": true, "frame": [147, 388.67, 108, 20.33]},
+    {"label": "Restore", "frame": [171.67, 411, 58.67, 20.33], "kind": "button", "value": "", "enabled": true},
+    {"frame": [99.17, 433.47, 203.67, 20.33], "value": "", "kind": "text", "label": "West #3 0 posts, 0 notices", "enabled": true},
+    {"kind": "button", "label": "Post West", "enabled": true, "frame": [162.67, 455.67, 77, 20.33], "value": ""},
+    {"enabled": true, "frame": [0, 486.67, 402, 28], "label": "Open West", "kind": "toggle", "value": "off"},
+    {"label": "East #4 2 posts, 0 notices", "kind": "text", "value": "", "enabled": true, "frame": [102.33, 521.22, 197.33, 20.33]},
+    {"frame": [165.67, 543.67, 71, 20.33], "label": "Post East", "value": "", "enabled": true, "kind": "button"},
+    {"kind": "toggle", "value": "on", "enabled": true, "frame": [0, 574.67, 402, 28], "label": "Open East"}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["value", "Open East", "on"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "enabled": true, "value": "", "frame": [96.83, 299.47, 208.33, 20.33], "label": "Office #1 0 posts, 0 notices"},
+    {"label": "Created 4", "enabled": true, "value": "", "kind": "text", "frame": [163.17, 321.81, 75.67, 20.33]},
+    {"label": "Reverse", "enabled": true, "value": "", "kind": "button", "frame": [170.67, 344, 61, 20.33]},
+    {"enabled": true, "value": "", "kind": "button", "frame": [170.33, 366.33, 61.33, 20.33], "label": "Remove"},
+    {"frame": [147, 388.67, 108, 20.33], "label": "Check release", "kind": "button", "value": "", "enabled": true},
+    {"frame": [171.67, 411, 58.67, 20.33], "label": "Restore", "value": "", "kind": "button", "enabled": true},
+    {"enabled": true, "frame": [99.17, 433.47, 203.67, 20.33], "value": "", "label": "West #3 0 posts, 0 notices", "kind": "text"},
+    {"enabled": true, "kind": "button", "label": "Post West", "value": "", "frame": [162.67, 455.67, 77, 20.33]},
+    {"frame": [0, 486.67, 402, 28], "kind": "toggle", "label": "Open West", "enabled": true, "value": "off"},
+    {"kind": "text", "label": "East #4 2 posts, 0 notices", "enabled": true, "frame": [102.33, 521.22, 197.33, 20.33], "value": ""},
+    {"enabled": true, "frame": [165.67, 543.67, 71, 20.33], "value": "", "kind": "button", "label": "Post East"},
+    {"kind": "toggle", "value": "on", "enabled": true, "frame": [0, 574.67, 402, 28], "label": "Open East"}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["expect", "West #3 0 posts, 0 notices"],
+   "printed": [],
+   "nodes": [
+    {"label": "Office #1 0 posts, 0 notices", "enabled": true, "frame": [96.83, 299.47, 208.33, 20.33], "value": "", "kind": "text"},
+    {"label": "Created 4", "value": "", "enabled": true, "kind": "text", "frame": [163.17, 321.81, 75.67, 20.33]},
+    {"value": "", "label": "Reverse", "frame": [170.67, 344, 61, 20.33], "enabled": true, "kind": "button"},
+    {"value": "", "enabled": true, "label": "Remove", "kind": "button", "frame": [170.33, 366.33, 61.33, 20.33]},
+    {"value": "", "label": "Check release", "frame": [147, 388.67, 108, 20.33], "enabled": true, "kind": "button"},
+    {"label": "Restore", "frame": [171.67, 411, 58.67, 20.33], "value": "", "enabled": true, "kind": "button"},
+    {"kind": "text", "enabled": true, "value": "", "frame": [99.17, 433.47, 203.67, 20.33], "label": "West #3 0 posts, 0 notices"},
+    {"value": "", "enabled": true, "label": "Post West", "frame": [162.67, 455.67, 77, 20.33], "kind": "button"},
+    {"kind": "toggle", "value": "off", "label": "Open West", "enabled": true, "frame": [0, 486.67, 402, 28]},
+    {"kind": "text", "label": "East #4 2 posts, 0 notices", "frame": [102.33, 521.22, 197.33, 20.33], "enabled": true, "value": ""},
+    {"label": "Post East", "kind": "button", "value": "", "enabled": true, "frame": [165.67, 543.67, 71, 20.33]},
+    {"enabled": true, "frame": [0, 574.67, 402, 28], "label": "Open East", "kind": "toggle", "value": "on"}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["value", "Open West", "off"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "frame": [96.83, 299.47, 208.33, 20.33], "value": "", "label": "Office #1 0 posts, 0 notices", "enabled": true},
+    {"label": "Created 4", "enabled": true, "kind": "text", "value": "", "frame": [163.17, 321.81, 75.67, 20.33]},
+    {"kind": "button", "label": "Reverse", "enabled": true, "value": "", "frame": [170.67, 344, 61, 20.33]},
+    {"kind": "button", "enabled": true, "label": "Remove", "value": "", "frame": [170.33, 366.33, 61.33, 20.33]},
+    {"frame": [147, 388.67, 108, 20.33], "label": "Check release", "value": "", "kind": "button", "enabled": true},
+    {"value": "", "label": "Restore", "kind": "button", "enabled": true, "frame": [171.67, 411, 58.67, 20.33]},
+    {"label": "West #3 0 posts, 0 notices", "enabled": true, "value": "", "frame": [99.17, 433.47, 203.67, 20.33], "kind": "text"},
+    {"enabled": true, "frame": [162.67, 455.67, 77, 20.33], "value": "", "label": "Post West", "kind": "button"},
+    {"label": "Open West", "kind": "toggle", "value": "off", "enabled": true, "frame": [0, 486.67, 402, 28]},
+    {"enabled": true, "frame": [102.33, 521.22, 197.33, 20.33], "label": "East #4 2 posts, 0 notices", "kind": "text", "value": ""},
+    {"value": "", "kind": "button", "frame": [165.67, 543.67, 71, 20.33], "enabled": true, "label": "Post East"},
+    {"value": "on", "label": "Open East", "enabled": true, "frame": [0, 574.67, 402, 28], "kind": "toggle"}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["expect", "Office #1 0 posts, 0 notices"],
+   "printed": [],
+   "nodes": [
+    {"label": "Office #1 0 posts, 0 notices", "frame": [96.83, 299.47, 208.33, 20.33], "kind": "text", "value": "", "enabled": true},
+    {"enabled": true, "label": "Created 4", "frame": [163.17, 321.81, 75.67, 20.33], "kind": "text", "value": ""},
+    {"value": "", "frame": [170.67, 344, 61, 20.33], "enabled": true, "kind": "button", "label": "Reverse"},
+    {"enabled": true, "frame": [170.33, 366.33, 61.33, 20.33], "kind": "button", "label": "Remove", "value": ""},
+    {"kind": "button", "label": "Check release", "frame": [147, 388.67, 108, 20.33], "enabled": true, "value": ""},
+    {"value": "", "frame": [171.67, 411, 58.67, 20.33], "kind": "button", "label": "Restore", "enabled": true},
+    {"frame": [99.17, 433.47, 203.67, 20.33], "value": "", "kind": "text", "label": "West #3 0 posts, 0 notices", "enabled": true},
+    {"kind": "button", "label": "Post West", "frame": [162.67, 455.67, 77, 20.33], "value": "", "enabled": true},
+    {"enabled": true, "label": "Open West", "value": "off", "kind": "toggle", "frame": [0, 486.67, 402, 28]},
+    {"label": "East #4 2 posts, 0 notices", "value": "", "frame": [102.33, 521.22, 197.33, 20.33], "enabled": true, "kind": "text"},
+    {"kind": "button", "enabled": true, "frame": [165.67, 543.67, 71, 20.33], "label": "Post East", "value": ""},
+    {"value": "on", "kind": "toggle", "label": "Open East", "frame": [0, 574.67, 402, 28], "enabled": true}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["expect", "Created 4"],
+   "printed": [],
+   "nodes": [
+    {"label": "Office #1 0 posts, 0 notices", "value": "", "enabled": true, "frame": [96.83, 299.47, 208.33, 20.33], "kind": "text"},
+    {"frame": [163.17, 321.81, 75.67, 20.33], "label": "Created 4", "kind": "text", "value": "", "enabled": true},
+    {"label": "Reverse", "value": "", "kind": "button", "enabled": true, "frame": [170.67, 344, 61, 20.33]},
+    {"label": "Remove", "value": "", "frame": [170.33, 366.33, 61.33, 20.33], "kind": "button", "enabled": true},
+    {"value": "", "frame": [147, 388.67, 108, 20.33], "enabled": true, "kind": "button", "label": "Check release"},
+    {"kind": "button", "value": "", "label": "Restore", "enabled": true, "frame": [171.67, 411, 58.67, 20.33]},
+    {"value": "", "kind": "text", "enabled": true, "frame": [99.17, 433.47, 203.67, 20.33], "label": "West #3 0 posts, 0 notices"},
+    {"label": "Post West", "value": "", "frame": [162.67, 455.67, 77, 20.33], "kind": "button", "enabled": true},
+    {"kind": "toggle", "frame": [0, 486.67, 402, 28], "label": "Open West", "value": "off", "enabled": true},
+    {"enabled": true, "label": "East #4 2 posts, 0 notices", "value": "", "frame": [102.33, 521.22, 197.33, 20.33], "kind": "text"},
+    {"kind": "button", "label": "Post East", "value": "", "frame": [165.67, 543.67, 71, 20.33], "enabled": true},
+    {"value": "on", "frame": [0, 574.67, 402, 28], "kind": "toggle", "enabled": true, "label": "Open East"}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Remove"],
+   "printed": [],
+   "nodes": [
+    {"frame": [96.83, 343.35, 208.33, 20.33], "label": "Office #1 0 posts, 0 notices", "kind": "text", "value": "", "enabled": true},
+    {"kind": "text", "label": "Created 4", "value": "", "enabled": true, "frame": [163.17, 365.68, 75.67, 20.33]},
+    {"frame": [170.67, 388, 61, 20.33], "kind": "button", "value": "", "enabled": true, "label": "Reverse"},
+    {"enabled": true, "frame": [170.33, 410.33, 61.33, 20.33], "label": "Remove", "value": "", "kind": "button"},
+    {"label": "Check release", "value": "", "enabled": true, "frame": [147, 432.67, 108, 20.33], "kind": "button"},
+    {"label": "Restore", "frame": [171.67, 455, 58.67, 20.33], "kind": "button", "enabled": true, "value": ""},
+    {"enabled": true, "kind": "text", "value": "", "frame": [99.17, 477.35, 203.67, 20.33], "label": "West #3 0 posts, 0 notices"},
+    {"frame": [162.67, 499.67, 77, 20.33], "label": "Post West", "kind": "button", "value": "", "enabled": true},
+    {"enabled": true, "label": "Open West", "kind": "toggle", "value": "off", "frame": [0, 530.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Check release"],
+   "printed": [],
+   "nodes": [
+    {"value": "", "label": "Office #1 0 posts, 0 notices", "enabled": true, "kind": "text", "frame": [96.83, 332.18, 208.33, 20.33]},
+    {"frame": [163.17, 354.51, 75.67, 20.33], "value": "", "enabled": true, "kind": "text", "label": "Created 4"},
+    {"frame": [170.67, 377, 61, 20.33], "label": "Reverse", "enabled": true, "value": "", "kind": "button"},
+    {"label": "Remove", "enabled": true, "kind": "button", "frame": [170.33, 399.33, 61.33, 20.33], "value": ""},
+    {"label": "Check release", "frame": [147, 421.67, 108, 20.33], "enabled": true, "kind": "button", "value": ""},
+    {"label": "Released", "kind": "text", "enabled": true, "value": "", "frame": [166.17, 443.85, 69.67, 20.33]},
+    {"value": "", "kind": "button", "label": "Restore", "enabled": true, "frame": [171.67, 466.33, 58.67, 20.33]},
+    {"kind": "text", "frame": [99.17, 488.51, 203.67, 20.33], "value": "", "enabled": true, "label": "West #3 0 posts, 0 notices"},
+    {"enabled": true, "kind": "button", "label": "Post West", "value": "", "frame": [162.67, 511, 77, 20.33]},
+    {"label": "Open West", "kind": "toggle", "enabled": true, "frame": [0, 541.67, 402, 28], "value": "off"}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["expect", "Released"],
+   "printed": [],
+   "nodes": [
+    {"enabled": true, "frame": [96.83, 332.18, 208.33, 20.33], "label": "Office #1 0 posts, 0 notices", "value": "", "kind": "text"},
+    {"enabled": true, "kind": "text", "value": "", "label": "Created 4", "frame": [163.17, 354.51, 75.67, 20.33]},
+    {"label": "Reverse", "enabled": true, "value": "", "kind": "button", "frame": [170.67, 377, 61, 20.33]},
+    {"value": "", "kind": "button", "label": "Remove", "enabled": true, "frame": [170.33, 399.33, 61.33, 20.33]},
+    {"frame": [147, 421.67, 108, 20.33], "label": "Check release", "value": "", "enabled": true, "kind": "button"},
+    {"value": "", "enabled": true, "kind": "text", "label": "Released", "frame": [166.17, 443.85, 69.67, 20.33]},
+    {"enabled": true, "label": "Restore", "kind": "button", "value": "", "frame": [171.67, 466.33, 58.67, 20.33]},
+    {"frame": [99.17, 488.51, 203.67, 20.33], "value": "", "enabled": true, "kind": "text", "label": "West #3 0 posts, 0 notices"},
+    {"kind": "button", "value": "", "label": "Post West", "frame": [162.67, 511, 77, 20.33], "enabled": true},
+    {"value": "off", "frame": [0, 541.67, 402, 28], "kind": "toggle", "label": "Open West", "enabled": true}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["tap", "Restore"],
+   "printed": [],
+   "nodes": [
+    {"enabled": true, "value": "", "frame": [96.83, 288.31, 208.33, 20.33], "kind": "text", "label": "Office #1 0 posts, 0 notices"},
+    {"value": "", "frame": [163.17, 310.64, 75.67, 20.33], "kind": "text", "enabled": true, "label": "Created 4"},
+    {"label": "Reverse", "value": "", "kind": "button", "enabled": true, "frame": [170.67, 333, 61, 20.33]},
+    {"value": "", "kind": "button", "enabled": true, "frame": [170.33, 355.33, 61.33, 20.33], "label": "Remove"},
+    {"frame": [147, 377.67, 108, 20.33], "kind": "button", "label": "Check release", "enabled": true, "value": ""},
+    {"value": "", "frame": [166.17, 399.97, 69.67, 20.33], "label": "Released", "enabled": true, "kind": "text"},
+    {"label": "Restore", "frame": [171.67, 422.33, 58.67, 20.33], "kind": "button", "value": "", "enabled": true},
+    {"enabled": true, "label": "West #3 0 posts, 0 notices", "frame": [99.17, 444.64, 203.67, 20.33], "kind": "text", "value": ""},
+    {"value": "", "enabled": true, "frame": [162.67, 467, 77, 20.33], "kind": "button", "label": "Post West"},
+    {"kind": "toggle", "enabled": true, "frame": [0, 498, 402, 28], "value": "off", "label": "Open West"},
+    {"label": "East #5 0 posts, 0 notices", "frame": [102.17, 532.38, 197.67, 20.33], "kind": "text", "value": "", "enabled": true},
+    {"kind": "button", "label": "Post East", "enabled": true, "value": "", "frame": [165.67, 554.67, 71, 20.33]},
+    {"label": "Open East", "enabled": true, "value": "off", "frame": [0, 585.67, 402, 28], "kind": "toggle"}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["expect", "East #5 0 posts, 0 notices"],
+   "printed": [],
+   "nodes": [
+    {"label": "Office #1 0 posts, 0 notices", "kind": "text", "frame": [96.83, 288.31, 208.33, 20.33], "value": "", "enabled": true},
+    {"enabled": true, "frame": [163.17, 310.64, 75.67, 20.33], "kind": "text", "label": "Created 4", "value": ""},
+    {"frame": [170.67, 333, 61, 20.33], "label": "Reverse", "enabled": true, "kind": "button", "value": ""},
+    {"kind": "button", "enabled": true, "value": "", "frame": [170.33, 355.33, 61.33, 20.33], "label": "Remove"},
+    {"frame": [147, 377.67, 108, 20.33], "label": "Check release", "value": "", "kind": "button", "enabled": true},
+    {"enabled": true, "value": "", "frame": [166.17, 399.97, 69.67, 20.33], "kind": "text", "label": "Released"},
+    {"enabled": true, "frame": [171.67, 422.33, 58.67, 20.33], "kind": "button", "label": "Restore", "value": ""},
+    {"enabled": true, "value": "", "kind": "text", "frame": [99.17, 444.64, 203.67, 20.33], "label": "West #3 0 posts, 0 notices"},
+    {"kind": "button", "value": "", "label": "Post West", "enabled": true, "frame": [162.67, 467, 77, 20.33]},
+    {"enabled": true, "value": "off", "frame": [0, 498, 402, 28], "kind": "toggle", "label": "Open West"},
+    {"kind": "text", "value": "", "enabled": true, "frame": [102.17, 532.38, 197.67, 20.33], "label": "East #5 0 posts, 0 notices"},
+    {"kind": "button", "label": "Post East", "value": "", "enabled": true, "frame": [165.67, 554.67, 71, 20.33]},
+    {"kind": "toggle", "label": "Open East", "enabled": true, "value": "off", "frame": [0, 585.67, 402, 28]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["expect", "West #3 0 posts, 0 notices"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Office #1 0 posts, 0 notices", "value": "", "enabled": true, "frame": [96.83, 288.31, 208.33, 20.33]},
+    {"enabled": true, "frame": [163.17, 310.64, 75.67, 20.33], "label": "Created 4", "value": "", "kind": "text"},
+    {"value": "", "kind": "button", "enabled": true, "frame": [170.67, 333, 61, 20.33], "label": "Reverse"},
+    {"enabled": true, "kind": "button", "frame": [170.33, 355.33, 61.33, 20.33], "label": "Remove", "value": ""},
+    {"frame": [147, 377.67, 108, 20.33], "enabled": true, "label": "Check release", "value": "", "kind": "button"},
+    {"value": "", "kind": "text", "label": "Released", "enabled": true, "frame": [166.17, 399.97, 69.67, 20.33]},
+    {"value": "", "frame": [171.67, 422.33, 58.67, 20.33], "enabled": true, "label": "Restore", "kind": "button"},
+    {"label": "West #3 0 posts, 0 notices", "value": "", "enabled": true, "kind": "text", "frame": [99.17, 444.64, 203.67, 20.33]},
+    {"enabled": true, "label": "Post West", "value": "", "frame": [162.67, 467, 77, 20.33], "kind": "button"},
+    {"value": "off", "frame": [0, 498, 402, 28], "label": "Open West", "enabled": true, "kind": "toggle"},
+    {"enabled": true, "frame": [102.17, 532.38, 197.67, 20.33], "label": "East #5 0 posts, 0 notices", "kind": "text", "value": ""},
+    {"kind": "button", "value": "", "enabled": true, "frame": [165.67, 554.67, 71, 20.33], "label": "Post East"},
+    {"label": "Open East", "value": "off", "enabled": true, "kind": "toggle", "frame": [0, 585.67, 402, 28]}
+   ]
+  }
+ ]
+}

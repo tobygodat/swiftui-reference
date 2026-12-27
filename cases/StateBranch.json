@@ -1,0 +1,12 @@
+{
+  "main": [
+    ["tap", "Add branch"],
+    ["tap", "Add same"],
+    ["tap", "Switch"],
+    ["tap", "Add branch"],
+    ["tap", "Add branch"],
+    ["tap", "Add optional"],
+    ["tap", "Switch"],
+    ["tap", "Switch"]
+  ]
+}

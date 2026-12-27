@@ -1,0 +1,10 @@
+{
+  "main": [
+    ["tap", "Pass"],
+    ["tap", "Change"],
+    ["tap", "Pass"],
+    ["tap", "New ID"],
+    ["tap", "Show or hide"],
+    ["tap", "Show or hide"]
+  ]
+}
