@@ -1,0 +1,36 @@
+{
+ "case": "PaintCards",
+ "scenario": "main",
+ "sourceSha256": "8ce0886c4897a3e38c9a71f29ce1ff4061f647db7f837fcb5859be59b33aabd1",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T21:33:08Z", "seconds": 156.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52173226884", "commit": "646c94a386c6ffc7c4aa40ce47ec0f317668ecb1", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [62, 200, 150, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [240, 200, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [62, 328, 100, 100]},
+    {"kind": "element", "label": "blue gradient", "value": "", "enabled": true, "frame": [190, 328, 150, 100]},
+    {"kind": "element", "label": "soft shadow", "value": "", "enabled": true, "frame": [67, 456, 120, 80]},
+    {"kind": "element", "label": "moved shadow", "value": "", "enabled": true, "frame": [215, 456, 120, 80]},
+    {"kind": "element", "label": "outline", "value": "", "enabled": true, "frame": [67, 564, 120, 50]},
+    {"kind": "element", "label": "dashes", "value": "", "enabled": true, "frame": [214, 563, 122, 52]},
+    {"kind": "element", "label": "red half", "value": "", "enabled": true, "frame": [81, 642, 60, 60]},
+    {"kind": "element", "label": "gray", "value": "", "enabled": true, "frame": [141, 642, 60, 60]},
+    {"kind": "element", "label": "mint", "value": "", "enabled": true, "frame": [201, 642, 60, 60]},
+    {"kind": "element", "label": "turned", "value": "", "enabled": true, "frame": [262.72, 643.72, 56.57, 56.57]}
+   ]
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 
 Small Swift programs, and recordings of what Apple's frameworks do when those programs run. If you are writing a SwiftUI, Combine or Foundation replacement for another platform, you can check it against these recordings without a Mac.
 
-GitHub's Mac runner builds every program with Xcode, plays its steps in the iOS Simulator and writes JSON. This repository holds only our own programs and the text and numbers they produced: no Apple files and no screenshots.
+GitHub's Mac runner builds every program with Xcode, plays its steps in the iOS Simulator and writes JSON. This repository holds only our own programs and the text and numbers they produced: no Apple files and no screenshots. The pictures in `drawings/` are by another program; [their notes](drawings/README.md) say which.
 
 ## Compare your trace
 
@@ -72,6 +72,18 @@ A selected element, such as a tab or a list row, has the value `selected`. An el
 While a sheet, cover, alert or dialog is up, the recording leaves out what it hides from accessibility behind it.
 
 Only `volatile` may change between two runs of the same commit: the time, duration, run, commit and runner image. The run fails if anything else does.
+
+## Score pictures
+
+A recording holds no colors, shadows or shapes. `drawings/` has pictures of our cases drawn by vphone-linux on Linux. Run the workflow by hand with `pictures` on, and a Mac plays the same steps, compares each picture with the simulator's screen, and uploads scores. The simulator's screen goes to a disk made of memory, is deleted once it is read, and never leaves the Mac. A check refuses to upload anything but names and numbers.
+
+```sh
+python3 pictures/worst.py scores.json            # the screens and elements that look least like Apple's
+python3 pictures/worst.py scores.json --case Tabs --text
+python3 pictures/draw.py path/to/vphone-linux    # draws the pictures again
+```
+
+100 means identical. Lower scores say how much of the difference is position, shape or color; [score.py](pictures/score.py) defines them. Before scoring, each run plays a screen with four deliberate mistakes and fails unless the scores notice them. Read text apart from the rest: it is drawn with Inter, which is not Apple's font, so it never reaches 100. A score measures likeness and has no pass mark. The status bar and home indicator are left out.
 
 ## Limits
 

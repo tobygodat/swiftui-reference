@@ -22,6 +22,11 @@ def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
 
 
+def source_of(plan):
+    beside = plan.with_suffix(".swift")
+    return beside if beside.exists() else ROOT / "cases" / beside.name
+
+
 def is_view(source):
     return bool(re.search(r":\s*(View|App)\b", source))
 
@@ -67,7 +72,7 @@ def build(source, work, sdk):
     return folder / name, mode, rejected
 
 
-def play(sim, program, steps, limit, finger):
+def play(sim, program, steps, limit, finger, look=None):
     if program.suffix != ".app":
         if steps:
             raise SystemExit(f"{program.name} has no view, so its steps must be empty")
@@ -87,7 +92,7 @@ def play(sim, program, steps, limit, finger):
             documents = Path(out(*sim("get_app_container"), bundle, "data", timeout=120)) / "Documents"
             out(*sim("launch"), bundle, timeout=120,
                 env={**os.environ, "SIMCTL_CHILD_TZ": "UTC", "SIMCTL_CHILD_STEPS": json.dumps(steps),
-                     "SIMCTL_CHILD_FINGER": str(finger)})
+                     "SIMCTL_CHILD_FINGER": str(finger), **({"SIMCTL_CHILD_LOOK": "1"} if look else {})})
             break
         except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as error:
             if attempt == 4:
@@ -98,6 +103,9 @@ def play(sim, program, steps, limit, finger):
         print(f"     launching {program.stem} took {time.time() - start:.0f} s", flush=True)
     end = time.time() + limit
     while time.time() < end:
+        if look and (finger / "screen").exists():
+            look(int((finger / "screen").read_text()))
+            (finger / "screen").unlink()
         if (documents / "result.json").exists():
             return json.loads((documents / "result.json").read_text())
         time.sleep(0.2)
@@ -146,11 +154,17 @@ def main():
     parser.add_argument("--out", type=Path, default=ROOT / "recordings")
     parser.add_argument("--steps", type=Path, default=ROOT / "cases", help="folder with the steps files")
     parser.add_argument("--limit", type=int, default=240, help="seconds for one scenario")
+    parser.add_argument("--score", type=Path, help="score each screen against its picture in drawings/ and write the numbers here")
     parser.add_argument("--part", default="1/1", help="2/3 records the second third of the cases")
     args = parser.parse_args()
     plans = sorted(p for p in args.steps.glob("*.json") if not args.cases or p.stem in args.cases)
     if not plans or set(args.cases) - {p.stem for p in plans}:
         raise SystemExit("No steps file for " + (", ".join(args.cases) or str(args.steps)))
+    if args.score:
+        sys.path.insert(0, str(ROOT / "pictures"))
+        from look import Looker
+        looker = Looker(ROOT / "drawings", args.steps)
+        plans = [plan for plan in plans if looker.knows(plan.stem)]
     part, parts = map(int, args.part.split("/"))
     plans = plans[part - 1::parts]
     unplanned = {p.stem for p in (ROOT / "cases").glob("*.swift")} - {p.stem for p in (ROOT / "cases").glob("*.json")}
@@ -183,7 +197,7 @@ def main():
     try:
         start = time.time()
         with ThreadPoolExecutor(3) as pool:
-            built = dict(zip(plans, pool.map(lambda p: build(ROOT / "cases" / f"{p.stem}.swift", work, sdk), plans)))
+            built = dict(zip(plans, pool.map(lambda p: build(source_of(p), work, sdk), plans)))
         print(f"built {len(plans)} cases in {time.time() - start:.0f} s", flush=True)
         start = time.time()
         out(*sim("boot"))
@@ -205,13 +219,19 @@ def main():
                 print(f"started the finger in {time.time() - start:.0f} s", flush=True)
             for scenario, steps in json.loads(plan.read_text()).items():
                 start = time.time()
-                result = play(sim, program, steps, args.limit, folder)
+                look = None
+                if args.score:
+                    looker.start(plan.stem, scenario)
+                    look = lambda step: looker.look(step, [*simctl, "io", device, "screenshot", "--type=png"])
+                result = play(sim, program, steps, args.limit, folder, look)
+                if args.score:
+                    looker.finish(result["steps"])
                 for step in result["steps"]:
                     step["printed"] = settle_order(step["printed"])
                 seconds = round(time.time() - start, 1)
                 recording = {
                     "case": plan.stem, "scenario": scenario,
-                    "sourceSha256": sha(ROOT / "cases" / f"{plan.stem}.swift"), "stepsSha256": sha(plan),
+                    "sourceSha256": sha(source_of(plan)), "stepsSha256": sha(plan),
                     **environment, "swiftMode": mode, "swift6Errors": rejected,
                     "window": result.get("window"), "scale": result.get("scale"),
                     "volatile": {"recordedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "seconds": seconds,
@@ -227,9 +247,13 @@ def main():
     finally:
         if finger:
             finger.kill()
+        if args.score:
+            looker.close()
         subprocess.run(sim("shutdown"), capture_output=True)
         subprocess.run(sim("delete"), capture_output=True)
         shutil.rmtree(work, ignore_errors=True)
+    if args.score:
+        failed = looker.write(args.score, environment) or failed
     return 1 if failed else 0
 
 

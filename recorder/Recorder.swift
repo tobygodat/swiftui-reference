@@ -335,6 +335,15 @@ struct Node: Equatable {
         }
     }
 
+    /// When pictures are scored, waits until record.py has looked at this screen.
+    func look() async {
+        let environment = ProcessInfo.processInfo.environment
+        guard environment["LOOK"] != nil else { return }
+        let file = URL(filePath: environment["FINGER"]!).appending(path: "screen")
+        try! "\(steps.count - 1)".write(to: file, atomically: true, encoding: .utf8)
+        for _ in 0..<1200 where FileManager.default.fileExists(atPath: file.path) { try? await Task.sleep(for: .seconds(0.05)) }
+    }
+
     /// Steps for a real finger, and how many numbers each takes.
     let fingerWords = ["touch": [0, 2], "touch twice": [0], "press": [1], "drag": [2]]
 
@@ -367,10 +376,12 @@ struct Node: Equatable {
         let input = Data(ProcessInfo.processInfo.environment["STEPS"]!.utf8)
         let commands = try! JSONDecoder().decode([[String]].self, from: input)
         record(nil, nil)
+        await look()
         for command in commands {
             let error = fingerWords[command[0]] == nil ? perform(command) : await touch(command)
             await settle()
             record(command, error)
+            await look()
             if error != nil { break }
         }
         let result: [String: Any] = [
