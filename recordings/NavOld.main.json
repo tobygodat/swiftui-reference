@@ -1,0 +1,232 @@
+{
+ "case": "NavOld",
+ "scenario": "main",
+ "sourceSha256": "5fcd350df4af92bb60fa129f7ba81c30536531570fbae146bebe30ddd79536dc",
+ "stepsSha256": "b89c6b6115c0ab58545cc1dfa03baa8eb4a9d23be8e75d3ee910ea56fc3950d6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T11:12:57Z", "seconds": 58.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52097653096", "commit": "d576cde453708054eedbbe683e2517c154f0b8b5", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Old", "value": "", "enabled": true, "frame": [187, 73.67, 27.67, 20.67]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [324.67, 66, 57.33, 36]},
+    {"kind": "text", "label": "active false chosen 0", "value": "", "enabled": true, "frame": [120.83, 400.83, 160.33, 20.33]},
+    {"kind": "button", "label": "Activate", "value": "", "enabled": true, "frame": [170.33, 423.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Choose 2", "value": "", "enabled": true, "frame": [164.67, 445.67, 72.67, 20.33]},
+    {"kind": "button", "label": "Active link", "value": "", "enabled": true, "frame": [162.33, 468, 77.33, 20]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 490, 31.67, 20.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 512.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 534.67, 36.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Lead"],
+   "printed": [
+    "lead"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Old", "value": "", "enabled": true, "frame": [187, 73.67, 27.67, 20.67]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [324.67, 66, 57.33, 36]},
+    {"kind": "text", "label": "active false chosen 0", "value": "", "enabled": true, "frame": [120.83, 400.83, 160.33, 20.33]},
+    {"kind": "button", "label": "Activate", "value": "", "enabled": true, "frame": [170.33, 423.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Choose 2", "value": "", "enabled": true, "frame": [164.67, 445.67, 72.67, 20.33]},
+    {"kind": "button", "label": "Active link", "value": "", "enabled": true, "frame": [162.33, 468, 77.33, 20]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 490, 31.67, 20.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 512.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 534.67, 36.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Trail"],
+   "printed": [
+    "trail"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Old", "value": "", "enabled": true, "frame": [187, 73.67, 27.67, 20.67]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [324.67, 66, 57.33, 36]},
+    {"kind": "text", "label": "active false chosen 0", "value": "", "enabled": true, "frame": [120.83, 400.83, 160.33, 20.33]},
+    {"kind": "button", "label": "Activate", "value": "", "enabled": true, "frame": [170.33, 423.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Choose 2", "value": "", "enabled": true, "frame": [164.67, 445.67, 72.67, 20.33]},
+    {"kind": "button", "label": "Active link", "value": "", "enabled": true, "frame": [162.33, 468, 77.33, 20]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 490, 31.67, 20.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 512.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 534.67, 36.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Active link"],
+   "printed": [
+    "appear Active"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Old", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Active", "value": "", "enabled": true, "frame": [176, 73.67, 49.67, 20.67]},
+    {"kind": "text", "label": "Page Active", "value": "", "enabled": true, "frame": [156.17, 456.67, 89.67, 20.33]},
+    {"kind": "button", "label": "Dismiss", "value": "", "enabled": true, "frame": [171.33, 479, 59.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Dismiss"],
+   "printed": [
+    "disappear Active"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Old", "value": "", "enabled": true, "frame": [187, 73.67, 27.67, 20.67]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [324.67, 66, 57.33, 36]},
+    {"kind": "text", "label": "active false chosen 0", "value": "", "enabled": true, "frame": [120.83, 400.83, 160.33, 20.33]},
+    {"kind": "button", "label": "Activate", "value": "", "enabled": true, "frame": [170.33, 423.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Choose 2", "value": "", "enabled": true, "frame": [164.67, 445.67, 72.67, 20.33]},
+    {"kind": "button", "label": "Active link", "value": "", "enabled": true, "frame": [162.33, 468, 77.33, 20]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 490, 31.67, 20.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 512.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 534.67, 36.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Activate"],
+   "printed": [
+    "appear Active"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Old", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Active", "value": "", "enabled": true, "frame": [176, 73.67, 49.67, 20.67]},
+    {"kind": "text", "label": "Page Active", "value": "", "enabled": true, "frame": [156.17, 456.67, 89.67, 20.33]},
+    {"kind": "button", "label": "Dismiss", "value": "", "enabled": true, "frame": [171.33, 479, 59.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Back"],
+   "printed": [
+    "disappear Active"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Old", "value": "", "enabled": true, "frame": [187, 73.67, 27.67, 20.67]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [324.67, 66, 57.33, 36]},
+    {"kind": "text", "label": "active false chosen 0", "value": "", "enabled": true, "frame": [120.83, 400.83, 160.33, 20.33]},
+    {"kind": "button", "label": "Activate", "value": "", "enabled": true, "frame": [170.33, 423.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Choose 2", "value": "", "enabled": true, "frame": [164.67, 445.67, 72.67, 20.33]},
+    {"kind": "button", "label": "Active link", "value": "", "enabled": true, "frame": [162.33, 468, 77.33, 20]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 490, 31.67, 20.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 512.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 534.67, 36.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "One"],
+   "printed": [
+    "appear One"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Old", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "One", "value": "", "enabled": true, "frame": [184.67, 73.67, 32.67, 20.67]},
+    {"kind": "text", "label": "Page One", "value": "", "enabled": true, "frame": [164, 456.67, 74, 20.33]},
+    {"kind": "button", "label": "Dismiss", "value": "", "enabled": true, "frame": [171.33, 479, 59.33, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Dismiss"],
+   "printed": [
+    "disappear One"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Old", "value": "", "enabled": true, "frame": [187, 73.67, 27.67, 20.67]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [324.67, 66, 57.33, 36]},
+    {"kind": "text", "label": "active false chosen 0", "value": "", "enabled": true, "frame": [120.83, 400.83, 160.33, 20.33]},
+    {"kind": "button", "label": "Activate", "value": "", "enabled": true, "frame": [170.33, 423.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Choose 2", "value": "", "enabled": true, "frame": [164.67, 445.67, 72.67, 20.33]},
+    {"kind": "button", "label": "Active link", "value": "", "enabled": true, "frame": [162.33, 468, 77.33, 20]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 490, 31.67, 20.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 512.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 534.67, 36.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Choose 2"],
+   "printed": [
+    "appear Two"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Old", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Two", "value": "", "enabled": true, "frame": [184.33, 73.67, 33, 20.67]},
+    {"kind": "text", "label": "Page Two", "value": "", "enabled": true, "frame": [164, 456.67, 74, 20.33]},
+    {"kind": "button", "label": "Dismiss", "value": "", "enabled": true, "frame": [171.33, 479, 59.33, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Back"],
+   "printed": [
+    "disappear Two"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Old", "value": "", "enabled": true, "frame": [187, 73.67, 27.67, 20.67]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [324.67, 66, 57.33, 36]},
+    {"kind": "text", "label": "active false chosen 0", "value": "", "enabled": true, "frame": [120.83, 400.83, 160.33, 20.33]},
+    {"kind": "button", "label": "Activate", "value": "", "enabled": true, "frame": [170.33, 423.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Choose 2", "value": "", "enabled": true, "frame": [164.67, 445.67, 72.67, 20.33]},
+    {"kind": "button", "label": "Active link", "value": "", "enabled": true, "frame": [162.33, 468, 77.33, 20]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 490, 31.67, 20.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 512.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 534.67, 36.67, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Plain"],
+   "printed": [
+    "appear Plain"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Old", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Plain", "value": "", "enabled": true, "frame": [181.67, 73.67, 38.67, 20.67]},
+    {"kind": "text", "label": "Page Plain", "value": "", "enabled": true, "frame": [161.5, 456.67, 79, 20.33]},
+    {"kind": "button", "label": "Dismiss", "value": "", "enabled": true, "frame": [171.33, 479, 59.33, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Back"],
+   "printed": [
+    "disappear Plain"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "title", "label": "Old", "value": "", "enabled": true, "frame": [187, 73.67, 27.67, 20.67]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [324.67, 66, 57.33, 36]},
+    {"kind": "text", "label": "active false chosen 0", "value": "", "enabled": true, "frame": [120.83, 400.83, 160.33, 20.33]},
+    {"kind": "button", "label": "Activate", "value": "", "enabled": true, "frame": [170.33, 423.33, 61.67, 20.33]},
+    {"kind": "button", "label": "Choose 2", "value": "", "enabled": true, "frame": [164.67, 445.67, 72.67, 20.33]},
+    {"kind": "button", "label": "Active link", "value": "", "enabled": true, "frame": [162.33, 468, 77.33, 20]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 490, 31.67, 20.33]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 512.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 534.67, 36.67, 20.33]}
+   ]
+  }
+ ]
+}
