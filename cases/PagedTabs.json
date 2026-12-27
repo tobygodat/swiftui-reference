@@ -1,0 +1,17 @@
+{
+  "main": [
+    ["tap", "Add one"],
+    ["drag", "one count 1", "-190 0"],
+    ["tap", "Add two"],
+    ["drag", "two count 1", "-190 0"],
+    ["drag", "three count 0", "-190 0"],
+    ["tap", "First"],
+    ["tap", "Third"],
+    ["drag", "three count 0", "-30 0"],
+    ["tap", "Style"],
+    ["tap", "First"],
+    ["drag", "one count 0", "-190 0"],
+    ["tap", "Style"],
+    ["tap", "Style"]
+  ]
+}

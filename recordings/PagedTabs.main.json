@@ -1,0 +1,245 @@
+{
+ "case": "PagedTabs",
+ "scenario": "main",
+ "sourceSha256": "4f0b927d489ea594826a171063d730fb0e5c0f578dbc3fbc819d3817cf0233af",
+ "stepsSha256": "f3d40abec27744178864e185bf7601e9cc9d6ea8e9fb025669f47866f84ac3ba",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T21:48:13Z", "seconds": 51.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52174753471", "commit": "162b1f34d96b04e893dfebd4310da924062d52f1", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear one"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 1 style 0", "value": "", "enabled": true, "frame": [148.5, 62, 105, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "one count 0", "value": "", "enabled": true, "frame": [155.5, 450, 91, 20.33]},
+    {"kind": "button", "label": "Add one", "value": "", "enabled": true, "frame": [169.33, 472.33, 63.33, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "1 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add one"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "page 1 style 0", "value": "", "enabled": true, "frame": [148.5, 62, 105, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "one count 1", "value": "", "enabled": true, "frame": [157, 450, 88, 20.33]},
+    {"kind": "button", "label": "Add one", "value": "", "enabled": true, "frame": [169.33, 472.33, 63.33, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "1 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["drag", "one count 1", "-190 0"],
+   "printed": [
+    "appear two",
+    "appear three",
+    "page 2",
+    "disappear one"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 2 style 0", "value": "", "enabled": true, "frame": [147.33, 62, 107.33, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "two count 0", "value": "", "enabled": true, "frame": [155.83, 450, 90.33, 20.33]},
+    {"kind": "button", "label": "Add two", "value": "", "enabled": true, "frame": [169.67, 472.33, 62.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "2 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Add two"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "page 2 style 0", "value": "", "enabled": true, "frame": [147.33, 62, 107.33, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "two count 1", "value": "", "enabled": true, "frame": [157.33, 450, 87.33, 20.33]},
+    {"kind": "button", "label": "Add two", "value": "", "enabled": true, "frame": [169.67, 472.33, 62.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "2 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["drag", "two count 1", "-190 0"],
+   "printed": [
+    "page 3",
+    "disappear two"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 3 style 0", "value": "", "enabled": true, "frame": [147, 62, 108, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "three count 0", "value": "", "enabled": true, "frame": [149.83, 450, 102.33, 20.33]},
+    {"kind": "button", "label": "Add three", "value": "", "enabled": true, "frame": [163.67, 472.33, 74.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "3 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["drag", "three count 0", "-190 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "page 3 style 0", "value": "", "enabled": true, "frame": [147, 62, 108, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "three count 0", "value": "", "enabled": true, "frame": [149.83, 450, 102.33, 20.33]},
+    {"kind": "button", "label": "Add three", "value": "", "enabled": true, "frame": [163.67, 472.33, 74.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "3 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "First"],
+   "printed": [
+    "page 1",
+    "disappear three",
+    "appear one"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 1 style 0", "value": "", "enabled": true, "frame": [148.5, 62, 105, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "one count 1", "value": "", "enabled": true, "frame": [157, 450, 88, 20.33]},
+    {"kind": "button", "label": "Add one", "value": "", "enabled": true, "frame": [169.33, 472.33, 63.33, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "1 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Third"],
+   "printed": [
+    "page 3",
+    "disappear one",
+    "appear three"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 3 style 0", "value": "", "enabled": true, "frame": [147, 62, 108, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "three count 0", "value": "", "enabled": true, "frame": [149.83, 450, 102.33, 20.33]},
+    {"kind": "button", "label": "Add three", "value": "", "enabled": true, "frame": [163.67, 472.33, 74.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "3 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["drag", "three count 0", "-30 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "page 3 style 0", "value": "", "enabled": true, "frame": [147, 62, 108, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "three count 0", "value": "", "enabled": true, "frame": [149.83, 450, 102.33, 20.33]},
+    {"kind": "button", "label": "Add three", "value": "", "enabled": true, "frame": [163.67, 472.33, 74.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "3 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Style"],
+   "printed": [
+    "disappear three",
+    "appear three"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 3 style 1", "value": "", "enabled": true, "frame": [148.5, 62, 105, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "three count 0", "value": "", "enabled": true, "frame": [149.83, 450, 102.33, 20.33]},
+    {"kind": "button", "label": "Add three", "value": "", "enabled": true, "frame": [163.67, 472.33, 74.67, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "First"],
+   "printed": [
+    "page 1",
+    "disappear three",
+    "appear one"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 1 style 1", "value": "", "enabled": true, "frame": [149.83, 62, 102.33, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "one count 0", "value": "", "enabled": true, "frame": [155.5, 450, 91, 20.33]},
+    {"kind": "button", "label": "Add one", "value": "", "enabled": true, "frame": [169.33, 472.33, 63.33, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["drag", "one count 0", "-190 0"],
+   "printed": [
+    "appear two",
+    "page 2",
+    "disappear one"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 2 style 1", "value": "", "enabled": true, "frame": [148.67, 62, 104.67, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "two count 0", "value": "", "enabled": true, "frame": [155.83, 450, 90.33, 20.33]},
+    {"kind": "button", "label": "Add two", "value": "", "enabled": true, "frame": [169.67, 472.33, 62.67, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Style"],
+   "printed": [
+    "disappear two",
+    "appear two"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 2 style 2", "value": "", "enabled": true, "frame": [147.5, 62, 107, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 82.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 82.33, 38.33, 20.33]},
+    {"kind": "text", "label": "two count 0", "value": "", "enabled": true, "frame": [155.83, 450, 90.33, 20.33]},
+    {"kind": "button", "label": "Add two", "value": "", "enabled": true, "frame": [169.67, 472.33, 62.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "2 of 3", "enabled": true, "frame": [0, 799, 402, 29]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Style"],
+   "printed": [
+    "disappear two",
+    "appear two"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "page 2 style 3", "value": "", "enabled": true, "frame": [147.33, 330.67, 107.33, 20.33]},
+    {"kind": "button", "label": "Third", "value": "", "enabled": true, "frame": [137.33, 351, 39.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [185, 351, 33.33, 20.33]},
+    {"kind": "button", "label": "Style", "value": "", "enabled": true, "frame": [226.33, 351, 38.33, 20.33]},
+    {"kind": "text", "label": "two count 0", "value": "", "enabled": true, "frame": [155.83, 450, 90.33, 20.33]},
+    {"kind": "button", "label": "Add two", "value": "", "enabled": true, "frame": [169.67, 472.33, 62.67, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "2 of 3", "enabled": true, "frame": [0, 530.33, 402, 29]}
+   ]
+  }
+ ]
+}
