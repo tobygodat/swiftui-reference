@@ -1,0 +1,37 @@
+{
+ "case": "UIColorBridge",
+ "scenario": "main",
+ "sourceSha256": "158685df75d3741703f6c23ebcd0e8549013662c9288e07dbdaa8f58a21a6321",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": null,
+ "scale": null,
+ "volatile": {"recordedAt": "2026-12-27T14:06:26Z", "seconds": 3.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "red true 1.000 0.220 0.235 1.000 4",
+    "primary true 0.000 0.000 0.000 1.000 4",
+    "white true 1.000 1.000 1.000 1.000 4",
+    "clear true 0.000 0.000 0.000 0.000 4",
+    "half blue true 0.000 0.533 1.000 0.500 4",
+    "rgb true 0.200 0.400 0.600 1.000 4",
+    "white 0.3 true 0.300 0.300 0.300 1.000 4",
+    "round trip true 0.200 0.400 0.600 0.500 4",
+    "systemBackground light 1.000 1.000 1.000 1.000",
+    "systemBackground dark 0.000 0.000 0.000 1.000",
+    "Color(_:) light 0.380 0.333 0.961 1.000",
+    "Color(_:) dark 0.427 0.486 1.000 1.000",
+    "cgColor true [0.19999998807907104, 0.3999999761581421, 0.6000000238418579, 1.0]"
+   ],
+   "nodes": []
+  }
+ ]
+}

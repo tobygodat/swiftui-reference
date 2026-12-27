@@ -1,0 +1,44 @@
+{
+ "case": "SceneStart",
+ "scenario": "main",
+ "sourceSha256": "b9f0e396b3ef1c7dc30d691ef5dac115076c40c8f7babfdcc27c6e225f0aa3ff",
+ "stepsSha256": "a00b5541fd686057358a349c44efa850f730f5c811e5af4319e180fbd5de2c33",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T14:06:23Z", "seconds": 10.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "didFinishLaunching true true",
+    "configurationForConnecting true",
+    "willConnectTo",
+    "visible true (0.0, 0.0, 402.0, 874.0)",
+    "sceneWillEnterForeground",
+    "onAppear",
+    "sceneDidBecomeActive",
+    "view heard didBecomeActive"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 0", "value": "", "enabled": true, "frame": [170.5, 429.67, 61, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 452, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 429.67, 58, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 452, 30.67, 20.33]}
+   ]
+  }
+ ]
+}

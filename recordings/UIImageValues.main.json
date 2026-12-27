@@ -1,0 +1,47 @@
+{
+ "case": "UIImageValues",
+ "scenario": "main",
+ "sourceSha256": "91c3b3f870327d114439a44bf418d233a271d72660b946f61e433e3e8f3a77d9",
+ "stepsSha256": "4639b504f66a408ece8b6e6e30cf6d2b17d4e58e9cb223bb61f17b27b24e0495",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T14:08:02Z", "seconds": 88.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "image", "label": "plain", "value": "", "enabled": true, "frame": [181, 335.67, 40, 20]},
+    {"kind": "image", "label": "stretched", "value": "", "enabled": true, "frame": [171, 363.67, 60, 60]},
+    {"kind": "image", "label": "fitted", "value": "", "enabled": true, "frame": [151, 456.67, 100, 50]},
+    {"kind": "image", "label": "empty", "value": "", "enabled": true, "frame": [201, 539.62, 0, 0]},
+    {"kind": "button", "label": "Describe", "value": "", "enabled": true, "frame": [167, 546, 68, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Describe"],
+   "printed": [
+    "(40.0, 20.0) 2.0 80 40 0",
+    "png Optional((80.0, 40.0)) Optional(1.0) Optional((40.0, 20.0))",
+    "jpeg Optional((80.0, 40.0))",
+    "bad nil nil nil",
+    "symbol true (0.0, 0.0) nil"
+   ],
+   "nodes": [
+    {"kind": "image", "label": "plain", "value": "", "enabled": true, "frame": [181, 335.67, 40, 20]},
+    {"kind": "image", "label": "stretched", "value": "", "enabled": true, "frame": [171, 363.67, 60, 60]},
+    {"kind": "image", "label": "fitted", "value": "", "enabled": true, "frame": [151, 456.67, 100, 50]},
+    {"kind": "image", "label": "empty", "value": "", "enabled": true, "frame": [201, 539.62, 0, 0]},
+    {"kind": "button", "label": "Describe", "value": "", "enabled": true, "frame": [167, 546, 68, 20.33]}
+   ]
+  }
+ ]
+}

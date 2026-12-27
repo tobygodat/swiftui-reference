@@ -1,0 +1,78 @@
+{
+ "case": "UIKitControllers",
+ "scenario": "main",
+ "sourceSha256": "1ef0a42e3af9beabae43572854c994b6622cae2090c257a86173982431a63d86",
+ "stepsSha256": "749a567edcb3f014accaf72c61b3c8e40f698c312797786e3537553123c2c632",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T14:08:17Z", "seconds": 14.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "coordinator",
+    "make",
+    "viewDidLoad page",
+    "update title 0",
+    "viewWillAppear page",
+    "viewDidAppear page"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "hosted 0", "value": "", "enabled": true, "frame": [167.33, 440.17, 67.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 487, 30.67, 20.33]},
+    {"kind": "button", "label": "Toggle", "value": "", "enabled": true, "frame": [175.33, 509.33, 51.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add"],
+   "printed": [
+    "update title 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "hosted 1", "value": "", "enabled": true, "frame": [168.83, 440.17, 64.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 487, 30.67, 20.33]},
+    {"kind": "button", "label": "Toggle", "value": "", "enabled": true, "frame": [175.33, 509.33, 51.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Toggle"],
+   "printed": [
+    "update title 1",
+    "dismantle",
+    "viewWillDisappear page",
+    "viewDidDisappear page"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "hosted 1", "value": "", "enabled": true, "frame": [168.83, 416.17, 64.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 463, 30.67, 20.33]},
+    {"kind": "button", "label": "Toggle", "value": "", "enabled": true, "frame": [175.33, 485.33, 51.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Toggle"],
+   "printed": [
+    "coordinator",
+    "make",
+    "viewDidLoad page",
+    "update title 1",
+    "viewWillAppear page",
+    "viewDidAppear page"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "hosted 1", "value": "", "enabled": true, "frame": [168.83, 440.17, 64.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 487, 30.67, 20.33]},
+    {"kind": "button", "label": "Toggle", "value": "", "enabled": true, "frame": [175.33, 509.33, 51.33, 20.33]}
+   ]
+  }
+ ]
+}

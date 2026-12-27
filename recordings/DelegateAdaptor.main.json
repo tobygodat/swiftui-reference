@@ -1,0 +1,55 @@
+{
+ "case": "DelegateAdaptor",
+ "scenario": "main",
+ "sourceSha256": "7fc65ba0693ce6c06408904e625a9ef382e385b2292d041d5127b4e52edcf004",
+ "stepsSha256": "062ad1e8402322ead7a8c8d3b7cd142ff84bebb7081affddbcaabf807d51fcf0",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T14:05:51Z", "seconds": 20.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "delegate init",
+    "app init",
+    "willFinish",
+    "didFinish",
+    "onAppear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Taps 0", "value": "", "enabled": true, "frame": [175.67, 418.5, 50.67, 20.33]},
+    {"kind": "button", "label": "Tap", "value": "", "enabled": true, "frame": [187.33, 441, 27.67, 20.33]},
+    {"kind": "button", "label": "Who", "value": "", "enabled": true, "frame": [183.33, 463.33, 35.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Tap"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Taps 1", "value": "", "enabled": true, "frame": [177, 418.5, 48, 20.33]},
+    {"kind": "button", "label": "Tap", "value": "", "enabled": true, "frame": [187.33, 441, 27.67, 20.33]},
+    {"kind": "button", "label": "Who", "value": "", "enabled": true, "frame": [183.33, 463.33, 35.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Who"],
+   "printed": [
+    "same false false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Taps 1", "value": "", "enabled": true, "frame": [177, 418.5, 48, 20.33]},
+    {"kind": "button", "label": "Tap", "value": "", "enabled": true, "frame": [187.33, 441, 27.67, 20.33]},
+    {"kind": "button", "label": "Who", "value": "", "enabled": true, "frame": [183.33, 463.33, 35.33, 20.33]}
+   ]
+  }
+ ]
+}

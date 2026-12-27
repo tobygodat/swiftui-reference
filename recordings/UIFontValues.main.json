@@ -1,0 +1,53 @@
+{
+ "case": "UIFontValues",
+ "scenario": "main",
+ "sourceSha256": "d13d50eecac6fc0ce964e7ab27cd0f992485003f0bdd1eb4a4d4d38f239f7cc5",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": null,
+ "scale": null,
+ "volatile": {"recordedAt": "2026-12-27T14:06:33Z", "seconds": 2.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "largeTitle 34.0 .SFUI-Regular .AppleSystemUIFont 40.574 32.373 -8.201 false",
+    "title1 28.0 .SFUI-Regular .AppleSystemUIFont 33.414 26.660 -6.754 false",
+    "title2 22.0 .SFUI-Regular .AppleSystemUIFont 26.254 20.947 -5.307 false",
+    "title3 20.0 .SFUI-Regular .AppleSystemUIFont 23.867 19.043 -4.824 false",
+    "headline 17.0 .SFUI-Semibold .AppleSystemUIFont 20.287 16.187 -4.101 true",
+    "subheadline 15.0 .SFUI-Regular .AppleSystemUIFont 17.900 14.282 -3.618 false",
+    "body 17.0 .SFUI-Regular .AppleSystemUIFont 20.287 16.187 -4.101 false",
+    "callout 16.0 .SFUI-Regular .AppleSystemUIFont 19.094 15.234 -3.859 false",
+    "footnote 13.0 .SFUI-Regular .AppleSystemUIFont 15.514 12.378 -3.136 false",
+    "caption1 12.0 .SFUI-Regular .AppleSystemUIFont 14.320 11.426 -2.895 false",
+    "caption2 11.0 .SFUI-Regular .AppleSystemUIFont 13.127 10.474 -2.653 false",
+    "weight -0.800000011920929 17.0 .SFUI-Ultralight .AppleSystemUIFont 20.287 16.187 -4.101 false",
+    "weight -0.6000000238418579 17.0 .SFUI-Thin .AppleSystemUIFont 20.287 16.187 -4.101 false",
+    "weight -0.4000000059604645 17.0 .SFUI-Light .AppleSystemUIFont 20.287 16.187 -4.101 false",
+    "weight 0.0 17.0 .SFUI-Regular .AppleSystemUIFont 20.287 16.187 -4.101 false",
+    "weight 0.23000000417232513 17.0 .SFUI-Medium .AppleSystemUIFont 20.287 16.187 -4.101 false",
+    "weight 0.30000001192092896 17.0 .SFUI-Semibold .AppleSystemUIFont 20.287 16.187 -4.101 true",
+    "weight 0.4000000059604645 17.0 .SFUI-Bold .AppleSystemUIFont 20.287 16.187 -4.101 true",
+    "weight 0.5600000023841858 17.0 .SFUI-Heavy .AppleSystemUIFont 20.287 16.187 -4.101 true",
+    "weight 0.6200000047683716 17.0 .SFUI-Black .AppleSystemUIFont 20.287 16.187 -4.101 true",
+    "system 17 17.0 .SFUI-Regular .AppleSystemUIFont 20.287 16.187 -4.101 false",
+    "bold 20 20.0 .SFUI-Semibold .AppleSystemUIFont 23.867 19.043 -4.824 true",
+    "italic 14 14.0 .SFUI-RegularItalic .AppleSystemUIFont 16.707 13.330 -3.377 false",
+    "mono 13.0 .AppleSystemUIFontMonospaced-Regular .AppleSystemUIFontMonospaced 15.514 12.378 -3.136 false",
+    "digits 13.0 .SFUI-Regular .AppleSystemUIFont 15.514 12.378 -3.136 false",
+    "withSize 11.0 .SFUI-Semibold .AppleSystemUIFont 13.127 10.474 -2.653 true",
+    "sizes 14.0 17.0 18.0 12.0",
+    "missing nil",
+    "equal true false"
+   ],
+   "nodes": []
+  }
+ ]
+}

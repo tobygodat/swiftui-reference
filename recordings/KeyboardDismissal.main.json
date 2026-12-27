@@ -1,0 +1,103 @@
+{
+ "case": "KeyboardDismissal",
+ "scenario": "main",
+ "sourceSha256": "98d161ddc0454a5d60b8c5a7e9327319e319dcf340c2ffd5f260c4028e633cfb",
+ "stepsSha256": "a0c374de84f026541798daf4dc2221e122777566155993637658e2aa9c2f9810",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T14:06:12Z", "seconds": 20.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 393, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 421.67, 46, 20.33]},
+    {"kind": "button", "label": "Send action", "value": "", "enabled": true, "frame": [155.67, 444, 90.67, 20.33]},
+    {"kind": "button", "label": "End editing", "value": "", "enabled": true, "frame": [158.33, 466.33, 85.67, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 488.55, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Send action"],
+   "printed": [
+    "handled false"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 393, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 421.67, 46, 20.33]},
+    {"kind": "button", "label": "Send action", "value": "", "enabled": true, "frame": [155.67, 444, 90.67, 20.33]},
+    {"kind": "button", "label": "End editing", "value": "", "enabled": true, "frame": [158.33, 466.33, 85.67, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 488.55, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Focus"],
+   "printed": [
+    "editing true"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 246, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 274.67, 46, 20.33]},
+    {"kind": "button", "label": "Send action", "value": "", "enabled": true, "frame": [155.67, 297, 90.67, 20.33]},
+    {"kind": "button", "label": "End editing", "value": "", "enabled": true, "frame": [158.33, 319.33, 85.67, 20.33]},
+    {"kind": "text", "label": "focused", "value": "", "enabled": true, "frame": [170.33, 341.55, 61.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Send action"],
+   "printed": [
+    "editing false",
+    "handled true",
+    "~will hide"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 393, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 421.67, 46, 20.33]},
+    {"kind": "button", "label": "Send action", "value": "", "enabled": true, "frame": [155.67, 444, 90.67, 20.33]},
+    {"kind": "button", "label": "End editing", "value": "", "enabled": true, "frame": [158.33, 466.33, 85.67, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 488.55, 90.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Focus"],
+   "printed": [
+    "editing true"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 246, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 274.67, 46, 20.33]},
+    {"kind": "button", "label": "Send action", "value": "", "enabled": true, "frame": [155.67, 297, 90.67, 20.33]},
+    {"kind": "button", "label": "End editing", "value": "", "enabled": true, "frame": [158.33, 319.33, 85.67, 20.33]},
+    {"kind": "text", "label": "focused", "value": "", "enabled": true, "frame": [170.33, 341.55, 61.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "End editing"],
+   "printed": [
+    "editing false",
+    "ended Optional(true)",
+    "~will hide"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Name", "value": "", "enabled": true, "frame": [0, 393, 402, 22]},
+    {"kind": "button", "label": "Focus", "value": "", "enabled": true, "frame": [178, 421.67, 46, 20.33]},
+    {"kind": "button", "label": "Send action", "value": "", "enabled": true, "frame": [155.67, 444, 90.67, 20.33]},
+    {"kind": "button", "label": "End editing", "value": "", "enabled": true, "frame": [158.33, 466.33, 85.67, 20.33]},
+    {"kind": "text", "label": "not focused", "value": "", "enabled": true, "frame": [155.67, 488.55, 90.67, 20.33]}
+   ]
+  }
+ ]
+}

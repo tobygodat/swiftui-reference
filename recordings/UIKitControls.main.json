@@ -1,0 +1,80 @@
+{
+ "case": "UIKitControls",
+ "scenario": "main",
+ "sourceSha256": "3f244339b4eeb2a4cfa4abd83bff4ce6db2f05fddb9fa8b2a4e9bc70571357dd",
+ "stepsSha256": "d6520db970eb677e72435ebc3bd4cf2809659ea80a9b151975ed2d5fc14c2434",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T14:08:36Z", "seconds": 18.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "animating true false (37.0, 37.0)"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Entry", "value": "abc", "enabled": true, "frame": [0, 62, 402, 527.33]},
+    {"kind": "text", "label": "Typed abc", "value": "", "enabled": true, "frame": [161, 595.61, 80, 20.33]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.33, 626.67, 41.67, 20.33]},
+    {"kind": "text", "label": "A longer line of text that has to wrap because it does not fit on one line of the phone", "value": "", "enabled": true, "frame": [-116.67, 655, 635.33, 20.33]},
+    {"kind": "element", "label": "spinner", "value": "1", "enabled": true, "frame": [182.67, 683.33, 37, 37]},
+    {"kind": "button", "label": "Stop", "value": "", "enabled": true, "frame": [183.33, 726.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 749, 25.67, 20.33]},
+    {"kind": "element", "label": "plain view", "value": "", "enabled": true, "frame": [0, 780, 402, 60]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Set"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Entry", "value": "from SwiftUI", "enabled": true, "frame": [0, 62, 402, 527.33]},
+    {"kind": "text", "label": "Typed from SwiftUI", "value": "", "enabled": true, "frame": [127.83, 595.61, 146.33, 20.33]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.33, 626.67, 41.67, 20.33]},
+    {"kind": "text", "label": "A longer line of text that has to wrap because it does not fit on one line of the phone", "value": "", "enabled": true, "frame": [-116.67, 655, 635.33, 20.33]},
+    {"kind": "element", "label": "spinner", "value": "1", "enabled": true, "frame": [182.67, 683.33, 37, 37]},
+    {"kind": "button", "label": "Stop", "value": "", "enabled": true, "frame": [183.33, 726.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 749, 25.67, 20.33]},
+    {"kind": "element", "label": "plain view", "value": "", "enabled": true, "frame": [0, 780, 402, 60]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["enter", "Entry", "typed"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Entry", "value": "typed", "enabled": true, "frame": [0, 62, 402, 527.33]},
+    {"kind": "text", "label": "Typed typed", "value": "", "enabled": true, "frame": [153.17, 595.61, 95.67, 20.33]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.33, 626.67, 41.67, 20.33]},
+    {"kind": "text", "label": "A longer line of text that has to wrap because it does not fit on one line of the phone", "value": "", "enabled": true, "frame": [-116.67, 655, 635.33, 20.33]},
+    {"kind": "element", "label": "spinner", "value": "1", "enabled": true, "frame": [182.67, 683.33, 37, 37]},
+    {"kind": "button", "label": "Stop", "value": "", "enabled": true, "frame": [183.33, 726.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 749, 25.67, 20.33]},
+    {"kind": "element", "label": "plain view", "value": "", "enabled": true, "frame": [0, 780, 402, 60]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Stop"],
+   "printed": [
+    "animating false true (37.0, 37.0)"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Entry", "value": "typed", "enabled": true, "frame": [0, 62, 402, 527.33]},
+    {"kind": "text", "label": "Typed typed", "value": "", "enabled": true, "frame": [153.17, 595.61, 95.67, 20.33]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.33, 626.67, 41.67, 20.33]},
+    {"kind": "text", "label": "A longer line of text that has to wrap because it does not fit on one line of the phone", "value": "", "enabled": true, "frame": [-116.67, 655, 635.33, 20.33]},
+    {"kind": "button", "label": "Stop", "value": "", "enabled": true, "frame": [183.33, 726.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 749, 25.67, 20.33]},
+    {"kind": "element", "label": "plain view", "value": "", "enabled": true, "frame": [0, 780, 402, 60]}
+   ]
+  }
+ ]
+}

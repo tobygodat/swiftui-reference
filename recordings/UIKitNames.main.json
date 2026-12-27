@@ -1,0 +1,49 @@
+{
+ "case": "UIKitNames",
+ "scenario": "main",
+ "sourceSha256": "4be6f3891f5eddbb35a16070e80686e70024ce55d199eaa8abe14e9ca530fc88",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": null,
+ "scale": null,
+ "volatile": {"recordedAt": "2026-12-27T14:08:37Z", "seconds": 1.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "didBecomeActive UIApplicationDidBecomeActiveNotification",
+    "willResignActive UIApplicationWillResignActiveNotification",
+    "didEnterBackground UIApplicationDidEnterBackgroundNotification",
+    "willEnterForeground UIApplicationWillEnterForegroundNotification",
+    "willTerminate UIApplicationWillTerminateNotification",
+    "didFinishLaunching UIApplicationDidFinishLaunchingNotification",
+    "memory UIApplicationDidReceiveMemoryWarningNotification",
+    "screenshot UIApplicationUserDidTakeScreenshotNotification",
+    "time UIApplicationSignificantTimeChangeNotification",
+    "orientation UIDeviceOrientationDidChangeNotification",
+    "batteryLevel UIDeviceBatteryLevelDidChangeNotification",
+    "batteryState UIDeviceBatteryStateDidChangeNotification",
+    "keyboardWillShow UIKeyboardWillShowNotification",
+    "keyboardDidShow UIKeyboardDidShowNotification",
+    "keyboardWillHide UIKeyboardWillHideNotification",
+    "keyboardDidHide UIKeyboardDidHideNotification",
+    "keyboardWillChangeFrame UIKeyboardWillChangeFrameNotification",
+    "pasteboard UIPasteboardChangedNotification",
+    "sceneActive UISceneDidActivateNotification",
+    "sceneBackground UISceneDidEnterBackgroundNotification",
+    "textDidChange UITextFieldTextDidChangeNotification",
+    "contentSize UIContentSizeCategoryDidChangeNotification",
+    "UIKeyboardFrameEndUserInfoKey UIKeyboardFrameBeginUserInfoKey UIKeyboardAnimationDurationUserInfoKey",
+    "UIEdgeInsets(top: 1.0, left: 2.0, bottom: 3.0, right: 4.0) (2.0, 1.0, 94.0, 46.0)",
+    "UICTContentSizeCategoryL 0 2"
+   ],
+   "nodes": []
+  }
+ ]
+}

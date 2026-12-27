@@ -1,0 +1,116 @@
+{
+ "case": "UIKitServices",
+ "scenario": "main",
+ "sourceSha256": "1d046a3dfe4f1deca17233eed4744706b161a6f8ffde88f62291ba096c1d0b1e",
+ "stepsSha256": "70435905a4d00d7676952274427cf1ec663c37c0b35878d89b12f0f5861ca7c0",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T14:08:56Z", "seconds": 19.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52117895523", "commit": "5e3aaabfefa7f50e6872b261f06e9a6f19b42232", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [181, 385, 40, 20.33]},
+    {"kind": "button", "label": "Device", "value": "", "enabled": true, "frame": [175, 407.33, 52, 20.33]},
+    {"kind": "button", "label": "App", "value": "", "enabled": true, "frame": [185.67, 429.67, 31, 20.33]},
+    {"kind": "button", "label": "Can open", "value": "", "enabled": true, "frame": [164.67, 452, 73, 20.33]},
+    {"kind": "button", "label": "Open unknown", "value": "", "enabled": true, "frame": [143.67, 474.33, 114.67, 20.33]},
+    {"kind": "text", "label": "not opened", "value": "", "enabled": true, "frame": [157.5, 496.67, 87, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Copy"],
+   "printed": [
+    "copied hello true false [\"hello\"] nil",
+    "copied url https://example.com/a true true Optional(https://example.com/a)",
+    "cleared nil false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [181, 385, 40, 20.33]},
+    {"kind": "button", "label": "Device", "value": "", "enabled": true, "frame": [175, 407.33, 52, 20.33]},
+    {"kind": "button", "label": "App", "value": "", "enabled": true, "frame": [185.67, 429.67, 31, 20.33]},
+    {"kind": "button", "label": "Can open", "value": "", "enabled": true, "frame": [164.67, 452, 73, 20.33]},
+    {"kind": "button", "label": "Open unknown", "value": "", "enabled": true, "frame": [143.67, 474.33, 114.67, 20.33]},
+    {"kind": "text", "label": "not opened", "value": "", "enabled": true, "frame": [157.5, 496.67, 87, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Device"],
+   "printed": [
+    "reference iPhone iPhone iOS 27.2 true",
+    "false -1.0 0 0",
+    "(0.0, 0.0, 402.0, 874.0) (0.0, 0.0, 1206.0, 2622.0) 3.0 3.0 true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [181, 385, 40, 20.33]},
+    {"kind": "button", "label": "Device", "value": "", "enabled": true, "frame": [175, 407.33, 52, 20.33]},
+    {"kind": "button", "label": "App", "value": "", "enabled": true, "frame": [185.67, 429.67, 31, 20.33]},
+    {"kind": "button", "label": "Can open", "value": "", "enabled": true, "frame": [164.67, 452, 73, 20.33]},
+    {"kind": "button", "label": "Open unknown", "value": "", "enabled": true, "frame": [143.67, 474.33, 114.67, 20.33]},
+    {"kind": "text", "label": "not opened", "value": "", "enabled": true, "frame": [157.5, 496.67, 87, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "App"],
+   "printed": [
+    "true false 0 false nil",
+    "scenes 1 true 1",
+    "window Optional((0.0, 0.0, 402.0, 874.0)) Optional(true) Optional(__C.UIEdgeInsets(top: 62.0, left: 0.0, bottom: 34.0, right: 0.0))",
+    "root true true",
+    "settings app-settings:"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [181, 385, 40, 20.33]},
+    {"kind": "button", "label": "Device", "value": "", "enabled": true, "frame": [175, 407.33, 52, 20.33]},
+    {"kind": "button", "label": "App", "value": "", "enabled": true, "frame": [185.67, 429.67, 31, 20.33]},
+    {"kind": "button", "label": "Can open", "value": "", "enabled": true, "frame": [164.67, 452, 73, 20.33]},
+    {"kind": "button", "label": "Open unknown", "value": "", "enabled": true, "frame": [143.67, 474.33, 114.67, 20.33]},
+    {"kind": "text", "label": "not opened", "value": "", "enabled": true, "frame": [157.5, 496.67, 87, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Can open"],
+   "printed": [
+    "https://example.com true",
+    "mailto:a@example.com false",
+    "no-such-scheme://x false",
+    "app-settings: true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [181, 385, 40, 20.33]},
+    {"kind": "button", "label": "Device", "value": "", "enabled": true, "frame": [175, 407.33, 52, 20.33]},
+    {"kind": "button", "label": "App", "value": "", "enabled": true, "frame": [185.67, 429.67, 31, 20.33]},
+    {"kind": "button", "label": "Can open", "value": "", "enabled": true, "frame": [164.67, 452, 73, 20.33]},
+    {"kind": "button", "label": "Open unknown", "value": "", "enabled": true, "frame": [143.67, 474.33, 114.67, 20.33]},
+    {"kind": "text", "label": "not opened", "value": "", "enabled": true, "frame": [157.5, 496.67, 87, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Open unknown"],
+   "printed": [
+    "after open"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Copy", "value": "", "enabled": true, "frame": [181, 385, 40, 20.33]},
+    {"kind": "button", "label": "Device", "value": "", "enabled": true, "frame": [175, 407.33, 52, 20.33]},
+    {"kind": "button", "label": "App", "value": "", "enabled": true, "frame": [185.67, 429.67, 31, 20.33]},
+    {"kind": "button", "label": "Can open", "value": "", "enabled": true, "frame": [164.67, 452, 73, 20.33]},
+    {"kind": "button", "label": "Open unknown", "value": "", "enabled": true, "frame": [143.67, 474.33, 114.67, 20.33]},
+    {"kind": "text", "label": "opened false", "value": "", "enabled": true, "frame": [152, 496.67, 98, 20.33]}
+   ]
+  }
+ ]
+}
