@@ -1,0 +1,49 @@
+{
+ "case": "ToolbarAlone",
+ "scenario": "main",
+ "sourceSha256": "20105737b53b2738221c0c35bbe8afb0dfc8f0f5376b41a7eab3c5c40ed6dafe",
+ "stepsSha256": "34af08da89983ce7f0a986b0fc662b24fe28e8ac9a1bc7721ef0a44fd7b5f0fe",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T13:46:37Z", "seconds": 30.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52116800718", "commit": "56a58d6fc705bf7bd07b417e40592bd5b0ec599c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 405.67, 35.67, 20.33]},
+    {"kind": "text", "label": "Body plain", "value": "", "enabled": true, "frame": [161.17, 428, 79.67, 20.33]},
+    {"kind": "button", "label": "Below plain", "value": "", "enabled": true, "frame": [145.67, 798, 110.67, 36]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 381.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Body tab", "value": "", "enabled": true, "frame": [166.83, 403.5, 68.33, 20.33]},
+    {"kind": "button", "label": "Below tab", "value": "", "enabled": true, "frame": [151.67, 749, 99, 36]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Edit stack", "value": "", "enabled": true, "frame": [281, 66, 101, 36]},
+    {"kind": "text", "label": "Body stack", "value": "", "enabled": true, "frame": [158.67, 441.83, 84.67, 20.33]},
+    {"kind": "button", "label": "Below stack", "value": "", "enabled": true, "frame": [143, 804, 116, 36]}
+   ]
+  }
+ ]
+}
