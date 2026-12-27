@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build each case with Apple's tools, run it in the iOS Simulator and write its recordings. Needs a Mac."""
-import argparse, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tempfile, time
+import argparse, hashlib, json, os, plistlib, re, shutil, subprocess, sys, tempfile, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -20,6 +20,23 @@ def out(*args, **kw):
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def fetch(line):
+    """Download a file that a case brings along, and check its hash."""
+    wanted, url = line.split()
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(url, timeout=60) as answer:
+                data = answer.read()
+            break
+        except OSError:
+            if attempt == 2:
+                raise
+            time.sleep(5)
+    if hashlib.sha256(data).hexdigest() != wanted:
+        raise SystemExit(f"{url} has changed")
+    return url.rsplit("/", 1)[1], data
 
 
 def is_view(source):
@@ -59,10 +76,15 @@ def build(source, work, sdk):
         app = work / f"{name}.app"
         app.mkdir()
         shutil.move(folder / name, app / name)
+        listed = source.with_suffix(".files")
+        files = [fetch(line) for line in listed.read_text().splitlines()] if listed.exists() else []
+        for file, data in files:
+            (app / file).write_bytes(data)
         (app / "Info.plist").write_bytes(plistlib.dumps({
             "CFBundleExecutable": name, "CFBundleIdentifier": f"reference.{name}", "CFBundleName": name,
             "CFBundlePackageType": "APPL", "CFBundleShortVersionString": "1", "CFBundleVersion": "1",
-            "MinimumOSVersion": RUNTIME, "UILaunchScreen": {}}))
+            "MinimumOSVersion": RUNTIME, "UILaunchScreen": {},
+            **({"UIAppFonts": [file for file, _ in files if file.endswith((".ttf", ".otf"))]} if files else {})}))
         return app, mode, rejected
     return folder / name, mode, rejected
 

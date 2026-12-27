@@ -1,0 +1,194 @@
+{
+ "case": "CustomFonts",
+ "scenario": "main",
+ "sourceSha256": "a9fad187fc53f6f0c0a4a8045860a0d5bfae6628c4b3bd192e08b37f20dc43b0",
+ "stepsSha256": "5bcaaa1679a59434e77f99adfb1a348c06397c7a42e3ec4640207be1f643de0a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T22:51:03Z", "seconds": 51.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52182108319", "commit": "7d748ad1bd68aaddfc18d562a4441f8499a80bdd", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "Lato-Regular at 100: 98.70 -21.30 0.00 120.00 71.65 50.65",
+    "Lato-Bold at 100: 98.70 -21.30 0.00 120.00 72.30 51.30",
+    "InstrumentSerif-Regular at 100: 99.00 -31.00 0.00 130.00 72.00 51.00",
+    "Lato-Regular bold draws differently, ink 1225 against 909",
+    "Lato-Regular weight bold draws differently, ink 1225 against 909",
+    "Lato-Regular font weight bold draws differently, ink 1225 against 909",
+    "Lato-Regular italic draws the same as plain",
+    "Lato bold draws differently, ink 1225 against 909",
+    "Lato weight bold draws differently, ink 1225 against 909",
+    "Lato font weight bold draws differently, ink 1225 against 909",
+    "Lato italic draws the same as plain",
+    "InstrumentSerif-Regular bold draws the same as plain",
+    "InstrumentSerif-Regular weight bold draws the same as plain",
+    "InstrumentSerif-Regular font weight bold draws the same as plain",
+    "InstrumentSerif-Regular italic draws the same as plain"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 288.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Lato-Regular 12 letters", "value": "", "enabled": true, "frame": [140, 318.83, 122, 14.67]},
+    {"kind": "element", "label": "Lato-Regular 12 kerning", "value": "", "enabled": true, "frame": [161, 343.5, 80, 14.67]},
+    {"kind": "element", "label": "Lato-Regular 17 letters", "value": "", "enabled": true, "frame": [114.67, 368.17, 172.67, 20.67]},
+    {"kind": "element", "label": "Lato-Regular 17 kerning", "value": "", "enabled": true, "frame": [144.33, 398.83, 113.33, 20.67]},
+    {"kind": "element", "label": "Lato-Regular 24 letters", "value": "", "enabled": true, "frame": [79.17, 429.5, 243.67, 29]},
+    {"kind": "element", "label": "Lato-Regular 24 kerning", "value": "", "enabled": true, "frame": [121, 468.5, 160, 29]},
+    {"kind": "element", "label": "Lato-Regular 40 letters", "value": "", "enabled": true, "frame": [-2, 507.5, 406, 48]},
+    {"kind": "element", "label": "Lato-Regular 40 kerning", "value": "", "enabled": true, "frame": [67.83, 565.5, 266.33, 48]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 288.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Lato-Bold 12 letters", "value": "", "enabled": true, "frame": [139.17, 318.83, 123.67, 14.67]},
+    {"kind": "element", "label": "Lato-Bold 12 kerning", "value": "", "enabled": true, "frame": [160.33, 343.5, 81.33, 14.67]},
+    {"kind": "element", "label": "Lato-Bold 17 letters", "value": "", "enabled": true, "frame": [113.5, 368.17, 175, 20.67]},
+    {"kind": "element", "label": "Lato-Bold 17 kerning", "value": "", "enabled": true, "frame": [143.33, 398.83, 115.33, 20.67]},
+    {"kind": "element", "label": "Lato-Bold 24 letters", "value": "", "enabled": true, "frame": [77.5, 429.5, 247, 29]},
+    {"kind": "element", "label": "Lato-Bold 24 kerning", "value": "", "enabled": true, "frame": [119.67, 468.5, 162.67, 29]},
+    {"kind": "element", "label": "Lato-Bold 40 letters", "value": "", "enabled": true, "frame": [-4.67, 507.5, 411.33, 48]},
+    {"kind": "element", "label": "Lato-Bold 40 kerning", "value": "", "enabled": true, "frame": [65.67, 565.5, 270.67, 48]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 279.67, 35.67, 20.33]},
+    {"kind": "element", "label": "InstrumentSerif-Regular 12 letters", "value": "", "enabled": true, "frame": [155.5, 309.83, 91, 15.67]},
+    {"kind": "element", "label": "InstrumentSerif-Regular 12 kerning", "value": "", "enabled": true, "frame": [172.67, 335.5, 56.67, 15.67]},
+    {"kind": "element", "label": "InstrumentSerif-Regular 17 letters", "value": "", "enabled": true, "frame": [136.67, 361.17, 128.67, 22.33]},
+    {"kind": "element", "label": "InstrumentSerif-Regular 17 kerning", "value": "", "enabled": true, "frame": [160.83, 393.5, 80.33, 22.33]},
+    {"kind": "element", "label": "InstrumentSerif-Regular 24 letters", "value": "", "enabled": true, "frame": [110.17, 425.83, 181.67, 31.33]},
+    {"kind": "element", "label": "InstrumentSerif-Regular 24 kerning", "value": "", "enabled": true, "frame": [144.33, 467.17, 113.33, 31.33]},
+    {"kind": "element", "label": "InstrumentSerif-Regular 40 letters", "value": "", "enabled": true, "frame": [49.67, 508.5, 302.67, 52]},
+    {"kind": "element", "label": "InstrumentSerif-Regular 40 kerning", "value": "", "enabled": true, "frame": [106.67, 570.5, 188.67, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 157.33, 35.67, 20.33]},
+    {"kind": "element", "label": "paragraph Lato-Regular", "value": "", "enabled": true, "frame": [101, 187.5, 191.33, 81.67]},
+    {"kind": "element", "label": "spaced Lato-Regular", "value": "", "enabled": true, "frame": [101, 279.17, 191.33, 99.67]},
+    {"kind": "element", "label": "paragraph Lato-Bold", "value": "", "enabled": true, "frame": [101, 388.83, 194, 81.67]},
+    {"kind": "element", "label": "spaced Lato-Bold", "value": "", "enabled": true, "frame": [101, 480.5, 194, 99.67]},
+    {"kind": "element", "label": "paragraph InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [101, 590.17, 189.33, 66.33]},
+    {"kind": "element", "label": "spaced InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [101, 666.5, 189.33, 78.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 266.33, 35.67, 20.33]},
+    {"kind": "element", "label": "custom Lato-Regular", "value": "", "enabled": true, "frame": [126.33, 296.67, 102, 36]},
+    {"kind": "element", "label": "body beside Lato-Regular", "value": "", "enabled": true, "frame": [236.33, 310, 39.33, 20.33]},
+    {"kind": "element", "label": "two lines Lato-Regular", "value": "", "enabled": true, "frame": [153.33, 342.67, 48, 57.67]},
+    {"kind": "element", "label": "last body beside Lato-Regular", "value": "", "enabled": true, "frame": [209.33, 379, 39.33, 20.33]},
+    {"kind": "element", "label": "custom Lato-Bold", "value": "", "enabled": true, "frame": [125.67, 410.33, 103.33, 36]},
+    {"kind": "element", "label": "body beside Lato-Bold", "value": "", "enabled": true, "frame": [237, 423.67, 39.33, 20.33]},
+    {"kind": "element", "label": "two lines Lato-Bold", "value": "", "enabled": true, "frame": [152.83, 456.33, 49, 57.67]},
+    {"kind": "element", "label": "last body beside Lato-Bold", "value": "", "enabled": true, "frame": [209.83, 492.67, 39.33, 20.33]},
+    {"kind": "element", "label": "custom InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [138.17, 524, 78.33, 39]},
+    {"kind": "element", "label": "body beside InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [224.5, 537.33, 39.33, 20.33]},
+    {"kind": "element", "label": "two lines InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [158.33, 573, 38, 62.67]},
+    {"kind": "element", "label": "last body beside InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [204.33, 611.67, 39.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 223.67, 35.67, 20.33]},
+    {"kind": "element", "label": "name Lato-Regular", "value": "", "enabled": true, "frame": [109.83, 254, 182.33, 29]},
+    {"kind": "element", "label": "name Lato Regular", "value": "", "enabled": true, "frame": [109.83, 293, 182.33, 29]},
+    {"kind": "element", "label": "name Lato", "value": "", "enabled": true, "frame": [109.83, 332, 182.33, 29]},
+    {"kind": "element", "label": "name Lato-Bold", "value": "", "enabled": true, "frame": [108, 371, 186, 29]},
+    {"kind": "element", "label": "name Lato Bold", "value": "", "enabled": true, "frame": [108, 410, 186, 29]},
+    {"kind": "element", "label": "name lato-regular", "value": "", "enabled": true, "frame": [109.83, 449, 182.33, 29]},
+    {"kind": "element", "label": "name InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [130, 488, 142, 31.33]},
+    {"kind": "element", "label": "name Instrument Serif Regular", "value": "", "enabled": true, "frame": [130, 529.33, 142, 31.33]},
+    {"kind": "element", "label": "name Instrument Serif", "value": "", "enabled": true, "frame": [130, 570.67, 142, 31.33]},
+    {"kind": "element", "label": "name NoSuchFont", "value": "", "enabled": true, "frame": [110.17, 612, 181.67, 27.67]},
+    {"kind": "element", "label": "system 24", "value": "", "enabled": true, "frame": [112.17, 649.67, 177.67, 28.67]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 142.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain Lato-Regular", "value": "", "enabled": true, "frame": [109.83, 172.83, 182.33, 29]},
+    {"kind": "element", "label": "bold Lato-Regular", "value": "", "enabled": true, "frame": [108, 211.83, 186, 29]},
+    {"kind": "element", "label": "weight bold Lato-Regular", "value": "", "enabled": true, "frame": [108, 250.83, 186, 29]},
+    {"kind": "element", "label": "font weight bold Lato-Regular", "value": "", "enabled": true, "frame": [108, 289.83, 186, 29]},
+    {"kind": "element", "label": "italic Lato-Regular", "value": "", "enabled": true, "frame": [109.83, 328.83, 182.33, 29]},
+    {"kind": "element", "label": "plain Lato", "value": "", "enabled": true, "frame": [109.83, 367.83, 182.33, 29]},
+    {"kind": "element", "label": "bold Lato", "value": "", "enabled": true, "frame": [108, 406.83, 186, 29]},
+    {"kind": "element", "label": "weight bold Lato", "value": "", "enabled": true, "frame": [108, 445.83, 186, 29]},
+    {"kind": "element", "label": "font weight bold Lato", "value": "", "enabled": true, "frame": [108, 484.83, 186, 29]},
+    {"kind": "element", "label": "italic Lato", "value": "", "enabled": true, "frame": [109.83, 523.83, 182.33, 29]},
+    {"kind": "element", "label": "plain InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [130, 562.83, 142, 31.33]},
+    {"kind": "element", "label": "bold InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [130, 604.17, 142, 31.33]},
+    {"kind": "element", "label": "weight bold InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [130, 645.5, 142, 31.33]},
+    {"kind": "element", "label": "font weight bold InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [130, 686.83, 142, 31.33]},
+    {"kind": "element", "label": "italic InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [130, 728.17, 142, 31.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 285, 35.67, 20.33]},
+    {"kind": "element", "label": "size Lato-Regular", "value": "", "enabled": true, "frame": [125, 315.17, 152, 24]},
+    {"kind": "element", "label": "fixed Lato-Regular", "value": "", "enabled": true, "frame": [125, 349.17, 152, 24]},
+    {"kind": "element", "label": "relative Lato-Regular", "value": "", "enabled": true, "frame": [125, 383.17, 152, 24]},
+    {"kind": "element", "label": "size Lato-Bold", "value": "", "enabled": true, "frame": [123.5, 417.17, 155, 24]},
+    {"kind": "element", "label": "fixed Lato-Bold", "value": "", "enabled": true, "frame": [123.5, 451.17, 155, 24]},
+    {"kind": "element", "label": "relative Lato-Bold", "value": "", "enabled": true, "frame": [123.5, 485.17, 155, 24]},
+    {"kind": "element", "label": "size InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [141.83, 519.17, 118.33, 26]},
+    {"kind": "element", "label": "fixed InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [141.83, 555.17, 118.33, 26]},
+    {"kind": "element", "label": "relative InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [141.83, 591.17, 118.33, 26]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 258.33, 35.67, 20.33]},
+    {"kind": "element", "label": "above body Lato-Regular", "value": "", "enabled": true, "frame": [160.17, 288.67, 81.67, 29]},
+    {"kind": "element", "label": "body between Lato-Regular", "value": "", "enabled": true, "frame": [181.33, 319.67, 39.33, 20.33]},
+    {"kind": "element", "label": "below body Lato-Regular", "value": "", "enabled": true, "frame": [160.17, 340, 81.67, 29]},
+    {"kind": "element", "label": "below custom Lato-Regular", "value": "", "enabled": true, "frame": [160.17, 369, 81.67, 29]},
+    {"kind": "element", "label": "above body Lato-Bold", "value": "", "enabled": true, "frame": [159.67, 408, 82.67, 29]},
+    {"kind": "element", "label": "body between Lato-Bold", "value": "", "enabled": true, "frame": [181.33, 439, 39.33, 20.33]},
+    {"kind": "element", "label": "below body Lato-Bold", "value": "", "enabled": true, "frame": [159.67, 459.33, 82.67, 29]},
+    {"kind": "element", "label": "below custom Lato-Bold", "value": "", "enabled": true, "frame": [159.67, 488.33, 82.67, 29]},
+    {"kind": "element", "label": "above body InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [169.67, 527.33, 62.67, 31.33]},
+    {"kind": "element", "label": "body between InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [181.33, 560.67, 39.33, 20.33]},
+    {"kind": "element", "label": "below body InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [169.67, 581, 62.67, 31.33]},
+    {"kind": "element", "label": "below custom InstrumentSerif-Regular", "value": "", "enabled": true, "frame": [169.67, 612.33, 62.67, 31.33]}
+   ]
+  }
+ ]
+}
