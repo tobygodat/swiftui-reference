@@ -26,7 +26,7 @@ struct Sample: View {
 
 extension Sample {
     /// Which side each line of text touches, compared with the widest line. Reads no glyph, only where ink starts and ends.
-    func sides() -> [String] {
+    func sides(tries: Int = 5) -> [String] {
         let renderer = ImageRenderer(content: font(.system(size: 14)).foregroundStyle(.black).frame(width: 200, height: 100)
             .background(Color(red: 1, green: 1, blue: 1)))
         renderer.scale = 1
@@ -37,6 +37,9 @@ extension Sample {
             let context = CGContext(data: buffer.baseAddress, width: 200, height: 100, bitsPerComponent: 8, bytesPerRow: 800,
                                     space: space, bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
             context.draw(image, in: CGRect(x: 0, y: 0, width: 200, height: 100))
+        }
+        if tries > 1, stride(from: 3, to: bytes.count, by: 4).contains(where: { bytes[$0] != 255 }) {
+            return sides(tries: tries - 1)  // the background is opaque, so a clear pixel means that nothing was drawn
         }
         var lines: [(first: Int, last: Int)] = [], inside = false
         for y in 0..<100 {

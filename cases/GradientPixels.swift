@@ -90,7 +90,7 @@ struct Sample: View {
 
 extension Sample {
     /// Draws the sample on white, 100 by 100 points at 1 pixel per point, and reads every fifth pixel.
-    func rows() -> [String] {
+    func rows(tries: Int = 5) -> [String] {
         let renderer = ImageRenderer(content: frame(width: 100, height: 100).background(Color(red: 1, green: 1, blue: 1)))
         renderer.scale = 1
         guard let image = renderer.cgImage else { return ["no image"] }
@@ -100,6 +100,9 @@ extension Sample {
             let context = CGContext(data: buffer.baseAddress, width: 100, height: 100, bitsPerComponent: 8, bytesPerRow: 400,
                                     space: space, bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!
             context.draw(image, in: CGRect(x: 0, y: 0, width: 100, height: 100))
+        }
+        if tries > 1, stride(from: 3, to: bytes.count, by: 4).contains(where: { bytes[$0] != 255 }) {
+            return rows(tries: tries - 1)  // the background is opaque, so a clear pixel means that nothing was drawn
         }
         return stride(from: 2, to: 100, by: 5).map { y in
             var line: [(color: String, count: Int)] = []
