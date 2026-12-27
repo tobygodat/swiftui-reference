@@ -1,0 +1,116 @@
+{
+ "case": "GeometryFrames",
+ "scenario": "main",
+ "sourceSha256": "298a223009723d6eff52382a213b3b2e7147c2e17965715df531fa80cd1a3f3d",
+ "stepsSha256": "43fbb71883b2c9e533723ebdff5b94ca686aff7d22383cae27e240d67d0df75a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:12:17Z", "seconds": 25.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52142095469", "commit": "88f0149efd7fe892aafc18e6931ca11f23d0fa30", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "~alone: 0.00 92.33 402.00 503.00 in outer: 0.00 30.33 402.00 503.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~alone: 0.00 92.33 402.00 503.00 in outer: 0.00 30.33 402.00 503.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~behind: 153.50 779.33 95.00 30.33 in outer: 153.50 717.33 95.00 30.33 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~behind: 153.50 779.33 95.00 30.33 in outer: 153.50 717.33 95.00 30.33 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~beside: 234.00 605.33 168.00 60.00 in outer: 234.00 543.33 168.00 60.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~beside: 234.00 605.33 168.00 60.00 in outer: 234.00 543.33 168.00 60.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~fixed: 151.00 682.33 100.00 40.00 in outer: 151.00 620.33 100.00 40.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~fixed: 151.00 682.33 100.00 40.00 in outer: 151.00 620.33 100.00 40.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~in a row: 58.00 605.33 168.00 60.00 in outer: 58.00 543.33 168.00 60.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~in a row: 58.00 605.33 168.00 60.00 in outer: 58.00 543.33 168.00 60.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~limits: 101.00 739.33 200.00 30.00 in outer: 101.00 677.33 200.00 30.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~limits: 101.00 739.33 200.00 30.00 in outer: 101.00 677.33 200.00 30.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~over: 166.67 819.67 68.67 20.33 in outer: 166.67 757.67 68.67 20.33 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 34.00000000000004, trailing: 0.0)",
+    "~over: 166.67 819.67 68.67 20.33 in outer: 166.67 757.67 68.67 20.33 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 34.00000000000004, trailing: 0.0)"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "element", "label": "alone", "value": "", "enabled": true, "frame": [0, 92.33, 12, 6]},
+    {"kind": "element", "label": "in a row", "value": "", "enabled": true, "frame": [58, 605.33, 12, 6]},
+    {"kind": "element", "label": "beside", "value": "", "enabled": true, "frame": [234, 605.33, 12, 6]},
+    {"kind": "element", "label": "left", "value": "", "enabled": true, "frame": [0, 605.33, 50, 60]},
+    {"kind": "element", "label": "fixed", "value": "", "enabled": true, "frame": [151, 682.33, 12, 6]},
+    {"kind": "element", "label": "limits", "value": "", "enabled": true, "frame": [101, 739.33, 12, 6]},
+    {"kind": "element", "label": "behind", "value": "", "enabled": true, "frame": [153.67, 779.33, 12, 6]},
+    {"kind": "text", "label": "Behind this", "value": "", "enabled": true, "frame": [158.5, 784.33, 85, 20.33]},
+    {"kind": "element", "label": "over", "value": "", "enabled": true, "frame": [166.67, 819.67, 12, 6]},
+    {"kind": "text", "label": "Over this", "value": "", "enabled": true, "frame": [166.67, 819.67, 68.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [
+    "~across wide: 18.00 780.00 80.00 40.00 in outer: 18.00 718.00 80.00 40.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~across: 0.00 780.00 10.00 40.00 in outer: 0.00 718.00 10.00 40.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~fixed size: 196.00 830.00 10.00 10.00 in outer: 196.00 768.00 10.00 10.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 34.0, trailing: 0.0)",
+    "~row 0: 0.00 200.33 402.00 20.00 in outer: 0.00 138.33 402.00 20.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~row 1: 0.00 224.33 402.00 20.00 in outer: 0.00 162.33 402.00 20.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~row 2: 0.00 248.33 402.00 20.00 in outer: 0.00 186.33 402.00 20.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~scrolled tall: 0.00 106.33 402.00 90.00 in outer: 0.00 44.33 402.00 90.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~scrolled: 0.00 92.33 402.00 10.00 in outer: 0.00 30.33 402.00 10.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "element", "label": "scrolled", "value": "", "enabled": true, "frame": [0, 92.33, 12, 6]},
+    {"kind": "element", "label": "scrolled tall", "value": "", "enabled": true, "frame": [0, 106.33, 12, 6]},
+    {"kind": "element", "label": "row 0", "value": "", "enabled": true, "frame": [0, 200.33, 12, 6]},
+    {"kind": "element", "label": "row 1", "value": "", "enabled": true, "frame": [0, 224.33, 12, 6]},
+    {"kind": "element", "label": "row 2", "value": "", "enabled": true, "frame": [0, 248.33, 12, 6]},
+    {"kind": "element", "label": "across", "value": "", "enabled": true, "frame": [0, 780, 12, 6]},
+    {"kind": "element", "label": "across wide", "value": "", "enabled": true, "frame": [18, 780, 12, 6]},
+    {"kind": "element", "label": "fixed size", "value": "", "enabled": true, "frame": [196, 830, 12, 6]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "element", "label": "half", "value": "", "enabled": true, "frame": [0, 92.33, 201, 137]},
+    {"kind": "element", "label": "rest", "value": "", "enabled": true, "frame": [0, 229.33, 402, 410.67]},
+    {"kind": "element", "label": "placed", "value": "", "enabled": true, "frame": [181, 690, 40, 20]},
+    {"kind": "text", "label": "One", "value": "", "enabled": true, "frame": [0, 760, 31.67, 20.33]},
+    {"kind": "element", "label": "two on top", "value": "", "enabled": true, "frame": [0, 760, 30, 30]},
+    {"kind": "element", "label": "empty", "value": "", "enabled": true, "frame": [0, 820, 402, 20]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [
+    "~changes: 101.00 122.67 200.00 50.00 in outer: 101.00 60.67 200.00 50.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)",
+    "~safe: 0.00 182.67 402.00 691.33 in outer: 0.00 120.67 402.00 691.33 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "button", "label": "Wider", "value": "", "enabled": true, "frame": [178.33, 92.33, 45.33, 20.33]},
+    {"kind": "element", "label": "changes", "value": "", "enabled": true, "frame": [101, 122.67, 12, 6]},
+    {"kind": "element", "label": "safe", "value": "", "enabled": true, "frame": [0, 182.67, 12, 6]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Wider"],
+   "printed": [
+    "~changes: 51.00 122.67 300.00 50.00 in outer: 51.00 60.67 300.00 50.00 safe: EdgeInsets(top: 0.0, leading: 0.0, bottom: 0.0, trailing: 0.0)"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "button", "label": "Wider", "value": "", "enabled": true, "frame": [178.33, 92.33, 45.33, 20.33]},
+    {"kind": "element", "label": "changes", "value": "", "enabled": true, "frame": [51, 122.67, 12, 6]},
+    {"kind": "element", "label": "safe", "value": "", "enabled": true, "frame": [0, 182.67, 12, 6]}
+   ]
+  }
+ ]
+}

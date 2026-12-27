@@ -1,0 +1,178 @@
+{
+ "case": "GeometryOrder",
+ "scenario": "main",
+ "sourceSha256": "ffe35d2b3eae75c88bda3f62f36746ed811b3955faa0352e733cc13717e99f73",
+ "stepsSha256": "a1e923665e11d87c79a78120955a81659a10cba5863e54c3b798950430536271",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:12:47Z", "seconds": 29.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52142095469", "commit": "88f0149efd7fe892aafc18e6931ca11f23d0fa30", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "root body",
+    "closure 300 by 100, count 0",
+    "inside body 300",
+    "preference 300",
+    "root appears",
+    "geometry 160",
+    "inside appears 300",
+    "content appears 300",
+    "reader appears",
+    "root body",
+    "closure 300 by 100, count 0",
+    "inside body 300",
+    "root body",
+    "closure 300 by 100, count 0",
+    "inside body 300"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Measured 300", "value": "", "enabled": true, "frame": [145.5, 310.68, 111, 20.33]},
+    {"kind": "text", "label": "Seen 160 by 30", "value": "", "enabled": true, "frame": [141.67, 333.01, 118.67, 20.33]},
+    {"kind": "button", "label": "Narrow", "value": "", "enabled": true, "frame": [173.33, 355.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Count 0", "value": "", "enabled": true, "frame": [170.67, 377.67, 61, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 400, 36, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 422.33, 35.33, 20.33]},
+    {"kind": "text", "label": "Inside 300, 0 taps", "value": "", "enabled": true, "frame": [51, 453.32, 136.33, 20.33]},
+    {"kind": "button", "label": "Tap inside", "value": "", "enabled": true, "frame": [81, 475.67, 76.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Tap inside"],
+   "printed": [
+    "inside body 300"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Measured 300", "value": "", "enabled": true, "frame": [145.5, 310.68, 111, 20.33]},
+    {"kind": "text", "label": "Seen 160 by 30", "value": "", "enabled": true, "frame": [141.67, 333.01, 118.67, 20.33]},
+    {"kind": "button", "label": "Narrow", "value": "", "enabled": true, "frame": [173.33, 355.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Count 0", "value": "", "enabled": true, "frame": [170.67, 377.67, 61, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 400, 36, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 422.33, 35.33, 20.33]},
+    {"kind": "text", "label": "Inside 300, 1 taps", "value": "", "enabled": true, "frame": [51, 453.32, 133.67, 20.33]},
+    {"kind": "button", "label": "Tap inside", "value": "", "enabled": true, "frame": [79.67, 475.67, 76.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Narrow"],
+   "printed": [
+    "root body",
+    "closure 200 by 100, count 0",
+    "inside body 200",
+    "preference 200",
+    "geometry 120",
+    "size changes 300 to 200",
+    "root body",
+    "closure 200 by 100, count 0",
+    "root body",
+    "closure 200 by 100, count 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Measured 200", "value": "", "enabled": true, "frame": [145.67, 310.68, 110.67, 20.33]},
+    {"kind": "text", "label": "Seen 120 by 30", "value": "", "enabled": true, "frame": [141.83, 333.01, 118.33, 20.33]},
+    {"kind": "button", "label": "Narrow", "value": "", "enabled": true, "frame": [173.33, 355.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Count 0", "value": "", "enabled": true, "frame": [170.67, 377.67, 61, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 400, 36, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 422.33, 35.33, 20.33]},
+    {"kind": "text", "label": "Inside 200, 1 taps", "value": "", "enabled": true, "frame": [101, 453.32, 133.33, 20.33]},
+    {"kind": "button", "label": "Tap inside", "value": "", "enabled": true, "frame": [129.33, 475.67, 76.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Count 0"],
+   "printed": [
+    "root body",
+    "closure 200 by 100, count 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Measured 200", "value": "", "enabled": true, "frame": [145.67, 310.68, 110.67, 20.33]},
+    {"kind": "text", "label": "Seen 120 by 30", "value": "", "enabled": true, "frame": [141.83, 333.01, 118.33, 20.33]},
+    {"kind": "button", "label": "Narrow", "value": "", "enabled": true, "frame": [173.33, 355.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 377.67, 58, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 400, 36, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 422.33, 35.33, 20.33]},
+    {"kind": "text", "label": "Inside 200, 1 taps", "value": "", "enabled": true, "frame": [101, 453.32, 133.33, 20.33]},
+    {"kind": "button", "label": "Tap inside", "value": "", "enabled": true, "frame": [129.33, 475.67, 76.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Both"],
+   "printed": [
+    "root body",
+    "closure 300 by 100, count 2",
+    "inside body 300",
+    "preference 300",
+    "geometry 160",
+    "size changes 200 to 300",
+    "root body",
+    "closure 300 by 100, count 2",
+    "root body",
+    "closure 300 by 100, count 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Measured 300", "value": "", "enabled": true, "frame": [145.5, 310.68, 111, 20.33]},
+    {"kind": "text", "label": "Seen 160 by 30", "value": "", "enabled": true, "frame": [141.67, 333.01, 118.67, 20.33]},
+    {"kind": "button", "label": "Narrow", "value": "", "enabled": true, "frame": [173.33, 355.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Count 2", "value": "", "enabled": true, "frame": [171, 377.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 400, 36, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 422.33, 35.33, 20.33]},
+    {"kind": "text", "label": "Inside 300, 1 taps", "value": "", "enabled": true, "frame": [51, 453.32, 133.67, 20.33]},
+    {"kind": "button", "label": "Tap inside", "value": "", "enabled": true, "frame": [79.67, 475.67, 76.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Hide"],
+   "printed": [
+    "root body",
+    "preference 0",
+    "inside disappears",
+    "root body"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Measured 0", "value": "", "enabled": true, "frame": [155.83, 364.68, 90.33, 20.33]},
+    {"kind": "text", "label": "Seen 160 by 30", "value": "", "enabled": true, "frame": [141.67, 387.01, 118.67, 20.33]},
+    {"kind": "button", "label": "Narrow", "value": "", "enabled": true, "frame": [173.33, 409.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Count 2", "value": "", "enabled": true, "frame": [171, 431.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 454, 36, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 476.33, 35.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Hide"],
+   "printed": [
+    "root body",
+    "closure 300 by 100, count 2",
+    "inside body 300",
+    "preference 300",
+    "inside appears 300",
+    "content appears 300",
+    "reader appears",
+    "root body",
+    "closure 300 by 100, count 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Measured 300", "value": "", "enabled": true, "frame": [145.5, 310.68, 111, 20.33]},
+    {"kind": "text", "label": "Seen 160 by 30", "value": "", "enabled": true, "frame": [141.67, 333.01, 118.67, 20.33]},
+    {"kind": "button", "label": "Narrow", "value": "", "enabled": true, "frame": [173.33, 355.33, 55.33, 20.33]},
+    {"kind": "button", "label": "Count 2", "value": "", "enabled": true, "frame": [171, 377.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [183, 400, 36, 20.33]},
+    {"kind": "button", "label": "Hide", "value": "", "enabled": true, "frame": [183.33, 422.33, 35.33, 20.33]},
+    {"kind": "text", "label": "Inside 300, 0 taps", "value": "", "enabled": true, "frame": [51, 453.32, 136.33, 20.33]},
+    {"kind": "button", "label": "Tap inside", "value": "", "enabled": true, "frame": [81, 475.67, 76.67, 20.33]}
+   ]
+  }
+ ]
+}

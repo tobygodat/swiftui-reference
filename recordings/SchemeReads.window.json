@@ -1,0 +1,189 @@
+{
+ "case": "SchemeReads",
+ "scenario": "window",
+ "sourceSha256": "743a8f4c404c54cce3b806228751c18cf25b567c0c42778594772c8facd10ba1",
+ "stepsSha256": "bae2bb7d379c747ba806ab7c9cfb847c97f05b557e1804b7f64fe11c97f379d5",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T17:13:14Z", "seconds": 27.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52142095469", "commit": "88f0149efd7fe892aafc18e6931ca11f23d0fa30", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "root light", "value": "", "enabled": true, "frame": [167, 262.17, 68, 20.33]},
+    {"kind": "text", "label": "plain light", "value": "", "enabled": true, "frame": [164.33, 284.5, 73.33, 20.33]},
+    {"kind": "text", "label": "old dark", "value": "", "enabled": true, "frame": [170.17, 306.83, 61.67, 20.33]},
+    {"kind": "text", "label": "written dark", "value": "", "enabled": true, "frame": [155.5, 329.17, 91, 20.33]},
+    {"kind": "text", "label": "both light", "value": "", "enabled": true, "frame": [164.83, 351.5, 72.33, 20.33]},
+    {"kind": "text", "label": "wants light", "value": "", "enabled": true, "frame": [159.83, 373.83, 82.33, 20.33]},
+    {"kind": "text", "label": "second wants light", "value": "", "enabled": true, "frame": [129.67, 396.17, 142.67, 20.33]},
+    {"kind": "text", "label": "in dark dark", "value": "", "enabled": true, "frame": [156.17, 418.5, 89.67, 20.33]},
+    {"kind": "text", "label": "back light", "value": "", "enabled": true, "frame": [163.83, 440.83, 74.33, 20.33]},
+    {"kind": "button", "label": "Want dark", "value": "", "enabled": true, "frame": [162.33, 463.33, 77.67, 20.33]},
+    {"kind": "button", "label": "Want light", "value": "", "enabled": true, "frame": [162.67, 485.67, 76.67, 20.33]},
+    {"kind": "button", "label": "Want nothing", "value": "", "enabled": true, "frame": [150.33, 508, 101.33, 20]},
+    {"kind": "button", "label": "Second dark", "value": "", "enabled": true, "frame": [153, 530, 96.33, 20.67]},
+    {"kind": "button", "label": "Second nothing", "value": "", "enabled": true, "frame": [141, 552.67, 120, 20.33]},
+    {"kind": "button", "label": "Flip inner", "value": "", "enabled": true, "frame": [166.33, 575, 69.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 597.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Dark sheet", "value": "", "enabled": true, "frame": [159.67, 619.67, 82.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Want dark"],
+   "printed": [
+    "root scheme light to dark"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "root dark", "value": "", "enabled": true, "frame": [166.5, 262.17, 69, 20.33]},
+    {"kind": "text", "label": "plain dark", "value": "", "enabled": true, "frame": [163.83, 284.5, 74.33, 20.33]},
+    {"kind": "text", "label": "old dark", "value": "", "enabled": true, "frame": [170.17, 306.83, 61.67, 20.33]},
+    {"kind": "text", "label": "written dark", "value": "", "enabled": true, "frame": [155.5, 329.17, 91, 20.33]},
+    {"kind": "text", "label": "both light", "value": "", "enabled": true, "frame": [164.83, 351.5, 72.33, 20.33]},
+    {"kind": "text", "label": "wants dark", "value": "", "enabled": true, "frame": [159.33, 373.83, 83.33, 20.33]},
+    {"kind": "text", "label": "second wants dark", "value": "", "enabled": true, "frame": [129.17, 396.17, 143.67, 20.33]},
+    {"kind": "text", "label": "in dark dark", "value": "", "enabled": true, "frame": [156.17, 418.5, 89.67, 20.33]},
+    {"kind": "text", "label": "back light", "value": "", "enabled": true, "frame": [163.83, 440.83, 74.33, 20.33]},
+    {"kind": "button", "label": "Want dark", "value": "", "enabled": true, "frame": [162.33, 463.33, 77.67, 20.33]},
+    {"kind": "button", "label": "Want light", "value": "", "enabled": true, "frame": [162.67, 485.67, 76.67, 20.33]},
+    {"kind": "button", "label": "Want nothing", "value": "", "enabled": true, "frame": [150.33, 508, 101.33, 20]},
+    {"kind": "button", "label": "Second dark", "value": "", "enabled": true, "frame": [153, 530, 96.33, 20.67]},
+    {"kind": "button", "label": "Second nothing", "value": "", "enabled": true, "frame": [141, 552.67, 120, 20.33]},
+    {"kind": "button", "label": "Flip inner", "value": "", "enabled": true, "frame": [166.33, 575, 69.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 597.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Dark sheet", "value": "", "enabled": true, "frame": [159.67, 619.67, 82.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Second dark"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "root dark", "value": "", "enabled": true, "frame": [166.5, 262.17, 69, 20.33]},
+    {"kind": "text", "label": "plain dark", "value": "", "enabled": true, "frame": [163.83, 284.5, 74.33, 20.33]},
+    {"kind": "text", "label": "old dark", "value": "", "enabled": true, "frame": [170.17, 306.83, 61.67, 20.33]},
+    {"kind": "text", "label": "written dark", "value": "", "enabled": true, "frame": [155.5, 329.17, 91, 20.33]},
+    {"kind": "text", "label": "both light", "value": "", "enabled": true, "frame": [164.83, 351.5, 72.33, 20.33]},
+    {"kind": "text", "label": "wants dark", "value": "", "enabled": true, "frame": [159.33, 373.83, 83.33, 20.33]},
+    {"kind": "text", "label": "second wants dark", "value": "", "enabled": true, "frame": [129.17, 396.17, 143.67, 20.33]},
+    {"kind": "text", "label": "in dark dark", "value": "", "enabled": true, "frame": [156.17, 418.5, 89.67, 20.33]},
+    {"kind": "text", "label": "back light", "value": "", "enabled": true, "frame": [163.83, 440.83, 74.33, 20.33]},
+    {"kind": "button", "label": "Want dark", "value": "", "enabled": true, "frame": [162.33, 463.33, 77.67, 20.33]},
+    {"kind": "button", "label": "Want light", "value": "", "enabled": true, "frame": [162.67, 485.67, 76.67, 20.33]},
+    {"kind": "button", "label": "Want nothing", "value": "", "enabled": true, "frame": [150.33, 508, 101.33, 20]},
+    {"kind": "button", "label": "Second dark", "value": "", "enabled": true, "frame": [153, 530, 96.33, 20.67]},
+    {"kind": "button", "label": "Second nothing", "value": "", "enabled": true, "frame": [141, 552.67, 120, 20.33]},
+    {"kind": "button", "label": "Flip inner", "value": "", "enabled": true, "frame": [166.33, 575, 69.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 597.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Dark sheet", "value": "", "enabled": true, "frame": [159.67, 619.67, 82.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Want light"],
+   "printed": [
+    "root scheme dark to light"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "root light", "value": "", "enabled": true, "frame": [167, 262.17, 68, 20.33]},
+    {"kind": "text", "label": "plain light", "value": "", "enabled": true, "frame": [164.33, 284.5, 73.33, 20.33]},
+    {"kind": "text", "label": "old dark", "value": "", "enabled": true, "frame": [170.17, 306.83, 61.67, 20.33]},
+    {"kind": "text", "label": "written dark", "value": "", "enabled": true, "frame": [155.5, 329.17, 91, 20.33]},
+    {"kind": "text", "label": "both light", "value": "", "enabled": true, "frame": [164.83, 351.5, 72.33, 20.33]},
+    {"kind": "text", "label": "wants light", "value": "", "enabled": true, "frame": [159.83, 373.83, 82.33, 20.33]},
+    {"kind": "text", "label": "second wants light", "value": "", "enabled": true, "frame": [129.67, 396.17, 142.67, 20.33]},
+    {"kind": "text", "label": "in dark dark", "value": "", "enabled": true, "frame": [156.17, 418.5, 89.67, 20.33]},
+    {"kind": "text", "label": "back light", "value": "", "enabled": true, "frame": [163.83, 440.83, 74.33, 20.33]},
+    {"kind": "button", "label": "Want dark", "value": "", "enabled": true, "frame": [162.33, 463.33, 77.67, 20.33]},
+    {"kind": "button", "label": "Want light", "value": "", "enabled": true, "frame": [162.67, 485.67, 76.67, 20.33]},
+    {"kind": "button", "label": "Want nothing", "value": "", "enabled": true, "frame": [150.33, 508, 101.33, 20]},
+    {"kind": "button", "label": "Second dark", "value": "", "enabled": true, "frame": [153, 530, 96.33, 20.67]},
+    {"kind": "button", "label": "Second nothing", "value": "", "enabled": true, "frame": [141, 552.67, 120, 20.33]},
+    {"kind": "button", "label": "Flip inner", "value": "", "enabled": true, "frame": [166.33, 575, 69.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 597.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Dark sheet", "value": "", "enabled": true, "frame": [159.67, 619.67, 82.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Second nothing"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "root light", "value": "", "enabled": true, "frame": [167, 262.17, 68, 20.33]},
+    {"kind": "text", "label": "plain light", "value": "", "enabled": true, "frame": [164.33, 284.5, 73.33, 20.33]},
+    {"kind": "text", "label": "old dark", "value": "", "enabled": true, "frame": [170.17, 306.83, 61.67, 20.33]},
+    {"kind": "text", "label": "written dark", "value": "", "enabled": true, "frame": [155.5, 329.17, 91, 20.33]},
+    {"kind": "text", "label": "both light", "value": "", "enabled": true, "frame": [164.83, 351.5, 72.33, 20.33]},
+    {"kind": "text", "label": "wants light", "value": "", "enabled": true, "frame": [159.83, 373.83, 82.33, 20.33]},
+    {"kind": "text", "label": "second wants light", "value": "", "enabled": true, "frame": [129.67, 396.17, 142.67, 20.33]},
+    {"kind": "text", "label": "in dark dark", "value": "", "enabled": true, "frame": [156.17, 418.5, 89.67, 20.33]},
+    {"kind": "text", "label": "back light", "value": "", "enabled": true, "frame": [163.83, 440.83, 74.33, 20.33]},
+    {"kind": "button", "label": "Want dark", "value": "", "enabled": true, "frame": [162.33, 463.33, 77.67, 20.33]},
+    {"kind": "button", "label": "Want light", "value": "", "enabled": true, "frame": [162.67, 485.67, 76.67, 20.33]},
+    {"kind": "button", "label": "Want nothing", "value": "", "enabled": true, "frame": [150.33, 508, 101.33, 20]},
+    {"kind": "button", "label": "Second dark", "value": "", "enabled": true, "frame": [153, 530, 96.33, 20.67]},
+    {"kind": "button", "label": "Second nothing", "value": "", "enabled": true, "frame": [141, 552.67, 120, 20.33]},
+    {"kind": "button", "label": "Flip inner", "value": "", "enabled": true, "frame": [166.33, 575, 69.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 597.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Dark sheet", "value": "", "enabled": true, "frame": [159.67, 619.67, 82.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Want nothing"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "root light", "value": "", "enabled": true, "frame": [167, 262.17, 68, 20.33]},
+    {"kind": "text", "label": "plain light", "value": "", "enabled": true, "frame": [164.33, 284.5, 73.33, 20.33]},
+    {"kind": "text", "label": "old dark", "value": "", "enabled": true, "frame": [170.17, 306.83, 61.67, 20.33]},
+    {"kind": "text", "label": "written dark", "value": "", "enabled": true, "frame": [155.5, 329.17, 91, 20.33]},
+    {"kind": "text", "label": "both light", "value": "", "enabled": true, "frame": [164.83, 351.5, 72.33, 20.33]},
+    {"kind": "text", "label": "wants light", "value": "", "enabled": true, "frame": [159.83, 373.83, 82.33, 20.33]},
+    {"kind": "text", "label": "second wants light", "value": "", "enabled": true, "frame": [129.67, 396.17, 142.67, 20.33]},
+    {"kind": "text", "label": "in dark dark", "value": "", "enabled": true, "frame": [156.17, 418.5, 89.67, 20.33]},
+    {"kind": "text", "label": "back light", "value": "", "enabled": true, "frame": [163.83, 440.83, 74.33, 20.33]},
+    {"kind": "button", "label": "Want dark", "value": "", "enabled": true, "frame": [162.33, 463.33, 77.67, 20.33]},
+    {"kind": "button", "label": "Want light", "value": "", "enabled": true, "frame": [162.67, 485.67, 76.67, 20.33]},
+    {"kind": "button", "label": "Want nothing", "value": "", "enabled": true, "frame": [150.33, 508, 101.33, 20]},
+    {"kind": "button", "label": "Second dark", "value": "", "enabled": true, "frame": [153, 530, 96.33, 20.67]},
+    {"kind": "button", "label": "Second nothing", "value": "", "enabled": true, "frame": [141, 552.67, 120, 20.33]},
+    {"kind": "button", "label": "Flip inner", "value": "", "enabled": true, "frame": [166.33, 575, 69.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 597.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Dark sheet", "value": "", "enabled": true, "frame": [159.67, 619.67, 82.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Flip inner"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "root light", "value": "", "enabled": true, "frame": [167, 262.17, 68, 20.33]},
+    {"kind": "text", "label": "plain light", "value": "", "enabled": true, "frame": [164.33, 284.5, 73.33, 20.33]},
+    {"kind": "text", "label": "old light", "value": "", "enabled": true, "frame": [170.5, 306.83, 61, 20.33]},
+    {"kind": "text", "label": "written light", "value": "", "enabled": true, "frame": [156, 329.17, 90, 20.33]},
+    {"kind": "text", "label": "both light", "value": "", "enabled": true, "frame": [164.83, 351.5, 72.33, 20.33]},
+    {"kind": "text", "label": "wants light", "value": "", "enabled": true, "frame": [159.83, 373.83, 82.33, 20.33]},
+    {"kind": "text", "label": "second wants light", "value": "", "enabled": true, "frame": [129.67, 396.17, 142.67, 20.33]},
+    {"kind": "text", "label": "in dark dark", "value": "", "enabled": true, "frame": [156.17, 418.5, 89.67, 20.33]},
+    {"kind": "text", "label": "back light", "value": "", "enabled": true, "frame": [163.83, 440.83, 74.33, 20.33]},
+    {"kind": "button", "label": "Want dark", "value": "", "enabled": true, "frame": [162.33, 463.33, 77.67, 20.33]},
+    {"kind": "button", "label": "Want light", "value": "", "enabled": true, "frame": [162.67, 485.67, 76.67, 20.33]},
+    {"kind": "button", "label": "Want nothing", "value": "", "enabled": true, "frame": [150.33, 508, 101.33, 20]},
+    {"kind": "button", "label": "Second dark", "value": "", "enabled": true, "frame": [153, 530, 96.33, 20.67]},
+    {"kind": "button", "label": "Second nothing", "value": "", "enabled": true, "frame": [141, 552.67, 120, 20.33]},
+    {"kind": "button", "label": "Flip inner", "value": "", "enabled": true, "frame": [166.33, 575, 69.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 597.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Dark sheet", "value": "", "enabled": true, "frame": [159.67, 619.67, 82.67, 20.33]}
+   ]
+  }
+ ]
+}
