@@ -1,0 +1,293 @@
+{
+ "case": "GestureForms",
+ "scenario": "touches",
+ "sourceSha256": "443d8b5fcd667dd3d2aefa7fe2f0a83c076c82561d5e567c4fbe42aebeeafdd8",
+ "stepsSha256": "b7c086571c0037e4813cd18e36944e9a1a3a2d59e3e3f5399d3de4727f916e02",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T18:39:39Z", "seconds": 54.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52153054442", "commit": "c36ea701fcf29e2c35a0dcf10c42dc17a28f4df6", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "tap"],
+   "printed": [
+    "tap"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "twice"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch twice", "twice"],
+   "printed": [
+    "two taps"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "both"],
+   "printed": [
+    "both: one"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch twice", "both"],
+   "printed": [
+    "both: two"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["touch", "located"],
+   "printed": [
+    "tap at 150,25"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["press", "long", "0.8"],
+   "printed": [
+    "long press"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["press", "long", "0.1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["press", "long parts", "0.5"],
+   "printed": [
+    "pressing true",
+    "long 0.2",
+    "pressing false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 0,0 holds no", "value": "", "enabled": true, "frame": [96.67, 186, 208.67, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["drag", "drag", "60 20"],
+   "printed": [
+    "drag starts at 150,25",
+    "drag ends 60,20 at 210,45"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 60,20 holds no", "value": "", "enabled": true, "frame": [86.33, 186, 229.33, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["drag", "drag", "4 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 60,20 holds no", "value": "", "enabled": true, "frame": [86.33, 186, 229.33, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["drag", "drag at once", "4 0"],
+   "printed": [
+    "at once 0,0",
+    "at once ends 4,0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 60,20 holds no", "value": "", "enabled": true, "frame": [86.33, 186, 229.33, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["press", "hold", "0.6"],
+   "printed": [
+    "hold true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 155.67, 35.67, 20.33]},
+    {"kind": "text", "label": "pull 0,0 moved 60,20 holds no", "value": "", "enabled": true, "frame": [86.33, 186, 229.33, 20.33]},
+    {"kind": "text", "label": "tap", "value": "", "enabled": true, "frame": [188.67, 231.17, 24.67, 20.33]},
+    {"kind": "text", "label": "twice", "value": "", "enabled": true, "frame": [180.67, 291.17, 40.67, 20.33]},
+    {"kind": "text", "label": "both", "value": "", "enabled": true, "frame": [183.5, 351.17, 35, 20.33]},
+    {"kind": "text", "label": "located", "value": "", "enabled": true, "frame": [172.67, 411.17, 56.67, 20.33]},
+    {"kind": "text", "label": "long", "value": "", "enabled": true, "frame": [184.5, 471.17, 33, 20.33]},
+    {"kind": "text", "label": "long parts", "value": "", "enabled": true, "frame": [162.67, 531.17, 76.67, 20.33]},
+    {"kind": "text", "label": "drag", "value": "", "enabled": true, "frame": [183.5, 591.17, 35, 20.33]},
+    {"kind": "text", "label": "drag at once", "value": "", "enabled": true, "frame": [153, 651.17, 96, 20.33]},
+    {"kind": "text", "label": "hold", "value": "", "enabled": true, "frame": [184.33, 711.17, 33.33, 20.33]}
+   ]
+  }
+ ]
+}

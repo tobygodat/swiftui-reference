@@ -2,7 +2,7 @@
  "case": "MenuForms",
  "scenario": "closed",
  "sourceSha256": "a86dc3a20279eafe25380fb2021068e5f20155e478e88c6e1484da9157fbe08e",
- "stepsSha256": "5c0cba2f116ff514baa97c470073b225b4a7f99ba0df5a049087185571db7442",
+ "stepsSha256": "5aef51d165cb4a954d02aacf27d2922818eb320287ea6032a5817e3e7f097bf8",
  "xcode": "27.3 (27C47)",
  "sdk": "iphonesimulator27.3",
  "swift": "6.4.4",
@@ -12,7 +12,7 @@
  "swift6Errors": [],
  "window": [402, 874],
  "scale": 3,
- "volatile": {"recordedAt": "2026-12-27T17:58:03Z", "seconds": 17.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52147891653", "commit": "b555fcdb382abf5b96edc718af60cc229bbe5ab7", "image": "20261216.0451.1"},
+ "volatile": {"recordedAt": "2026-12-27T18:42:35Z", "seconds": 138.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52153054442", "commit": "c36ea701fcf29e2c35a0dcf10c42dc17a28f4df6", "image": "20261216.0451.1"},
  "steps": [
   {
    "step": 0,

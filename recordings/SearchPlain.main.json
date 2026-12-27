@@ -1,0 +1,52 @@
+{
+ "case": "SearchPlain",
+ "scenario": "main",
+ "sourceSha256": "7aec06ecd48b1afa229a93062c98a9c97186ef1ba7a8c214a49f7e2060983c31",
+ "stepsSha256": "09b948a9af30f7e3b64068caa16dda6cfa959570acf7c4fb2b17d7483da9fe32",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T19:06:48Z", "seconds": 34.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52156092067", "commit": "50cae1ca29e6eebe804206ef4f8be73d17c3bac0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Fruit", "value": "", "enabled": true, "frame": [16, 119.67, 73, 40.67]},
+    {"kind": "text", "label": "Apple", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Pear", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "text", "label": "Plum", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "field", "label": "Search", "value": "", "enabled": true, "frame": [28, 808, 346, 28]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["enter", "Search", "pl"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Apple", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "text", "label": "Plum", "value": "", "enabled": true, "frame": [16, 149, 370, 52]},
+    {"kind": "field", "label": "Search", "value": "pl", "enabled": true, "frame": [8, 500, 326, 28]},
+    {"kind": "button", "label": "close", "value": "", "enabled": true, "frame": [351, 495, 38, 38]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "close"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Fruit", "value": "", "enabled": true, "frame": [16, 119.67, 73, 40.67]},
+    {"kind": "text", "label": "Apple", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Pear", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "text", "label": "Plum", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "field", "label": "Search", "value": "", "enabled": true, "frame": [28, 808, 346, 28]}
+   ]
+  }
+ ]
+}

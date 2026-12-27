@@ -1,0 +1,523 @@
+{
+ "case": "TapForms",
+ "scenario": "main",
+ "sourceSha256": "2149ec7e88ecd43fc66ae4a9136cfcc325fa56ee646ca825477639a7f0dc70c8",
+ "stepsSha256": "04c15dfaabd76c56f19e907391faf65d63b44e5aed5f2106c7b69b25309e37b8",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T18:46:51Z", "seconds": 55.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52153054442", "commit": "c36ea701fcf29e2c35a0dcf10c42dc17a28f4df6", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last none", "value": "", "enabled": true, "frame": [163.67, 100.83, 74.67, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Plain"],
+   "printed": [
+    "plain"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last plain", "value": "", "enabled": true, "frame": [164.67, 100.83, 72.67, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Row"],
+   "printed": [
+    "row"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last row", "value": "", "enabled": true, "frame": [168.67, 100.83, 64.67, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Card"],
+   "printed": [
+    "inner"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last inner", "value": "", "enabled": true, "frame": [163.5, 100.83, 75, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Inner"],
+   "printed": [
+    "inner"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last inner", "value": "", "enabled": true, "frame": [163.5, 100.83, 75, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "End"],
+   "printed": [
+    "inner"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last inner", "value": "", "enabled": true, "frame": [163.5, 100.83, 75, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["touch", "Outer"],
+   "printed": [
+    "deep"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last deep", "value": "", "enabled": true, "frame": [163.33, 100.83, 75.33, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["touch", "Deep"],
+   "printed": [
+    "deep"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last deep", "value": "", "enabled": true, "frame": [163.33, 100.83, 75.33, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["touch", "Twice"],
+   "printed": [
+    "first"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last first", "value": "", "enabled": true, "frame": [167.83, 100.83, 66.33, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["touch", "Button"],
+   "printed": [
+    "button"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last button", "value": "", "enabled": true, "frame": [157.67, 100.83, 86.67, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["touch", "Quiet"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last button", "value": "", "enabled": true, "frame": [157.67, 100.83, 86.67, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["touch", "One, Two"],
+   "printed": [
+    "pair"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last pair", "value": "", "enabled": true, "frame": [168.17, 100.83, 65.67, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["touch", "Dot"],
+   "printed": [
+    "shape"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last shape", "value": "", "enabled": true, "frame": [159.5, 100.83, 83, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["touch", "Far card"],
+   "printed": [
+    "far card"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last far card", "value": "", "enabled": true, "frame": [153.33, 100.83, 95.33, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["touch", "Far inner"],
+   "printed": [
+    "far inner"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last far inner", "value": "", "enabled": true, "frame": [151.17, 100.83, 99.67, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["touch", "Far outer"],
+   "printed": [
+    "far outer"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last far outer", "value": "", "enabled": true, "frame": [150.17, 100.83, 101.67, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["touch", "Far deep"],
+   "printed": [
+    "far deep"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Last far deep", "value": "", "enabled": true, "frame": [151, 100.83, 100, 20.33]},
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 133.17, 36.67, 20.33]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [171.33, 167, 18.67, 18]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [199.67, 165.67, 32.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 214.17, 36.67, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [181.67, 236.67, 38.67, 20.33]},
+    {"kind": "text", "label": "End", "value": "", "enabled": true, "frame": [186.33, 258.83, 29.33, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 307.17, 43.33, 20.33]},
+    {"kind": "text", "label": "Deep", "value": "", "enabled": true, "frame": [180.67, 329.5, 40.67, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 361.83, 44.33, 20.33]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [175.67, 394.33, 51, 20.33]},
+    {"kind": "button", "label": "Quiet", "value": "", "enabled": true, "frame": [180.67, 426.67, 41, 20.33]},
+    {"kind": "button", "label": "One, Two", "value": "", "enabled": true, "frame": [165.67, 459, 71, 20.33]},
+    {"kind": "button", "label": "Dot", "value": "", "enabled": true, "frame": [181, 491.33, 40, 40]},
+    {"kind": "text", "label": "Version, 1.2", "value": "", "enabled": true, "frame": [0, 543.17, 402, 20.33]},
+    {"kind": "text", "label": "Custom, a", "value": "", "enabled": true, "frame": [374.67, 575.5, 9, 20.33]},
+    {"kind": "text", "label": "Custom, b", "value": "", "enabled": true, "frame": [391.67, 575.5, 10.33, 20.33]},
+    {"kind": "text", "label": "Far card", "value": "", "enabled": true, "frame": [170, 607.83, 62, 20.33]},
+    {"kind": "button", "label": "Far inner", "value": "", "enabled": true, "frame": [168, 678.33, 66.33, 20.33]},
+    {"kind": "text", "label": "Far outer", "value": "", "enabled": true, "frame": [166.83, 710.5, 68.33, 20.33]},
+    {"kind": "text", "label": "Far deep", "value": "", "enabled": true, "frame": [167.67, 780.83, 66.67, 20.33]}
+   ]
+  }
+ ]
+}

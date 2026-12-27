@@ -1,6 +1,6 @@
 {
   "main": [
     ["enter", "Search", "pl"],
-    ["tap", "close"]
+    ["touch", "close"]
   ]
 }
