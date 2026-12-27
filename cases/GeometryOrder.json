@@ -1,0 +1,10 @@
+{
+  "main": [
+    ["tap", "Tap inside"],
+    ["tap", "Narrow"],
+    ["tap", "Count 0"],
+    ["tap", "Both"],
+    ["tap", "Hide"],
+    ["tap", "Hide"]
+  ]
+}

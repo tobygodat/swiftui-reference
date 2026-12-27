@@ -1,0 +1,19 @@
+{
+  "main": [
+    ["tap", "Read"],
+    ["tap", "Dark"],
+    ["tap", "Read"],
+    ["tap", "Next"],
+    ["tap", "Read"],
+    ["tap", "Dark"],
+    ["tap", "Read"],
+    ["tap", "Next"],
+    ["tap", "Read"],
+    ["tap", "Dark"],
+    ["tap", "Read"],
+    ["tap", "Next"],
+    ["tap", "Read"],
+    ["tap", "Dark"],
+    ["tap", "Read"]
+  ]
+}

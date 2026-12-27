@@ -1,0 +1,18 @@
+{
+  "window": [
+    ["tap", "Want dark"],
+    ["tap", "Second dark"],
+    ["tap", "Want light"],
+    ["tap", "Second nothing"],
+    ["tap", "Want nothing"],
+    ["tap", "Flip inner"]
+  ],
+  "sheets": [
+    ["tap", "Sheet"],
+    ["tap", "Close"],
+    ["tap", "Dark sheet"],
+    ["tap", "Close"],
+    ["tap", "Want dark"],
+    ["tap", "Sheet"]
+  ]
+}
