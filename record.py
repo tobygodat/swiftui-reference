@@ -147,12 +147,14 @@ def main():
     sim = lambda verb: [*simctl, verb, device]
     failed = False
     try:
-        subprocess.run(sim("boot"), check=True)
         start = time.time()
         with ThreadPoolExecutor(3) as pool:
             built = dict(zip(plans, pool.map(lambda p: build(ROOT / "cases" / f"{p.stem}.swift", work, sdk), plans)))
         print(f"built {len(plans)} cases in {time.time() - start:.0f} s", flush=True)
+        start = time.time()
+        out(*sim("boot"))
         out(*sim("bootstatus"))
+        print(f"started the simulator in {time.time() - start:.0f} s", flush=True)
         for key in ("AccessibilityEnabled", "ApplicationAccessibilityEnabled"):
             out(*sim("spawn"), "defaults", "write", "com.apple.Accessibility", key, "-bool", "true")
         for plan, (program, mode, rejected) in built.items():
