@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Change"],
+    ["tap", "Read"],
+    ["tap", "Clear"],
+    ["tap", "Suite"],
+    ["tap", "Bad mode"]
+  ]
+}
