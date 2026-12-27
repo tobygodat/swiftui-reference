@@ -1,0 +1,53 @@
+{
+ "case": "WeightOrder",
+ "scenario": "main",
+ "sourceSha256": "f9c7af71bb8cd29e69c3f24095a5ef7ed2c740271a430b6a9b0b8007cd10efd8",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T18:07:05Z", "seconds": 21.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52148918352", "commit": "1126d7a101d8cd68980425fbc1ca31a216d34a51", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "plain 199.00 20.33",
+    "thin 193.00 20.33",
+    "black 228.33 20.33",
+    "bold 208.33 20.33",
+    "text thin, black 193.00 20.33",
+    "text black, thin 228.33 20.33",
+    "text bold, thin 208.33 20.33",
+    "text thin, bold 193.00 20.33",
+    "text thin, bold false 193.00 20.33",
+    "text black, nil 228.33 20.33",
+    "text font black, thin 193.00 20.33",
+    "text thin, font black 193.00 20.33",
+    "text font black, bold 228.33 20.33",
+    "view thin, black 193.00 20.33",
+    "view black, thin 228.33 20.33",
+    "view bold, thin 208.33 20.33",
+    "view thin, bold 193.00 20.33",
+    "view bold false, bold 199.00 20.33",
+    "view black, nil 228.33 20.33",
+    "text thin in black 193.00 20.33",
+    "text thin in bold 193.00 20.33",
+    "text bold in thin 208.33 20.33",
+    "text nil in thin 199.00 20.33",
+    "view font black, thin 193.00 20.33",
+    "view thin, font black 193.00 20.33",
+    "text font black in thin 193.00 20.33",
+    "headline in thin 193.00 20.33"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Weights", "value": "", "enabled": true, "frame": [170, 435.83, 62, 20.33]}
+   ]
+  }
+ ]
+}
