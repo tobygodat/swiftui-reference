@@ -21,7 +21,7 @@ def sha(path):
 
 
 def is_view(source):
-    return bool(re.search(r"^@main\b|:\s*View\b", source, re.M))
+    return bool(re.search(r":\s*(View|App)\b", source))
 
 
 def build(source, work, sdk):
@@ -29,11 +29,11 @@ def build(source, work, sdk):
     name, text = source.stem, source.read_text()
     folder = work / name
     folder.mkdir()
-    files, flags = [source], []
+    own_main = re.search(r"^@main\b", text, re.M)
+    files, flags = [source], ["-parse-as-library"] if own_main or is_view(text) else []
     if is_view(text):
-        flags = ["-parse-as-library"]
         files += [ROOT / "recorder/Recorder.swift", work / "start.o"]
-        if not re.search(r"^@main\b", text, re.M):
+        if not own_main:
             root = re.findall(r"^struct (\w+)\s*:\s*View\b", text, re.M)[-1]
             entry = folder / "Entry.swift"
             entry.write_text("import SwiftUI\n@main struct CaseEntry: App {\n"
