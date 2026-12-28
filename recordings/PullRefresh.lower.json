@@ -1,0 +1,67 @@
+{
+ "case": "PullRefresh",
+ "scenario": "lower",
+ "sourceSha256": "f9a48cca9c67d4a5c9b094889d28aedc51961a8630a8dd8e2836097d18eb3522",
+ "stepsSha256": "1e6dc1205067785660a98e983eb7cd4bc5a5201e25ace50cf2bd4456f040790e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:31:40Z", "seconds": 29.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52375108667", "commit": "fa3493b90d3a88481cfe9fe8d43a986ac4c91ee3", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Scroll view", "value": "", "enabled": true, "frame": [117, 216, 81.67, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [206.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [242.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["pull", "Area", "0 -110 80"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Scroll view", "value": "", "enabled": true, "frame": [117, 216, 81.67, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [206.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [242.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 100, least 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Scroll view", "value": "", "enabled": true, "frame": [117, 216, 81.67, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [206.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [242.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["pull", "Area", "0 300 120"],
+   "printed": [
+    "refresh starts"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Scroll view", "value": "", "enabled": true, "frame": [117, 216, 81.67, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [206.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [242.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  }
+ ]
+}
