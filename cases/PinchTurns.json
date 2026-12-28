@@ -1,0 +1,40 @@
+{
+  "pinch": [
+    ["pinch", "Square", "2 0"],
+    ["pinch", "Square", "0.5 0"],
+    ["pinch", "Square", "1 45"]
+  ],
+  "turn": [
+    ["tap", "Next"],
+    ["pinch", "Square", "1 45"],
+    ["pinch", "Square", "1 -45"],
+    ["pinch", "Square", "2 0"]
+  ],
+  "both": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["pinch", "Square", "2 0"],
+    ["pinch", "Square", "1 45"],
+    ["pinch", "Square", "1.5 30"]
+  ],
+  "small": [
+    ["pinch", "Square", "1.02 0"],
+    ["pinch", "Square", "1.05 0"],
+    ["pinch", "Square", "1.1 0"],
+    ["pinch", "Square", "1.2 0"],
+    ["pinch", "Square", "0.9 0"],
+    ["tap", "Next"],
+    ["pinch", "Square", "1 2"],
+    ["pinch", "Square", "1 5"],
+    ["pinch", "Square", "1 10"],
+    ["pinch", "Square", "1 20"],
+    ["pinch", "Square", "1 -10"]
+  ],
+  "speed": [
+    ["tap", "Speeds"],
+    ["pinch", "Square", "2 0"],
+    ["pinch", "Square", "0.5 0"],
+    ["tap", "Next"],
+    ["pinch", "Square", "1 45"]
+  ]
+}
