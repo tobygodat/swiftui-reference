@@ -1,0 +1,65 @@
+{
+  "scroll-none": [
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "scroll-automatic": [
+    ["tap", "automatic"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "scroll-immediately": [
+    ["tap", "immediately"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "scroll-interactively": [
+    ["tap", "interactively"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "scroll-never": [
+    ["tap", "never"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "list-none": [
+    ["tap", "List"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "list-automatic": [
+    ["tap", "List"],
+    ["tap", "automatic"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "list-immediately": [
+    ["tap", "List"],
+    ["tap", "immediately"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "list-interactively": [
+    ["tap", "List"],
+    ["tap", "interactively"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ],
+  "list-never": [
+    ["tap", "List"],
+    ["tap", "never"],
+    ["touch", "Street"],
+    ["drag", "Area", "0 -60"],
+    ["drag", "Area", "0 550"]
+  ]
+}
