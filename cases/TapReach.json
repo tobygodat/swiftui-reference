@@ -1,0 +1,62 @@
+{
+  "small": [
+    ["touch", "Small", "0 22"],
+    ["touch", "Small", "0 26"],
+    ["touch", "Small", "0 30"],
+    ["touch", "Small", "0 34"],
+    ["touch", "Small", "0 38"],
+    ["touch", "Small", "0 42"],
+    ["touch", "Small", "0 46"],
+    ["touch", "Small", "0 50"],
+    ["touch", "Small", "0 58"]
+  ],
+  "heard": [
+    ["tap", "Next"],
+    ["touch", "Heard", "0 22"],
+    ["touch", "Heard", "0 26"],
+    ["touch", "Heard", "0 30"],
+    ["touch", "Heard", "0 34"],
+    ["touch", "Heard", "0 38"],
+    ["touch", "Heard", "0 42"],
+    ["touch", "Heard", "0 46"],
+    ["touch", "Heard", "0 50"],
+    ["touch", "Heard", "0 58"]
+  ],
+  "tall": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Tall", "0 52"],
+    ["touch", "Tall", "0 56"],
+    ["touch", "Tall", "0 60"],
+    ["touch", "Tall", "0 64"],
+    ["touch", "Tall", "0 68"],
+    ["touch", "Tall", "0 72"],
+    ["touch", "Tall", "0 76"],
+    ["touch", "Tall", "0 80"],
+    ["touch", "Tall", "0 88"],
+    ["touch", "Tall", "70 0"],
+    ["touch", "Tall", "80 0"],
+    ["touch", "Tall", "90 0"]
+  ],
+  "inside": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Inside", "0 22"],
+    ["touch", "Inside", "0 26"],
+    ["touch", "Inside", "0 30"],
+    ["touch", "Inside", "0 34"],
+    ["touch", "Inside", "0 38"],
+    ["touch", "Inside", "0 42"],
+    ["touch", "Inside", "0 46"],
+    ["touch", "Inside", "0 50"],
+    ["touch", "Inside", "0 58"]
+  ],
+  "beside": [
+    ["touch", "Small", "44 0"],
+    ["touch", "Small", "52 0"],
+    ["touch", "Small", "60 0"],
+    ["touch", "Small", "0 -26"],
+    ["touch", "Small", "0 -34"]
+  ]
+}
