@@ -1,0 +1,111 @@
+{
+ "case": "KeyboardScrolls",
+ "scenario": "list-immediately",
+ "sourceSha256": "632949dff8cb8273dbb364c0353e3c57075e42000233d52830d3c288a155b5d5",
+ "stepsSha256": "1d80a8c9a4d45677e5288eca431218c8d14b14910717fc8f635ec4b9abbc1ce5",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:01:43Z", "seconds": 31.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52360704105", "commit": "18b2c7156eb9460308767ff1c586cc54b8b8b029", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [20, 72, 27.33, 20.33]},
+    {"kind": "button", "label": "automatic", "value": "", "enabled": true, "frame": [55.33, 72, 75.33, 20.33]},
+    {"kind": "button", "label": "immediately", "value": "", "enabled": true, "frame": [138.67, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "interactively", "value": "", "enabled": true, "frame": [239, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "never", "value": "", "enabled": true, "frame": [339.33, 72, 43, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 111, 402, 22]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [101, 242, 200, 100]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 814.83, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "List"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [20, 72, 27.33, 20.33]},
+    {"kind": "button", "label": "automatic", "value": "", "enabled": true, "frame": [55.33, 72, 75.33, 20.33]},
+    {"kind": "button", "label": "immediately", "value": "", "enabled": true, "frame": [138.67, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "interactively", "value": "", "enabled": true, "frame": [239, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "never", "value": "", "enabled": true, "frame": [339.33, 72, 43, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 111, 402, 22]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [101, 242, 200, 100]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 814.83, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "immediately"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [20, 72, 27.33, 20.33]},
+    {"kind": "button", "label": "automatic", "value": "", "enabled": true, "frame": [55.33, 72, 75.33, 20.33]},
+    {"kind": "button", "label": "immediately", "value": "", "enabled": true, "frame": [138.67, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "interactively", "value": "", "enabled": true, "frame": [239, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "never", "value": "", "enabled": true, "frame": [339.33, 72, 43, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 111, 402, 22]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [101, 242, 200, 100]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 814.83, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Street"],
+   "printed": [
+    "focused true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [20, 72, 27.33, 20.33]},
+    {"kind": "button", "label": "automatic", "value": "", "enabled": true, "frame": [55.33, 72, 75.33, 20.33]},
+    {"kind": "button", "label": "immediately", "value": "", "enabled": true, "frame": [138.67, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "interactively", "value": "", "enabled": true, "frame": [239, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "never", "value": "", "enabled": true, "frame": [339.33, 72, 43, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 111, 402, 22]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [101, 242, 200, 100]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 520.83, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["drag", "Area", "0 -60"],
+   "printed": [
+    "focused false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [20, 72, 27.33, 20.33]},
+    {"kind": "button", "label": "automatic", "value": "", "enabled": true, "frame": [55.33, 72, 75.33, 20.33]},
+    {"kind": "button", "label": "immediately", "value": "", "enabled": true, "frame": [138.67, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "interactively", "value": "", "enabled": true, "frame": [239, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "never", "value": "", "enabled": true, "frame": [339.33, 72, 43, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 111, 402, 22]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [101, 242, 200, 100]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 814.83, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["drag", "Area", "0 550"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [20, 72, 27.33, 20.33]},
+    {"kind": "button", "label": "automatic", "value": "", "enabled": true, "frame": [55.33, 72, 75.33, 20.33]},
+    {"kind": "button", "label": "immediately", "value": "", "enabled": true, "frame": [138.67, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "interactively", "value": "", "enabled": true, "frame": [239, 72, 92.33, 20.33]},
+    {"kind": "button", "label": "never", "value": "", "enabled": true, "frame": [339.33, 72, 43, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 111, 402, 22]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [101, 242, 200, 100]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 814.83, 34.33, 20.33]}
+   ]
+  }
+ ]
+}

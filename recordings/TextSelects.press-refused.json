@@ -1,0 +1,43 @@
+{
+ "case": "TextSelects",
+ "scenario": "press-refused",
+ "sourceSha256": "ca6c97fb533bc6b60ac7368a8dd9b73e41be24b3ad3348d6add3bfe76b2f6792",
+ "stepsSha256": "dc80849da380eca1cde50d88a976525c64900ee651d345e6ef1c7c76cfd4f641",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:05:07Z", "seconds": 40.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52360704105", "commit": "18b2c7156eb9460308767ff1c586cc54b8b8b029", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Plain words", "value": "", "enabled": true, "frame": [157.33, 340, 87.33, 20.33]},
+    {"kind": "text", "label": "Chosen words", "value": "", "enabled": true, "frame": [146.5, 380.33, 109, 20.33]},
+    {"kind": "text", "label": "Refused words", "value": "", "enabled": true, "frame": [144.33, 420.67, 113.33, 20.33]},
+    {"kind": "text", "label": "Inner words", "value": "", "enabled": true, "frame": [156.33, 461, 89.33, 20.33]},
+    {"kind": "button", "label": "Button words", "value": "", "enabled": true, "frame": [150.33, 501.33, 101.33, 20.33]},
+    {"kind": "text", "label": "Held words", "value": "", "enabled": true, "frame": [158, 541.67, 86, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["press", "Refused words", "1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Plain words", "value": "", "enabled": true, "frame": [157.33, 340, 87.33, 20.33]},
+    {"kind": "text", "label": "Chosen words", "value": "", "enabled": true, "frame": [146.5, 380.33, 109, 20.33]},
+    {"kind": "text", "label": "Refused words", "value": "", "enabled": true, "frame": [144.33, 420.67, 113.33, 20.33]},
+    {"kind": "text", "label": "Inner words", "value": "", "enabled": true, "frame": [156.33, 461, 89.33, 20.33]},
+    {"kind": "button", "label": "Button words", "value": "", "enabled": true, "frame": [150.33, 501.33, 101.33, 20.33]},
+    {"kind": "text", "label": "Held words", "value": "", "enabled": true, "frame": [158, 541.67, 86, 20.33]}
+   ]
+  }
+ ]
+}
