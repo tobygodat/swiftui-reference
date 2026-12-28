@@ -1,0 +1,53 @@
+{
+  "moves": [
+    ["pull", "Provider", "0 150 100 1"],
+    ["tap", "Rest"],
+    ["eventually", "Rested 1", "6000"],
+    ["expect", "Dropped Moves"]
+  ],
+  "refuses": [
+    ["tap", "Show Refuses"],
+    ["pull", "Provider", "0 150 100 1"],
+    ["tap", "Rest"],
+    ["eventually", "Rested 1", "6000"],
+    ["expect", "Dropped none"]
+  ],
+  "forbids": [
+    ["tap", "Show Forbids"],
+    ["pull", "Provider", "0 150 100 1"],
+    ["tap", "Rest"],
+    ["eventually", "Rested 1", "6000"],
+    ["expect", "Dropped none"]
+  ],
+  "past": [
+    ["pull", "Provider", "0 290 100 1"],
+    ["tap", "Rest"],
+    ["eventually", "Rested 1", "6000"],
+    ["expect", "Dropped none"]
+  ],
+  "nowhere": [
+    ["pull", "Provider", "0 -200 100 1"],
+    ["tap", "Rest"],
+    ["eventually", "Rested 1", "6000"],
+    ["expect", "Dropped none"]
+  ],
+  "takes": [
+    ["tap", "Show Takes"],
+    ["pull", "Typed", "0 150 100 1"],
+    ["tap", "Rest"],
+    ["eventually", "Rested 1", "6000"],
+    ["expect", "Dropped Takes"]
+  ],
+  "takes-provider": [
+    ["tap", "Show Takes"],
+    ["pull", "Provider", "0 150 100 1"],
+    ["tap", "Rest"],
+    ["eventually", "Rested 1", "6000"]
+  ],
+  "typed-to-delegate": [
+    ["pull", "Typed", "0 150 100 1"],
+    ["tap", "Rest"],
+    ["eventually", "Rested 1", "6000"],
+    ["expect", "Dropped Moves"]
+  ]
+}

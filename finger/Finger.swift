@@ -16,7 +16,7 @@ final class Finger: XCTestCase {
                 case "touch twice": place.doubleTap()
                 case "press": place.press(forDuration: numbers[2])
                 case "drag": place.press(forDuration: numbers.count > 4 ? numbers[4] : 0, thenDragTo: place.withOffset(CGVector(dx: numbers[2], dy: numbers[3])))
-                case "pull": place.press(forDuration: 0, thenDragTo: place.withOffset(CGVector(dx: numbers[2], dy: numbers[3])), withVelocity: XCUIGestureVelocity(numbers[4]), thenHoldForDuration: 0.5)
+                case "pull": place.press(forDuration: numbers.count > 5 ? numbers[5] : 0, thenDragTo: place.withOffset(CGVector(dx: numbers[2], dy: numbers[3])), withVelocity: XCUIGestureVelocity(numbers[4]), thenHoldForDuration: 0.5)
                 case "pinch": try pinch(around: CGPoint(x: numbers[0], y: numbers[1]), to: numbers[2], turning: numbers[3])
                 default: break
                 }
