@@ -1,0 +1,12 @@
+{
+  "main": [
+    ["tap", "Stack"],
+    ["tap", "OK"],
+    ["tap", "Pair"],
+    ["tap", "OK"],
+    ["tap", "Picture"],
+    ["tap", "OK"],
+    ["tap", "Joined"],
+    ["tap", "OK"]
+  ]
+}
