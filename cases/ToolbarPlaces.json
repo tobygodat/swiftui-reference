@@ -1,0 +1,14 @@
+{
+  "main": [
+    ["tap", "Lead"],
+    ["tap", "Trail"],
+    ["tap", "Hide tabs"],
+    ["tap", "Hide tabs"]
+  ],
+  "titled": [
+    ["touch", "Titled"]
+  ],
+  "grouped": [
+    ["touch", "Grouped"]
+  ]
+}
