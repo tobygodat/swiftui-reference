@@ -412,6 +412,18 @@ struct Node: Equatable {
         return "No touch within a minute"
     }
 
+    /// Waits until the text is on the screen, for at most that many milliseconds.
+    func eventually(_ command: [String]) async -> String? {
+        guard command.count == 3, let limit = Double(command[2]), limit > 0 else { return "Malformed step" }
+        let end = ContinuousClock.now + .milliseconds(limit)
+        while true {
+            let shown = autoreleasepool { nodes().map { $0.kind == "field" && $0.value != "" ? $0.value : $0.label } }
+            if shown.contains(command[1]) { return nil }
+            if ContinuousClock.now >= end { return "Expected \"\(command[1])\" within \(command[2]) ms, screen shows \(shown)" }
+            try? await Task.sleep(for: .seconds(0.1))
+        }
+    }
+
     func run() async {
         while window == nil {
             try? await Task.sleep(for: .seconds(0.1))
@@ -431,7 +443,8 @@ struct Node: Equatable {
                 if error != nil { break }
                 continue
             }
-            let error = fingerWords[command[0]] == nil ? perform(command) : await touch(command)
+            let error = command[0] == "eventually" ? await eventually(command)
+                : fingerWords[command[0]] == nil ? perform(command) : await touch(command)
             await settle()
             record(command, error)
             await look()

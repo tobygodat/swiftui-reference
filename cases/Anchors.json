@@ -1,0 +1,7 @@
+{
+  "main": [
+    ["tap", "Second"],
+    ["tap", "Spread"],
+    ["tap", "The third"]
+  ]
+}

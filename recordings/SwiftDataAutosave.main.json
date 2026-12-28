@@ -1,0 +1,84 @@
+{
+ "case": "SwiftDataAutosave",
+ "scenario": "main",
+ "sourceSha256": "84a60a85de85efae934289ba6e62b29166616db97b1dabbab4d24c3f96c2ad4e",
+ "stepsSha256": "4fd22d9761737e7726a170c1d4dbccd7f59beba3f023b1ff7d823320fa215d2c",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T14:16:03Z", "seconds": 160.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52294640583", "commit": "ee1d55213ddf24bdf60ec855d4c5d748b7401afc", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Phase start", "value": "", "enabled": true, "frame": [157.83, 407.33, 86.33, 20.33]},
+    {"kind": "text", "label": "Memos 0", "value": "", "enabled": true, "frame": [165.5, 429.67, 71, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [186.33, 474.33, 29.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Insert"],
+   "printed": [
+    "insert: changes at once true"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Phase insert running", "value": "", "enabled": true, "frame": [123, 407.33, 156, 20.33]},
+    {"kind": "text", "label": "Memos 1", "value": "", "enabled": true, "frame": [167, 429.67, 68, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [186.33, 474.33, 29.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["eventually", "Phase insert done", "45000"],
+   "printed": [
+    "saved",
+    "insert: saved within 20000 ms",
+    "insert: another context sees 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Phase insert done", "value": "", "enabled": true, "frame": [132.5, 407.33, 137, 20.33]},
+    {"kind": "text", "label": "Memos 1", "value": "", "enabled": true, "frame": [167, 429.67, 68, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [186.33, 474.33, 29.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Edit"],
+   "printed": [
+    "edit: changes at once true"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Phase edit running", "value": "", "enabled": true, "frame": [130, 407.33, 142, 20.33]},
+    {"kind": "text", "label": "Memos 1", "value": "", "enabled": true, "frame": [167, 429.67, 68, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [186.33, 474.33, 29.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["eventually", "Phase edit done", "45000"],
+   "printed": [
+    "saved",
+    "edit: saved within 20000 ms",
+    "edit: another context sees 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Phase edit done", "value": "", "enabled": true, "frame": [139.67, 407.33, 122.67, 20.33]},
+    {"kind": "text", "label": "Memos 1", "value": "", "enabled": true, "frame": [167, 429.67, 68, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [186.33, 474.33, 29.33, 20.33]}
+   ]
+  }
+ ]
+}

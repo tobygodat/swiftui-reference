@@ -1,0 +1,99 @@
+{
+ "case": "DragSpaces",
+ "scenario": "main",
+ "sourceSha256": "4ab63d89e334562de3a61b6fb7ddb31d5e9e48ae6b3d96ed83631f48ecffd5ec",
+ "stepsSha256": "e42edcb7d94bdc6a37fde44266f7da58406f9a7e81350054195ad52baf7debc3",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T12:04:14Z", "seconds": 37.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52287990169", "commit": "7c2a494f55a082874d6acfcb423b194a273d357d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "local", "value": "", "enabled": true, "frame": [30, 211, 120, 80]},
+    {"kind": "element", "label": "global", "value": "", "enabled": true, "frame": [30, 311, 120, 80]},
+    {"kind": "element", "label": "named", "value": "", "enabled": true, "frame": [30, 411, 120, 80]},
+    {"kind": "element", "label": "default", "value": "", "enabled": true, "frame": [30, 511, 120, 80]},
+    {"kind": "element", "label": "moved", "value": "", "enabled": true, "frame": [120, 631, 60, 40]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["drag", "local", "60 20"],
+   "printed": [
+    "local start 60 40 moved 60 20 end 120 60"
+   ],
+   "nodes": [
+    {"kind": "element", "label": "local", "value": "", "enabled": true, "frame": [30, 211, 120, 80]},
+    {"kind": "element", "label": "global", "value": "", "enabled": true, "frame": [30, 311, 120, 80]},
+    {"kind": "element", "label": "named", "value": "", "enabled": true, "frame": [30, 411, 120, 80]},
+    {"kind": "element", "label": "default", "value": "", "enabled": true, "frame": [30, 511, 120, 80]},
+    {"kind": "element", "label": "moved", "value": "", "enabled": true, "frame": [120, 631, 60, 40]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["drag", "global", "60 20"],
+   "printed": [
+    "global start 90 351 moved 60 20 end 150 371"
+   ],
+   "nodes": [
+    {"kind": "element", "label": "local", "value": "", "enabled": true, "frame": [30, 211, 120, 80]},
+    {"kind": "element", "label": "global", "value": "", "enabled": true, "frame": [30, 311, 120, 80]},
+    {"kind": "element", "label": "named", "value": "", "enabled": true, "frame": [30, 411, 120, 80]},
+    {"kind": "element", "label": "default", "value": "", "enabled": true, "frame": [30, 511, 120, 80]},
+    {"kind": "element", "label": "moved", "value": "", "enabled": true, "frame": [120, 631, 60, 40]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["drag", "named", "60 20"],
+   "printed": [
+    "named start 90 240 moved 60 20 end 150 260"
+   ],
+   "nodes": [
+    {"kind": "element", "label": "local", "value": "", "enabled": true, "frame": [30, 211, 120, 80]},
+    {"kind": "element", "label": "global", "value": "", "enabled": true, "frame": [30, 311, 120, 80]},
+    {"kind": "element", "label": "named", "value": "", "enabled": true, "frame": [30, 411, 120, 80]},
+    {"kind": "element", "label": "default", "value": "", "enabled": true, "frame": [30, 511, 120, 80]},
+    {"kind": "element", "label": "moved", "value": "", "enabled": true, "frame": [120, 631, 60, 40]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["drag", "default", "60 20"],
+   "printed": [
+    "default start 60 40 moved 60 20 end 120 60"
+   ],
+   "nodes": [
+    {"kind": "element", "label": "local", "value": "", "enabled": true, "frame": [30, 211, 120, 80]},
+    {"kind": "element", "label": "global", "value": "", "enabled": true, "frame": [30, 311, 120, 80]},
+    {"kind": "element", "label": "named", "value": "", "enabled": true, "frame": [30, 411, 120, 80]},
+    {"kind": "element", "label": "default", "value": "", "enabled": true, "frame": [30, 511, 120, 80]},
+    {"kind": "element", "label": "moved", "value": "", "enabled": true, "frame": [120, 631, 60, 40]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["drag", "moved", "60 20"],
+   "printed": [
+    "moved start 60 40 moved 120 40 end 180 80"
+   ],
+   "nodes": [
+    {"kind": "element", "label": "local", "value": "", "enabled": true, "frame": [30, 211, 120, 80]},
+    {"kind": "element", "label": "global", "value": "", "enabled": true, "frame": [30, 311, 120, 80]},
+    {"kind": "element", "label": "named", "value": "", "enabled": true, "frame": [30, 411, 120, 80]},
+    {"kind": "element", "label": "default", "value": "", "enabled": true, "frame": [30, 511, 120, 80]},
+    {"kind": "element", "label": "moved", "value": "", "enabled": true, "frame": [120, 631, 60, 40]}
+   ]
+  }
+ ]
+}

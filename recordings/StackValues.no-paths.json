@@ -1,0 +1,52 @@
+{
+ "case": "StackValues",
+ "scenario": "no-paths",
+ "sourceSha256": "b26b4e1123d7a9e78bf96867940a29a2db0c080d15e9de0d105571ba00d388d8",
+ "stepsSha256": "36c4ee606f349308cbb3a6da650d60ef58b7376a636fd3dda4595cc16f6afa46",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T15:12:32Z", "seconds": 21.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52321519863", "commit": "a2c14d4c30e40ac082d034a89a5d42c40980a4c4", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "both paths", "value": "", "enabled": true, "frame": [160, 374, 82, 20.33]},
+    {"kind": "button", "label": "no inner path", "value": "", "enabled": true, "frame": [151, 396.33, 100.33, 20.33]},
+    {"kind": "button", "label": "other type", "value": "", "enabled": true, "frame": [161.67, 418.67, 78.67, 20.33]},
+    {"kind": "button", "label": "erased path", "value": "", "enabled": true, "frame": [155.67, 441, 90.67, 20]},
+    {"kind": "button", "label": "no outer path", "value": "", "enabled": true, "frame": [150, 463, 102.33, 20.33]},
+    {"kind": "button", "label": "no paths", "value": "", "enabled": true, "frame": [168, 485.33, 66.33, 20.33]},
+    {"kind": "button", "label": "link to path", "value": "", "enabled": true, "frame": [159, 507.67, 84.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "no paths"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Outer", "value": "", "enabled": true, "frame": [16, 119.67, 90.33, 40.67]},
+    {"kind": "button", "label": "Open 7", "value": "", "enabled": true, "frame": [16, 168, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Open 7"],
+   "printed": [
+    "appear inner root",
+    "disappear inner root"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Outer", "value": "", "enabled": true, "frame": [16, 119.67, 90.33, 40.67]},
+    {"kind": "button", "label": "Open 7", "value": "", "enabled": true, "frame": [16, 168, 370, 52]}
+   ]
+  }
+ ]
+}

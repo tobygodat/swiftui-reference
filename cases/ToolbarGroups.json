@@ -1,0 +1,14 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ],
+  "sheet": [
+    ["tap", "Sheet"],
+    ["tap", "Cancel"],
+    ["tap", "Sheet"],
+    ["tap", "Send"]
+  ]
+}

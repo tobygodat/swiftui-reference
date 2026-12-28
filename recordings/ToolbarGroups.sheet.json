@@ -1,0 +1,80 @@
+{
+ "case": "ToolbarGroups",
+ "scenario": "sheet",
+ "sourceSha256": "69f43e63a4bde9e3f4b396d268973b8ae7f8833b5bce75298ae65f2fc7cbcc82",
+ "stepsSha256": "665166ab3ae991aca63fc1f49cb979fb769bf6e1b266dd3f3efad8271be176c0",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T11:58:36Z", "seconds": 39.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52287990169", "commit": "7c2a494f55a082874d6acfcb423b194a273d357d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [273.33, 66, 46.33, 36]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [335.67, 66, 46.33, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 445.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 468, 44.33, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 490.17, 53, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Sheet"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [20, 82, 68, 36]},
+    {"kind": "button", "label": "Help", "value": "", "enabled": true, "frame": [104, 82, 50.33, 36]},
+    {"kind": "button", "label": "Draft", "value": "", "enabled": true, "frame": [256.33, 82, 54.67, 36]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [327, 82, 55, 36]},
+    {"kind": "text", "label": "In sheet", "value": "", "enabled": true, "frame": [170.83, 475.83, 60.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Cancel"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [273.33, 66, 46.33, 36]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [335.67, 66, 46.33, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 445.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 468, 44.33, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 490.17, 53, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Sheet"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [20, 82, 68, 36]},
+    {"kind": "button", "label": "Help", "value": "", "enabled": true, "frame": [104, 82, 50.33, 36]},
+    {"kind": "button", "label": "Draft", "value": "", "enabled": true, "frame": [256.33, 82, 54.67, 36]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [327, 82, 55, 36]},
+    {"kind": "text", "label": "In sheet", "value": "", "enabled": true, "frame": [170.83, 475.83, 60.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Send"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [273.33, 66, 46.33, 36]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [335.67, 66, 46.33, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 445.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 468, 44.33, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 490.17, 53, 20.33]}
+   ]
+  }
+ ]
+}

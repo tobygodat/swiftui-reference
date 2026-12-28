@@ -1,0 +1,59 @@
+{
+ "case": "PhaseStart",
+ "scenario": "main",
+ "sourceSha256": "b65ae746c467593936ad3edb7f83ad70dde29c2665c72d63a2f021f1f7ee9751",
+ "stepsSha256": "fb337922946c3d86e30a46dcae4bb96b242deabb685a15be8bbd7bf266f72de0",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T13:11:55Z", "seconds": 163.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52287491322", "commit": "1740a259b931bb4b7b9e3afa67c089d312071f41", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "app, on the scene: background to inactive",
+    "view appears inactive",
+    "view task inactive",
+    "app, on the scene: inactive to active",
+    "view: inactive to active",
+    "app, on the view: inactive to active"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root active", "value": "", "enabled": true, "frame": [158.33, 418.5, 85.33, 20.33]},
+    {"kind": "button", "label": "Late", "value": "", "enabled": true, "frame": [184.33, 441, 33.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 463.33, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Late"],
+   "printed": [
+    "late appears active",
+    "late: active to active"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Root active", "value": "", "enabled": true, "frame": [158.33, 407.33, 85.33, 20.33]},
+    {"kind": "button", "label": "Late", "value": "", "enabled": true, "frame": [184.33, 429.67, 33.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 452, 44.33, 20.33]},
+    {"kind": "text", "label": "late active", "value": "", "enabled": true, "frame": [162.17, 474.33, 77.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Sheet"],
+   "printed": [
+    "sheet appears active",
+    "sheet: active to active"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "sheet active", "value": "", "enabled": true, "frame": [154.83, 440.83, 92.33, 20.33]}
+   ]
+  }
+ ]
+}

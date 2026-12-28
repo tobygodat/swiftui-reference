@@ -1,0 +1,818 @@
+{
+ "case": "OverlayEdges",
+ "scenario": "main",
+ "sourceSha256": "b10c1b91392ee4c5736190bb4ee8642f514152cce04f8c7a38cc6387bb13d07e",
+ "stepsSha256": "d0d0f5b74314c169b93ce78bdde841a8ab265beff9da897a02437b8f4f9c27ce",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T12:52:33Z", "seconds": 671.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52270517499", "commit": "c2f3e0677c3ad746cb80dee1522f248704a0f3ab", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["color", "screen", "30 4"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "screen", "30 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "screen", "30 58"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "screen", "30 66"],
+   "color": "#fe9c9d",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "screen", "30 80"],
+   "color": "#fc9da0",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "screen", "30 437"],
+   "color": "#d7bbd2",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["color", "screen", "30 830"],
+   "color": "#8bc4ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "screen", "30 845"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "screen", "30 868"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "screen", "30 4"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["color", "screen", "30 30"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["color", "screen", "30 58"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["color", "screen", "30 66"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["color", "screen", "30 80"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["color", "screen", "30 437"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["color", "screen", "30 830"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["color", "screen", "30 845"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["color", "screen", "30 868"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["color", "screen", "30 4"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 22,
+   "command": ["color", "screen", "30 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 23,
+   "command": ["color", "screen", "30 58"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 24,
+   "command": ["color", "screen", "30 66"],
+   "color": "#fe9c9d",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 25,
+   "command": ["color", "screen", "30 80"],
+   "color": "#fc9da0",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 26,
+   "command": ["color", "screen", "30 437"],
+   "color": "#d7bbd2",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 27,
+   "command": ["color", "screen", "30 830"],
+   "color": "#8bc4ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 28,
+   "command": ["color", "screen", "30 845"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 29,
+   "command": ["color", "screen", "30 868"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 30,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 31,
+   "command": ["color", "screen", "30 4"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 32,
+   "command": ["color", "screen", "30 30"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 33,
+   "command": ["color", "screen", "30 58"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 34,
+   "command": ["color", "screen", "30 66"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 35,
+   "command": ["color", "screen", "30 80"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 36,
+   "command": ["color", "screen", "30 437"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 37,
+   "command": ["color", "screen", "30 830"],
+   "color": "#9ae3ac",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 38,
+   "command": ["color", "screen", "30 845"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 39,
+   "command": ["color", "screen", "30 868"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 40,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 41,
+   "command": ["color", "screen", "30 4"],
+   "color": "#e1fce8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 42,
+   "command": ["color", "screen", "30 30"],
+   "color": "#e1fce8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 43,
+   "command": ["color", "screen", "30 58"],
+   "color": "#e1fbe8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 44,
+   "command": ["color", "screen", "30 66"],
+   "color": "#e0fce7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 45,
+   "command": ["color", "screen", "30 80"],
+   "color": "#e1fce8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 46,
+   "command": ["color", "screen", "30 437"],
+   "color": "#e1fbe8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 47,
+   "command": ["color", "screen", "30 830"],
+   "color": "#e1fce8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 48,
+   "command": ["color", "screen", "30 845"],
+   "color": "#e1fce8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 49,
+   "command": ["color", "screen", "30 868"],
+   "color": "#e1fce8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 50,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 51,
+   "command": ["color", "screen", "30 4"],
+   "color": "#f1f7f3",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 52,
+   "command": ["color", "screen", "30 30"],
+   "color": "#eff8f1",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 53,
+   "command": ["color", "screen", "30 58"],
+   "color": "#ebf8ee",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 54,
+   "command": ["color", "screen", "30 66"],
+   "color": "#e9faed",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 55,
+   "command": ["color", "screen", "30 80"],
+   "color": "#e7faec",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 56,
+   "command": ["color", "screen", "30 437"],
+   "color": "#e1fbe8",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 57,
+   "command": ["color", "screen", "30 830"],
+   "color": "#e7faec",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 58,
+   "command": ["color", "screen", "30 845"],
+   "color": "#e9f9ed",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 59,
+   "command": ["color", "screen", "30 868"],
+   "color": "#ebf8ee",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 60,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 61,
+   "command": ["color", "screen", "30 4"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 62,
+   "command": ["color", "screen", "30 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 63,
+   "command": ["color", "screen", "30 58"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 64,
+   "command": ["color", "screen", "30 66"],
+   "color": "#fe9c9d",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 65,
+   "command": ["color", "screen", "30 80"],
+   "color": "#fc9da0",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 66,
+   "command": ["color", "screen", "30 437"],
+   "color": "#d7bbd2",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 67,
+   "command": ["color", "screen", "30 830"],
+   "color": "#8bc4ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 68,
+   "command": ["color", "screen", "30 845"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 69,
+   "command": ["color", "screen", "30 868"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 70,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 71,
+   "command": ["color", "screen", "30 4"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 72,
+   "command": ["color", "screen", "30 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 73,
+   "command": ["color", "screen", "30 58"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 74,
+   "command": ["color", "screen", "30 66"],
+   "color": "#fe9c9d",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 75,
+   "command": ["color", "screen", "30 80"],
+   "color": "#fc9da0",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 76,
+   "command": ["color", "screen", "30 437"],
+   "color": "#d7bbd2",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 77,
+   "command": ["color", "screen", "30 830"],
+   "color": "#8bc4ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 78,
+   "command": ["color", "screen", "30 845"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 79,
+   "command": ["color", "screen", "30 868"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 80,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 81,
+   "command": ["color", "screen", "30 4"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 82,
+   "command": ["color", "screen", "30 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 83,
+   "command": ["color", "screen", "30 58"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 84,
+   "command": ["color", "screen", "30 66"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 85,
+   "command": ["color", "screen", "30 80"],
+   "color": "#fe9c9e",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 86,
+   "command": ["color", "screen", "30 437"],
+   "color": "#d7bad1",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 87,
+   "command": ["color", "screen", "30 830"],
+   "color": "#8bc4ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 88,
+   "command": ["color", "screen", "30 845"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 89,
+   "command": ["color", "screen", "30 868"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 451, 35.67, 20.33]}
+   ]
+  }
+ ]
+}

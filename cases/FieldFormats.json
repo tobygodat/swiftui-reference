@@ -1,0 +1,90 @@
+{
+  "share": [
+    ["touch", "Share"],
+    ["tap", "Type 50"],
+    ["touch", "Price"],
+    ["touch", "Share"],
+    ["tap", "Type 40%"],
+    ["touch", "Price"],
+    ["touch", "Share"],
+    ["tap", "Type $7.25"],
+    ["touch", "Price"]
+  ],
+  "share-more": [
+    ["touch", "Share"],
+    ["tap", "Type 7.5"],
+    ["touch", "Price"],
+    ["touch", "Share"],
+    ["tap", "Type abc"],
+    ["touch", "Price"],
+    ["touch", "Share"],
+    ["tap", "Type "],
+    ["touch", "Price"]
+  ],
+  "price": [
+    ["touch", "Price"],
+    ["tap", "Type 50"],
+    ["touch", "Count"],
+    ["touch", "Price"],
+    ["tap", "Type 40%"],
+    ["touch", "Count"],
+    ["touch", "Price"],
+    ["tap", "Type $7.25"],
+    ["touch", "Count"]
+  ],
+  "price-more": [
+    ["touch", "Price"],
+    ["tap", "Type 7.5"],
+    ["touch", "Count"],
+    ["touch", "Price"],
+    ["tap", "Type abc"],
+    ["touch", "Count"],
+    ["touch", "Price"],
+    ["tap", "Type "],
+    ["touch", "Count"]
+  ],
+  "count": [
+    ["touch", "Count"],
+    ["tap", "Type 50"],
+    ["touch", "Any"],
+    ["touch", "Count"],
+    ["tap", "Type 40%"],
+    ["touch", "Any"],
+    ["touch", "Count"],
+    ["tap", "Type $7.25"],
+    ["touch", "Any"]
+  ],
+  "count-more": [
+    ["touch", "Count"],
+    ["tap", "Type 7.5"],
+    ["touch", "Any"],
+    ["touch", "Count"],
+    ["tap", "Type abc"],
+    ["touch", "Any"],
+    ["touch", "Count"],
+    ["tap", "Type "],
+    ["touch", "Any"]
+  ],
+  "any": [
+    ["touch", "Any"],
+    ["tap", "Type 50"],
+    ["touch", "Share"],
+    ["touch", "Any"],
+    ["tap", "Type 40%"],
+    ["touch", "Share"],
+    ["touch", "Any"],
+    ["tap", "Type $7.25"],
+    ["touch", "Share"]
+  ],
+  "any-more": [
+    ["touch", "Any"],
+    ["tap", "Type 7.5"],
+    ["touch", "Share"],
+    ["touch", "Any"],
+    ["tap", "Type abc"],
+    ["touch", "Share"],
+    ["touch", "Any"],
+    ["tap", "Type "],
+    ["touch", "Share"]
+  ]
+}
