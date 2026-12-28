@@ -1,0 +1,124 @@
+{
+ "case": "EditLinks",
+ "scenario": "links",
+ "sourceSha256": "dd8095719e44b3824cecce68dfd78dee5991e98ed8647eba70f9e847c35de294",
+ "stepsSha256": "2daed0758b42cd31cedc3bb705f101afa4628fda90a915914b6d0390353fc5cc",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T16:27:42Z", "seconds": 72.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52331647445", "commit": "fcf44327510067e99e0e0bd71649d30648a1c8c4", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show links", "value": "", "enabled": true, "frame": [160.67, 429.67, 80.67, 20.33]},
+    {"kind": "button", "label": "Show values", "value": "", "enabled": true, "frame": [153.67, 452, 95, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show links"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "List", "value": "", "enabled": true, "frame": [186.33, 73.67, 29, 20.67]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Bo", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Cy", "value": "", "enabled": true, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 359, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Edit"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "List", "value": "", "enabled": true, "frame": [186.33, 73.67, 29, 20.67]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Remove, Bo", "value": "", "enabled": false, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Remove, Cy", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": false, "frame": [16, 307, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 359, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Remove, Ada"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "List", "value": "", "enabled": true, "frame": [186.33, 73.67, 29, 20.67]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Remove, Bo", "value": "", "enabled": false, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Remove, Cy", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": false, "frame": [16, 307, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 359, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Fixed"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "List", "value": "", "enabled": true, "frame": [186.33, 73.67, 29, 20.67]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Remove, Bo", "value": "", "enabled": false, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Remove, Cy", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": false, "frame": [16, 307, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 359, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "Button"],
+   "printed": [
+    "button"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "List", "value": "", "enabled": true, "frame": [186.33, 73.67, 29, 20.67]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Remove, Bo", "value": "", "enabled": false, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Remove, Cy", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": false, "frame": [16, 307, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 359, 370, 52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Done"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "List", "value": "", "enabled": true, "frame": [186.33, 73.67, 29, 20.67]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Bo", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Cy", "value": "", "enabled": true, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 359, 370, 52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["touch", "Ada"],
+   "printed": [
+    "opens Ada"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "List", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Ada", "value": "", "enabled": true, "frame": [185.33, 73.67, 31, 20.67]},
+    {"kind": "text", "label": "page of Ada", "value": "", "enabled": true, "frame": [155.17, 467.83, 91.67, 20.33]}
+   ]
+  }
+ ]
+}

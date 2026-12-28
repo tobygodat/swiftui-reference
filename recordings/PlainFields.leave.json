@@ -1,0 +1,109 @@
+{
+ "case": "PlainFields",
+ "scenario": "leave",
+ "sourceSha256": "9cdb0c776c69eeac28643815b2ac8ea501062e26abee7a745215ca73e42ea3a7",
+ "stepsSha256": "e16d46c7a42cd0caf78cf4089a3d39d7b4d42dc9bcab4b79f293f83c159ad0bd",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T16:29:33Z", "seconds": 29.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52331647445", "commit": "fcf44327510067e99e0e0bd71649d30648a1c8c4", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "inputs read one true two"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Type", "value": "", "enabled": true, "frame": [182.33, 62, 37.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 98.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 134.67, 44.67, 20.33]},
+    {"kind": "field", "label": "Plain", "value": "one", "enabled": true, "frame": [16, 171, 370, 22]},
+    {"kind": "field", "label": "Announced", "value": "two", "enabled": true, "frame": [16, 209, 370, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [16, 247, 370, 28]},
+    {"kind": "text", "label": "Reads one on two", "value": "", "enabled": true, "frame": [133.17, 291, 135.67, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 327.33, 49, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Plain"],
+   "printed": [
+    "plain is one",
+    "plain is one"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Type", "value": "", "enabled": true, "frame": [182.33, 62, 37.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 98.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 134.67, 44.67, 20.33]},
+    {"kind": "field", "label": "Plain", "value": "one", "enabled": true, "frame": [16, 171, 370, 22]},
+    {"kind": "field", "label": "Announced", "value": "two", "enabled": true, "frame": [16, 209, 370, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [16, 247, 370, 28]},
+    {"kind": "text", "label": "Reads one on two", "value": "", "enabled": true, "frame": [133.17, 291, 135.67, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 327.33, 49, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Type"],
+   "printed": [
+    "plain is onea",
+    "plain is onea",
+    "plain is oneab",
+    "plain is oneab",
+    "plain is oneabc",
+    "plain is oneabc"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Type", "value": "", "enabled": true, "frame": [182.33, 62, 37.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 98.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 134.67, 44.67, 20.33]},
+    {"kind": "field", "label": "Plain", "value": "oneabc", "enabled": true, "frame": [16, 171, 370, 22]},
+    {"kind": "field", "label": "Announced", "value": "two", "enabled": true, "frame": [16, 209, 370, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [16, 247, 370, 28]},
+    {"kind": "text", "label": "Reads one on two", "value": "", "enabled": true, "frame": [133.17, 291, 135.67, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 327.33, 49, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Leave"],
+   "printed": [
+    "plain is oneabc",
+    "plain is oneabc"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Type", "value": "", "enabled": true, "frame": [182.33, 62, 37.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 98.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 134.67, 44.67, 20.33]},
+    {"kind": "field", "label": "Plain", "value": "oneabc", "enabled": true, "frame": [16, 171, 370, 22]},
+    {"kind": "field", "label": "Announced", "value": "two", "enabled": true, "frame": [16, 209, 370, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [16, 247, 370, 28]},
+    {"kind": "text", "label": "Reads one on two", "value": "", "enabled": true, "frame": [133.17, 291, 135.67, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 327.33, 49, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Turn"],
+   "printed": [
+    "inputs read oneabc true two"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Type", "value": "", "enabled": true, "frame": [182.33, 62, 37.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 98.33, 34.33, 20.33]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 134.67, 44.67, 20.33]},
+    {"kind": "field", "label": "Plain", "value": "oneabc", "enabled": true, "frame": [16, 171, 370, 22]},
+    {"kind": "field", "label": "Announced", "value": "two", "enabled": true, "frame": [16, 209, 370, 22]},
+    {"kind": "toggle", "label": "Switch", "value": "on", "enabled": true, "frame": [16, 247, 370, 28]},
+    {"kind": "text", "label": "Reads oneabc on two", "value": "", "enabled": true, "frame": [119.17, 291, 163.67, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 327.33, 46.33, 20.33]}
+   ]
+  }
+ ]
+}
