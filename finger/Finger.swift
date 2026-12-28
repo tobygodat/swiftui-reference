@@ -148,7 +148,7 @@ final class Elements: XCTestCase {
             try record("swiped up \(name)")
         }
         start("More")
-        app.staticTexts["Line 10"].swipeUp()
+        app.staticTexts["Line 5"].swipeUp()
         try record("swiped a line up")
         app.swipeUp()
         app.swipeUp()
