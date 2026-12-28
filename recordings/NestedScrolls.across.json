@@ -1,0 +1,152 @@
+{
+ "case": "NestedScrolls",
+ "scenario": "across",
+ "sourceSha256": "6f51744fd44773aed73bb79497475cec884bb5855ea0043dea090b6f8ec5c889",
+ "stepsSha256": "2d241d0fa1088bbb1449c5c841aa0a03dac0206662e591e2a1089fecab0964eb",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T19:54:00Z", "seconds": 42.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52341710429", "commit": "ea83a44f8d32936204ef643a5731045aba7e3e4d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "outer idle to idle",
+    "inner idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Across"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["pull", "Area", "-60 -20 40"],
+   "printed": [
+    "inner idle to interacting",
+    "inner interacting to decelerating",
+    "inner decelerating to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Say"],
+   "printed": [
+    "outer 0, inner 55"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Again"],
+   "printed": [
+    "outer idle to idle",
+    "inner idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["pull", "Area", "-20 -60 40"],
+   "printed": [
+    "outer idle to interacting",
+    "outer interacting to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Say"],
+   "printed": [
+    "outer 50, inner 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Again"],
+   "printed": [
+    "outer idle to idle",
+    "inner idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["pull", "Area", "-40 -40 40"],
+   "printed": [
+    "inner idle to interacting",
+    "inner interacting to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Say"],
+   "printed": [
+    "outer 0, inner 30"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Across", "value": "", "enabled": true, "frame": [131.67, 216, 52, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [191.67, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [227.67, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  }
+ ]
+}

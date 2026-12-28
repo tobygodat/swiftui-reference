@@ -1,0 +1,313 @@
+{
+ "case": "ScrollRowGestures",
+ "scenario": "main",
+ "sourceSha256": "8622126c0c69430b58496cf0a16ff939ec7916073432e253c6792aefe64eb505",
+ "stepsSha256": "b08a4cee74b96fdb572114010eb939d56b94694013ff820a656af2e46ec6751b",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:02:14Z", "seconds": 62.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52341710429", "commit": "ea83a44f8d32936204ef643a5731045aba7e3e4d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["pull", "Area", "0 -60 40"],
+   "printed": [
+    "phase idle to interacting",
+    "phase interacting to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 50"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "drag"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["pull", "Area", "0 -60 40"],
+   "printed": [
+    "drag changes",
+    "drag ends at 0 -60"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "both"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["pull", "Area", "0 -60 40"],
+   "printed": [
+    "drag changes",
+    "drag ends at 0 -60"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "long"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["pull", "Area", "0 -60 40"],
+   "printed": [
+    "phase idle to interacting",
+    "phase interacting to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 50"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "watched"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["pull", "Area", "0 -60 40"],
+   "printed": [
+    "pressing true",
+    "pressing false",
+    "phase idle to interacting",
+    "phase interacting to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 50"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["tap", "tapped"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["pull", "Area", "0 -60 40"],
+   "printed": [
+    "phase idle to interacting",
+    "phase interacting to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 50"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "drag", "value": "", "enabled": true, "frame": [56, 216, 35, 20.33]},
+    {"kind": "button", "label": "both", "value": "", "enabled": true, "frame": [99, 216, 35, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [142, 216, 33, 20.33]},
+    {"kind": "button", "label": "watched", "value": "", "enabled": true, "frame": [183, 216, 65, 20.33]},
+    {"kind": "button", "label": "tapped", "value": "", "enabled": true, "frame": [256, 216, 54, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [318, 216, 28, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  }
+ ]
+}
