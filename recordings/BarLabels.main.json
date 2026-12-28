@@ -1,0 +1,681 @@
+{
+ "case": "BarLabels",
+ "scenario": "main",
+ "sourceSha256": "a8242f8d6cd2f3413b53875a9eab8fe9920677c792394dd9db09bb9dd2eedfd1",
+ "stepsSha256": "e58e38a79733fcf1c8f9f1920da526de47588f24f7198db006017cefda6c8db0",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:40:37Z", "seconds": 123.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52379265359", "commit": "064ae3b781ea5597dd34c15b713b15cd4dae0649", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [299.67, 66, 82.33, 36]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["line", "screen", "60"],
+   "color": "0.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [299.67, 66, 82.33, 36]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["line", "screen", "64"],
+   "color": "0.00 #ffcc00, 306.67 #f7c300, 307.00 #ebb600, 307.33 #dea700, 307.67 #e0a901, 308.00 #f7c508, 308.33 #ffde10, 308.67 #fff51b, 309.00 #fff91e, 309.33 #fff820, 309.67 #fff621, 310.00 #fff521, 310.33 #fff422, 310.67 #fff124, 311.00 #ffef26, 311.33 #ffeb28, 327.33 #ffeb29, 327.67 #ffea29, 354.00 #ffeb29, 354.33 #ffeb28, 370.33 #ffef26, 370.67 #fff124, 371.00 #fff323, 371.33 #fff521, 371.67 #fff621, 372.00 #fff820, 372.33 #fff91e, 372.67 #fff51b, 373.00 #ffde11, 373.33 #f7c508, 373.67 #dfa801, 374.00 #dfa800, 374.33 #ebb600, 374.67 #f7c300, 375.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [299.67, 66, 82.33, 36]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["line", "screen", "68"],
+   "color": "0.00 #ffcc00, 301.33 #f2be00, 301.67 #d7a000, 302.00 #dea503, 302.33 #ffd713, 302.67 #fff223, 303.00 #fff025, 303.33 #ffed26, 303.67 #ffea29, 304.00 #ffe82a, 305.67 #ffe72a, 311.67 #ffe72b, 312.33 #ffe62b, 312.67 #ffe62a, 321.67 #ffe52a, 360.00 #ffe62a, 368.67 #ffe62b, 369.00 #ffe72b, 370.00 #ffe72a, 376.00 #ffe82a, 377.67 #ffea29, 378.00 #ffed26, 378.33 #fff025, 378.67 #fff223, 379.00 #ffd713, 379.33 #dea603, 379.67 #d79f00, 380.00 #f2be00, 380.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [299.67, 66, 82.33, 36]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffcc00, 187.67 #624e00, 188.00 #000000, 189.67 #352a00, 190.00 #ffcc00, 194.67 #d9ae00, 195.00 #000000, 197.00 #f4c300, 197.33 #ffcc00, 199.33 #ac8a00, 199.67 #000000, 201.33 #080600, 201.67 #ffcc00, 205.33 #070600, 205.67 #000000, 207.33 #c69e00, 207.67 #ffcc00, 209.33 #221b00, 209.67 #000000, 211.33 #c09a00, 211.67 #ffcc00, 215.33 #1c1600, 215.67 #000000, 217.00 #020200, 217.33 #e6b800, 217.67 #ffcc00, 294.33 #fecc00, 294.67 #fecb00, 295.00 #d8a100, 295.33 #b27700, 295.67 #ffe42a, 296.00 #ffe52a, 296.67 #ffe42a, 302.00 #ffe52a, 304.67 #ffe62a, 305.00 #ffe62b, 307.33 #ffe72b, 311.00 #ffe82b, 311.67 #27ac2a, 312.00 #23aa2a, 323.67 #2bad32, 324.00 #abdfae, 324.33 #ffffff, 330.00 #d9f0da, 330.33 #6bc670, 330.67 #23aa2a, 338.67 #7ecd83, 339.00 #ffffff, 340.67 #c2e7c4, 341.00 #23aa2a, 342.67 #8bd28f, 343.00 #ffffff, 344.67 #aee0b0, 345.00 #23aa2a, 347.33 #9ed9a1, 347.67 #ffffff, 349.33 #85d089, 349.67 #23aa2a, 351.33 #e2f4e3, 351.67 #ffffff, 353.33 #59bf5f, 353.67 #23aa2a, 357.33 #e7f6e8, 357.67 #ffffff, 359.00 #fdfefd, 359.33 #39b23f, 359.67 #23aa2a, 369.67 #27ac2a, 370.00 #ffe82b, 370.33 #ffe72b, 374.33 #ffe62b, 376.67 #ffe62a, 377.00 #ffe52a, 379.67 #ffe42a, 385.00 #ffe52a, 385.67 #ffe42a, 386.00 #b27700, 386.33 #d8a100, 386.67 #fecb00, 387.00 #fecc00, 387.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [299.67, 66, 82.33, 36]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["line", "screen", "104"],
+   "color": "0.00 #ffcc00, 296.00 #fecc00, 296.67 #fecb00, 299.33 #fdcb00, 300.33 #fdca00, 302.33 #fcca00, 307.33 #f5c200, 307.67 #ebb600, 308.00 #dfaa00, 308.33 #daa400, 308.67 #eeb905, 309.00 #fcd10b, 309.33 #ffe615, 309.67 #fffa1d, 310.00 #fff81e, 310.33 #fff71f, 310.67 #fff620, 311.00 #fff521, 311.33 #fff421, 311.67 #fff322, 312.00 #fff123, 312.33 #ffef25, 312.67 #ffee26, 313.00 #ffeb27, 314.00 #ffec27, 316.67 #ffec28, 320.67 #ffeb28, 361.00 #ffec28, 365.00 #ffec27, 367.67 #ffeb27, 368.67 #ffee26, 369.00 #ffef25, 369.33 #fff123, 369.67 #fff322, 370.00 #fff421, 370.33 #fff521, 370.67 #fff620, 371.00 #fff71f, 371.33 #fff81e, 371.67 #fffa1d, 372.00 #ffe615, 372.33 #fcd10b, 372.67 #eeb905, 373.00 #daa400, 373.33 #e0aa00, 373.67 #eab600, 374.00 #f5c200, 374.33 #fcca00, 379.33 #fdca00, 381.33 #fdcb00, 382.33 #fecb00, 385.00 #fecc00, 385.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [299.67, 66, 82.33, 36]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["line", "screen", "108"],
+   "color": "0.00 #ffcc00, 299.00 #fecc00, 299.33 #fecb00, 302.67 #fdcb00, 304.00 #fdca00, 307.00 #fcca00, 374.67 #fdca00, 377.67 #fdcb00, 379.00 #fecb00, 382.33 #fecc00, 382.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [299.67, 66, 82.33, 36]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [338.33, 66, 43.67, 36]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 456.67, 50, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["line", "screen", "60"],
+   "color": "0.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [338.33, 66, 43.67, 36]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 456.67, 50, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["line", "screen", "64"],
+   "color": "0.00 #ffcc00, 345.33 #f5c000, 345.67 #e8b300, 346.00 #dba300, 346.33 #e9b203, 346.67 #fccf0b, 347.00 #ffe815, 347.33 #fff91e, 347.67 #fff71f, 348.00 #fff621, 348.33 #fff422, 348.67 #fff323, 349.00 #fff024, 349.33 #ffee26, 349.67 #ffeb28, 370.67 #ffee26, 371.00 #fff024, 371.33 #fff323, 371.67 #fff422, 372.00 #fff621, 372.33 #fff71f, 372.67 #fffa1e, 373.00 #ffe815, 373.33 #fccf0b, 373.67 #e8b203, 374.00 #dba300, 374.33 #e8b200, 374.67 #f5c000, 375.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [338.33, 66, 43.67, 36]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 456.67, 50, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["line", "screen", "68"],
+   "color": "0.00 #ffcc00, 340.00 #f2be00, 340.33 #d7a000, 340.67 #dea503, 341.00 #ffd713, 341.33 #fff223, 341.67 #fff025, 342.00 #ffed26, 342.33 #ffea29, 342.67 #ffe82a, 344.00 #ffe72a, 349.00 #eae12b, 349.33 #91c92a, 349.67 #39b12a, 350.00 #23ab2a, 370.00 #39b12a, 370.33 #91c82a, 370.67 #eae12b, 371.00 #ffe72a, 376.00 #ffe82a, 377.67 #ffea29, 378.00 #ffed26, 378.33 #fff025, 378.67 #fff223, 379.00 #ffd713, 379.33 #dea603, 379.67 #d79f00, 380.00 #f2be00, 380.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [338.33, 66, 43.67, 36]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 456.67, 50, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffcc00, 187.67 #624e00, 188.00 #000000, 189.67 #352a00, 190.00 #ffcc00, 194.67 #d9ae00, 195.00 #000000, 197.00 #f4c300, 197.33 #ffcc00, 199.33 #ac8a00, 199.67 #000000, 201.33 #080600, 201.67 #ffcc00, 205.33 #070600, 205.67 #000000, 207.33 #c69e00, 207.67 #ffcc00, 209.33 #221b00, 209.67 #000000, 211.33 #c09a00, 211.67 #ffcc00, 215.33 #1c1600, 215.67 #000000, 217.00 #020200, 217.33 #e6b800, 217.67 #ffcc00, 333.00 #fecc00, 333.33 #fecb00, 333.67 #d8a100, 334.00 #b27700, 334.33 #ffe42a, 334.67 #ffe52a, 335.33 #ffe42a, 340.67 #ffe52a, 341.00 #23aa2a, 351.00 #fafdfa, 351.33 #ffffff, 368.67 #3fb545, 369.00 #23aa2a, 379.00 #ffe52a, 379.67 #ffe42a, 385.00 #ffe52a, 385.67 #ffe42a, 386.00 #b27600, 386.33 #d8a100, 386.67 #fecb00, 387.00 #fecc00, 387.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [338.33, 66, 43.67, 36]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 456.67, 50, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["line", "screen", "104"],
+   "color": "0.00 #ffcc00, 334.67 #fecc00, 335.33 #fecb00, 338.00 #fdcb00, 339.00 #fdca00, 341.00 #fcca00, 345.67 #fcc900, 346.00 #f1be00, 346.33 #e6b100, 346.67 #daa400, 347.00 #e3ac01, 347.33 #f7c709, 347.67 #ffdf12, 348.00 #fff51b, 348.33 #fff81e, 348.67 #fff71f, 349.00 #fff520, 349.33 #fff421, 349.67 #fff322, 350.00 #fff124, 350.33 #ffee25, 350.67 #ffeb28, 351.67 #ffec28, 353.33 #ffeb28, 367.00 #ffec28, 368.67 #ffeb28, 369.67 #ffee25, 370.00 #fff124, 370.33 #fff322, 370.67 #fff421, 371.00 #fff520, 371.33 #fff71f, 371.67 #fff81e, 372.00 #fff51b, 372.33 #ffdf12, 372.67 #f8c709, 373.00 #e1ac01, 373.33 #daa400, 373.67 #e6b100, 374.00 #f1be00, 374.33 #fcc900, 374.67 #fcca00, 379.33 #fdca00, 381.33 #fdcb00, 382.33 #fecb00, 385.00 #fecc00, 385.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [338.33, 66, 43.67, 36]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 456.67, 50, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["line", "screen", "108"],
+   "color": "0.00 #ffcc00, 337.67 #fecc00, 338.00 #fecb00, 341.33 #fdcb00, 342.67 #fdca00, 345.67 #fcca00, 374.67 #fdca00, 377.67 #fdcb00, 379.00 #fecb00, 382.33 #fecc00, 382.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [338.33, 66, 43.67, 36]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 456.67, 50, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [318, 66, 64, 36]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["line", "screen", "60"],
+   "color": "0.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [318, 66, 64, 36]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["line", "screen", "64"],
+   "color": "0.00 #ffcc00, 325.00 #f7c300, 325.33 #ebb600, 325.67 #dfa800, 326.00 #dfa801, 326.33 #f7c508, 326.67 #ffde11, 327.00 #fff51b, 327.33 #fff91e, 327.67 #fff820, 328.00 #fff621, 328.33 #fff422, 328.67 #fff323, 329.00 #fff124, 329.33 #ffef26, 329.67 #ffeb28, 345.67 #ffeb29, 346.00 #ffea29, 354.00 #ffeb29, 354.33 #ffeb28, 370.33 #ffef26, 370.67 #fff124, 371.00 #fff323, 371.33 #fff521, 371.67 #fff621, 372.00 #fff820, 372.33 #fff91e, 372.67 #fff51b, 373.00 #ffde11, 373.33 #f7c508, 373.67 #dfa801, 374.00 #dfa800, 374.33 #ebb600, 374.67 #f7c300, 375.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [318, 66, 64, 36]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["line", "screen", "68"],
+   "color": "0.00 #ffcc00, 319.67 #f2be00, 320.00 #d79f00, 320.33 #dea603, 320.67 #ffd713, 321.00 #fff223, 321.33 #fff025, 321.67 #ffed26, 322.00 #ffea29, 322.33 #ffe82a, 324.00 #ffe72a, 330.00 #ffe72b, 330.67 #ffe62b, 332.00 #ffe62a, 340.00 #ffe52a, 360.00 #ffe62a, 368.67 #ffe62b, 369.00 #ffe72b, 370.00 #ffe72a, 376.00 #ffe82a, 377.67 #ffea29, 378.00 #ffed26, 378.33 #fff025, 378.67 #fff223, 379.00 #ffd713, 379.33 #dea603, 379.67 #d79f00, 380.00 #f2be00, 380.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [318, 66, 64, 36]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffcc00, 187.67 #624e00, 188.00 #000000, 189.67 #352a00, 190.00 #ffcc00, 194.67 #d9ae00, 195.00 #000000, 197.00 #f4c300, 197.33 #ffcc00, 199.33 #ac8a00, 199.67 #000000, 201.33 #080600, 201.67 #ffcc00, 205.33 #070600, 205.67 #000000, 207.33 #c69e00, 207.67 #ffcc00, 209.33 #221b00, 209.67 #000000, 211.33 #c09a00, 211.67 #ffcc00, 215.33 #1c1600, 215.67 #000000, 217.00 #020200, 217.33 #e6b800, 217.67 #ffcc00, 312.67 #fecc00, 313.00 #fecb00, 313.33 #d8a100, 313.67 #b27700, 314.00 #ffe42a, 314.33 #ffe52a, 315.00 #ffe42a, 320.33 #ffe52a, 323.00 #ffe62b, 325.67 #ffe72b, 329.67 #ffe82b, 341.00 #060501, 341.33 #000000, 358.67 #dfcb26, 359.00 #ffe82b, 370.33 #ffe72b, 374.33 #ffe62b, 376.67 #ffe62a, 377.00 #ffe52a, 379.67 #ffe42a, 385.00 #ffe52a, 385.67 #ffe42a, 386.00 #b27700, 386.33 #d8a100, 386.67 #fecb00, 387.00 #fecc00, 387.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [318, 66, 64, 36]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["line", "screen", "104"],
+   "color": "0.00 #ffcc00, 314.33 #fecc00, 315.00 #fecb00, 317.67 #fdcb00, 318.67 #fdca00, 320.67 #fcca00, 325.67 #f5c200, 326.00 #eab600, 326.33 #e0aa00, 326.67 #daa400, 327.00 #eeb905, 327.33 #fcd10b, 327.67 #ffe615, 328.00 #fffa1d, 328.33 #fff81e, 328.67 #fff71f, 329.00 #fff620, 329.33 #fff521, 329.67 #fff421, 330.00 #fff322, 330.33 #fff123, 330.67 #ffef25, 331.00 #ffee26, 331.33 #ffeb27, 332.67 #ffec27, 335.00 #ffec28, 339.00 #ffeb28, 361.00 #ffec28, 365.00 #ffec27, 367.67 #ffeb27, 368.67 #ffee26, 369.00 #ffef25, 369.33 #fff123, 369.67 #fff322, 370.00 #fff421, 370.33 #fff521, 370.67 #fff620, 371.00 #fff71f, 371.33 #fff81e, 371.67 #fffa1d, 372.00 #ffe615, 372.33 #fcd10b, 372.67 #eeb905, 373.00 #daa400, 373.33 #e0aa00, 373.67 #eab600, 374.00 #f5c200, 374.33 #fcca00, 379.33 #fdca00, 381.33 #fdcb00, 382.33 #fecb00, 385.00 #fecc00, 385.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [318, 66, 64, 36]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["line", "screen", "108"],
+   "color": "0.00 #ffcc00, 317.33 #fecc00, 317.67 #fecb00, 321.00 #fdcb00, 322.33 #fdca00, 325.33 #fcca00, 374.67 #fdca00, 377.67 #fdcb00, 379.00 #fecb00, 382.33 #fecc00, 382.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [318, 66, 64, 36]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Wide", "value": "", "enabled": true, "frame": [277.67, 66, 104.33, 36]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 22,
+   "command": ["line", "screen", "60"],
+   "color": "0.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Wide", "value": "", "enabled": true, "frame": [277.67, 66, 104.33, 36]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 23,
+   "command": ["line", "screen", "64"],
+   "color": "0.00 #ffcc00, 284.67 #f7c300, 285.00 #ebb600, 285.33 #dea700, 285.67 #e0a901, 286.00 #f7c508, 286.33 #ffde10, 286.67 #fff51b, 287.00 #fff91e, 287.33 #fff820, 287.67 #fff621, 288.00 #fff521, 288.33 #fff323, 288.67 #fff124, 289.00 #ffef26, 289.33 #ffeb28, 305.33 #ffeb29, 305.67 #ffea29, 354.00 #ffeb29, 354.33 #ffeb28, 370.33 #ffef26, 370.67 #fff124, 371.00 #fff323, 371.33 #fff422, 371.67 #fff621, 372.00 #fff820, 372.33 #fff91e, 372.67 #fff51b, 373.00 #ffde11, 373.33 #f7c508, 373.67 #dfa801, 374.00 #dfa800, 374.33 #ebb600, 374.67 #f7c300, 375.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Wide", "value": "", "enabled": true, "frame": [277.67, 66, 104.33, 36]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 24,
+   "command": ["line", "screen", "68"],
+   "color": "0.00 #ffcc00, 279.33 #f2be00, 279.67 #d7a000, 280.00 #dea503, 280.33 #ffd713, 280.67 #fff223, 281.00 #fff025, 281.33 #ffed26, 281.67 #ffea29, 282.00 #ffe82a, 283.67 #ffe72a, 289.67 #ffe72b, 290.67 #ffe62b, 291.33 #ffe62a, 299.67 #ffe52a, 360.00 #ffe62a, 368.33 #ffe62b, 369.33 #ffe72b, 370.00 #ffe72a, 376.00 #ffe82a, 377.67 #ffea29, 378.00 #ffed26, 378.33 #fff025, 378.67 #fff223, 379.00 #ffd713, 379.33 #dea603, 379.67 #d79f00, 380.00 #f2be00, 380.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Wide", "value": "", "enabled": true, "frame": [277.67, 66, 104.33, 36]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 25,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffcc00, 187.67 #624e00, 188.00 #000000, 189.67 #352a00, 190.00 #ffcc00, 194.67 #d9ae00, 195.00 #000000, 197.00 #f4c300, 197.33 #ffcc00, 199.33 #ac8a00, 199.67 #000000, 201.33 #080600, 201.67 #ffcc00, 205.33 #070600, 205.67 #000000, 207.33 #c69e00, 207.67 #ffcc00, 209.33 #221b00, 209.67 #000000, 211.33 #c09a00, 211.67 #ffcc00, 215.33 #1c1600, 215.67 #000000, 217.00 #020200, 217.33 #e6b800, 217.67 #ffcc00, 272.33 #fecc00, 272.67 #fecb00, 273.00 #d8a100, 273.33 #b27700, 273.67 #ffe42a, 274.00 #ffe52a, 274.33 #ffe42a, 280.00 #ffe52a, 282.67 #ffe62b, 285.33 #ffe72b, 289.00 #ffe82b, 311.67 #e9d427, 312.00 #010100, 312.33 #000000, 313.67 #d7c424, 314.00 #ffe82b, 315.33 #c8b622, 315.67 #000000, 317.00 #7f7415, 317.33 #ffe82b, 318.67 #a0921b, 319.00 #000000, 320.33 #a1921b, 320.67 #ffe82b, 322.00 #f8e22a, 322.33 #080701, 322.67 #000000, 324.00 #c9b722, 324.33 #ffe82b, 327.00 #f8e22a, 327.33 #000000, 329.00 #9e901b, 329.33 #ffe82b, 331.00 #2b2707, 331.33 #000000, 332.67 #161404, 333.00 #f8e22a, 333.33 #ffe82b, 337.00 #a8991c, 337.33 #000000, 339.00 #1d1a05, 339.33 #ffe82b, 341.33 #46400c, 341.67 #000000, 343.00 #554d0e, 343.33 #ffe82b, 347.33 #3c370a, 347.67 #000000, 349.00 #726813, 349.33 #ffe82b, 370.33 #ffe72b, 374.33 #ffe62b, 377.00 #ffe52a, 379.67 #ffe42a, 385.00 #ffe52a, 385.67 #ffe42a, 386.00 #b27700, 386.33 #d8a100, 386.67 #fecb00, 387.00 #fecc00, 387.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Wide", "value": "", "enabled": true, "frame": [277.67, 66, 104.33, 36]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 26,
+   "command": ["line", "screen", "104"],
+   "color": "0.00 #ffcc00, 274.00 #fecc00, 274.67 #fecb00, 277.33 #fdcb00, 278.33 #fdca00, 280.33 #fcca00, 285.33 #f5c200, 285.67 #ebb600, 286.00 #dfaa00, 286.33 #daa400, 286.67 #eeb905, 287.00 #fcd10b, 287.33 #ffe615, 287.67 #fffa1d, 288.00 #fff81e, 288.33 #fff71f, 288.67 #fff620, 289.00 #fff521, 289.33 #fff421, 289.67 #fff322, 290.00 #fff123, 290.33 #ffef25, 290.67 #ffee26, 291.00 #ffeb27, 292.00 #ffec27, 294.67 #ffec28, 298.67 #ffeb28, 361.00 #ffec28, 365.00 #ffec27, 367.67 #ffeb27, 368.67 #ffee26, 369.00 #ffef25, 369.33 #fff123, 369.67 #fff322, 370.00 #fff421, 370.33 #fff521, 370.67 #fff620, 371.00 #fff71f, 371.33 #fff81e, 371.67 #fffa1d, 372.00 #ffe615, 372.33 #fcd10b, 372.67 #eeb905, 373.00 #daa400, 373.33 #e0aa00, 373.67 #eab600, 374.00 #f5c200, 374.33 #fcca00, 379.33 #fdca00, 381.33 #fdcb00, 382.33 #fecb00, 385.00 #fecc00, 385.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Wide", "value": "", "enabled": true, "frame": [277.67, 66, 104.33, 36]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 27,
+   "command": ["line", "screen", "108"],
+   "color": "0.00 #ffcc00, 277.00 #fecc00, 277.33 #fecb00, 280.67 #fdcb00, 282.00 #fdca00, 285.00 #fcca00, 374.67 #fdca00, 377.67 #fdcb00, 379.00 #fecb00, 382.33 #fecc00, 382.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Wide", "value": "", "enabled": true, "frame": [277.67, 66, 104.33, 36]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 28,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Outer", "value": "", "enabled": true, "frame": [293.67, 66, 68.33, 36]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 456.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 29,
+   "command": ["line", "screen", "60"],
+   "color": "0.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Outer", "value": "", "enabled": true, "frame": [293.67, 66, 68.33, 36]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 456.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 30,
+   "command": ["line", "screen", "64"],
+   "color": "0.00 #ffcc00, 280.67 #f7c300, 281.00 #ebb600, 281.33 #dea700, 281.67 #e0a901, 282.00 #f7c508, 282.33 #ffde10, 282.67 #fff51b, 283.00 #fff91e, 283.33 #fff820, 283.67 #fff621, 284.00 #fff422, 284.33 #fff323, 284.67 #fff124, 285.00 #ffef26, 285.33 #ffeb28, 301.33 #ffeb29, 301.67 #ffea29, 354.00 #ffeb29, 354.33 #ffeb28, 370.33 #ffef26, 370.67 #fff124, 371.00 #fff323, 371.33 #fff521, 371.67 #fff621, 372.00 #fff820, 372.33 #fff91e, 372.67 #fff51b, 373.00 #ffde11, 373.33 #f7c508, 373.67 #dfa801, 374.00 #dfa800, 374.33 #ebb600, 374.67 #f7c300, 375.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Outer", "value": "", "enabled": true, "frame": [293.67, 66, 68.33, 36]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 456.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 31,
+   "command": ["line", "screen", "68"],
+   "color": "0.00 #ffcc00, 275.33 #f2be00, 275.67 #d7a000, 276.00 #dea503, 276.33 #ffd713, 276.67 #fff223, 277.00 #fff025, 277.33 #ffed26, 277.67 #ffea29, 278.00 #ffe82a, 279.67 #ffe72a, 285.67 #ffe72b, 286.33 #ffe62b, 287.67 #ffe62a, 295.67 #ffe52a, 360.00 #ffe62a, 368.67 #ffe62b, 369.00 #ffe72b, 370.00 #ffe72a, 376.00 #ffe82a, 377.67 #ffea29, 378.00 #ffed26, 378.33 #fff025, 378.67 #fff223, 379.00 #ffd713, 379.33 #dea603, 379.67 #d79f00, 380.00 #f2be00, 380.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Outer", "value": "", "enabled": true, "frame": [293.67, 66, 68.33, 36]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 456.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 32,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffcc00, 187.67 #624e00, 188.00 #000000, 189.67 #352a00, 190.00 #ffcc00, 194.67 #d9ae00, 195.00 #000000, 197.00 #f4c300, 197.33 #ffcc00, 199.33 #ac8a00, 199.67 #000000, 201.33 #080600, 201.67 #ffcc00, 205.33 #070600, 205.67 #000000, 207.33 #c69e00, 207.67 #ffcc00, 209.33 #221b00, 209.67 #000000, 211.33 #c09a00, 211.67 #ffcc00, 215.33 #1c1600, 215.67 #000000, 217.00 #020200, 217.33 #e6b800, 217.67 #ffcc00, 268.33 #fecc00, 268.67 #fecb00, 269.00 #d8a100, 269.33 #b27700, 269.67 #ffe42a, 270.00 #ffe52a, 270.67 #ffe42a, 276.00 #ffe52a, 278.67 #ffe62b, 281.33 #ffe72b, 285.33 #ffe82b, 306.67 #141203, 307.00 #000000, 308.33 #353009, 308.67 #ffe82b, 315.67 #d5c224, 316.00 #000000, 317.67 #746a14, 318.00 #ffe82b, 319.33 #a3941b, 319.67 #000000, 321.33 #f3dd29, 321.67 #ffe82b, 325.33 #46400c, 325.67 #000000, 327.00 #4f480d, 327.33 #ffe82b, 329.67 #b2a21e, 330.00 #000000, 331.67 #c5b321, 332.00 #ffe82b, 335.00 #46400c, 335.33 #000000, 336.67 #554d0e, 337.00 #ffe82b, 341.00 #3c370a, 341.33 #000000, 342.67 #726813, 343.00 #ffe82b, 344.33 #e3cf26, 344.67 #000000, 346.33 #443e0b, 346.67 #ffe82b, 370.33 #ffe72b, 374.33 #ffe62b, 376.67 #ffe62a, 377.00 #ffe52a, 379.67 #ffe42a, 385.00 #ffe52a, 385.67 #ffe42a, 386.00 #b27700, 386.33 #d8a100, 386.67 #fecb00, 387.00 #fecc00, 387.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Outer", "value": "", "enabled": true, "frame": [293.67, 66, 68.33, 36]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 456.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 33,
+   "command": ["line", "screen", "104"],
+   "color": "0.00 #ffcc00, 270.00 #fecc00, 270.67 #fecb00, 273.33 #fdcb00, 274.33 #fdca00, 276.33 #fcca00, 281.33 #f5c200, 281.67 #ebb600, 282.00 #dfaa00, 282.33 #daa400, 282.67 #eeb905, 283.00 #fcd10b, 283.33 #ffe615, 283.67 #fffa1d, 284.00 #fff81e, 284.33 #fff71f, 284.67 #fff620, 285.00 #fff521, 285.33 #fff421, 285.67 #fff322, 286.00 #fff123, 286.33 #ffef25, 286.67 #ffee26, 287.00 #ffeb27, 288.33 #ffec27, 290.67 #ffec28, 294.67 #ffeb28, 361.00 #ffec28, 365.00 #ffec27, 367.67 #ffeb27, 368.67 #ffee26, 369.00 #ffef25, 369.33 #fff123, 369.67 #fff322, 370.00 #fff421, 370.33 #fff521, 370.67 #fff620, 371.00 #fff71f, 371.33 #fff81e, 371.67 #fffa1d, 372.00 #ffe615, 372.33 #fcd10b, 372.67 #eeb905, 373.00 #daa400, 373.33 #e0aa00, 373.67 #eab600, 374.00 #f5c200, 374.33 #fcca00, 379.33 #fdca00, 381.33 #fdcb00, 382.33 #fecb00, 385.00 #fecc00, 385.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Outer", "value": "", "enabled": true, "frame": [293.67, 66, 68.33, 36]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 456.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 34,
+   "command": ["line", "screen", "108"],
+   "color": "0.00 #ffcc00, 273.00 #fecc00, 273.33 #fecb00, 276.67 #fdcb00, 278.00 #fdca00, 281.00 #fcca00, 374.67 #fdca00, 377.67 #fdcb00, 379.00 #fecb00, 382.33 #fecc00, 382.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Outer", "value": "", "enabled": true, "frame": [293.67, 66, 68.33, 36]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 456.67, 53.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 35,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Tinted", "value": "", "enabled": true, "frame": [308, 66, 74, 36]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 36,
+   "command": ["line", "screen", "60"],
+   "color": "0.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Tinted", "value": "", "enabled": true, "frame": [308, 66, 74, 36]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 37,
+   "command": ["line", "screen", "64"],
+   "color": "0.00 #ffcc00, 315.00 #f7c300, 315.33 #ebb600, 315.67 #dfa800, 316.00 #dfa801, 316.33 #f7c508, 316.67 #ffde11, 317.00 #fff51b, 317.33 #fff91e, 317.67 #fff820, 318.00 #fff621, 318.33 #fff422, 318.67 #fff323, 319.00 #fff124, 319.33 #ffef26, 319.67 #ffeb28, 335.67 #ffeb29, 336.00 #ffea29, 354.00 #ffeb29, 354.33 #ffeb28, 370.33 #fff026, 370.67 #fff224, 371.00 #fff422, 371.33 #fff521, 371.67 #fff621, 372.00 #fff820, 372.33 #fff91e, 372.67 #fff51b, 373.00 #ffde11, 373.33 #f7c508, 373.67 #dfa801, 374.00 #dfa800, 374.33 #ebb600, 374.67 #f7c300, 375.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Tinted", "value": "", "enabled": true, "frame": [308, 66, 74, 36]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 38,
+   "command": ["line", "screen", "68"],
+   "color": "0.00 #ffcc00, 308.00 #1fa120, 309.67 #1b9c1e, 310.00 #14931a, 310.33 #16991c, 310.67 #25b229, 311.00 #28bc2f, 311.33 #27b82e, 311.67 #26b52d, 312.00 #24af2b, 312.33 #23ab2a, 377.67 #24af2b, 378.00 #26b52d, 378.33 #27b82e, 378.67 #28bc2f, 379.00 #25b229, 379.33 #16991c, 379.67 #14931a, 380.00 #1b9c1e, 380.33 #1fa120, 382.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Tinted", "value": "", "enabled": true, "frame": [308, 66, 74, 36]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 39,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffcc00, 187.67 #624e00, 188.00 #000000, 189.67 #352a00, 190.00 #ffcc00, 194.67 #d9ae00, 195.00 #000000, 197.00 #f4c300, 197.33 #ffcc00, 199.33 #ac8a00, 199.67 #000000, 201.33 #080600, 201.67 #ffcc00, 205.33 #070600, 205.67 #000000, 207.33 #c69e00, 207.67 #ffcc00, 209.33 #221b00, 209.67 #000000, 211.33 #c09a00, 211.67 #ffcc00, 215.33 #1c1600, 215.67 #000000, 217.00 #020200, 217.33 #e6b800, 217.67 #ffcc00, 302.67 #fecc00, 303.00 #fecb00, 303.33 #d8a100, 303.67 #b27700, 304.00 #ffe42a, 304.33 #ffe52a, 305.00 #ffe42a, 308.00 #23aa2a, 324.33 #15681a, 324.67 #000000, 326.33 #1c8721, 326.67 #23aa2a, 331.33 #22a529, 331.67 #000000, 333.33 #16691a, 333.67 #23aa2a, 335.33 #1f9725, 335.67 #000000, 337.33 #051a06, 337.67 #23aa2a, 341.33 #092b0b, 341.67 #000000, 343.00 #072309, 343.33 #23aa2a, 345.67 #18771d, 346.00 #000000, 347.67 #1b8320, 348.00 #23aa2a, 351.00 #0a2f0c, 351.33 #000000, 352.67 #0c390e, 353.00 #23aa2a, 357.00 #08280a, 357.33 #000000, 358.67 #104c13, 359.00 #23aa2a, 360.33 #061d07, 360.67 #000000, 362.00 #030f04, 362.33 #22a529, 362.67 #23aa2a, 366.33 #17701c, 366.67 #000000, 368.33 #041305, 368.67 #23aa2a, 382.00 #ffe42a, 385.00 #ffe52a, 385.67 #ffe42a, 386.00 #b27700, 386.33 #d8a100, 386.67 #fecb00, 387.00 #fecc00, 387.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Tinted", "value": "", "enabled": true, "frame": [308, 66, 74, 36]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 40,
+   "command": ["line", "screen", "104"],
+   "color": "0.00 #ffcc00, 304.33 #fecc00, 305.00 #fecb00, 307.67 #fdcb00, 308.67 #fdca00, 310.67 #fcca00, 315.67 #f5c200, 316.00 #eab600, 316.33 #e0aa00, 316.67 #daa400, 317.00 #eeb905, 317.33 #fcd10b, 317.67 #ffe615, 318.00 #fffa1d, 318.33 #fff81e, 318.67 #fff71f, 319.00 #fff620, 319.33 #fff521, 319.67 #fff421, 320.00 #fff322, 320.33 #fff123, 320.67 #ffef25, 321.00 #ffee26, 321.33 #ffeb27, 322.33 #ffec27, 325.00 #ffec28, 329.00 #ffeb28, 361.00 #ffec28, 365.00 #ffec27, 368.00 #ffeb27, 368.67 #ffee26, 369.00 #ffef25, 369.33 #fff123, 369.67 #fff322, 370.00 #fff421, 370.33 #fff521, 370.67 #fff620, 371.00 #fff71f, 371.33 #fff81e, 371.67 #fffa1d, 372.00 #ffe615, 372.33 #fcd10b, 372.67 #eeb905, 373.00 #daa400, 373.33 #e0aa00, 373.67 #eab600, 374.00 #f5c200, 374.33 #fcca00, 379.33 #fdca00, 381.33 #fdcb00, 382.33 #fecb00, 385.00 #fecc00, 385.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Tinted", "value": "", "enabled": true, "frame": [308, 66, 74, 36]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 41,
+   "command": ["line", "screen", "108"],
+   "color": "0.00 #ffcc00, 307.33 #fecc00, 307.67 #fecb00, 311.00 #fdcb00, 312.33 #fdca00, 315.33 #fcca00, 374.67 #fdca00, 377.67 #fdcb00, 379.00 #fecb00, 382.33 #fecc00, 382.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Tinted", "value": "", "enabled": true, "frame": [308, 66, 74, 36]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 456.67, 52.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 42,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "title", "label": "Save", "value": "", "enabled": true, "frame": [333.67, 73.83, 38.33, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 43,
+   "command": ["line", "screen", "60"],
+   "color": "0.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "title", "label": "Save", "value": "", "enabled": true, "frame": [333.67, 73.83, 38.33, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 44,
+   "command": ["line", "screen", "64"],
+   "color": "0.00 #ffcc00, 330.67 #f7c300, 331.00 #ebb600, 331.33 #dea700, 331.67 #e0a901, 332.00 #f7c608, 332.33 #ffdf11, 332.67 #fff51c, 333.00 #fff91f, 333.33 #fff820, 333.67 #fff621, 334.00 #fff522, 334.33 #fff323, 334.67 #fff124, 335.00 #ffee26, 335.33 #ffeb28, 351.33 #ffeb29, 351.67 #ffea29, 354.00 #ffeb29, 354.33 #ffeb28, 370.33 #ffee26, 370.67 #fff024, 371.00 #fff323, 371.33 #fff522, 371.67 #fff621, 372.00 #fff820, 372.33 #fff91f, 372.67 #fff51c, 373.00 #ffdf11, 373.33 #f7c608, 373.67 #e0a901, 374.00 #dea700, 374.33 #ebb600, 374.67 #f7c300, 375.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "title", "label": "Save", "value": "", "enabled": true, "frame": [333.67, 73.83, 38.33, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 45,
+   "command": ["line", "screen", "68"],
+   "color": "0.00 #ffcc00, 325.33 #f2be00, 325.67 #d7a000, 326.00 #dea503, 326.33 #ffd713, 326.67 #fff223, 327.00 #fff025, 327.33 #ffed26, 327.67 #ffea29, 328.00 #ffe82a, 330.00 #ffe72a, 335.67 #ffe72b, 336.67 #ffe62a, 337.00 #ffe62b, 337.33 #ffe62a, 345.67 #ffe52a, 360.00 #ffe62a, 369.00 #ffe72a, 369.33 #ffe72b, 370.00 #ffe72a, 375.67 #ffe82a, 377.67 #ffea29, 378.00 #ffed26, 378.33 #fff025, 378.67 #fff223, 379.00 #ffd713, 379.33 #dea503, 379.67 #d79f00, 380.00 #f2be00, 380.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "title", "label": "Save", "value": "", "enabled": true, "frame": [333.67, 73.83, 38.33, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 46,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffcc00, 187.67 #624e00, 188.00 #000000, 189.67 #352a00, 190.00 #ffcc00, 194.67 #d9ae00, 195.00 #000000, 197.00 #f4c300, 197.33 #ffcc00, 199.33 #ac8a00, 199.67 #000000, 201.33 #080600, 201.67 #ffcc00, 205.33 #070600, 205.67 #000000, 207.33 #c69e00, 207.67 #ffcc00, 209.33 #221b00, 209.67 #000000, 211.33 #c09a00, 211.67 #ffcc00, 215.33 #1c1600, 215.67 #000000, 217.00 #020200, 217.33 #e6b800, 217.67 #ffcc00, 318.33 #fecc00, 318.67 #fecb00, 319.00 #d8a100, 319.33 #b27700, 319.67 #ffe42a, 320.00 #ffe52a, 320.67 #ffe42a, 323.67 #26ab29, 324.00 #23aa2a, 335.67 #2bad32, 336.00 #abdfae, 336.33 #ffffff, 342.00 #d9f0da, 342.33 #6bc670, 342.67 #23aa2a, 350.67 #7ecd83, 351.00 #ffffff, 352.67 #c2e7c4, 353.00 #23aa2a, 354.67 #8bd28f, 355.00 #ffffff, 356.67 #aee0b0, 357.00 #23aa2a, 359.33 #9ed9a1, 359.67 #ffffff, 361.33 #85d089, 361.67 #23aa2a, 363.33 #e2f4e3, 363.67 #ffffff, 365.33 #59bf5f, 365.67 #23aa2a, 369.33 #e7f6e8, 369.67 #ffffff, 371.00 #fdfefd, 371.33 #39b23f, 371.67 #23aa2a, 381.67 #26ab29, 382.00 #ffe42a, 385.00 #ffe52a, 385.67 #ffe42a, 386.00 #b27600, 386.33 #d8a100, 386.67 #fecb00, 387.00 #fecc00, 387.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "title", "label": "Save", "value": "", "enabled": true, "frame": [333.67, 73.83, 38.33, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 47,
+   "command": ["line", "screen", "104"],
+   "color": "0.00 #ffcc00, 320.00 #fecc00, 320.67 #fecb00, 323.33 #fdcb00, 324.33 #fdca00, 326.33 #fcca00, 331.33 #f5c100, 331.67 #eab600, 332.00 #dfaa00, 332.33 #daa400, 332.67 #eeba05, 333.00 #fdd10c, 333.33 #ffe714, 333.67 #fffa1d, 334.00 #fff81e, 334.33 #fff71f, 334.67 #fff620, 335.00 #fff521, 335.33 #fff421, 335.67 #fff322, 336.00 #fff124, 336.33 #ffef25, 336.67 #ffeb27, 337.67 #ffec27, 340.67 #ffec28, 344.33 #ffeb28, 361.33 #ffec28, 365.00 #ffec27, 368.00 #ffeb27, 369.00 #ffef25, 369.33 #fff024, 369.67 #fff322, 370.00 #fff421, 370.33 #fff521, 370.67 #fff620, 371.00 #fff71f, 371.33 #fff81e, 371.67 #fffa1d, 372.00 #ffe714, 372.33 #fdd10c, 372.67 #eeba05, 373.00 #daa400, 373.33 #dfaa00, 373.67 #eab600, 374.00 #f5c100, 374.33 #fcca00, 379.33 #fdca00, 381.33 #fdcb00, 382.33 #fecb00, 385.00 #fecc00, 385.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "title", "label": "Save", "value": "", "enabled": true, "frame": [333.67, 73.83, 38.33, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 48,
+   "command": ["line", "screen", "108"],
+   "color": "0.00 #ffcc00, 323.00 #fecc00, 323.33 #fecb00, 326.67 #fdcb00, 328.00 #fdca00, 331.00 #fcca00, 374.67 #fdca00, 377.67 #fdcb00, 379.00 #fecb00, 382.33 #fecc00, 382.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "title", "label": "Save", "value": "", "enabled": true, "frame": [333.67, 73.83, 38.33, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 456.67, 53, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 49,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [323.67, 64, 58.33, 40]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 456.67, 52, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 50,
+   "command": ["line", "screen", "60"],
+   "color": "0.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [323.67, 64, 58.33, 40]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 456.67, 52, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 51,
+   "command": ["line", "screen", "64"],
+   "color": "0.00 #ffcc00, 330.67 #f7c300, 331.00 #ebb600, 331.33 #dea700, 331.67 #e0a901, 332.00 #f7c608, 332.33 #ffdf11, 332.67 #fff51c, 333.00 #fff91f, 333.33 #fff820, 333.67 #fff621, 334.00 #fff522, 334.33 #fff323, 334.67 #fff124, 335.00 #ffee26, 335.33 #ffeb28, 351.33 #ffeb29, 351.67 #ffea29, 354.00 #ffeb29, 354.33 #ffeb28, 370.33 #ffee26, 370.67 #fff024, 371.00 #fff323, 371.33 #fff522, 371.67 #fff621, 372.00 #fff820, 372.33 #fff91f, 372.67 #fff51c, 373.00 #ffdf11, 373.33 #f7c608, 373.67 #e0a901, 374.00 #dea700, 374.33 #ebb600, 374.67 #f7c300, 375.00 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [323.67, 64, 58.33, 40]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 456.67, 52, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 52,
+   "command": ["line", "screen", "68"],
+   "color": "0.00 #ffcc00, 325.33 #f2be00, 325.67 #d7a000, 326.00 #dea503, 326.33 #ffd713, 326.67 #fff223, 327.00 #fff025, 327.33 #ffed26, 327.67 #ffea29, 328.00 #ffe82a, 330.00 #ffe72a, 335.67 #ffe72b, 336.67 #ffe62a, 337.00 #ffe62b, 337.33 #ffe62a, 345.67 #ffe52a, 360.00 #ffe62a, 369.00 #ffe72a, 369.33 #ffe72b, 370.00 #ffe72a, 375.67 #ffe82a, 377.67 #ffea29, 378.00 #ffed26, 378.33 #fff025, 378.67 #fff223, 379.00 #ffd713, 379.33 #dea503, 379.67 #d79f00, 380.00 #f2be00, 380.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [323.67, 64, 58.33, 40]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 456.67, 52, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 53,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffcc00, 187.67 #624e00, 188.00 #000000, 189.67 #352a00, 190.00 #ffcc00, 194.67 #d9ae00, 195.00 #000000, 197.00 #f4c300, 197.33 #ffcc00, 199.33 #ac8a00, 199.67 #000000, 201.33 #080600, 201.67 #ffcc00, 205.33 #070600, 205.67 #000000, 207.33 #c69e00, 207.67 #ffcc00, 209.33 #221b00, 209.67 #000000, 211.33 #c09a00, 211.67 #ffcc00, 215.33 #1c1600, 215.67 #000000, 217.00 #020200, 217.33 #e6b800, 217.67 #ffcc00, 318.33 #fecc00, 318.67 #fecb00, 319.00 #d8a100, 319.33 #b27700, 319.67 #ffe42a, 320.00 #ffe52a, 320.67 #ffe42a, 323.67 #26ab29, 324.00 #23aa2a, 335.67 #2bad32, 336.00 #abdfae, 336.33 #ffffff, 342.00 #d9f0da, 342.33 #6bc670, 342.67 #23aa2a, 350.67 #7ecd83, 351.00 #ffffff, 352.67 #c2e7c4, 353.00 #23aa2a, 354.67 #8bd28f, 355.00 #ffffff, 356.67 #aee0b0, 357.00 #23aa2a, 359.33 #9ed9a1, 359.67 #ffffff, 361.33 #85d089, 361.67 #23aa2a, 363.33 #e2f4e3, 363.67 #ffffff, 365.33 #59bf5f, 365.67 #23aa2a, 369.33 #e7f6e8, 369.67 #ffffff, 371.00 #fdfefd, 371.33 #39b23f, 371.67 #23aa2a, 381.67 #26ab29, 382.00 #ffe42a, 385.00 #ffe52a, 385.67 #ffe42a, 386.00 #b27600, 386.33 #d8a100, 386.67 #fecb00, 387.00 #fecc00, 387.33 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [323.67, 64, 58.33, 40]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 456.67, 52, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 54,
+   "command": ["line", "screen", "104"],
+   "color": "0.00 #ffcc00, 320.00 #fecc00, 320.67 #fecb00, 323.33 #fdcb00, 324.33 #fdca00, 326.33 #fcca00, 331.33 #f5c100, 331.67 #eab600, 332.00 #dfaa00, 332.33 #daa400, 332.67 #eeba05, 333.00 #fdd10c, 333.33 #ffe714, 333.67 #fffa1d, 334.00 #fff81e, 334.33 #fff71f, 334.67 #fff620, 335.00 #fff521, 335.33 #fff421, 335.67 #fff322, 336.00 #fff124, 336.33 #ffef25, 336.67 #ffeb27, 337.67 #ffec27, 340.67 #ffec28, 344.33 #ffeb28, 361.33 #ffec28, 365.00 #ffec27, 368.00 #ffeb27, 369.00 #ffef25, 369.33 #fff024, 369.67 #fff322, 370.00 #fff421, 370.33 #fff521, 370.67 #fff620, 371.00 #fff71f, 371.33 #fff81e, 371.67 #fffa1d, 372.00 #ffe714, 372.33 #fdd10c, 372.67 #eeba05, 373.00 #daa400, 373.33 #dfaa00, 373.67 #eab600, 374.00 #f5c100, 374.33 #fcca00, 379.33 #fdca00, 381.33 #fdcb00, 382.33 #fecb00, 385.00 #fecc00, 385.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [323.67, 64, 58.33, 40]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 456.67, 52, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 55,
+   "command": ["line", "screen", "108"],
+   "color": "0.00 #ffcc00, 323.00 #fecc00, 323.33 #fecb00, 326.67 #fdcb00, 328.00 #fdca00, 331.00 #fcca00, 374.67 #fdca00, 377.67 #fdcb00, 379.00 #fecb00, 382.33 #fecc00, 382.67 #ffcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 73.67, 35, 20.67]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [323.67, 64, 58.33, 40]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 456.67, 52, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 479, 35.67, 20.33]}
+   ]
+  }
+ ]
+}
