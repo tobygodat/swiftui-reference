@@ -1,0 +1,2 @@
+{"phases": [["expect", "Next plain"], ["scroll", "30"], ["scroll", "130"], ["scroll", "3000"], ["tap", "Next plain"], ["scroll", "30"], ["scroll", "100"], ["tap", "Next animated"], ["scroll", "30"],
+  ["tap", "Next identity"], ["scroll", "30"], ["scroll", "40"], ["tap", "Next visible half"], ["scroll", "30"], ["scroll", "3000"], ["tap", "Next stacked bars"], ["scroll", "60"], ["scroll", "3000"], ["tap", "Next across"], ["scroll", "30"]]}

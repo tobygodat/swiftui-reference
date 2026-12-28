@@ -1,0 +1,3 @@
+{"insets": [["expect", "Next greedy"], ["tap", "Next greedy"], ["tap", "Next spaced"], ["tap", "Next zero"], ["tap", "Next small"],
+  ["tap", "Next top"], ["tap", "Next sides"], ["tap", "Next aligned"], ["tap", "Next nested"], ["tap", "Next empty"], ["scroll", "300"], ["scroll", "2000"],
+  ["tap", "Next scroll"], ["scroll", "3000"], ["tap", "Next list"], ["tap", "Next ignoring"], ["scroll", "200"], ["tap", "Next titled"], ["tap", "Next tabs"], ["tap", "Next hidden tabs"], ["tap", "Next wide bar"]]}
