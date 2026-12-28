@@ -1,0 +1,25 @@
+{
+  "inline": [
+    ["tap", "inline"],
+    ["touch", "row", "0 -93"],
+    ["touch", "One"]
+  ],
+  "large": [
+    ["tap", "large"],
+    ["touch", "row", "-150 -54"],
+    ["touch", "One"]
+  ],
+  "modifier": [
+    ["tap", "modifier"],
+    ["touch", "row", "0 -93"],
+    ["touch", "One"]
+  ],
+  "modifier-large": [
+    ["tap", "modifier large"],
+    ["touch", "row", "-150 -54"],
+    ["touch", "One"]
+  ],
+  "none": [
+    ["tap", "none"]
+  ]
+}
