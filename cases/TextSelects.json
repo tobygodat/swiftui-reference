@@ -1,0 +1,28 @@
+{
+  "touch": [
+    ["touch", "Plain words"],
+    ["touch", "Chosen words"],
+    ["touch", "Refused words"],
+    ["touch", "Inner words"],
+    ["touch", "Button words"],
+    ["touch", "Held words"]
+  ],
+  "press-plain": [
+    ["press", "Plain words", "1"]
+  ],
+  "press-chosen": [
+    ["press", "Chosen words", "1"]
+  ],
+  "press-refused": [
+    ["press", "Refused words", "1"]
+  ],
+  "press-inner": [
+    ["press", "Inner words", "1"]
+  ],
+  "press-button": [
+    ["press", "Button words", "1"]
+  ],
+  "press-held": [
+    ["press", "Held words", "1"]
+  ]
+}
