@@ -1,0 +1,18 @@
+{
+  "still": [
+    ["tap", "Open"],
+    ["tap", "Back"],
+    ["tap", "Open"],
+    ["tap", "Back"]
+  ],
+  "show": [
+    ["tap", "Show"],
+    ["tap", "Open"],
+    ["tap", "Back"]
+  ],
+  "append": [
+    ["tap", "Append"],
+    ["tap", "Open"],
+    ["tap", "Back"]
+  ]
+}
