@@ -1,0 +1,13 @@
+{
+  "main": [
+    ["tap", "Push 1 2 3"],
+    ["tap", "Add"],
+    ["tap", "Drop middle"],
+    ["tap", "Drop two"],
+    ["tap", "Push 1 2 3"],
+    ["tap", "Replace last"],
+    ["tap", "Swap all"],
+    ["tap", "Raise"],
+    ["tap", "Root"]
+  ]
+}

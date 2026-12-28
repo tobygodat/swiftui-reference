@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["drag", "row 0", "0 320"],
+    ["tap", "Finish"],
+    ["tap", "Finish"],
+    ["tap", "Refresh by code"],
+    ["tap", "Finish"]
+  ]
+}

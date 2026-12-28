@@ -1,0 +1,118 @@
+{
+ "case": "ListRefresh",
+ "scenario": "main",
+ "sourceSha256": "9f2f607342c9e85dba3cd80c795e44354fb20b7e1e8d3b9f0b517a8753df3f39",
+ "stepsSha256": "e25b40dc4df13d528b95e8c5c215a235b8bb4c388596f5d4b340ff2ac1bd325a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:15:45Z", "seconds": 35.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52216000529", "commit": "222708f3363ab957fcf4b94e0bb2b6de07233dbc", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Finish", "value": "", "enabled": true, "frame": [178.67, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "waiting false rows 3", "value": "", "enabled": true, "frame": [126.17, 84.33, 149.67, 20.33]},
+    {"kind": "button", "label": "Refresh by code", "value": "", "enabled": true, "frame": [139, 106.67, 124, 20.33]},
+    {"kind": "text", "label": "action true", "value": "", "enabled": true, "frame": [160, 129, 82, 20.33]},
+    {"kind": "text", "label": "row 0", "value": "", "enabled": true, "frame": [16, 195, 370, 52]},
+    {"kind": "text", "label": "row 1", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "row 2", "value": "", "enabled": true, "frame": [16, 299, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["drag", "row 0", "0 320"],
+   "printed": [
+    "refresh starts"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Finish", "value": "", "enabled": true, "frame": [178.67, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "waiting true rows 3", "value": "", "enabled": true, "frame": [129, 84.33, 144, 20.33]},
+    {"kind": "button", "label": "Refresh by code", "value": "", "enabled": true, "frame": [139, 106.67, 124, 20.33]},
+    {"kind": "text", "label": "action true", "value": "", "enabled": true, "frame": [160, 129, 82, 20.33]},
+    {"kind": "element", "label": "Refreshing content", "value": "", "enabled": true, "frame": [0, 160, 402, 60]},
+    {"kind": "text", "label": "row 0", "value": "", "enabled": true, "frame": [16, 255.33, 370, 52]},
+    {"kind": "text", "label": "row 1", "value": "", "enabled": true, "frame": [16, 307.33, 370, 52]},
+    {"kind": "text", "label": "row 2", "value": "", "enabled": true, "frame": [16, 359.33, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Finish"],
+   "printed": [
+    "finish true",
+    "refresh ends, cancelled false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Finish", "value": "", "enabled": true, "frame": [178.67, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "waiting false rows 4", "value": "", "enabled": true, "frame": [126, 84.33, 150, 20.33]},
+    {"kind": "button", "label": "Refresh by code", "value": "", "enabled": true, "frame": [139, 106.67, 124, 20.33]},
+    {"kind": "text", "label": "action true", "value": "", "enabled": true, "frame": [160, 129, 82, 20.33]},
+    {"kind": "text", "label": "row 0", "value": "", "enabled": true, "frame": [16, 195, 370, 52]},
+    {"kind": "text", "label": "row 1", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "row 2", "value": "", "enabled": true, "frame": [16, 299, 370, 52]},
+    {"kind": "text", "label": "row 3", "value": "", "enabled": true, "frame": [16, 351, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Finish"],
+   "printed": [
+    "finish false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Finish", "value": "", "enabled": true, "frame": [178.67, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "waiting false rows 4", "value": "", "enabled": true, "frame": [126, 84.33, 150, 20.33]},
+    {"kind": "button", "label": "Refresh by code", "value": "", "enabled": true, "frame": [139, 106.67, 124, 20.33]},
+    {"kind": "text", "label": "action true", "value": "", "enabled": true, "frame": [160, 129, 82, 20.33]},
+    {"kind": "text", "label": "row 0", "value": "", "enabled": true, "frame": [16, 195, 370, 52]},
+    {"kind": "text", "label": "row 1", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "row 2", "value": "", "enabled": true, "frame": [16, 299, 370, 52]},
+    {"kind": "text", "label": "row 3", "value": "", "enabled": true, "frame": [16, 351, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Refresh by code"],
+   "printed": [
+    "outer refresh",
+    "code returned"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Finish", "value": "", "enabled": true, "frame": [178.67, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "waiting false rows 4", "value": "", "enabled": true, "frame": [126, 84.33, 150, 20.33]},
+    {"kind": "button", "label": "Refresh by code", "value": "", "enabled": true, "frame": [139, 106.67, 124, 20.33]},
+    {"kind": "text", "label": "action true", "value": "", "enabled": true, "frame": [160, 129, 82, 20.33]},
+    {"kind": "text", "label": "row 0", "value": "", "enabled": true, "frame": [16, 195, 370, 52]},
+    {"kind": "text", "label": "row 1", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "row 2", "value": "", "enabled": true, "frame": [16, 299, 370, 52]},
+    {"kind": "text", "label": "row 3", "value": "", "enabled": true, "frame": [16, 351, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Finish"],
+   "printed": [
+    "finish false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Finish", "value": "", "enabled": true, "frame": [178.67, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "waiting false rows 4", "value": "", "enabled": true, "frame": [126, 84.33, 150, 20.33]},
+    {"kind": "button", "label": "Refresh by code", "value": "", "enabled": true, "frame": [139, 106.67, 124, 20.33]},
+    {"kind": "text", "label": "action true", "value": "", "enabled": true, "frame": [160, 129, 82, 20.33]},
+    {"kind": "text", "label": "row 0", "value": "", "enabled": true, "frame": [16, 195, 370, 52]},
+    {"kind": "text", "label": "row 1", "value": "", "enabled": true, "frame": [16, 247, 370, 52]},
+    {"kind": "text", "label": "row 2", "value": "", "enabled": true, "frame": [16, 299, 370, 52]},
+    {"kind": "text", "label": "row 3", "value": "", "enabled": true, "frame": [16, 351, 370, 52]}
+   ]
+  }
+ ]
+}

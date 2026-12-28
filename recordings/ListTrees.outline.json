@@ -1,0 +1,120 @@
+{
+ "case": "ListTrees",
+ "scenario": "outline",
+ "sourceSha256": "2cb3b2b6f2d241ef887254499bb6509aa76150bd1bc4e50f78b32139a34754d8",
+ "stepsSha256": "10d8a6768224858f9d60662139dd9bc3f7b7bf7d0f44d7943a41df5d4d7a0edc",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:16:34Z", "seconds": 23.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52216000529", "commit": "222708f3363ab957fcf4b94e0bb2b6de07233dbc", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [70.33, 72, 35.67, 20.33]},
+    {"kind": "button", "label": "Open by code", "value": "", "enabled": true, "frame": [114, 72, 106.67, 20.33]},
+    {"kind": "button", "label": "Close section", "value": "", "enabled": true, "frame": [228.67, 72, 103, 20.33]},
+    {"kind": "button", "label": "Fruit", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "button", "label": "Bound", "value": "", "enabled": true, "frame": [16, 189, 370, 52]},
+    {"kind": "text", "label": "After", "value": "", "enabled": true, "frame": [16, 241, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [
+    "~ appear Animals",
+    "~ appear Nothing",
+    "~ appear Stones"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [70.33, 72, 35.67, 20.33]},
+    {"kind": "button", "label": "Open by code", "value": "", "enabled": true, "frame": [114, 72, 106.67, 20.33]},
+    {"kind": "button", "label": "Close section", "value": "", "enabled": true, "frame": [228.67, 72, 103, 20.33]},
+    {"kind": "button", "label": "Animals", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "text", "label": "Stones", "value": "", "enabled": true, "frame": [16, 189, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [16, 241, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Animals"],
+   "printed": [
+    "~ appear Birds",
+    "~ appear Fish"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [70.33, 72, 35.67, 20.33]},
+    {"kind": "button", "label": "Open by code", "value": "", "enabled": true, "frame": [114, 72, 106.67, 20.33]},
+    {"kind": "button", "label": "Close section", "value": "", "enabled": true, "frame": [228.67, 72, 103, 20.33]},
+    {"kind": "button", "label": "Animals", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "button", "label": "Birds", "value": "", "enabled": true, "frame": [16, 189, 370, 52]},
+    {"kind": "text", "label": "Fish", "value": "", "enabled": true, "frame": [16, 241, 370, 52]},
+    {"kind": "text", "label": "Stones", "value": "", "enabled": true, "frame": [16, 293, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [16, 345, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Birds"],
+   "printed": [
+    "~ appear Crow",
+    "~ appear Owl"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [70.33, 72, 35.67, 20.33]},
+    {"kind": "button", "label": "Open by code", "value": "", "enabled": true, "frame": [114, 72, 106.67, 20.33]},
+    {"kind": "button", "label": "Close section", "value": "", "enabled": true, "frame": [228.67, 72, 103, 20.33]},
+    {"kind": "button", "label": "Animals", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "button", "label": "Birds", "value": "", "enabled": true, "frame": [16, 189, 370, 52]},
+    {"kind": "text", "label": "Owl", "value": "", "enabled": true, "frame": [16, 241, 370, 52]},
+    {"kind": "text", "label": "Crow", "value": "", "enabled": true, "frame": [16, 293, 370, 52]},
+    {"kind": "text", "label": "Fish", "value": "", "enabled": true, "frame": [16, 345, 370, 52]},
+    {"kind": "text", "label": "Stones", "value": "", "enabled": true, "frame": [16, 397, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [16, 449, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Animals"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [70.33, 72, 35.67, 20.33]},
+    {"kind": "button", "label": "Open by code", "value": "", "enabled": true, "frame": [114, 72, 106.67, 20.33]},
+    {"kind": "button", "label": "Close section", "value": "", "enabled": true, "frame": [228.67, 72, 103, 20.33]},
+    {"kind": "button", "label": "Animals", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "text", "label": "Stones", "value": "", "enabled": true, "frame": [16, 189, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [16, 241, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Animals"],
+   "printed": [
+    "~ appear Birds",
+    "~ appear Crow",
+    "~ appear Fish",
+    "~ appear Owl"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [70.33, 72, 35.67, 20.33]},
+    {"kind": "button", "label": "Open by code", "value": "", "enabled": true, "frame": [114, 72, 106.67, 20.33]},
+    {"kind": "button", "label": "Close section", "value": "", "enabled": true, "frame": [228.67, 72, 103, 20.33]},
+    {"kind": "button", "label": "Animals", "value": "", "enabled": true, "frame": [16, 137, 370, 52]},
+    {"kind": "button", "label": "Birds", "value": "", "enabled": true, "frame": [16, 189, 370, 52]},
+    {"kind": "text", "label": "Owl", "value": "", "enabled": true, "frame": [16, 241, 370, 52]},
+    {"kind": "text", "label": "Crow", "value": "", "enabled": true, "frame": [16, 293, 370, 52]},
+    {"kind": "text", "label": "Fish", "value": "", "enabled": true, "frame": [16, 345, 370, 52]},
+    {"kind": "text", "label": "Stones", "value": "", "enabled": true, "frame": [16, 397, 370, 52]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [16, 449, 370, 52]}
+   ]
+  }
+ ]
+}

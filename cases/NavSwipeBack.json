@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Open"],
+    ["tap", "Add"],
+    ["drag", "edge", "40 0"],
+    ["drag", "edge", "330 0"],
+    ["tap", "Open"],
+    ["tap", "Open hidden"],
+    ["drag", "edge", "330 0"]
+  ]
+}
