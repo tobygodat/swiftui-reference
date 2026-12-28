@@ -254,8 +254,9 @@ def main():
                 if args.score:
                     looker.start(plan.stem, scenario)
                     look = lambda step: looker.look(step, device)
-                if memory is None and any(step[0] == "color" for step in steps):
+                if memory is None and any(step[0] in ("color", "ink") for step in steps):
                     memory = Memory()
+                    memory.screen(device, "bmp")  # the first screenshot can take minutes
                 read = lambda place: (color if len(place) == 2 else ink)(memory.screen(device, "bmp") or bytes(54), *place)
                 result = play(sim, program, steps, args.limit, folder, look, read)
                 if args.score:
