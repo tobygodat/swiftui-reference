@@ -1,0 +1,30 @@
+{
+ "case": "AttributedRuns",
+ "scenario": "main",
+ "sourceSha256": "5a3c8df64d5f75e48748be4717c820aef04d7880cb38827479b863faab183235",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:40:18Z", "seconds": 39.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52221303607", "commit": "a1b81e8f0579abb4c5ed8b5d500a98ecc79e4512", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Call 555 now or not", "value": "", "enabled": true, "frame": [105.83, 317.67, 190.33, 36]},
+    {"kind": "text", "label": "Earn 5% or less, code, gone, site", "value": "", "enabled": true, "frame": [80, 365.67, 242, 19.33]},
+    {"kind": "text", "label": "HeadOne twoitemnext", "value": "", "enabled": true, "frame": [116, 397, 170, 20.33]},
+    {"kind": "text", "label": "One\n  two", "value": "", "enabled": true, "frame": [182.5, 429.33, 37, 42.33]},
+    {"kind": "text", "label": "One\n  two", "value": "", "enabled": true, "frame": [182.5, 483.67, 37, 42.33]},
+    {"kind": "text", "label": "https://example.com/x", "value": "", "enabled": true, "frame": [117, 564, 168, 20.33]}
+   ]
+  }
+ ]
+}

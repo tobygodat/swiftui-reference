@@ -1,0 +1,47 @@
+{
+  "formatter": [
+    ["touch", "Amount"],
+    ["tap", "Type 80"],
+    ["touch", "Note"],
+    ["touch", "Amount"],
+    ["tap", "Type abc"],
+    ["touch", "Note"]
+  ],
+  "formatter-more": [
+    ["touch", "Amount"],
+    ["tap", "Type "],
+    ["touch", "Note"],
+    ["touch", "Amount"],
+    ["tap", "Type 1,234.5"],
+    ["touch", "Note"],
+    ["touch", "Amount"],
+    ["tap", "Type 80abc"],
+    ["touch", "Note"]
+  ],
+  "format": [
+    ["touch", "Price"],
+    ["tap", "Type 80"],
+    ["touch", "Note"],
+    ["touch", "Price"],
+    ["tap", "Type abc"],
+    ["touch", "Note"]
+  ],
+  "format-more": [
+    ["touch", "Price"],
+    ["tap", "Type "],
+    ["touch", "Note"],
+    ["touch", "Price"],
+    ["tap", "Type 1,234.5"],
+    ["touch", "Note"],
+    ["touch", "Price"],
+    ["tap", "Type 80abc"],
+    ["touch", "Note"]
+  ],
+  "set": [
+    ["tap", "Set 99.25"],
+    ["touch", "Amount"],
+    ["tap", "Type 80"],
+    ["tap", "Set 99.25"],
+    ["touch", "Note"]
+  ]
+}

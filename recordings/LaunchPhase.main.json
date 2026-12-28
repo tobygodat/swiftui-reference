@@ -1,0 +1,37 @@
+{
+ "case": "LaunchPhase",
+ "scenario": "main",
+ "sourceSha256": "889a007cc7ddc34364c28e61619f119d22986e3c962ef87ba13a15b95800d111",
+ "stepsSha256": "2c4420bf17f6b634e012e7842062475f313e32f3218bd29fc52723119986b89a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:42:07Z", "seconds": 18.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52221303607", "commit": "a1b81e8f0579abb4c5ed8b5d500a98ecc79e4512", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log appear-inactive inactive>inactive inactive>active", "value": "", "enabled": true, "frame": [57, 407.5, 288, 42.33]},
+    {"kind": "text", "label": "Now active", "value": "", "enabled": true, "frame": [159, 451.83, 84, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log appear-inactive inactive>inactive inactive>active tap", "value": "", "enabled": true, "frame": [57, 407.5, 288, 42.33]},
+    {"kind": "text", "label": "Now active", "value": "", "enabled": true, "frame": [159, 451.83, 84, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 474.33, 35.67, 20.33]}
+   ]
+  }
+ ]
+}
