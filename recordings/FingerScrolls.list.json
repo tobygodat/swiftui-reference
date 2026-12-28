@@ -1,0 +1,256 @@
+{
+ "case": "FingerScrolls",
+ "scenario": "list",
+ "sourceSha256": "fa95b7f5633b15a3cfa08ef54a0b386fd935f45d783e6a2ef1fe819cf48d3b59",
+ "stepsSha256": "5ce88a214c6dd1cb2233a7949eae6ff02fa3cf2fef714ebf8bfbb3415378fdec",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T19:52:45Z", "seconds": 60.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52341710429", "commit": "ea83a44f8d32936204ef643a5731045aba7e3e4d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "List"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["pull", "Area", "0 -4 40"],
+   "printed": [
+    "tap on 3"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 0, least 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Again"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["pull", "Area", "0 -8 40"],
+   "printed": [
+    "tap on 3"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 0, least 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Again"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["pull", "Area", "0 -10 40"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 0, least 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Again"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["pull", "Area", "0 -12 40"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 2, least 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Again"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["pull", "Area", "0 -16 40"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 6, least 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["tap", "Again"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["pull", "Area", "0 -60 40"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["tap", "Say"],
+   "printed": [
+    "offset 50, least 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [144, 216, 27.33, 20.33]},
+    {"kind": "button", "label": "Say", "value": "", "enabled": true, "frame": [179.33, 216, 28, 20.33]},
+    {"kind": "button", "label": "Again", "value": "", "enabled": true, "frame": [215.33, 216, 42.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 246, 402, 450]}
+   ]
+  }
+ ]
+}
