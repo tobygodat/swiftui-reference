@@ -1,0 +1,65 @@
+{
+ "case": "OverflowMenus",
+ "scenario": "main",
+ "sourceSha256": "66472fbf0ef7b5f3bd51b20e16aba341a6590ae8bcd60302838924664c150902",
+ "stepsSha256": "29204e799e58025dd338fa05cf62a665dee1dd8a0874769c34ed4e6f01522fef",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:47:08Z", "seconds": 27.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52379265359", "commit": "064ae3b781ea5597dd34c15b713b15cd4dae0649", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [285, 66, 38, 36]},
+    {"kind": "button", "label": "Settings", "value": "", "enabled": true, "frame": [339, 66, 43, 36]},
+    {"kind": "title", "label": "Menu", "value": "", "enabled": true, "frame": [16, 119.67, 89, 40.67]},
+    {"kind": "text", "label": "Totals off", "value": "", "enabled": true, "frame": [165.5, 482.67, 71, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 505, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [290.67, 66, 37.33, 36]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [344, 66, 38, 36]},
+    {"kind": "title", "label": "Secondary", "value": "", "enabled": true, "frame": [16, 119.67, 171.67, 40.67]},
+    {"kind": "text", "label": "Totals off", "value": "", "enabled": true, "frame": [165.5, 482.67, 71, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 505, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "First long", "value": "", "enabled": true, "frame": [114, 66, 86.67, 36]},
+    {"kind": "button", "label": "Second long", "value": "", "enabled": true, "frame": [216.67, 66, 111.33, 36]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [344, 66, 38, 36]},
+    {"kind": "title", "label": "Many", "value": "", "enabled": true, "frame": [16, 119.67, 87, 40.67]},
+    {"kind": "text", "label": "Totals off", "value": "", "enabled": true, "frame": [165.5, 482.67, 71, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 505, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Totals off", "value": "", "enabled": true, "frame": [165.5, 405.17, 71, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 427.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  }
+ ]
+}
