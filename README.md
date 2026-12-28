@@ -53,6 +53,7 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 | `["ink", "Card"]` | Records the color in the frame of the element that differs most from its most common color, such as the color of its letters |
 | `["enter", "Street", "Avenue"]` | Replaces the text of the field with that placeholder, or the text editor with that label |
 | `["expect", "2 prints"]` | Fails unless the text is on the screen |
+| `["eventually", "Sent", "2000"]` | Waits until the text is on the screen, and fails after that many milliseconds. The whole scenario has 240 seconds |
 | `["absent", "2 prints"]` | Fails if the text is on the screen |
 | `["value", "Open", "on"]` | Fails unless the toggle or field has that value |
 | `["scroll", "300"]` | Moves the first scroll view that can scroll by that many points, within its limits |

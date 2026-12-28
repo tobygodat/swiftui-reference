@@ -1,0 +1,8 @@
+{
+  "main": [
+    ["tap", "Insert"],
+    ["eventually", "Phase insert done", "45000"],
+    ["tap", "Edit"],
+    ["eventually", "Phase edit done", "45000"]
+  ]
+}
