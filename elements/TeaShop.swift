@@ -62,6 +62,7 @@ struct Teas: View {
             .sheet(isPresented: $adding) {
                 NavigationStack {
                     Form { TextField("Name", text: $name).focused($focused) }
+                        .safeAreaInset(edge: .bottom) { Button("Add") { name += " twice" } }
                         .navigationTitle("New Tea")
                         .toolbar {
                             ToolbarItem(placement: .cancellationAction) { Button("Cancel") { adding = false } }

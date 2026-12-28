@@ -93,6 +93,8 @@ final class Elements: XCTestCase {
         name.doubleTap()
         name.typeText("Lord")
         try record("typed over a long name", ["value": "\(name.value ?? "nil")"])
+        app.buttons["Add"].tap()
+        try record("tapped what the screen below has too", ["value": "\(name.value ?? "nil")", "buttons": app.buttons.matching(identifier: "Add").count, "hittable": app.buttons["Add"].isHittable])
         tap(app.buttons["Save"], "Save")
         try record("saved")
         tap(app.buttons["Edit"], "Edit")
