@@ -1,0 +1,272 @@
+{
+ "case": "SheetSizings",
+ "scenario": "main",
+ "sourceSha256": "429e1ef3212474c4310c3fa7e95ca653e7723b94dbc988fd6791cac32303a73d",
+ "stepsSha256": "babffca0fcea82de5753019db268c3ffa17540603f409728803be655a50bdb68",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:05:42Z", "seconds": 43.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Plain"],
+   "printed": [
+    "plain at 81.0 411.0 240.0 80.0",
+    "plain safe area 0.0 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In plain", "value": "", "enabled": true, "frame": [174, 429.67, 54, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Close"],
+   "printed": [
+    "plain at 81.0 1223.0 240.0 80.0",
+    "plain at 81.0 349.0 240.0 80.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Automatic"],
+   "printed": [
+    "automatic at 81.0 411.0 240.0 80.0",
+    "automatic safe area 0.0 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In automatic", "value": "", "enabled": true, "frame": [154.17, 429.67, 93.67, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Close"],
+   "printed": [
+    "automatic at 81.0 1223.0 240.0 80.0",
+    "automatic at 81.0 349.0 240.0 80.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Page"],
+   "printed": [
+    "page at 81.0 411.0 240.0 80.0",
+    "page safe area 0.0 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In page", "value": "", "enabled": true, "frame": [172.83, 429.67, 56.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Close"],
+   "printed": [
+    "page at 81.0 1223.0 240.0 80.0",
+    "page at 81.0 349.0 240.0 80.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Form"],
+   "printed": [
+    "form at 81.0 411.0 240.0 80.0",
+    "form safe area 0.0 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In form", "value": "", "enabled": true, "frame": [174.17, 429.67, 53.67, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Close"],
+   "printed": [
+    "form at 81.0 1223.0 240.0 80.0",
+    "form at 81.0 349.0 240.0 80.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Fitted"],
+   "printed": [
+    "fitted at 81.0 411.0 240.0 80.0",
+    "fitted safe area 0.0 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In fitted", "value": "", "enabled": true, "frame": [171.83, 429.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Close"],
+   "printed": [
+    "fitted at 81.0 1223.0 240.0 80.0",
+    "fitted at 81.0 349.0 240.0 80.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Sticky"],
+   "printed": [
+    "sticky at 81.0 411.0 240.0 80.0",
+    "sticky safe area 0.0 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In sticky", "value": "", "enabled": true, "frame": [169.67, 429.67, 62.67, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Close"],
+   "printed": [
+    "sticky at 81.0 1223.0 240.0 80.0",
+    "sticky at 81.0 349.0 240.0 80.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Fixed"],
+   "printed": [
+    "fixed at 81.0 411.0 240.0 80.0",
+    "fixed safe area 0.0 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In fixed", "value": "", "enabled": true, "frame": [173.5, 429.67, 55, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Close"],
+   "printed": [
+    "fixed at 81.0 1223.0 240.0 80.0",
+    "fixed at 81.0 349.0 240.0 80.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["tap", "Medium"],
+   "printed": [
+    "medium at 85.77611940298507 585.7819237147595 230.44776119402988 76.81592039801001",
+    "medium safe area 0.0 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In medium", "value": "", "enabled": true, "frame": [162.91, 603.71, 76.18, 19.52]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 625.31, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["tap", "Close"],
+   "printed": [
+    "medium at 93.77611940298507 1055.4485903814261 230.44776119402988 76.81592039801012",
+    "medium at 81.0 177.83333333333334 240.0 80.00000000000003"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 341.67, 36.67, 20.33]},
+    {"kind": "button", "label": "Automatic", "value": "", "enabled": true, "frame": [162.33, 370, 77.33, 20.33]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [182, 398.33, 38.33, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 426.67, 39.67, 20.33]},
+    {"kind": "button", "label": "Fitted", "value": "", "enabled": true, "frame": [179, 455, 44, 20.33]},
+    {"kind": "button", "label": "Sticky", "value": "", "enabled": true, "frame": [177.67, 483.33, 46.67, 20.33]},
+    {"kind": "button", "label": "Fixed", "value": "", "enabled": true, "frame": [180.67, 511.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [170.33, 540, 61.67, 20.33]}
+   ]
+  }
+ ]
+}

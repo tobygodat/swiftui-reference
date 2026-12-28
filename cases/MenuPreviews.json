@@ -1,0 +1,16 @@
+{
+  "shaped": [
+    ["press", "Shaped", "1"],
+    ["line", "screen", "330"]
+  ],
+  "square": [
+    ["press", "Square", "1"],
+    ["line", "screen", "410"]
+  ],
+  "own": [
+    ["press", "Own", "1"]
+  ],
+  "tall": [
+    ["press", "Tall", "1"]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "code": [
+    ["tap", "Show"],
+    ["tap", "Select"],
+    ["tap", "Insert"],
+    ["tap", "Past"],
+    ["tap", "Set"],
+    ["tap", "Bare"]
+  ],
+  "finger": [
+    ["touch", "Notes", "-100 -40"],
+    ["tap", "Show"],
+    ["tap", "Insert"]
+  ]
+}

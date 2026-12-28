@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["ink", "Plain"],
+    ["ink", "Tinted"],
+    ["ink", "Original"],
+    ["ink", "Palette"],
+    ["ink", "Hierarchical"]
+  ]
+}

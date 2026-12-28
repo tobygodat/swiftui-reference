@@ -1,0 +1,41 @@
+{
+ "case": "TextPieces",
+ "scenario": "main",
+ "sourceSha256": "fd752778b772694888d5f2553d578a4466a401bd6bb6c7ccf14b82c9507a8b53",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:09:57Z", "seconds": 18.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "plain box 0.0 0.0 187.85498046875 60.861328125 label 188.0 61.0",
+    "line spacing 10 box 0.0 0.0 187.85498046875 80.861328125 label 188.0 81.0",
+    "paragraph spacing 10 box 0.0 0.0 187.85498046875 70.861328125 label 188.0 71.0",
+    "spacing before 10 box 0.0 0.0 187.85498046875 70.861328125 label 188.0 71.0",
+    "multiple 1.5 box 0.0 0.0 187.85498046875 91.2919921875 label 188.0 91.33333333333333",
+    "minimum 30 box 0.0 0.0 187.85498046875 90.0 label 188.0 90.0",
+    "maximum 15 box 0.0 0.0 187.85498046875 45.0 label 188.0 45.0",
+    "first line 40 box 0.0 0.0 185.4462890625 81.1484375 label 185.66666666666666 81.33333333333333",
+    "head 40 box 0.0 0.0 187.85498046875 60.861328125 label 188.0 61.0",
+    "tail -40 box 0.0 0.0 156.6357421875 101.435546875 label 156.66666666666666 101.66666666666667",
+    "cut box 0.0 0.0 196.75341796875 40.57421875 label 188.0 61.0",
+    "letters box 0.0 0.0 187.85498046875 60.861328125 label 188.0 61.0",
+    "picture box 0.0 0.0 57.658203125 44.1005859375 label 57.666666666666664 44.333333333333336",
+    "picture 20 box 0.0 0.0 47.658203125 24.1005859375 label 47.666666666666664 24.333333333333332",
+    "picture lower box 0.0 0.0 47.658203125 26.1865234375 label 47.666666666666664 26.333333333333332"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Texts", "value": "", "enabled": true, "frame": [180.83, 440.83, 40.33, 20.33]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "case": "FittingSizes",
+ "scenario": "main",
+ "sourceSha256": "27d5da792f775d36058bd8abff628d22771559e0e15093bdfbe49d0be089f76c",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:03:12Z", "seconds": 12.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "constants (0.0, 0.0) (10000.0, 10000.0)",
+    "label compressed 328.6666666666667 20.333333333333332 expanded 328.6666666666667 20.333333333333332 200 wide 188.0 40.666666666666664 own 328.6666666666667 20.333333333333332",
+    "label in 10 compressed 348.6666666666667 40.333333333333336 expanded 348.6666666666667 40.333333333333336 200 wide 200.0 81.0 own -1.0 -1.0",
+    "empty compressed 0.0 0.0 expanded 0.0 0.0 200 wide 0.0 0.0 own -1.0 -1.0",
+    "120 wide compressed 120.0 20.333333333333332 expanded 120.0 20.333333333333332 200 wide 120.0 20.333333333333332 own 328.6666666666667 20.333333333333332",
+    "120 wide in 10 compressed 140.0 81.0 expanded 140.0 81.0 200 wide 200.0 81.0 own -1.0 -1.0",
+    "stack compressed 61.0 20.0 expanded 61.0 28.0 200 wide 200.0 20.0 own -1.0 -1.0",
+    "hosted compressed 20.0 20.0 expanded 75.33333333333333 40.33333333333333 200 wide 75.33333333333333 40.33333333333333 own 75.33333333333333 40.33333333333333",
+    "hosted fits (75.33333333333333, 40.33333333333333)",
+    "hosted fills compressed 0.0 0.0 expanded 10000.0 10000.0 200 wide 200.0 0.0 own 10.0 10.0",
+    "hosted long compressed 0.0 0.0 expanded 328.66666666666663 20.333333333333332 200 wide 197.0 20.333333333333332 own 328.66666666666663 20.333333333333332"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 440.83, 40.67, 20.33]}
+   ]
+  }
+ ]
+}

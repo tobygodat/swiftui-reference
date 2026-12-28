@@ -1,0 +1,144 @@
+{
+ "case": "SymbolSettings",
+ "scenario": "main",
+ "sourceSha256": "51d7709d79cd6e7b6b0c9d891306981a746245d5e3b29c61cba204580d8661fb",
+ "stepsSha256": "62025b57c3d9e5e739e101b6d514cab2b4b061f817c29f5974f3d63d95d30b66",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:06:09Z", "seconds": 26.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "star.fill none 22.0 20.666666666666664 baseline 3.3333333333333335 mode 0 true",
+    "star.fill 17 22.0 20.666666666666664 baseline 3.3333333333333335 mode 0 true",
+    "star.fill 30 38.33333333333333 36.666666666666664 baseline 6.333333333333333 mode 0 true",
+    "star.fill 30 bold 39.666666666666664 37.99999999999999 baseline 7.0 mode 0 true",
+    "star.fill 30 thin 37.333333333333336 35.33333333333333 baseline 6.0 mode 0 true",
+    "star.fill 30 small 31.0 29.0 baseline 2.6666666666666665 mode 0 true",
+    "star.fill 30 large 49.333333333333336 46.666666666666664 baseline 11.0 mode 0 true",
+    "star.fill body 22.0 20.666666666666664 baseline 3.3333333333333335 mode 0 true",
+    "star.fill title 44.0 41.666666666666664 baseline 7.0 mode 0 true",
+    "star.fill title small 34.333333333333336 33.00000000000001 baseline 3.0 mode 0 true",
+    "star.fill scale large 28.0 26.666666666666668 baseline 6.333333333333333 mode 0 true",
+    "star.fill weight heavy 23.333333333333332 21.666666666666668 baseline 4.0 mode 0 true",
+    "star.fill font 40 52.333333333333336 49.666666666666664 baseline 8.666666666666666 mode 0 true",
+    "star.fill 30 then bold 39.666666666666664 37.99999999999999 baseline 7.0 mode 0 true",
+    "chevron.right none 12.666666666666666 17.333333333333332 baseline 2.6666666666666665 mode 0 true",
+    "chevron.right 17 12.666666666666666 17.333333333333332 baseline 2.6666666666666665 mode 0 true",
+    "chevron.right 30 22.0 31.0 baseline 4.666666666666667 mode 0 true",
+    "chevron.right 30 bold 23.333333333333332 32.333333333333336 baseline 5.666666666666667 mode 0 true",
+    "chevron.right 30 thin 21.0 28.666666666666668 baseline 3.6666666666666665 mode 0 true",
+    "chevron.right 30 small 17.333333333333332 24.666666666666668 baseline 1.6666666666666667 mode 0 true",
+    "chevron.right 30 large 28.0 38.666666666666664 baseline 8.666666666666666 mode 0 true",
+    "chevron.right body 12.666666666666666 17.333333333333332 baseline 2.6666666666666665 mode 0 true",
+    "chevron.right title 24.666666666666668 35.0 baseline 5.333333333333333 mode 0 true",
+    "chevron.right title small 20.0 28.0 baseline 2.0 mode 0 true",
+    "chevron.right scale large 15.666666666666666 22.333333333333332 baseline 5.0 mode 0 true",
+    "chevron.right weight heavy 14.0 18.333333333333332 baseline 3.0 mode 0 true",
+    "chevron.right font 40 30.666666666666668 42.0 baseline 6.666666666666667 mode 0 true",
+    "chevron.right 30 then bold 23.333333333333332 32.333333333333336 baseline 5.666666666666667 mode 0 true",
+    "square.and.arrow.up none 19.0 22.666666666666668 baseline 4.0 mode 0 true",
+    "square.and.arrow.up 17 19.0 22.666666666666668 baseline 4.0 mode 0 true",
+    "square.and.arrow.up 30 33.333333333333336 40.666666666666664 baseline 7.0 mode 0 true",
+    "square.and.arrow.up 30 bold 34.666666666666664 42.33333333333333 baseline 8.333333333333334 mode 0 true",
+    "square.and.arrow.up 30 thin 32.333333333333336 39.33333333333333 baseline 6.666666666666667 mode 0 true",
+    "square.and.arrow.up 30 small 26.666666666666668 32.0 baseline 3.3333333333333335 mode 0 true",
+    "square.and.arrow.up 30 large 42.666666666666664 51.666666666666664 baseline 12.0 mode 0 true",
+    "square.and.arrow.up body 19.0 22.666666666666668 baseline 4.0 mode 0 true",
+    "square.and.arrow.up title 38.333333333333336 46.0 baseline 8.0 mode 0 true",
+    "square.and.arrow.up title small 30.333333333333332 36.333333333333336 baseline 4.0 mode 0 true",
+    "square.and.arrow.up scale large 24.333333333333332 29.666666666666668 baseline 7.0 mode 0 true",
+    "square.and.arrow.up weight heavy 20.0 24.333333333333332 baseline 4.666666666666667 mode 0 true",
+    "square.and.arrow.up font 40 46.0 55.333333333333336 baseline 10.333333333333334 mode 0 true",
+    "square.and.arrow.up 30 then bold 34.666666666666664 42.33333333333333 baseline 8.333333333333334 mode 0 true",
+    "tinted 0 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Symbols", "value": "", "enabled": true, "frame": [168.17, 294.17, 65.67, 20.33]},
+    {"kind": "image", "label": "Plain", "value": "", "enabled": true, "frame": [179, 327.67, 44, 42]},
+    {"kind": "image", "label": "Tinted", "value": "", "enabled": true, "frame": [179, 386.67, 44, 42]},
+    {"kind": "image", "label": "Original", "value": "", "enabled": true, "frame": [179, 445.33, 44, 42]},
+    {"kind": "image", "label": "Palette", "value": "", "enabled": true, "frame": [179, 504, 44, 42]},
+    {"kind": "image", "label": "Hierarchical", "value": "", "enabled": true, "frame": [179, 562.33, 44, 42]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["ink", "Plain"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Symbols", "value": "", "enabled": true, "frame": [168.17, 294.17, 65.67, 20.33]},
+    {"kind": "image", "label": "Plain", "value": "", "enabled": true, "frame": [179, 327.67, 44, 42]},
+    {"kind": "image", "label": "Tinted", "value": "", "enabled": true, "frame": [179, 386.67, 44, 42]},
+    {"kind": "image", "label": "Original", "value": "", "enabled": true, "frame": [179, 445.33, 44, 42]},
+    {"kind": "image", "label": "Palette", "value": "", "enabled": true, "frame": [179, 504, 44, 42]},
+    {"kind": "image", "label": "Hierarchical", "value": "", "enabled": true, "frame": [179, 562.33, 44, 42]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["ink", "Tinted"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Symbols", "value": "", "enabled": true, "frame": [168.17, 294.17, 65.67, 20.33]},
+    {"kind": "image", "label": "Plain", "value": "", "enabled": true, "frame": [179, 327.67, 44, 42]},
+    {"kind": "image", "label": "Tinted", "value": "", "enabled": true, "frame": [179, 386.67, 44, 42]},
+    {"kind": "image", "label": "Original", "value": "", "enabled": true, "frame": [179, 445.33, 44, 42]},
+    {"kind": "image", "label": "Palette", "value": "", "enabled": true, "frame": [179, 504, 44, 42]},
+    {"kind": "image", "label": "Hierarchical", "value": "", "enabled": true, "frame": [179, 562.33, 44, 42]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["ink", "Original"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Symbols", "value": "", "enabled": true, "frame": [168.17, 294.17, 65.67, 20.33]},
+    {"kind": "image", "label": "Plain", "value": "", "enabled": true, "frame": [179, 327.67, 44, 42]},
+    {"kind": "image", "label": "Tinted", "value": "", "enabled": true, "frame": [179, 386.67, 44, 42]},
+    {"kind": "image", "label": "Original", "value": "", "enabled": true, "frame": [179, 445.33, 44, 42]},
+    {"kind": "image", "label": "Palette", "value": "", "enabled": true, "frame": [179, 504, 44, 42]},
+    {"kind": "image", "label": "Hierarchical", "value": "", "enabled": true, "frame": [179, 562.33, 44, 42]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["ink", "Palette"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Symbols", "value": "", "enabled": true, "frame": [168.17, 294.17, 65.67, 20.33]},
+    {"kind": "image", "label": "Plain", "value": "", "enabled": true, "frame": [179, 327.67, 44, 42]},
+    {"kind": "image", "label": "Tinted", "value": "", "enabled": true, "frame": [179, 386.67, 44, 42]},
+    {"kind": "image", "label": "Original", "value": "", "enabled": true, "frame": [179, 445.33, 44, 42]},
+    {"kind": "image", "label": "Palette", "value": "", "enabled": true, "frame": [179, 504, 44, 42]},
+    {"kind": "image", "label": "Hierarchical", "value": "", "enabled": true, "frame": [179, 562.33, 44, 42]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["ink", "Hierarchical"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Symbols", "value": "", "enabled": true, "frame": [168.17, 294.17, 65.67, 20.33]},
+    {"kind": "image", "label": "Plain", "value": "", "enabled": true, "frame": [179, 327.67, 44, 42]},
+    {"kind": "image", "label": "Tinted", "value": "", "enabled": true, "frame": [179, 386.67, 44, 42]},
+    {"kind": "image", "label": "Original", "value": "", "enabled": true, "frame": [179, 445.33, 44, 42]},
+    {"kind": "image", "label": "Palette", "value": "", "enabled": true, "frame": [179, 504, 44, 42]},
+    {"kind": "image", "label": "Hierarchical", "value": "", "enabled": true, "frame": [179, 562.33, 44, 42]}
+   ]
+  }
+ ]
+}

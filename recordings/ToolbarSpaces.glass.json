@@ -1,0 +1,142 @@
+{
+ "case": "ToolbarSpaces",
+ "scenario": "glass",
+ "sourceSha256": "5e6375464a36bca761374938b9c1f958fe645209b21b40cb0e8579d2bf32ddc9",
+ "stepsSha256": "75fa0629063fe75ae718202a1d17898549804ce7cedc4db0cb225f9e09468d3b",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:11:12Z", "seconds": 32.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 0", "value": "", "enabled": true, "frame": [173.33, 73.67, 55, 20.67]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [282.67, 66, 42.33, 36]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [341, 66, 41, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 468, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffffff, 174.67 #707070, 175.00 #000000, 176.67 #272727, 177.00 #ffffff, 180.33 #c7c7c7, 180.67 #323232, 181.00 #000000, 183.00 #2d2d2d, 183.33 #ffffff, 190.00 #959595, 190.33 #000000, 192.00 #474747, 192.33 #ffffff, 193.67 #dedede, 194.00 #000000, 196.00 #777777, 196.33 #ffffff, 200.00 #909090, 200.33 #000000, 202.33 #8b8b8b, 202.67 #ffffff, 204.33 #222222, 204.67 #000000, 206.33 #c0c0c0, 206.67 #ffffff, 210.33 #1c1c1c, 210.67 #000000, 212.00 #020202, 212.33 #e6e6e6, 212.67 #ffffff, 218.00 #494949, 218.33 #000000, 220.00 #404040, 220.33 #ffffff, 225.00 #252525, 225.33 #000000, 227.00 #666666, 227.33 #ffffff, 277.33 #fefefe, 278.00 #d7d7d7, 278.33 #b0b0b0, 278.67 #f9f9f9, 285.67 #faf9fa, 286.00 #fafafa, 288.00 #fbfafb, 288.33 #fbfbfb, 290.33 #fcfbfc, 290.67 #fcfcfc, 294.00 #fdfcfc, 294.33 #fdfdfd, 295.33 #f0f0f0, 295.67 #626262, 296.00 #0f0f0f, 298.33 #424242, 298.67 #dadada, 299.00 #fdfdfd, 308.33 #f1f1f1, 308.67 #6a6a6a, 309.00 #0f0f0f, 311.33 #404040, 311.67 #dbdbdb, 312.00 #fdfdfd, 351.00 #626262, 351.33 #0f0f0f, 353.00 #989898, 353.33 #fdfdfd, 369.33 #b1b1b1, 369.67 #0f0f0f, 371.33 #4a4a4a, 371.67 #fcfcfc, 374.00 #fcfbfc, 374.33 #fbfbfb, 376.33 #fbfafb, 376.67 #fafafa, 378.67 #faf9fa, 379.00 #f9f9f9, 386.00 #b0b0b0, 386.33 #d7d7d7, 386.67 #fefefe, 387.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 0", "value": "", "enabled": true, "frame": [173.33, 73.67, 55, 20.67]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [282.67, 66, 42.33, 36]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [341, 66, 41, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 468, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 1", "value": "", "enabled": true, "frame": [175, 73.67, 52, 20.67]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [290, 66, 36, 36]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 468, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["line", "screen", "84"],
+   "color": "0.00 #ffffff, 176.33 #707070, 176.67 #000000, 178.33 #272727, 178.67 #ffffff, 182.00 #c7c7c7, 182.33 #323232, 182.67 #000000, 184.67 #2d2d2d, 185.00 #ffffff, 191.67 #959595, 192.00 #000000, 193.67 #474747, 194.00 #ffffff, 195.33 #dedede, 195.67 #000000, 197.67 #777777, 198.00 #ffffff, 201.67 #909090, 202.00 #000000, 204.00 #8b8b8b, 204.33 #ffffff, 206.00 #222222, 206.33 #000000, 208.00 #c0c0c0, 208.33 #ffffff, 212.00 #1c1c1c, 212.33 #000000, 213.67 #020202, 214.00 #e6e6e6, 214.33 #ffffff, 222.67 #909090, 223.00 #000000, 224.67 #070707, 225.00 #ffffff, 284.67 #fefefe, 285.33 #d7d7d7, 285.67 #b0b0b0, 286.00 #f9f9f9, 293.00 #faf9fa, 293.33 #fafafa, 295.33 #fbfbfb, 297.33 #fcfbfc, 297.67 #fcfcfc, 299.33 #efefef, 299.67 #626262, 300.00 #0f0f0f, 302.33 #424242, 302.67 #dadada, 303.00 #fdfdfd, 312.33 #f1f1f1, 312.67 #6a6a6a, 313.00 #0f0f0f, 315.33 #403f3f, 315.67 #dadada, 316.00 #fcfcfc, 318.33 #fcfbfc, 318.67 #fbfbfb, 320.67 #fafafa, 322.67 #faf9fa, 323.00 #f9f9f9, 330.00 #b2b2b2, 330.33 #d5d5d5, 330.67 #fefefe, 331.67 #ffffff, 340.33 #fefefe, 341.33 #d5d5d5, 341.67 #b2b2b2, 342.00 #f9f9f9, 349.00 #faf9fa, 349.33 #fafafa, 351.33 #fbfbfb, 353.33 #626162, 353.67 #0f0f0f, 355.33 #989898, 355.67 #fcfcfc, 356.33 #fdfcfc, 356.67 #fdfdfd, 371.33 #fdfcfc, 371.67 #b0b0b0, 372.00 #0f0f0f, 373.67 #4a4a4a, 374.00 #fcfcfc, 374.33 #fcfbfc, 374.67 #fbfbfb, 376.67 #fafafa, 378.67 #faf9fa, 379.00 #f9f9f9, 386.00 #b0b0b0, 386.33 #d7d7d7, 386.67 #fefefe, 387.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 1", "value": "", "enabled": true, "frame": [175, 73.67, 52, 20.67]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [290, 66, 36, 36]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 468, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 2", "value": "", "enabled": true, "frame": [173.67, 73.67, 54.33, 20.67]},
+    {"kind": "button", "label": "Words", "value": "", "enabled": true, "frame": [251.67, 66, 74.33, 36]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 468, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 3", "value": "", "enabled": true, "frame": [173.67, 73.67, 54.67, 20.67]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [290, 66, 36, 36]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 468, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 4", "value": "", "enabled": true, "frame": [173.33, 73.67, 55, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 442, 35.67, 20.33]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [150.33, 803, 44.33, 38]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [208.67, 803, 43, 38]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 5", "value": "", "enabled": true, "frame": [173.67, 73.67, 54.67, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 442, 35.67, 20.33]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [152, 803, 38, 38]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [212, 803, 38, 38]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["line", "screen", "816"],
+   "color": "0.00 #ffffff, 147.00 #e1e1e1, 147.33 #b3b3b3, 147.67 #f0f0f0, 148.00 #fafafa, 150.00 #f9f9f9, 158.00 #faf9f9, 158.33 #fafafa, 161.00 #fbfafa, 161.33 #fbfbfb, 164.67 #fcfbfb, 165.00 #fcfcfc, 167.67 #858585, 168.00 #0f0f0f, 169.33 #565656, 169.67 #fcfcfc, 171.67 #8f8f8f, 172.00 #0f0f0f, 173.33 #4a4a4a, 173.67 #fcfcfc, 177.00 #fcfbfb, 177.33 #fbfbfb, 180.67 #fbfafa, 181.00 #fafafa, 183.67 #faf9f9, 184.00 #f9f9f9, 192.00 #fafafa, 194.00 #f0f0f0, 194.33 #b3b3b3, 194.67 #e1e1e1, 195.00 #ffffff, 207.00 #e1e1e1, 207.33 #b3b3b3, 207.67 #f0f0f0, 208.00 #fafafa, 210.00 #f9f9f9, 218.00 #faf9f9, 218.33 #fafafa, 220.67 #5b5b5b, 221.00 #0f0e0e, 221.33 #0f0f0f, 222.67 #181818, 223.00 #d1d1d1, 223.33 #fbfbfb, 224.67 #fcfbfb, 225.00 #fcfcfc, 229.00 #c8c8c8, 229.33 #1a1a1a, 229.67 #0f0f0f, 231.67 #111111, 232.00 #aaaaaa, 232.33 #fcfcfc, 237.00 #fcfbfb, 237.33 #fbfbfb, 238.00 #e0e0e0, 238.33 #222222, 238.67 #0f0f0f, 240.33 #454545, 240.67 #fbfafa, 241.00 #fafafa, 243.67 #faf9f9, 244.00 #f9f9f9, 252.00 #fafafa, 254.00 #f0f0f0, 254.33 #b3b3b3, 254.67 #e1e1e1, 255.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 5", "value": "", "enabled": true, "frame": [173.67, 73.67, 54.67, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 442, 35.67, 20.33]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [152, 803, 38, 38]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [212, 803, 38, 38]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 6", "value": "", "enabled": true, "frame": [173.33, 73.67, 55, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 442, 35.67, 20.33]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [33, 803, 38, 38]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [331, 803, 38, 38]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["line", "screen", "816"],
+   "color": "0.00 #ffffff, 28.00 #e1e1e1, 28.33 #b3b3b3, 28.67 #f0f0f0, 29.00 #fafafa, 31.00 #f9f9f9, 39.00 #faf9f9, 39.33 #fafafa, 42.00 #fbfafa, 42.33 #fbfbfb, 45.67 #fcfbfb, 46.00 #fcfcfc, 48.67 #858585, 49.00 #0f0f0f, 50.33 #565656, 50.67 #fcfcfc, 52.67 #8f8f8f, 53.00 #0f0f0f, 54.33 #4a4a4a, 54.67 #fcfcfc, 58.00 #fcfbfb, 58.33 #fbfbfb, 61.67 #fbfafa, 62.00 #fafafa, 64.67 #faf9f9, 65.00 #f9f9f9, 73.00 #fafafa, 75.00 #f0f0f0, 75.33 #b3b3b3, 75.67 #e1e1e1, 76.00 #ffffff, 326.00 #e1e1e1, 326.33 #b3b3b3, 326.67 #f0f0f0, 327.00 #fafafa, 329.00 #f9f9f9, 337.00 #faf9f9, 337.33 #fafafa, 339.67 #5b5b5b, 340.00 #0f0e0e, 340.33 #0f0f0f, 341.67 #181818, 342.00 #d1d1d1, 342.33 #fbfbfb, 343.67 #fcfbfb, 344.00 #fcfcfc, 348.00 #c8c8c8, 348.33 #1a1a1a, 348.67 #0f0f0f, 350.67 #111111, 351.00 #aaaaaa, 351.33 #fcfcfc, 356.00 #fcfbfb, 356.33 #fbfbfb, 357.00 #e0e0e0, 357.33 #222222, 357.67 #0f0f0f, 359.33 #454545, 359.67 #fbfafa, 360.00 #fafafa, 362.67 #faf9f9, 363.00 #f9f9f9, 371.00 #fafafa, 373.00 #f0f0f0, 373.33 #b3b3b3, 373.67 #e1e1e1, 374.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Page 6", "value": "", "enabled": true, "frame": [173.33, 73.67, 55, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 442, 35.67, 20.33]},
+    {"kind": "button", "label": "Star", "value": "", "enabled": true, "frame": [33, 803, 38, 38]},
+    {"kind": "button", "label": "Heart", "value": "", "enabled": true, "frame": [331, 803, 38, 38]}
+   ]
+  }
+ ]
+}

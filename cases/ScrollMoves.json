@@ -1,0 +1,14 @@
+{
+  "code": [
+    ["tap", "Glide"],
+    ["tap", "Row 20"],
+    ["tap", "End"],
+    ["tap", "New"]
+  ],
+  "finger": [
+    ["pull", "Middle", "0 -120 60"],
+    ["tap", "Glide"],
+    ["pull", "Middle", "0 60 60"],
+    ["tap", "End"]
+  ]
+}

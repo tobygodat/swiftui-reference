@@ -1,0 +1,26 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ],
+  "glass": [
+    ["line", "screen", "84"],
+    ["tap", "Next"],
+    ["line", "screen", "84"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["line", "screen", "816"],
+    ["tap", "Next"],
+    ["line", "screen", "816"]
+  ]
+}

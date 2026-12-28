@@ -1,0 +1,88 @@
+{
+ "case": "TextViewParts",
+ "scenario": "finger",
+ "sourceSha256": "f2213c87662806733b6f15c32d9db4cc7276acfaa875c472d9b36d76cfa59d1f",
+ "stepsSha256": "8c52843486152e852f6b7edc577102ff38fe81a786febd52f4f504c6b38ce138",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:20:44Z", "seconds": 22.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [67.33, 62, 42, 20.33]},
+    {"kind": "button", "label": "Select", "value": "", "enabled": true, "frame": [117.33, 62, 48, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [173.33, 62, 43.33, 20.33]},
+    {"kind": "button", "label": "Past", "value": "", "enabled": true, "frame": [224.67, 62, 33.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [266, 62, 25.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [299.67, 62, 35, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "Hello there", "enabled": true, "frame": [51, 93, 300, 120]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Notes", "-100 -40"],
+   "printed": [
+    "begins {11, 0}",
+    "selection {6, 0}"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [67.33, 62, 42, 20.33]},
+    {"kind": "button", "label": "Select", "value": "", "enabled": true, "frame": [117.33, 62, 48, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [173.33, 62, 43.33, 20.33]},
+    {"kind": "button", "label": "Past", "value": "", "enabled": true, "frame": [224.67, 62, 33.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [266, 62, 25.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [299.67, 62, 35, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "Hello there", "enabled": true, "frame": [51, 93, 300, 120]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Show"],
+   "printed": [
+    "now selection {6, 0} container 300.0 padding 5.0",
+    "now insets 8.0 0.0 8.0 0.0 adjusted 0.0 0.0",
+    "now text starts 4.0 7.0 caret height 22.0",
+    "now content 300.0 37.0 fits 36.333333333333336"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [67.33, 62, 42, 20.33]},
+    {"kind": "button", "label": "Select", "value": "", "enabled": true, "frame": [117.33, 62, 48, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [173.33, 62, 43.33, 20.33]},
+    {"kind": "button", "label": "Past", "value": "", "enabled": true, "frame": [224.67, 62, 33.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [266, 62, 25.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [299.67, 62, 35, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "Hello there", "enabled": true, "frame": [51, 93, 300, 120]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Insert"],
+   "printed": [
+    "selection {7, 0}",
+    "changed Hello Xthere {7, 0}",
+    "inserted selection {7, 0} container 300.0 padding 5.0",
+    "inserted insets 8.0 0.0 8.0 0.0 adjusted 0.0 0.0",
+    "inserted text starts 4.0 7.0 caret height 22.0",
+    "inserted content 300.0 37.0 fits 36.333333333333336"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [67.33, 62, 42, 20.33]},
+    {"kind": "button", "label": "Select", "value": "", "enabled": true, "frame": [117.33, 62, 48, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [173.33, 62, 43.33, 20.33]},
+    {"kind": "button", "label": "Past", "value": "", "enabled": true, "frame": [224.67, 62, 33.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [266, 62, 25.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [299.67, 62, 35, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "Hello Xthere", "enabled": true, "frame": [51, 93, 300, 120]}
+   ]
+  }
+ ]
+}

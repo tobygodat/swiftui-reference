@@ -1,0 +1,43 @@
+{
+ "case": "GestureBridges",
+ "scenario": "plain",
+ "sourceSha256": "b0a9dd4bcde95b16d28c68c06c7e7be883f94eada0d04e8d42e9eab084734a8d",
+ "stepsSha256": "397e2e5416408a6b1e2e1674f28e15b0bc953241dae2e6663f6bc7534b92bad9",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:17:22Z", "seconds": 17.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 300.83, 36.67, 20.33]},
+    {"kind": "text", "label": "Scaled", "value": "", "enabled": true, "frame": [149.33, 450.67, 103.33, 40.67]},
+    {"kind": "text", "label": "Tapped", "value": "", "enabled": true, "frame": [172.5, 600.83, 57, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["pull", "Plain", "40 20 60"],
+   "printed": [
+    "plain make",
+    "plain began in view 211 316",
+    "plain ended in view 241 331",
+    "plain local 140 80 global 241 331 named 170 110",
+    "plain moved 30 15"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 300.83, 36.67, 20.33]},
+    {"kind": "text", "label": "Scaled", "value": "", "enabled": true, "frame": [149.33, 450.67, 103.33, 40.67]},
+    {"kind": "text", "label": "Tapped", "value": "", "enabled": true, "frame": [172.5, 600.83, 57, 20.33]}
+   ]
+  }
+ ]
+}
