@@ -1,0 +1,16 @@
+{
+  "main": [
+    ["tap", "linear bouncy"],
+    ["absent", "never shown"],
+    ["expect", "done 1"],
+    ["tap", "ease smooth"],
+    ["absent", "never shown"],
+    ["expect", "done 2"],
+    ["tap", "smooth bouncy"],
+    ["absent", "never shown"],
+    ["expect", "done 3"],
+    ["tap", "smooth smooth"],
+    ["absent", "never shown"],
+    ["expect", "done 4"]
+  ]
+}
