@@ -1,0 +1,38 @@
+{
+  "black": [
+    ["tap", "Show black"],
+    ["line", "screen", "72.1"],
+    ["line", "screen", "78.1"],
+    ["line", "screen", "81.1"],
+    ["line", "screen", "84.1"],
+    ["line", "screen", "87.1"],
+    ["line", "screen", "90.1"]
+  ],
+  "white": [
+    ["tap", "Show white"],
+    ["line", "screen", "72.1"],
+    ["line", "screen", "78.1"],
+    ["line", "screen", "81.1"],
+    ["line", "screen", "84.1"],
+    ["line", "screen", "87.1"],
+    ["line", "screen", "90.1"]
+  ],
+  "night": [
+    ["tap", "Show night"],
+    ["line", "screen", "72.1"],
+    ["line", "screen", "78.1"],
+    ["line", "screen", "81.1"],
+    ["line", "screen", "84.1"],
+    ["line", "screen", "87.1"],
+    ["line", "screen", "90.1"]
+  ],
+  "untinted": [
+    ["tap", "Show untinted"],
+    ["line", "screen", "72.1"],
+    ["line", "screen", "78.1"],
+    ["line", "screen", "81.1"],
+    ["line", "screen", "84.1"],
+    ["line", "screen", "87.1"],
+    ["line", "screen", "90.1"]
+  ]
+}
