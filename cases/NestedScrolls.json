@@ -1,0 +1,19 @@
+{
+  "down": [
+    ["pull", "Area", "0 -160 80"],
+    ["tap", "Say"],
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"]
+  ],
+  "across": [
+    ["tap", "Across"],
+    ["pull", "Area", "-60 -20 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "-20 -60 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "-40 -40 40"],
+    ["tap", "Say"]
+  ]
+}
