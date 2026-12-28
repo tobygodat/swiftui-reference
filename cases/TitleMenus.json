@@ -6,8 +6,7 @@
   ],
   "large": [
     ["tap", "large"],
-    ["touch", "row", "-150 -54"],
-    ["touch", "One"]
+    ["touch", "row", "-150 -54"]
   ],
   "modifier": [
     ["tap", "modifier"],
@@ -16,8 +15,7 @@
   ],
   "modifier-large": [
     ["tap", "modifier large"],
-    ["touch", "row", "-150 -54"],
-    ["touch", "One"]
+    ["touch", "row", "-150 -54"]
   ],
   "none": [
     ["tap", "none"]
