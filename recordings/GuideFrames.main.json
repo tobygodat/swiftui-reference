@@ -1,0 +1,54 @@
+{
+ "case": "GuideFrames",
+ "scenario": "main",
+ "sourceSha256": "3e8bb589fe8a4cc82cec5073a8780e48f9391065540ce45433385917689c595e",
+ "stepsSha256": "2c4420bf17f6b634e012e7842062475f313e32f3218bd29fc52723119986b89a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:05:40Z", "seconds": 15.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52215987710", "commit": "0ae2ae290a342aa207c6c5752d668ff440d386c4", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 296, 35.67, 20.33]},
+    {"kind": "element", "label": "a one", "value": "", "enabled": true, "frame": [166, 336.33, 80, 20]},
+    {"kind": "element", "label": "a moved", "value": "", "enabled": true, "frame": [196, 356.33, 80, 20]},
+    {"kind": "element", "label": "a middle", "value": "", "enabled": true, "frame": [126, 376.33, 80, 20]},
+    {"kind": "element", "label": "a other guide", "value": "", "enabled": true, "frame": [166, 396.33, 80, 20]},
+    {"kind": "element", "label": "b height", "value": "", "enabled": true, "frame": [221, 436.33, 40, 20]},
+    {"kind": "element", "label": "b low", "value": "", "enabled": true, "frame": [181, 456.33, 40, 20]},
+    {"kind": "element", "label": "b one", "value": "", "enabled": true, "frame": [141, 476.33, 40, 40]},
+    {"kind": "element", "label": "c over", "value": "", "enabled": true, "frame": [146, 536.33, 20, 20]},
+    {"kind": "element", "label": "c base", "value": "", "enabled": true, "frame": [156, 546.33, 100, 60]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 272.67, 35.67, 20.33]},
+    {"kind": "element", "label": "d top", "value": "", "enabled": true, "frame": [141, 313, 40, 20]},
+    {"kind": "element", "label": "d default", "value": "", "enabled": true, "frame": [221, 338, 40, 10]},
+    {"kind": "element", "label": "d here", "value": "", "enabled": true, "frame": [141, 333, 40, 30]},
+    {"kind": "element", "label": "d beside", "value": "", "enabled": true, "frame": [181, 348, 40, 60]},
+    {"kind": "element", "label": "e badge", "value": "", "enabled": true, "frame": [241, 418, 20, 20]},
+    {"kind": "element", "label": "e base", "value": "", "enabled": true, "frame": [151, 428, 100, 40]},
+    {"kind": "text", "label": "Line", "value": "", "enabled": true, "frame": [159.5, 488, 32, 20.33]},
+    {"kind": "text", "label": "Small", "value": "", "enabled": true, "frame": [211.5, 489, 31, 14.33]},
+    {"kind": "element", "label": "f lifted", "value": "", "enabled": true, "frame": [191.67, 489.33, 20, 20]},
+    {"kind": "element", "label": "g padded", "value": "", "enabled": true, "frame": [178.67, 534.33, 40, 20]},
+    {"kind": "element", "label": "g plain", "value": "", "enabled": true, "frame": [188.67, 559.33, 40, 20]},
+    {"kind": "element", "label": "h framed", "value": "", "enabled": true, "frame": [166, 604.33, 20, 20]}
+   ]
+  }
+ ]
+}

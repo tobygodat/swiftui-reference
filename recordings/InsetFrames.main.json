@@ -1,0 +1,78 @@
+{
+ "case": "InsetFrames",
+ "scenario": "main",
+ "sourceSha256": "13739fd4ed0c27b8ec7ba9463174b8176a84e456eb49ac340fb4542350ab6484",
+ "stepsSha256": "595c44f5e170885ba541973211e8d0dd36f3016c37289b13c41c5708451f2573",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:06:03Z", "seconds": 23.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52215987710", "commit": "0ae2ae290a342aa207c6c5752d668ff440d386c4", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "element", "label": "a content", "value": "", "enabled": true, "frame": [0, 102.33, 402, 679.67]},
+    {"kind": "element", "label": "a bar", "value": "", "enabled": true, "frame": [0, 790, 402, 50]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "element", "label": "b bar", "value": "", "enabled": true, "frame": [0, 102.33, 402, 40]},
+    {"kind": "element", "label": "b content", "value": "", "enabled": true, "frame": [0, 142.33, 402, 637.67]},
+    {"kind": "element", "label": "b corner", "value": "", "enabled": true, "frame": [322, 790, 80, 50]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "element", "label": "c bar", "value": "", "enabled": true, "frame": [0, 102.33, 402, 44]},
+    {"kind": "element", "label": "c 0", "value": "", "enabled": true, "frame": [0, 154.33, 402, 60]},
+    {"kind": "element", "label": "c 1", "value": "", "enabled": true, "frame": [0, 214.33, 402, 60]},
+    {"kind": "element", "label": "c 2", "value": "", "enabled": true, "frame": [0, 274.33, 402, 60]},
+    {"kind": "element", "label": "c 3", "value": "", "enabled": true, "frame": [0, 334.33, 402, 60]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "element", "label": "d side", "value": "", "enabled": true, "frame": [0, 102.33, 60, 419.67]},
+    {"kind": "element", "label": "d content", "value": "", "enabled": true, "frame": [68, 262.33, 334, 100]},
+    {"kind": "element", "label": "e content", "value": "", "enabled": true, "frame": [101, 542, 200, 100]},
+    {"kind": "element", "label": "e bar", "value": "", "enabled": true, "frame": [0, 650, 402, 30]},
+    {"kind": "element", "label": "f padded", "value": "", "enabled": true, "frame": [20, 700, 362, 60]},
+    {"kind": "element", "label": "g padded", "value": "", "enabled": true, "frame": [10, 790, 382, 40]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [183.33, 124, 35, 20.67]},
+    {"kind": "element", "label": "h bar", "value": "", "enabled": true, "frame": [0, 166.33, 402, 44]},
+    {"kind": "text", "label": "Row", "value": "", "enabled": true, "frame": [16, 253.33, 370, 52]},
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [16, 305.33, 370, 52]},
+    {"kind": "element", "label": "h bottom", "value": "", "enabled": true, "frame": [0, 796, 402, 44]}
+   ]
+  }
+ ]
+}

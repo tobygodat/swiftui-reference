@@ -1,0 +1,72 @@
+{
+ "case": "GridCells",
+ "scenario": "main",
+ "sourceSha256": "1a9fbeb5ef5420a39efcd3d64192599a3b35d99b266dcec30207a0d954758178",
+ "stepsSha256": "34af08da89983ce7f0a986b0fc662b24fe28e8ac9a1bc7721ef0a44fd7b5f0fe",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:05:24Z", "seconds": 17.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52215987710", "commit": "0ae2ae290a342aa207c6c5752d668ff440d386c4", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 303, 35.67, 20.33]},
+    {"kind": "element", "label": "a 1", "value": "", "enabled": true, "frame": [147, 348.33, 40, 20]},
+    {"kind": "element", "label": "a 2", "value": "", "enabled": true, "frame": [215, 343.33, 20, 30]},
+    {"kind": "element", "label": "a 3", "value": "", "enabled": true, "frame": [157, 381.33, 20, 20]},
+    {"kind": "element", "label": "a 4", "value": "", "enabled": true, "frame": [195, 381.33, 60, 20]},
+    {"kind": "element", "label": "b 3", "value": "", "enabled": true, "frame": [290.67, 421.33, 10, 10]},
+    {"kind": "element", "label": "b 1", "value": "", "enabled": true, "frame": [0, 421.33, 40, 20]},
+    {"kind": "element", "label": "b 2", "value": "", "enabled": true, "frame": [165.33, 421.33, 20, 30]},
+    {"kind": "element", "label": "b wide", "value": "", "enabled": true, "frame": [0, 457.33, 402, 10]},
+    {"kind": "element", "label": "b 4", "value": "", "enabled": true, "frame": [0, 473.33, 60, 20]},
+    {"kind": "element", "label": "b 6", "value": "", "enabled": true, "frame": [165.33, 499.33, 20, 40]},
+    {"kind": "element", "label": "b 5", "value": "", "enabled": true, "frame": [0, 519.33, 20, 20]},
+    {"kind": "element", "label": "c 1", "value": "", "enabled": true, "frame": [101, 559.33, 100, 20]},
+    {"kind": "element", "label": "c 2", "value": "", "enabled": true, "frame": [226, 559.33, 50, 20]},
+    {"kind": "element", "label": "c 3", "value": "", "enabled": true, "frame": [136, 579.33, 30, 20]},
+    {"kind": "element", "label": "c 4", "value": "", "enabled": true, "frame": [201, 579.33, 100, 20]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 321.67, 35.67, 20.33]},
+    {"kind": "element", "label": "d wide", "value": "", "enabled": true, "frame": [0, 362, 372, 20]},
+    {"kind": "element", "label": "d 3", "value": "", "enabled": true, "frame": [372, 362, 30, 20]},
+    {"kind": "element", "label": "d 4", "value": "", "enabled": true, "frame": [70.67, 382, 30, 20]},
+    {"kind": "element", "label": "d 5", "value": "", "enabled": true, "frame": [241.67, 382, 60, 20]},
+    {"kind": "element", "label": "d 6", "value": "", "enabled": true, "frame": [382, 382, 10, 20]},
+    {"kind": "text", "label": "Name", "value": "", "enabled": true, "frame": [147.83, 422.13, 45, 20.33]},
+    {"kind": "text", "label": "A longer value", "value": "", "enabled": true, "frame": [247.42, 422.13, 108, 20.33]},
+    {"kind": "text", "label": "Longer name", "value": "", "enabled": true, "frame": [93.17, 459.87, 99.67, 20.33]},
+    {"kind": "text", "label": "Value", "value": "", "enabled": true, "frame": [280.42, 459.87, 42, 20.33]},
+    {"kind": "element", "label": "e 1", "value": "", "enabled": true, "frame": [136, 500.33, 60, 60]},
+    {"kind": "element", "label": "e 2", "value": "", "enabled": true, "frame": [246, 540.33, 20, 20]},
+    {"kind": "element", "label": "e 4", "value": "", "enabled": true, "frame": [196, 560.33, 70, 20]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 350.67, 35.67, 20.33]},
+    {"kind": "element", "label": "f narrow", "value": "", "enabled": true, "frame": [151, 391, 100, 20]},
+    {"kind": "element", "label": "g tall", "value": "", "enabled": true, "frame": [161, 406, 80, 90]},
+    {"kind": "element", "label": "h last", "value": "", "enabled": true, "frame": [-24, 491, 450, 20]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.17, 531, 41.67, 20.33]}
+   ]
+  }
+ ]
+}
