@@ -1,0 +1,22 @@
+{
+  "main": [
+    ["tap", "Count"],
+    ["tap", "Count"],
+    ["tap", "Send"],
+    ["touch", "Tapped"],
+    ["touch", "Twice"],
+    ["touch twice", "Twice"],
+    ["touch", "Both"],
+    ["press", "Both", "1"],
+    ["touch", "Local", "-90 -10"],
+    ["tap", "Clock"],
+    ["tap", "Clock"]
+  ],
+  "focus": [
+    ["tap", "First"],
+    ["tap", "Second"],
+    ["tap", "None"],
+    ["touch", "Two"],
+    ["touch", "One"]
+  ]
+}
