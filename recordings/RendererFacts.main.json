@@ -1,0 +1,173 @@
+{
+ "case": "RendererFacts",
+ "scenario": "main",
+ "sourceSha256": "dcf8a1fecf7c78fe8675e9ce93c26ef2a1d2c5219bb5b415c244393075a89781",
+ "stepsSha256": "176e606f4a681639eefde7e509b67ac236db5205265932f09439f35bbe386328",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T17:15:13Z", "seconds": 57.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52327830100", "commit": "46d39b9d548b0a24709280b5b89953f99015e555", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 360, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 392.33, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 424.67, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 457, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 489.33, 70.33, 20.33]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 521.67, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Twice"],
+   "printed": [
+    "local: body, light",
+    "first 79.00 x 61.00 at 1",
+    "second 79.00 x 61.00 at 1",
+    "local: appears",
+    "local: task"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 360, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 392.33, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 424.67, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 457, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 489.33, 70.33, 20.33]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 521.67, 40.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Keep"],
+   "printed": [
+    "kept: body, light",
+    "kept 79.00 x 61.00 at 1",
+    "kept: appears",
+    "kept: task"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 323.5, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 356, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 388.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 420.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 453, 70.33, 20]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 485, 40.67, 20.33]},
+    {"kind": "element", "label": "Picture", "value": "", "enabled": true, "frame": [161.67, 517.33, 79, 61]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "Picture", "-35 -25"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 323.5, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 356, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 388.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 420.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 453, 70.33, 20]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 485, 40.67, 20.33]},
+    {"kind": "element", "label": "Picture", "value": "", "enabled": true, "frame": [161.67, 517.33, 79, 61]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["ink", "Picture"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 323.5, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 356, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 388.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 420.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 453, 70.33, 20]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 485, 40.67, 20.33]},
+    {"kind": "element", "label": "Picture", "value": "", "enabled": true, "frame": [161.67, 517.33, 79, 61]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Told dark"],
+   "printed": [
+    "told: body, dark",
+    "told: appears",
+    "told: task"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 323.5, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 356, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 388.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 420.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 453, 70.33, 20]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 485, 40.67, 20.33]},
+    {"kind": "element", "label": "Picture", "value": "", "enabled": true, "frame": [161.67, 517.33, 79, 61]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "Picture", "-35 -25"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 323.5, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 356, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 388.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 420.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 453, 70.33, 20]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 485, 40.67, 20.33]},
+    {"kind": "element", "label": "Picture", "value": "", "enabled": true, "frame": [161.67, 517.33, 79, 61]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["ink", "Picture"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 323.5, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 356, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 388.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 420.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 453, 70.33, 20]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 485, 40.67, 20.33]},
+    {"kind": "element", "label": "Picture", "value": "", "enabled": true, "frame": [161.67, 517.33, 79, 61]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Sizes"],
+   "printed": [
+    "proposed at first: unspecified, scale 1.0",
+    "text: 39.00 x 21.00 at 1",
+    "text at scale 3: 39.00 x 21.00 at 1",
+    "color: 10.00 x 10.00 at 1",
+    "color 100 wide: 100.00 x 10.00 at 1",
+    "reader: 10.00 x 10.00 at 1",
+    "reader 100 wide: 100.00 x 10.00 at 1",
+    "stack: 39.00 x 39.00 at 1",
+    "stack 100 wide: 100.00 x 39.00 at 1",
+    "long text 100 wide: 92.00 x 65.00 at 1",
+    "empty: nil",
+    "clear 0 x 0: nil"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "App light", "value": "", "enabled": true, "frame": [166.83, 323.5, 68.33, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 356, 36, 20.33]},
+    {"kind": "button", "label": "Twice", "value": "", "enabled": true, "frame": [179, 388.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [181.67, 420.67, 38.67, 20.33]},
+    {"kind": "button", "label": "Told dark", "value": "", "enabled": true, "frame": [166, 453, 70.33, 20]},
+    {"kind": "button", "label": "Sizes", "value": "", "enabled": true, "frame": [180.67, 485, 40.67, 20.33]},
+    {"kind": "element", "label": "Picture", "value": "", "enabled": true, "frame": [161.67, 517.33, 79, 61]}
+   ]
+  }
+ ]
+}
