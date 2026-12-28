@@ -1,0 +1,365 @@
+{
+ "case": "EditInks",
+ "scenario": "dark",
+ "sourceSha256": "201bd98a9265a176da251a726a10b13bf8c5ccd2f18e042d50ff837e24af6e62",
+ "stepsSha256": "b2d9c39ac424bd0ef22dbd31ad2ca21302b2481b6c8166f2d8b1b0249bbc7672",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T17:27:06Z", "seconds": 58.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52338384902", "commit": "8a13ed23f24bfda5b0b5a67be88ab792c6319112", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Night"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["ink", "Page"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["ink", "Value"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["ink", "Off"],
+   "color": "#8e8e8f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["ink", "Button"],
+   "color": "#0091ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["ink", "Words"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["ink", "Ada"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Edit"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["ink", "Page"],
+   "color": "#8e8e8f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["ink", "Value"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["ink", "Off"],
+   "color": "#8e8e8f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["ink", "Button"],
+   "color": "#0091ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["ink", "Words"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["ink", "Remove, Ada"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Done", "value": "", "enabled": true, "frame": [346, 66, 36, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": false, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Remove, Ada", "value": "", "enabled": false, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["tap", "Done"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["ink", "Page"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["ink", "Value"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["ink", "Off"],
+   "color": "#8e8e8f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["ink", "Button"],
+   "color": "#0091ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["ink", "Words"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["ink", "Ada"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Night", "value": "", "enabled": true, "frame": [20, 66, 66.67, 36]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 66, 54.33, 36]},
+    {"kind": "button", "label": "Page", "value": "", "enabled": true, "frame": [16, 151, 370, 52]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [16, 203, 370, 52]},
+    {"kind": "button", "label": "Off", "value": "", "enabled": false, "frame": [16, 255, 370, 52]},
+    {"kind": "button", "label": "Button", "value": "", "enabled": true, "frame": [16, 307, 370, 52]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [16, 359, 370, 52]},
+    {"kind": "button", "label": "Ada", "value": "", "enabled": true, "frame": [16, 411, 370, 52]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "case": "LabelPicks",
+ "scenario": "rows",
+ "sourceSha256": "2e59b73a1532bdef89887ee2977f5b807e64275c33e57e9d599dc20e1443937d",
+ "stepsSha256": "edafb47d181e2d7f3af25faa287a01a6d60f28a254df485bbfda19a9d6a4b3d1",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:57:14Z", "seconds": 34.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52350014717", "commit": "eccfad26dd8a7faa9d84b81b065e45c37b3e4991", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Theme", "value": "", "enabled": true, "frame": [143.67, 226.33, 115, 34.33]},
+    {"kind": "button", "label": "Rows", "value": "", "enabled": true, "frame": [144, 284.67, 114, 34.33]},
+    {"kind": "button", "label": "Images", "value": "", "enabled": true, "frame": [167, 343, 68, 34.33]},
+    {"kind": "button", "label": "Sunny", "value": "selected", "enabled": true, "frame": [0, 401.33, 134, 32]},
+    {"kind": "button", "label": "Cloudy", "value": "", "enabled": true, "frame": [134, 401.33, 134, 32]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [268, 401.33, 134, 32]},
+    {"kind": "button", "label": "Brightness Higher", "value": "selected", "enabled": true, "frame": [0, 456.33, 80.4, 32]},
+    {"kind": "button", "label": "Bright", "value": "", "enabled": true, "frame": [80.4, 456.33, 80.4, 32]},
+    {"kind": "button", "label": "Red dot", "value": "", "enabled": true, "frame": [160.8, 456.33, 80.4, 32]},
+    {"kind": "button", "label": "Upper", "value": "", "enabled": true, "frame": [241.2, 456.33, 80.4, 32]},
+    {"kind": "button", "label": "Lower", "value": "", "enabled": true, "frame": [321.6, 456.33, 80.4, 32]},
+    {"kind": "text", "label": "Sunny", "value": "", "enabled": true, "frame": [157.33, 558.87, 89.17, 25.33]},
+    {"kind": "text", "label": "Sunny", "value": "", "enabled": true, "frame": [157.33, 558.87, 89.17, 25.33]},
+    {"kind": "text", "label": "Sunny", "value": "", "enabled": true, "frame": [157.33, 558.87, 89.17, 25.33]},
+    {"kind": "text", "label": "Cloudy", "value": "", "enabled": true, "frame": [152.67, 591.27, 98.5, 28.65]},
+    {"kind": "text", "label": "Cloudy", "value": "", "enabled": true, "frame": [152.67, 591.27, 98.5, 28.65]},
+    {"kind": "text", "label": "Clear", "value": "", "enabled": true, "frame": [162.33, 643.75, 79, 44.77]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 655.33, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Theme", "value": "", "enabled": true, "frame": [36, 106, 330, 34.33]},
+    {"kind": "button", "label": "Rows", "value": "", "enabled": true, "frame": [36, 158, 330, 34.33]},
+    {"kind": "button", "label": "Linked", "value": "Sunny", "enabled": false, "frame": [16, 201, 370, 52]},
+    {"kind": "text", "label": "Inline", "value": "", "enabled": true, "frame": [16, 270.67, 370, 40.33]},
+    {"kind": "button", "label": "Sunny", "value": "", "enabled": true, "frame": [16, 311, 370, 52]},
+    {"kind": "button", "label": "Cloudy", "value": "selected", "enabled": true, "frame": [16, 363, 370, 52]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [16, 415, 370, 52]},
+    {"kind": "text", "label": "Inline rows", "value": "", "enabled": true, "frame": [16, 484.33, 370, 40.33]},
+    {"kind": "button", "label": "Bright", "value": "", "enabled": true, "frame": [16, 524.67, 370, 52]},
+    {"kind": "button", "label": "Red dot", "value": "selected", "enabled": true, "frame": [16, 576.67, 370, 52]},
+    {"kind": "button", "label": "Upper, Lower", "value": "", "enabled": true, "frame": [16, 628.67, 370, 72.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 736.33, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Theme", "value": "", "enabled": true, "frame": [143.67, 411.67, 115, 34.33]},
+    {"kind": "element", "label": "Closed picker", "value": "", "enabled": true, "frame": [143.67, 411.67, 115, 34.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 470, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Rows", "value": "", "enabled": true, "frame": [144, 411.67, 114, 34.33]},
+    {"kind": "element", "label": "Closed picker", "value": "", "enabled": true, "frame": [144, 411.67, 114, 34.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 470, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Closed picker"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Bright", "value": "selected", "enabled": true, "frame": [76, 422, 250, 42]},
+    {"kind": "button", "label": "Red dot", "value": "", "enabled": true, "frame": [76, 464, 250, 42]},
+    {"kind": "button", "label": "Upper", "value": "", "enabled": true, "frame": [76, 506, 250, 42]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "Red dot"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Rows, Red dot", "value": "", "enabled": true, "frame": [151, 411.67, 100, 34.33]},
+    {"kind": "element", "label": "Closed picker", "value": "", "enabled": true, "frame": [151, 411.67, 100, 34.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 470, 35.67, 20.33]}
+   ]
+  }
+ ]
+}

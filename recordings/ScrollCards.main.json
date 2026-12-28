@@ -1,0 +1,50 @@
+{
+ "case": "ScrollCards",
+ "scenario": "main",
+ "sourceSha256": "2e704c22f0101b91c0ae352e94017a6c91bc1b7e540b9985aee74d20f0ec9411",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T17:00:31Z", "seconds": 28.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52328466563", "commit": "861e3cdf57c16a36ef062617c2a9e5759152b729", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "A picture", "value": "", "enabled": true, "frame": [75.67, 222, 155.33, 100]},
+    {"kind": "element", "label": "B picture", "value": "", "enabled": true, "frame": [367.33, 222, 155, 100]},
+    {"kind": "element", "label": "C picture", "value": "", "enabled": true, "frame": [659, 222, 155, 100]},
+    {"kind": "text", "label": "A 4", "value": "", "enabled": true, "frame": [15, 301.67, 26, 20.33]},
+    {"kind": "text", "label": "A 30 min", "value": "", "enabled": true, "frame": [223.67, 301.67, 68, 20.33]},
+    {"kind": "text", "label": "B 4", "value": "", "enabled": true, "frame": [306.67, 301.67, 25.67, 20.33]},
+    {"kind": "text", "label": "B 30 min", "value": "", "enabled": true, "frame": [515.33, 301.67, 67.67, 20.33]},
+    {"kind": "text", "label": "C 4", "value": "", "enabled": true, "frame": [598, 301.67, 26.67, 20.33]},
+    {"kind": "text", "label": "C 30 min", "value": "", "enabled": true, "frame": [806.33, 301.67, 68.67, 20.33]},
+    {"kind": "text", "label": "A has a name that is much longer than its picture", "value": "", "enabled": true, "frame": [15, 326.56, 276.67, 14.33]},
+    {"kind": "text", "label": "B has a name that is much longer than its picture", "value": "", "enabled": true, "frame": [306.67, 326.56, 276.33, 14.33]},
+    {"kind": "text", "label": "C has a name that is much longer than its picture", "value": "", "enabled": true, "frame": [598, 326.56, 277, 14.33]},
+    {"kind": "element", "label": "D picture", "value": "", "enabled": true, "frame": [76, 371.33, 155, 100]},
+    {"kind": "element", "label": "E picture", "value": "", "enabled": true, "frame": [367.33, 371.33, 155, 100]},
+    {"kind": "text", "label": "D 4", "value": "", "enabled": true, "frame": [15, 451, 27, 20.33]},
+    {"kind": "text", "label": "D 30 min", "value": "", "enabled": true, "frame": [223, 451, 69, 20.33]},
+    {"kind": "text", "label": "E 4", "value": "", "enabled": true, "frame": [307, 451, 24.67, 20.33]},
+    {"kind": "text", "label": "E 30 min", "value": "", "enabled": true, "frame": [516, 451, 66.67, 20.33]},
+    {"kind": "text", "label": "D has a name that is much longer than its picture", "value": "", "enabled": true, "frame": [15, 475.89, 277, 14.33]},
+    {"kind": "text", "label": "E has a name that is much longer than its picture", "value": "", "enabled": true, "frame": [307, 475.89, 275.67, 14.33]},
+    {"kind": "element", "label": "F picture", "value": "", "enabled": true, "frame": [131, 531.33, 155, 100]},
+    {"kind": "text", "label": "F 4", "value": "", "enabled": true, "frame": [70.83, 611.05, 24.33, 20.33]},
+    {"kind": "text", "label": "F 30 min", "value": "", "enabled": true, "frame": [279.83, 611.05, 66.33, 20.33]},
+    {"kind": "text", "label": "F has a name that is much longer than its picture", "value": "", "enabled": true, "frame": [70.83, 635.95, 275.33, 14.33]},
+    {"kind": "text", "label": "G 4", "value": "", "enabled": true, "frame": [148.67, 670.28, 27.33, 20.33]},
+    {"kind": "text", "label": "G 30 min", "value": "", "enabled": true, "frame": [184, 670.28, 69.33, 20.33]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+  "links": [
+    ["tap", "Show links"],
+    ["tap", "Edit"],
+    ["touch", "Remove, Ada"],
+    ["touch", "Fixed"],
+    ["touch", "Button"],
+    ["tap", "Done"],
+    ["touch", "Ada"]
+  ],
+  "values": [
+    ["tap", "Show values"],
+    ["tap", "Edit"],
+    ["touch", "Remove, Ada"],
+    ["touch", "Fixed"],
+    ["touch", "Button"],
+    ["tap", "Done"],
+    ["touch", "Ada"]
+  ]
+}
