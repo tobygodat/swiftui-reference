@@ -1,0 +1,13 @@
+{
+  "main": [
+    ["tap", "Value"],
+    ["tap", "Animated"],
+    ["tap", "Model"],
+    ["tap", "Other"],
+    ["tap", "Same"],
+    ["tap", "New id"],
+    ["tap", "Sheet"],
+    ["tap", "In sheet"],
+    ["tap", "Close"]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "main": [
+    ["color", "Page 0", "-60 60"],
+    ["tap", "Next"],
+    ["color", "Page 1", "-80 200"],
+    ["tap", "Next"],
+    ["color", "Page 2", "-60 80"],
+    ["tap", "Next"],
+    ["color", "Page 3", "-50 180"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["color", "Page 5", "70 100"]
+  ]
+}
