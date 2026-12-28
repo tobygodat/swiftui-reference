@@ -1,0 +1,197 @@
+{
+ "case": "NestedSheets",
+ "scenario": "half",
+ "sourceSha256": "0b512a9afec8e9991930f223d9e9526e4f489ff026efa6ab878d43d20ba941ef",
+ "stepsSha256": "90e7d01401758b8783152925894f6bd7b49b7b05e2493d5986113e6b84b80fe0",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T07:17:02Z", "seconds": 65.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52242712196", "commit": "80a4cd2567f3fc82260490658f44e055d884abe0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 429.67, 36, 20.33]},
+    {"kind": "button", "label": "Open first", "value": "", "enabled": true, "frame": [163.33, 452, 75.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Open first"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "First", "value": "", "enabled": true, "frame": [184.33, 418.5, 33.33, 20.33]},
+    {"kind": "button", "label": "Open second", "value": "", "enabled": true, "frame": [150, 441, 102, 20.33]},
+    {"kind": "button", "label": "Open half", "value": "", "enabled": true, "frame": [164, 463.33, 74, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Open half"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "screen", "200 8"],
+   "color": "#2966a3",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "screen", "200 40"],
+   "color": "#2966a3",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "screen", "200 50"],
+   "color": "#2966a3",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "screen", "200 54"],
+   "color": "#2966a3",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["color", "screen", "200 58"],
+   "color": "#2966a3",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "screen", "200 60"],
+   "color": "#2966a3",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "screen", "200 64"],
+   "color": "#e0872d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "screen", "200 68"],
+   "color": "#e0872d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "screen", "200 72"],
+   "color": "#e0872d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["color", "screen", "200 80"],
+   "color": "#e0872d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["color", "screen", "4 40"],
+   "color": "#2966a3",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["color", "screen", "4 200"],
+   "color": "#e0872d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["color", "screen", "12 200"],
+   "color": "#e0872d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["color", "screen", "20 200"],
+   "color": "#e0872d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["color", "screen", "200 200"],
+   "color": "#e0872d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["color", "screen", "4 866"],
+   "color": "#dd852c",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["color", "screen", "200 866"],
+   "color": "#b3651f",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [173.15, 617.15, 55.69, 19.52]}
+   ]
+  }
+ ]
+}

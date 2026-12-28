@@ -1,0 +1,39 @@
+{
+ "case": "ImageLoads",
+ "scenario": "main",
+ "sourceSha256": "25d16f64630c67a054b8b6a14386341902def530244848583fd98337faae99f8",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T07:11:51Z", "seconds": 125.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52242712196", "commit": "80a4cd2567f3fc82260490658f44e055d884abe0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "a plain", "value": "", "enabled": true, "frame": [171, 239, 60, 30]},
+    {"kind": "element", "label": "b scale 2", "value": "", "enabled": true, "frame": [186, 281, 30, 15]},
+    {"kind": "element", "label": "c resizable", "value": "", "enabled": true, "frame": [151, 308, 100, 40]},
+    {"kind": "element", "label": "d fit", "value": "", "enabled": true, "frame": [151, 360, 100, 100]},
+    {"kind": "element", "label": "e missing", "value": "", "enabled": true, "frame": [176, 472, 50, 20]},
+    {"kind": "text", "label": "still waiting", "value": "", "enabled": true, "frame": [158.83, 503.83, 84.33, 20.33]},
+    {"kind": "element", "label": "f missing placeholder", "value": "", "enabled": true, "frame": [159, 504, 84.33, 20]},
+    {"kind": "text", "label": "no address", "value": "", "enabled": true, "frame": [158.83, 536.17, 84.33, 20.33]},
+    {"kind": "element", "label": "g nil", "value": "", "enabled": true, "frame": [159, 536.33, 84.33, 20.33]},
+    {"kind": "text", "label": "success", "value": "", "enabled": true, "frame": [135.83, 573.33, 62.33, 20.33]},
+    {"kind": "element", "label": "h phase", "value": "", "enabled": true, "frame": [136, 568.67, 130.33, 30]},
+    {"kind": "text", "label": "empty", "value": "", "enabled": true, "frame": [176.83, 610.5, 48.33, 20.33]},
+    {"kind": "element", "label": "i phase missing", "value": "", "enabled": true, "frame": [177, 610.67, 48.33, 20.33]},
+    {"kind": "text", "label": "empty", "value": "", "enabled": true, "frame": [176.83, 642.83, 48.33, 20.33]},
+    {"kind": "element", "label": "j phase nil", "value": "", "enabled": true, "frame": [177, 643, 48.33, 20.33]}
+   ]
+  }
+ ]
+}

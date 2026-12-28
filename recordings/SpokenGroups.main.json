@@ -1,0 +1,65 @@
+{
+ "case": "SpokenGroups",
+ "scenario": "main",
+ "sourceSha256": "10bef0a3a21ac7e521b4756a6472658b1e17d8b39d8120b5165fb43caa4c01b6",
+ "stepsSha256": "6e7735d907c5ab6c6ca700bd895be4576640c51465f96134c57c98b25dbb80aa",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T07:19:46Z", "seconds": 20.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52242712196", "commit": "80a4cd2567f3fc82260490658f44e055d884abe0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log none", "value": "", "enabled": true, "frame": [165.67, 176.17, 70.67, 20.33]},
+    {"kind": "text", "label": "one, two", "value": "", "enabled": true, "frame": [168.67, 210.5, 64.67, 20.33]},
+    {"kind": "element", "label": "ignored pair", "value": "", "enabled": true, "frame": [161.67, 244.83, 78.67, 20.33]},
+    {"kind": "text", "label": "five", "value": "", "enabled": true, "frame": [172.83, 279.17, 27.33, 20.33]},
+    {"kind": "text", "label": "six", "value": "", "enabled": true, "frame": [208.17, 279.17, 21, 20.33]},
+    {"kind": "button", "label": "seven, press", "value": "", "enabled": true, "frame": [153.5, 313.5, 95.17, 20.5], "actions": ["press"]},
+    {"kind": "text", "label": "label only", "value": "", "enabled": true, "frame": [161.67, 347.83, 38.33, 20.33]},
+    {"kind": "text", "label": "label only", "value": "", "enabled": true, "frame": [208, 347.83, 32.33, 20.33]},
+    {"kind": "text", "label": "valued", "value": "40 percent", "enabled": true, "frame": [175.83, 416.5, 50.33, 20.33]},
+    {"kind": "text", "label": "heading", "value": "", "enabled": true, "frame": [170.5, 450.83, 61, 20.33]},
+    {"kind": "button", "label": "buttonlike", "value": "", "enabled": true, "frame": [163.33, 485.17, 75.33, 20.33]},
+    {"kind": "element", "label": "not a button", "value": "", "enabled": true, "frame": [154.67, 519.33, 92.67, 20.33]},
+    {"kind": "button", "label": "acting", "value": "", "enabled": true, "frame": [177.33, 553.83, 47.33, 20.33], "actions": ["Star"]},
+    {"kind": "text", "label": "hinted", "value": "", "enabled": true, "frame": [177, 588.17, 48, 20.33]},
+    {"kind": "text", "label": "adjusts", "value": "", "enabled": true, "frame": [173.67, 622.5, 54.67, 20.33]},
+    {"kind": "image", "label": "rating", "value": "", "enabled": true, "frame": [191.67, 658.33, 18.67, 18]},
+    {"kind": "text", "label": "first", "value": "", "enabled": true, "frame": [186.17, 705.5, 29.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["action", "acting", "Star"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log starred", "value": "", "enabled": true, "frame": [157.33, 176.17, 87.33, 20.33]},
+    {"kind": "text", "label": "one, two", "value": "", "enabled": true, "frame": [168.67, 210.5, 64.67, 20.33]},
+    {"kind": "element", "label": "ignored pair", "value": "", "enabled": true, "frame": [161.67, 244.83, 78.67, 20.33]},
+    {"kind": "text", "label": "five", "value": "", "enabled": true, "frame": [172.83, 279.17, 27.33, 20.33]},
+    {"kind": "text", "label": "six", "value": "", "enabled": true, "frame": [208.17, 279.17, 21, 20.33]},
+    {"kind": "button", "label": "seven, press", "value": "", "enabled": true, "frame": [153.5, 313.5, 95.17, 20.5], "actions": ["press"]},
+    {"kind": "text", "label": "label only", "value": "", "enabled": true, "frame": [161.67, 347.83, 38.33, 20.33]},
+    {"kind": "text", "label": "label only", "value": "", "enabled": true, "frame": [208, 347.83, 32.33, 20.33]},
+    {"kind": "text", "label": "valued", "value": "40 percent", "enabled": true, "frame": [175.83, 416.5, 50.33, 20.33]},
+    {"kind": "text", "label": "heading", "value": "", "enabled": true, "frame": [170.5, 450.83, 61, 20.33]},
+    {"kind": "button", "label": "buttonlike", "value": "", "enabled": true, "frame": [163.33, 485.17, 75.33, 20.33]},
+    {"kind": "element", "label": "not a button", "value": "", "enabled": true, "frame": [154.67, 519.33, 92.67, 20.33]},
+    {"kind": "button", "label": "acting", "value": "", "enabled": true, "frame": [177.33, 553.83, 47.33, 20.33], "actions": ["Star"]},
+    {"kind": "text", "label": "hinted", "value": "", "enabled": true, "frame": [177, 588.17, 48, 20.33]},
+    {"kind": "text", "label": "adjusts", "value": "", "enabled": true, "frame": [173.67, 622.5, 54.67, 20.33]},
+    {"kind": "image", "label": "rating", "value": "", "enabled": true, "frame": [191.67, 658.33, 18.67, 18]},
+    {"kind": "text", "label": "first", "value": "", "enabled": true, "frame": [186.17, 705.5, 29.67, 20.33]}
+   ]
+  }
+ ]
+}
