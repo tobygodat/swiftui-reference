@@ -1,0 +1,32 @@
+{
+ "case": "SwiftDataLet",
+ "scenario": "main",
+ "sourceSha256": "86f67c67f35bf87b6bd1226b8e9f89ce8d89339d3a923163ca070988781945da",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 5,
+ "swift6Errors": ["cannot expand accessor macro on variable declared with 'let'"],
+ "window": null,
+ "scale": null,
+ "volatile": {"recordedAt": "2026-12-28T14:18:25Z", "seconds": 142.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52294640583", "commit": "ee1d55213ddf24bdf60ec855d4c5d748b7401afc", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "Card: [\"hint true false\", \"number false true\", \"shade false false\", \"stars false false\", \"title false false\"]",
+    "before saving [\"1 one h dark 0\", \"2 two nil light 4\"]",
+    "same context [\"1 one h dark 0\", \"2 two nil light 4\"]",
+    "another context [\"1 one h dark 0\", \"2 two nil light 4\"]",
+    "number above 1 [\"two\"]",
+    "title two [2]",
+    "same number again [\"1 one again nil light 0\", \"2 two nil light 4\"]",
+    "opened again [\"1 one again nil light 0\", \"2 two nil light 4\"]"
+   ],
+   "nodes": []
+  }
+ ]
+}
