@@ -1,0 +1,14 @@
+{
+  "start1": [
+    ["tap", "Start"],
+    ["expect", "Count 1"],
+    ["expect", "Count 1"],
+    ["tap", "Start"]
+  ],
+  "start2": [
+    ["tap", "Start"],
+    ["expect", "Count 1"],
+    ["expect", "Count 1"],
+    ["tap", "Start"]
+  ]
+}
