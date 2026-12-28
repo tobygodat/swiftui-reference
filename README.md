@@ -43,7 +43,7 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 
 | Step | What it does |
 | --- | --- |
-| `["tap", "Add"]` | Presses the button or link, or switches the toggle, with that label |
+| `["tap", "Add"]` | Presses the button or link, or switches the toggle, with that label. With several of them, `["tap", "Add", "2"]` presses the second from the top |
 | `["touch", "Card"]` | Touches the middle of the element with that label with a real finger, sent by a UI test |
 | `["touch", "Card", "100 0"]` | Touches the point that many points right of and below its middle |
 | `["touch twice", "Card"]` | Touches it twice quickly |

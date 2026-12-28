@@ -1,0 +1,15 @@
+{
+  "main": [
+    ["tap", "More"],
+    ["tap", "None"],
+    ["tap", "News"]
+  ],
+  "colors": [
+    ["color", "Mail", "14 -20"],
+    ["color", "Mail", "18 -20"],
+    ["color", "Mail", "22 -20"],
+    ["color", "Mail", "18 -16"],
+    ["color", "Mail", "18 -12"],
+    ["color", "Mail", "26 -16"]
+  ]
+}

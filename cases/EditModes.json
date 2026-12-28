@@ -1,0 +1,23 @@
+{
+  "toolbar": [
+    ["tap", "Edit", "1"],
+    ["tap", "name Bo"],
+    ["tap", "Done"],
+    ["tap", "name Ada"]
+  ],
+  "delete": [
+    ["tap", "Edit", "1"],
+    ["tap", "Remove, name Bo"],
+    ["tap", "Delete"]
+  ],
+  "push": [
+    ["tap", "Push"]
+  ],
+  "sheet": [
+    ["tap", "Sheet"]
+  ],
+  "own": [
+    ["tap", "Set"],
+    ["tap", "Set"]
+  ]
+}
