@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent
 RUNTIME = os.environ.get("RUNTIME", "27.2")
 DEVICE = "iPhone-17-Pro"
 SDK = "iphonesimulator"
-FINGER = {"touch", "touch twice", "press", "drag"}
+FINGER = {"touch", "touch twice", "press", "drag", "pull"}
 MODULES = Path(tempfile.gettempdir()) / "swiftui-reference-modules"
 
 

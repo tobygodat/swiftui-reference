@@ -397,7 +397,7 @@ struct Node: Equatable {
     }
 
     /// Steps for a real finger, and how many numbers each takes.
-    let fingerWords = ["touch": [0, 2], "touch twice": [0], "press": [1], "drag": [2, 3]]
+    let fingerWords = ["touch": [0, 2], "touch twice": [0], "press": [1], "drag": [2, 3], "pull": [3]]
 
     /// Asks the UI test in `finger` to touch the element, and waits until it has.
     func touch(_ command: [String]) async -> String? {
