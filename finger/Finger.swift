@@ -6,8 +6,6 @@ final class Finger: XCTestCase {
         let folder = URL(fileURLWithPath: ProcessInfo.processInfo.environment["FINGER"]!)
         let touch = folder.appendingPathComponent("touch")
         let screen = XCUIApplication(bundleIdentifier: "com.apple.springboard").coordinate(withNormalizedOffset: .zero)
-        // The first touch of a test sometimes reaches no app, so it goes to the empty top of the home screen.
-        screen.withOffset(CGVector(dx: 200, dy: 1)).tap()
         try Data().write(to: folder.appendingPathComponent("ready"))
         while true {
             if let text = try? String(contentsOf: touch, encoding: .utf8) {
