@@ -1,0 +1,39 @@
+{
+ "case": "SystemControllers",
+ "scenario": "safari",
+ "sourceSha256": "057a0a2a677d3ab0fbde68f9499b33f5259c42aac52423a5f8f7370378b39f80",
+ "stepsSha256": "b13c3fdcf92a04aab1953f143b41e1b579baa70e2d96aadb7ce085b3f3fa3bea",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:33:52Z", "seconds": 17.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199368414", "commit": "136ac04b5da8812134391143b4987505cc6d505a", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Share", "value": "", "enabled": true, "frame": [179, 418.67, 44, 20.33]},
+    {"kind": "button", "label": "Safari", "value": "", "enabled": true, "frame": [179.33, 441, 43.67, 20.33]},
+    {"kind": "text", "label": "share off", "value": "", "enabled": true, "frame": [167.17, 463.17, 67.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Safari"],
+   "printed": [
+    "update safari"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Share", "value": "", "enabled": true, "frame": [179, 418.67, 44, 20.33]},
+    {"kind": "button", "label": "Safari", "value": "", "enabled": true, "frame": [179.33, 441, 43.67, 20.33]},
+    {"kind": "text", "label": "share off", "value": "", "enabled": true, "frame": [167.17, 463.17, 67.67, 20.33]}
+   ]
+  }
+ ]
+}
