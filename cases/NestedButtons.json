@@ -3,36 +3,74 @@
     ["tap", "Next"]
   ],
   "buttons": [
-    ["touch", "in d"],
-    ["touch", "Button d"],
-    ["touch", "tapped e"],
-    ["touch", "Button e"],
-    ["touch", "switch f"],
-    ["touch", "Button f"]
+    ["touch", "Button d", "185 0"],
+    ["touch", "Button d", "0 0"],
+    ["touch", "Button d", "-180 0"],
+    ["touch", "Button e, tapped e", "185 0"],
+    ["touch", "Button e, tapped e", "0 0"],
+    ["touch", "Button e, tapped e", "-180 0"],
+    ["touch", "Button f", "170 0"],
+    ["touch", "Button f", "0 0"],
+    ["touch", "Button f", "-180 0"]
   ],
-  "inner": [
-    ["touch", "in a"],
-    ["touch", "in b"],
-    ["touch", "in c"]
+  "in-a": [
+    ["touch", "Link a", "185 0"]
   ],
-  "linka": [
-    ["touch", "Link a"]
+  "gap-a": [
+    ["touch", "Link a", "0 0"]
   ],
-  "linkb": [
-    ["touch", "Link b"]
+  "text-a": [
+    ["touch", "Link a", "-180 0"]
   ],
-  "list": [
+  "in-b": [
+    ["touch", "Link b", "185 0"]
+  ],
+  "gap-b": [
+    ["touch", "Link b", "0 0"]
+  ],
+  "text-b": [
+    ["touch", "Link b", "-180 0"]
+  ],
+  "in-c": [
+    ["touch", "Link c", "185 0"]
+  ],
+  "gap-c": [
+    ["touch", "Link c", "0 0"]
+  ],
+  "text-c": [
+    ["touch", "Link c", "-180 0"]
+  ],
+  "in-g": [
     ["tap", "Next"],
-    ["touch", "in g"],
-    ["touch", "in h"],
-    ["touch", "in i"],
-    ["touch", "in j"],
-    ["touch", "in k"]
+    ["touch", "Link g", "131 0"]
   ],
-  "listouter": [
+  "gap-g": [
     ["tap", "Next"],
-    ["touch", "Button j"],
-    ["touch", "Button k"],
-    ["touch", "Link g"]
+    ["touch", "Link g", "0 0"]
+  ],
+  "in-h": [
+    ["tap", "Next"],
+    ["touch", "Link h", "131 0"]
+  ],
+  "gap-h": [
+    ["tap", "Next"],
+    ["touch", "Link h", "0 0"]
+  ],
+  "in-i": [
+    ["tap", "Next"],
+    ["touch", "Link i", "131 0"]
+  ],
+  "gap-i": [
+    ["tap", "Next"],
+    ["touch", "Link i", "0 0"]
+  ],
+  "rows": [
+    ["tap", "Next"],
+    ["touch", "Button j", "155 0"],
+    ["touch", "Button j", "0 0"],
+    ["touch", "Button j", "-155 0"],
+    ["touch", "Button k", "155 0"],
+    ["touch", "Button k", "0 0"],
+    ["touch", "Button k", "-155 0"]
   ]
 }
