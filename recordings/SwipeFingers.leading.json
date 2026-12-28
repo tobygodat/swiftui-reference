@@ -1,0 +1,72 @@
+{
+ "case": "SwipeFingers",
+ "scenario": "leading",
+ "sourceSha256": "44878cd8d294e00b2ca0f4c5b8e43c2aa30615a8db65c810f68d92e7abaf69ea",
+ "stepsSha256": "adc22a073cc9189d405e5641ab5085808ba4a82c1c11da89687d075052095bf5",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T07:33:02Z", "seconds": 20.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52240928660", "commit": "a2d6e1ce634858b382a070e6d027471fe15ffa90", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log none", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "text", "label": "Names", "value": "", "enabled": true, "frame": [16, 166.67, 370, 40.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 207, 370, 52]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 259, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 311, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 363, 370, 52]},
+    {"kind": "text", "label": "Actions", "value": "", "enabled": true, "frame": [16, 432.33, 370, 40.33]},
+    {"kind": "text", "label": "full", "value": "", "enabled": true, "frame": [16, 472.67, 370, 52], "actions": ["Flag", "Trash"]},
+    {"kind": "text", "label": "partial", "value": "", "enabled": true, "frame": [16, 524.67, 370, 52], "actions": ["Hide"]},
+    {"kind": "text", "label": "leading", "value": "", "enabled": true, "frame": [16, 576.67, 370, 52], "actions": ["Pin"]},
+    {"kind": "button", "label": "tappable", "value": "", "enabled": true, "frame": [16, 628.67, 370, 52], "actions": ["Info"]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["drag", "leading", "100 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log none", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "text", "label": "Names", "value": "", "enabled": true, "frame": [16, 166.67, 370, 40.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 207, 370, 52]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 259, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 311, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 363, 370, 52]},
+    {"kind": "text", "label": "Actions", "value": "", "enabled": true, "frame": [16, 432.33, 370, 40.33]},
+    {"kind": "text", "label": "full", "value": "", "enabled": true, "frame": [16, 472.67, 370, 52], "actions": ["Flag", "Trash"]},
+    {"kind": "text", "label": "partial", "value": "", "enabled": true, "frame": [16, 524.67, 370, 52], "actions": ["Hide"]},
+    {"kind": "button", "label": "Pin", "value": "", "enabled": true, "frame": [26, 580.67, 67, 44]},
+    {"kind": "text", "label": "leading", "value": "", "enabled": true, "frame": [103.33, 576.67, 370, 52], "actions": ["Pin"]},
+    {"kind": "button", "label": "tappable", "value": "", "enabled": true, "frame": [16, 628.67, 370, 52], "actions": ["Info"]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Pin"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Log pin", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "text", "label": "Names", "value": "", "enabled": true, "frame": [16, 166.67, 370, 40.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [16, 207, 370, 52]},
+    {"kind": "text", "label": "Bo", "value": "", "enabled": true, "frame": [16, 259, 370, 52]},
+    {"kind": "text", "label": "Cy", "value": "", "enabled": true, "frame": [16, 311, 370, 52]},
+    {"kind": "text", "label": "Di", "value": "", "enabled": true, "frame": [16, 363, 370, 52]},
+    {"kind": "text", "label": "Actions", "value": "", "enabled": true, "frame": [16, 432.33, 370, 40.33]},
+    {"kind": "text", "label": "full", "value": "", "enabled": true, "frame": [16, 472.67, 370, 52], "actions": ["Flag", "Trash"]},
+    {"kind": "text", "label": "partial", "value": "", "enabled": true, "frame": [16, 524.67, 370, 52], "actions": ["Hide"]},
+    {"kind": "text", "label": "leading", "value": "", "enabled": true, "frame": [16, 576.67, 370, 52], "actions": ["Pin"]},
+    {"kind": "button", "label": "tappable", "value": "", "enabled": true, "frame": [16, 628.67, 370, 52], "actions": ["Info"]}
+   ]
+  }
+ ]
+}
