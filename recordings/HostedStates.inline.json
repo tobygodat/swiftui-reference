@@ -1,0 +1,50 @@
+{
+ "case": "HostedStates",
+ "scenario": "inline",
+ "sourceSha256": "195c623b66a693c237e240cb9e38686ff6df2131fcef1d5a75a2681d8fcc2cdb",
+ "stepsSha256": "727871010a354de1ea3b29112897589a02772765ac39def17dfcf60fe4f275fe",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:04:05Z", "seconds": 34.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 429.67, 44.33, 20.33]},
+    {"kind": "button", "label": "Inline", "value": "", "enabled": true, "frame": [181, 452, 40.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Inline"],
+   "printed": [
+    "inline will appear presented false dismissed false out false presenting false parent presented false dismissed false",
+    "inline did appear presented false dismissed false out false presenting false parent presented false dismissed false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 399.33, 44.33, 20.33]},
+    {"kind": "button", "label": "Inline", "value": "", "enabled": true, "frame": [181, 421.67, 40.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Inline"],
+   "printed": [
+    "inline will disappear presented false dismissed false out true presenting false parent presented false dismissed false",
+    "inline did disappear presented false dismissed false out true presenting false no parent"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 429.67, 44.33, 20.33]},
+    {"kind": "button", "label": "Inline", "value": "", "enabled": true, "frame": [181, 452, 40.33, 20.33]}
+   ]
+  }
+ ]
+}

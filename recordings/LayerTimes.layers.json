@@ -1,0 +1,151 @@
+{
+ "case": "LayerTimes",
+ "scenario": "layers",
+ "sourceSha256": "4910d61c940efaf4eb7f9d10dbb0e3253acd8f02071f04cfaf61f7c1f6054bc3",
+ "stepsSha256": "4142e920d1c4fda2bd992160f2ca7c4f70ecd7f84dcccc50856862e301d5adc9",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:04:32Z", "seconds": 26.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ended none", "value": "", "enabled": true, "frame": [155.5, 337.35, 91, 20.33]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [171, 359.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Own layer", "value": "", "enabled": true, "frame": [163.33, 382, 75.67, 20.33]},
+    {"kind": "button", "label": "Sublayer", "value": "", "enabled": true, "frame": [168, 404.33, 66.33, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 426.67, 55, 20.33]},
+    {"kind": "button", "label": "Links", "value": "", "enabled": true, "frame": [181.33, 449, 39.67, 20.33]},
+    {"kind": "button", "label": "Thirty", "value": "", "enabled": true, "frame": [178.67, 471.33, 44.67, 20.33]},
+    {"kind": "button", "label": "Range", "value": "", "enabled": true, "frame": [177, 493.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Nothing"],
+   "printed": [
+    "nothing committed",
+    "nothing completes at once"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Ended nothing", "value": "", "enabled": true, "frame": [145.67, 337.35, 110.67, 20.33]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [171, 359.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Own layer", "value": "", "enabled": true, "frame": [163.33, 382, 75.67, 20.33]},
+    {"kind": "button", "label": "Sublayer", "value": "", "enabled": true, "frame": [168, 404.33, 66.33, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 426.67, 55, 20.33]},
+    {"kind": "button", "label": "Links", "value": "", "enabled": true, "frame": [181.33, 449, 39.67, 20.33]},
+    {"kind": "button", "label": "Thirty", "value": "", "enabled": true, "frame": [178.67, 471.33, 44.67, 20.33]},
+    {"kind": "button", "label": "Range", "value": "", "enabled": true, "frame": [177, 493.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["eventually", "Ended nothing", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ended nothing", "value": "", "enabled": true, "frame": [145.67, 337.35, 110.67, 20.33]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [171, 359.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Own layer", "value": "", "enabled": true, "frame": [163.33, 382, 75.67, 20.33]},
+    {"kind": "button", "label": "Sublayer", "value": "", "enabled": true, "frame": [168, 404.33, 66.33, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 426.67, 55, 20.33]},
+    {"kind": "button", "label": "Links", "value": "", "enabled": true, "frame": [181.33, 449, 39.67, 20.33]},
+    {"kind": "button", "label": "Thirty", "value": "", "enabled": true, "frame": [178.67, 471.33, 44.67, 20.33]},
+    {"kind": "button", "label": "Range", "value": "", "enabled": true, "frame": [177, 493.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Own layer"],
+   "printed": [
+    "own layer committed",
+    "own layer completes at once"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Ended own layer", "value": "", "enabled": true, "frame": [138.5, 337.35, 125, 20.33]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [171, 359.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Own layer", "value": "", "enabled": true, "frame": [163.33, 382, 75.67, 20.33]},
+    {"kind": "button", "label": "Sublayer", "value": "", "enabled": true, "frame": [168, 404.33, 66.33, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 426.67, 55, 20.33]},
+    {"kind": "button", "label": "Links", "value": "", "enabled": true, "frame": [181.33, 449, 39.67, 20.33]},
+    {"kind": "button", "label": "Thirty", "value": "", "enabled": true, "frame": [178.67, 471.33, 44.67, 20.33]},
+    {"kind": "button", "label": "Range", "value": "", "enabled": true, "frame": [177, 493.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["eventually", "Ended own layer", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ended own layer", "value": "", "enabled": true, "frame": [138.5, 337.35, 125, 20.33]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [171, 359.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Own layer", "value": "", "enabled": true, "frame": [163.33, 382, 75.67, 20.33]},
+    {"kind": "button", "label": "Sublayer", "value": "", "enabled": true, "frame": [168, 404.33, 66.33, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 426.67, 55, 20.33]},
+    {"kind": "button", "label": "Links", "value": "", "enabled": true, "frame": [181.33, 449, 39.67, 20.33]},
+    {"kind": "button", "label": "Thirty", "value": "", "enabled": true, "frame": [178.67, 471.33, 44.67, 20.33]},
+    {"kind": "button", "label": "Range", "value": "", "enabled": true, "frame": [177, 493.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Sublayer"],
+   "printed": [
+    "sublayer committed",
+    "sublayer completes after the animation"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Ended sublayer", "value": "", "enabled": true, "frame": [142.33, 337.35, 117.33, 20.33]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [171, 359.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Own layer", "value": "", "enabled": true, "frame": [163.33, 382, 75.67, 20.33]},
+    {"kind": "button", "label": "Sublayer", "value": "", "enabled": true, "frame": [168, 404.33, 66.33, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 426.67, 55, 20.33]},
+    {"kind": "button", "label": "Links", "value": "", "enabled": true, "frame": [181.33, 449, 39.67, 20.33]},
+    {"kind": "button", "label": "Thirty", "value": "", "enabled": true, "frame": [178.67, 471.33, 44.67, 20.33]},
+    {"kind": "button", "label": "Range", "value": "", "enabled": true, "frame": [177, 493.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["eventually", "Ended sublayer", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Ended sublayer", "value": "", "enabled": true, "frame": [142.33, 337.35, 117.33, 20.33]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [171, 359.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Own layer", "value": "", "enabled": true, "frame": [163.33, 382, 75.67, 20.33]},
+    {"kind": "button", "label": "Sublayer", "value": "", "enabled": true, "frame": [168, 404.33, 66.33, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 426.67, 55, 20.33]},
+    {"kind": "button", "label": "Links", "value": "", "enabled": true, "frame": [181.33, 449, 39.67, 20.33]},
+    {"kind": "button", "label": "Thirty", "value": "", "enabled": true, "frame": [178.67, 471.33, 44.67, 20.33]},
+    {"kind": "button", "label": "Range", "value": "", "enabled": true, "frame": [177, 493.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Nested"],
+   "printed": [
+    "inner 3.0 true",
+    "inner set 1.0 false",
+    "outer 3.0 true",
+    "outside 0.25 false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Ended sublayer", "value": "", "enabled": true, "frame": [142.33, 337.35, 117.33, 20.33]},
+    {"kind": "button", "label": "Nothing", "value": "", "enabled": true, "frame": [171, 359.67, 60.33, 20.33]},
+    {"kind": "button", "label": "Own layer", "value": "", "enabled": true, "frame": [163.33, 382, 75.67, 20.33]},
+    {"kind": "button", "label": "Sublayer", "value": "", "enabled": true, "frame": [168, 404.33, 66.33, 20.33]},
+    {"kind": "button", "label": "Nested", "value": "", "enabled": true, "frame": [173.67, 426.67, 55, 20.33]},
+    {"kind": "button", "label": "Links", "value": "", "enabled": true, "frame": [181.33, 449, 39.67, 20.33]},
+    {"kind": "button", "label": "Thirty", "value": "", "enabled": true, "frame": [178.67, 471.33, 44.67, 20.33]},
+    {"kind": "button", "label": "Range", "value": "", "enabled": true, "frame": [177, 493.67, 48.33, 20.33]}
+   ]
+  }
+ ]
+}

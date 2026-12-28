@@ -1,0 +1,54 @@
+{
+ "case": "DismissStates",
+ "scenario": "sheet",
+ "sourceSha256": "4ca3360f39140394f4109d86fda593a92a43e698ef27ff8e1b7c262234110748",
+ "stepsSha256": "c162425134bffff1d18fc61ea723a88ce87204b2abda6c304671974c28c8512d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:14:07Z", "seconds": 17.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Present", "value": "", "enabled": true, "frame": [171.67, 418.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 441, 45, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 463.33, 38, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Present"],
+   "printed": [
+    "sheet will appear presented true dismissed false in false out false coordinator true",
+    "sheet did appear presented true dismissed false in false out false coordinator true",
+    "presented"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Leave sheet", "value": "", "enabled": true, "frame": [100, 262, 200, 40]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Leave sheet"],
+   "printed": [
+    "sheet will disappear presented false dismissed true in false out false coordinator true",
+    "sheet did disappear presented false dismissed true in false out false coordinator false",
+    "dismissed",
+    "sheet transition ends, cancelled false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Present", "value": "", "enabled": true, "frame": [171.67, 418.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 441, 45, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 463.33, 38, 20.33]}
+   ]
+  }
+ ]
+}

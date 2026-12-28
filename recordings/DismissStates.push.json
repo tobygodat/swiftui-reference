@@ -1,0 +1,58 @@
+{
+ "case": "DismissStates",
+ "scenario": "push",
+ "sourceSha256": "4ca3360f39140394f4109d86fda593a92a43e698ef27ff8e1b7c262234110748",
+ "stepsSha256": "c162425134bffff1d18fc61ea723a88ce87204b2abda6c304671974c28c8512d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:14:43Z", "seconds": 20.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Present", "value": "", "enabled": true, "frame": [171.67, 418.67, 58.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 441, 45, 20.33]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [182, 463.33, 38, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Push"],
+   "printed": [
+    "root will appear presented false dismissed false in true out false coordinator true",
+    "root did appear presented false dismissed false in true out false coordinator true",
+    "root will disappear presented false dismissed false in false out false coordinator true",
+    "pushed will appear presented false dismissed false in true out false coordinator true",
+    "root did disappear presented false dismissed false in false out false coordinator true",
+    "pushed did appear presented false dismissed false in true out false coordinator true",
+    "root transition ends, cancelled false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Back", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "button", "label": "Leave pushed", "value": "", "enabled": true, "frame": [100, 200, 200, 40]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Leave pushed"],
+   "printed": [
+    "pushed will disappear presented false dismissed false in false out true coordinator true",
+    "root will appear presented false dismissed false in false out false coordinator true",
+    "pushed did disappear presented false dismissed false in false out true coordinator false",
+    "root did appear presented false dismissed false in false out false coordinator true",
+    "pushed transition ends, cancelled false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Leave root", "value": "", "enabled": true, "frame": [100, 200, 200, 40]}
+   ]
+  }
+ ]
+}

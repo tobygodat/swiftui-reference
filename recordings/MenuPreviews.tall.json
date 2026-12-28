@@ -1,0 +1,37 @@
+{
+ "case": "MenuPreviews",
+ "scenario": "tall",
+ "sourceSha256": "9d7c99c84cb8a86fdc90b921b1d3bcdf619910ebf5bcf6006f16b8561159504f",
+ "stepsSha256": "c430cc50a37b5145da76a067d046b5c0635b3d8b84544a8b11959b6bceadee60",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T23:19:06Z", "seconds": 16.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52403633152", "commit": "f4fedfb56785ad8923e227852805f10a467d3274", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Shaped", "value": "", "enabled": true, "frame": [171.83, 305.33, 58.33, 20.33]},
+    {"kind": "text", "label": "Square", "value": "", "enabled": true, "frame": [174, 395.67, 54, 20.33]},
+    {"kind": "text", "label": "Own", "value": "", "enabled": true, "frame": [183.5, 486, 35, 20.33]},
+    {"kind": "text", "label": "Tall", "value": "", "enabled": true, "frame": [188.33, 576.33, 25.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["press", "Tall", "1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "Huge preview", "value": "", "enabled": true, "frame": [148.83, 448.83, 104.67, 20.33]},
+    {"kind": "button", "label": "Four", "value": "", "enabled": true, "frame": [76, 772, 250, 42]}
+   ]
+  }
+ ]
+}
