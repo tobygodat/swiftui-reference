@@ -1,0 +1,29 @@
+{
+  "main": [
+    ["color", "color", "0 0"],
+    ["color", "filled", "0 0"],
+    ["color", "style inside", "0 0"],
+    ["color", "faint", "0 0"],
+    ["color", "style outside", "0 0"],
+    ["color", "over words", "0 0"],
+    ["color", "behind words", "0 0"],
+    ["color", "behind, style outside", "0 0"],
+    ["color", "in a red row", "0 0"],
+    ["color", "border", "-95 0"],
+    ["color", "in a button", "0 0"]
+  ],
+  "dark": [
+    ["tap", "Dark"],
+    ["color", "color", "0 0"],
+    ["color", "filled", "0 0"],
+    ["color", "style inside", "0 0"],
+    ["color", "faint", "0 0"],
+    ["color", "style outside", "0 0"],
+    ["color", "over words", "0 0"],
+    ["color", "behind words", "0 0"],
+    ["color", "behind, style outside", "0 0"],
+    ["color", "in a red row", "0 0"],
+    ["color", "border", "-95 0"],
+    ["color", "in a button", "0 0"]
+  ]
+}
