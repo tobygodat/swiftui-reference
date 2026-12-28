@@ -1,0 +1,1133 @@
+{
+ "case": "BarBackdrops",
+ "scenario": "dark",
+ "sourceSha256": "9e78baf0a6e4274ffdf02ef0883367d27a90c8523d118f611ee842fe5f17afa8",
+ "stepsSha256": "182eff9d88daaed4d32b114984dfd33f36c4bc5f7a322279bbbc0ccae8a113d8",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T06:45:27Z", "seconds": 205.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52236310004", "commit": "a83c338155521e5c842153885d4dd663e464c7ce", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Dark"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#3c3c3c",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "Search", "30 0"],
+   "color": "#595959",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#585858",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["ink", "Search"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["ink", "Home"],
+   "color": "#24b5ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#636363",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "Search", "30 0"],
+   "color": "#868686",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#858585",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["ink", "Search"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["ink", "Home"],
+   "color": "#3bccff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#7f7f7f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["color", "Search", "30 0"],
+   "color": "#a6a6a6",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#a4a4a4",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["ink", "Search"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["ink", "Home"],
+   "color": "#4bdcff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#0a0a0a",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["color", "Search", "30 0"],
+   "color": "#202020",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 22,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#1f1f1f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 23,
+   "command": ["ink", "Search"],
+   "color": "#f9f9f9",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 24,
+   "command": ["ink", "Home"],
+   "color": "#0697ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 25,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 26,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#8f8f8f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 27,
+   "command": ["color", "Search", "30 0"],
+   "color": "#b9b9b9",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 28,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#b7b7b7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 29,
+   "command": ["ink", "Search"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 30,
+   "command": ["ink", "Home"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 31,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 32,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#ff0000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 33,
+   "command": ["color", "Search", "30 0"],
+   "color": "#ff0f0f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 34,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#ff0f0f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 35,
+   "command": ["ink", "Search"],
+   "color": "#fff4f4",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 36,
+   "command": ["ink", "Home"],
+   "color": "#0091ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 37,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 38,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#00d100",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 39,
+   "command": ["color", "Search", "30 0"],
+   "color": "#00eb00",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 40,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#00e900",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 41,
+   "command": ["ink", "Search"],
+   "color": "#efffef",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 42,
+   "command": ["ink", "Home"],
+   "color": "#2dbeff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 43,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 44,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#0000ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 45,
+   "command": ["color", "Search", "30 0"],
+   "color": "#1a1aff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 46,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#1a1aff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 47,
+   "command": ["ink", "Search"],
+   "color": "#f7f7ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 48,
+   "command": ["ink", "Home"],
+   "color": "#60f1ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 49,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 50,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#e26300",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 51,
+   "command": ["color", "Search", "30 0"],
+   "color": "#f68d23",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 52,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#f38b22",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 53,
+   "command": ["ink", "Search"],
+   "color": "#fffffa",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 54,
+   "command": ["ink", "Home"],
+   "color": "#15a6ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 55,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 56,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#90829f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 57,
+   "command": ["color", "Search", "30 0"],
+   "color": "#b8acc4",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 58,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#b5aac1",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 59,
+   "command": ["ink", "Search"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 60,
+   "command": ["ink", "Home"],
+   "color": "#58e9ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 61,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 62,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#113724",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 63,
+   "command": ["color", "Search", "30 0"],
+   "color": "#315141",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 64,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#315041",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 65,
+   "command": ["ink", "Search"],
+   "color": "#feffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 66,
+   "command": ["ink", "Home"],
+   "color": "#19aaff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 67,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 68,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#008181",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 69,
+   "command": ["color", "Search", "30 0"],
+   "color": "#30a0a0",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 70,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#2f9e9e",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 71,
+   "command": ["ink", "Search"],
+   "color": "#feffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 72,
+   "command": ["ink", "Home"],
+   "color": "#4cddff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 73,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 74,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#912291",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 75,
+   "command": ["color", "Search", "30 0"],
+   "color": "#a246a2",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 76,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#a045a0",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 77,
+   "command": ["ink", "Search"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 78,
+   "command": ["ink", "Home"],
+   "color": "#3ecfff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 79,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 80,
+   "command": ["color", "Home", "-34 0"],
+   "color": "#c62f74",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 81,
+   "command": ["color", "Search", "30 0"],
+   "color": "#6e5ded",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 82,
+   "command": ["color", "Lead", "-26 0"],
+   "color": "#ff3043",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 83,
+   "command": ["ink", "Search"],
+   "color": "#26228f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 84,
+   "command": ["ink", "Home"],
+   "color": "#822240",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 85,
+   "command": ["color", "Search", "-30 0"],
+   "color": "#9860c4",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 86,
+   "command": ["color", "Home", "34 0"],
+   "color": "#903aa3",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 62, 36]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 418.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 468.67, 36, 20.33]},
+    {"kind": "button", "label": "Home", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  }
+ ]
+}
