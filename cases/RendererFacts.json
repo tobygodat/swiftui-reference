@@ -1,0 +1,22 @@
+{
+  "main": [
+    ["tap", "Twice"],
+    ["tap", "Keep"],
+    ["color", "Picture", "-35 -25"],
+    ["ink", "Picture"],
+    ["tap", "Told dark"],
+    ["color", "Picture", "-35 -25"],
+    ["ink", "Picture"],
+    ["tap", "Sizes"]
+  ],
+  "dark": [
+    ["tap", "Dark"],
+    ["tap", "Twice"],
+    ["tap", "Keep"],
+    ["color", "Picture", "-35 -25"],
+    ["ink", "Picture"],
+    ["tap", "Told dark"],
+    ["color", "Picture", "-35 -25"],
+    ["ink", "Picture"]
+  ]
+}

@@ -46,6 +46,14 @@ def color(bitmap, x, y):
     return f"#{red:02x}{green:02x}{blue:02x}"
 
 
+def line(bitmap, left, top, right, bottom, scale):
+    """The colors along one row of pixels, each with the point where it starts."""
+    colors = [color(bitmap, x, top) for x in range(left, right)]
+    if not colors or "none" in colors:
+        return "none"
+    return ", ".join(f"{(left + at) / scale:.2f} {name}" for at, name in enumerate(colors) if at == 0 or colors[at - 1] != name)
+
+
 def ink(bitmap, left, top, right, bottom):
     """The color in the box that is furthest from its most common color, such as that of letters on a button."""
     counts = Counter(color(bitmap, x, y) for y in range(top, bottom) for x in range(left, right))

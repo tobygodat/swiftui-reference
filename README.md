@@ -51,6 +51,7 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 | `["drag", "Card", "60 20"]` | Moves the finger from there by that many points right and down. A third number holds it still for that many seconds first |
 | `["color", "Card", "20 -5"]` | Records the color of one pixel of the simulator's screen, that many points right of and below the middle of the element. `["color", "screen", "20 400"]` counts from the top left corner |
 | `["ink", "Card"]` | Records the color in the frame of the element that differs most from its most common color, such as the color of its letters |
+| `["line", "Card", "25.8"]` | Records every color along one row of pixels across the element's frame, that many points below its middle, each after the point where it starts. `["line", "screen", "846"]` reads the whole width at that height |
 | `["enter", "Street", "Avenue"]` | Replaces the text of the field with that placeholder, or the text editor with that label |
 | `["expect", "2 prints"]` | Fails unless the text is on the screen |
 | `["eventually", "Sent", "2000"]` | Waits until the text is on the screen, and fails after that many milliseconds. The whole scenario has 240 seconds |

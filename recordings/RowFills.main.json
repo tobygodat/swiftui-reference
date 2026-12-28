@@ -1,0 +1,40 @@
+{
+ "case": "RowFills",
+ "scenario": "main",
+ "sourceSha256": "8c8f0beb08d699d6a3fd28781c35b792e8aef0d5e81463412a4a63c7bee003f9",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T16:44:13Z", "seconds": 37.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52335454968", "commit": "9042d0cad69a17b167b88451a30165bf2cd93b57", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "A bar", "value": "", "enabled": true, "frame": [0, 147.33, 4, 64.33]},
+    {"kind": "text", "label": "A one\nA two\nA three", "value": "", "enabled": true, "frame": [12, 147.33, 55.33, 64.33]},
+    {"kind": "text", "label": "B one\nB two\nB three", "value": "", "enabled": true, "frame": [0, 221.67, 55, 64.33]},
+    {"kind": "text", "label": "B short", "value": "", "enabled": true, "frame": [63, 243.67, 55, 20.33]},
+    {"kind": "element", "label": "B behind", "value": "", "enabled": true, "frame": [63, 221.67, 55, 64.33]},
+    {"kind": "element", "label": "C bar", "value": "", "enabled": true, "frame": [0, 296, 4, 64.33]},
+    {"kind": "text", "label": "C one\nC two\nC three", "value": "", "enabled": true, "frame": [12, 296, 56, 64.33]},
+    {"kind": "element", "label": "C wide", "value": "", "enabled": true, "frame": [76, 296, 326, 64.33]},
+    {"kind": "element", "label": "D bar", "value": "", "enabled": true, "frame": [0, 407.33, 4, 64.33]},
+    {"kind": "text", "label": "D one\nD two\nD three", "value": "", "enabled": true, "frame": [12, 407.33, 56, 64.33]},
+    {"kind": "element", "label": "E bar", "value": "", "enabled": true, "frame": [168, 507.33, 4, 64.33]},
+    {"kind": "text", "label": "E one\nE two\nE three", "value": "", "enabled": true, "frame": [180, 507.18, 54, 64.33]},
+    {"kind": "element", "label": "F bar", "value": "", "enabled": true, "frame": [168.33, 591.67, 4, 64.33]},
+    {"kind": "text", "label": "F one\nF two\nF three", "value": "", "enabled": true, "frame": [180.33, 591.51, 53.33, 64.33]},
+    {"kind": "text", "label": "G one\nG two\nG three", "value": "", "enabled": true, "frame": [172.83, 675.85, 56.33, 64.33]},
+    {"kind": "element", "label": "G line", "value": "", "enabled": true, "frame": [173, 750.67, 56.33, 4]}
+   ]
+  }
+ ]
+}

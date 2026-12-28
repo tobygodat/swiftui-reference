@@ -1,0 +1,97 @@
+{
+ "case": "ChartChoices",
+ "scenario": "main",
+ "sourceSha256": "48d5caf4ea4d8d0ff277067bcd3da3472f6bb9058e4b2cb0346fcec1837cae81",
+ "stepsSha256": "f0521319f5a1951935730ee7ccb52dfebb3e1a9b61b1b66768806ce6e0a30785",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T15:47:15Z", "seconds": 62.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52326845132", "commit": "3e9f2f628b2013c0d5251f27323a7a3cc2abced8", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Name none", "value": "", "enabled": true, "frame": [157.5, 170.83, 87, 20.33]},
+    {"kind": "element", "label": "Bars", "value": "", "enabled": true, "frame": [31, 211.33, 340, 150]},
+    {"kind": "element", "label": "Line", "value": "", "enabled": true, "frame": [31, 381.33, 340, 150]},
+    {"kind": "element", "label": "Pie", "value": "", "enabled": true, "frame": [31, 551.33, 340, 180]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Bars", "-100 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Name none", "value": "", "enabled": true, "frame": [157.5, 170.83, 87, 20.33]},
+    {"kind": "element", "label": "Bars", "value": "", "enabled": true, "frame": [31, 211.33, 340, 150]},
+    {"kind": "element", "label": "Line", "value": "", "enabled": true, "frame": [31, 381.33, 340, 150]},
+    {"kind": "element", "label": "Pie", "value": "", "enabled": true, "frame": [31, 551.33, 340, 180]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Bars", "20 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Name none", "value": "", "enabled": true, "frame": [157.5, 170.83, 87, 20.33]},
+    {"kind": "element", "label": "Bars", "value": "", "enabled": true, "frame": [31, 211.33, 340, 150]},
+    {"kind": "element", "label": "Line", "value": "", "enabled": true, "frame": [31, 381.33, 340, 150]},
+    {"kind": "element", "label": "Pie", "value": "", "enabled": true, "frame": [31, 551.33, 340, 180]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Line", "30 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Name none", "value": "", "enabled": true, "frame": [157.5, 170.83, 87, 20.33]},
+    {"kind": "element", "label": "Bars", "value": "", "enabled": true, "frame": [31, 211.33, 340, 150]},
+    {"kind": "element", "label": "Line", "value": "", "enabled": true, "frame": [31, 381.33, 340, 150]},
+    {"kind": "element", "label": "Pie", "value": "", "enabled": true, "frame": [31, 551.33, 340, 180]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Pie", "40 -30"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Name none", "value": "", "enabled": true, "frame": [157.5, 170.83, 87, 20.33]},
+    {"kind": "element", "label": "Bars", "value": "", "enabled": true, "frame": [31, 211.33, 340, 150]},
+    {"kind": "element", "label": "Line", "value": "", "enabled": true, "frame": [31, 381.33, 340, 150]},
+    {"kind": "element", "label": "Pie", "value": "", "enabled": true, "frame": [31, 551.33, 340, 180]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "Pie", "-40 -30"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Name none", "value": "", "enabled": true, "frame": [157.5, 170.83, 87, 20.33]},
+    {"kind": "element", "label": "Bars", "value": "", "enabled": true, "frame": [31, 211.33, 340, 150]},
+    {"kind": "element", "label": "Line", "value": "", "enabled": true, "frame": [31, 381.33, 340, 150]},
+    {"kind": "element", "label": "Pie", "value": "", "enabled": true, "frame": [31, 551.33, 340, 180]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["press", "Bars", "1"],
+   "printed": [
+    "name Bob",
+    "name none"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Name none", "value": "", "enabled": true, "frame": [157.5, 170.83, 87, 20.33]},
+    {"kind": "element", "label": "Bars", "value": "", "enabled": true, "frame": [31, 211.33, 340, 150]},
+    {"kind": "element", "label": "Line", "value": "", "enabled": true, "frame": [31, 381.33, 340, 150]},
+    {"kind": "element", "label": "Pie", "value": "", "enabled": true, "frame": [31, 551.33, 340, 180]}
+   ]
+  }
+ ]
+}

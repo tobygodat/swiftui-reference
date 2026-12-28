@@ -1,0 +1,74 @@
+{
+ "case": "TimerTexts",
+ "scenario": "main",
+ "sourceSha256": "58e11e44069701a612076c0cd9a672a8a2d8c38c531f8a2715d186eae33bcec0",
+ "stepsSha256": "c86dc3b323825cd927e6d0c8c551edf9a0d3364522a49557ffa0c62328c5a646",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T16:14:25Z", "seconds": 41.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52330795289", "commit": "b0736ef399b8eb935e100a99411c59819a08d103", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 441, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Read"],
+   "printed": [
+    "# after 0.5 s",
+    "down: 1:06:40 | 60.7",
+    "up: 0:10 | 35.7",
+    "down without hours: 66:40 | 46.0",
+    "up without hours: 125:00 | 56.0",
+    "paused down: 1:06:40 | 60.7",
+    "paused up: 0:06 | 35.7",
+    "over down: 0:00 | 35.7",
+    "over up: 0:40 | 35.7",
+    "not begun down: 0:40 | 35.7",
+    "not begun up: 0:00 | 35.7",
+    "ends down: 0:02 | 35.7",
+    "relative week: 10 days | 58.0",
+    "relative two years: 2 yrs, 2 mths | 98.7",
+    "relative two days: 2 days | 50.0",
+    "relative minutes: 2 min, 5 sec | 92.3",
+    "relative soon: 1 sec | 38.7",
+    "offset soon: −1 second | 78.3",
+    "offset week: +10 days | 68.0",
+    "timer soon: 0:01 | 32.7",
+    "# after 3.5 s",
+    "down: 1:06:37 | 60.7",
+    "up: 0:13 | 35.7",
+    "down without hours: 66:37 | 46.0",
+    "up without hours: 125:03 | 56.0",
+    "paused down: 1:06:37 | 60.7",
+    "paused up: 0:06 | 35.7",
+    "over down: 0:00 | 35.7",
+    "over up: 0:40 | 35.7",
+    "not begun down: 0:40 | 35.7",
+    "not begun up: 0:00 | 35.7",
+    "ends down: 0:00 | 35.7",
+    "relative week: 10 days | 58.0",
+    "relative two years: 2 yrs, 2 mths | 98.7",
+    "relative two days: 2 days | 50.0",
+    "relative minutes: 2 min, 8 sec | 92.7",
+    "relative soon: 1 sec | 38.7",
+    "offset soon: +1 second | 78.3",
+    "offset week: +10 days | 68.0",
+    "timer soon: 0:01 | 32.7"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 441, 38.67, 20.33]}
+   ]
+  }
+ ]
+}

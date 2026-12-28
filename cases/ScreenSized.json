@@ -1,0 +1,12 @@
+{
+  "ignoring": [
+    ["tap", "Show ignoring"],
+    ["color", "screen", "10 2"],
+    ["color", "screen", "10 870"]
+  ],
+  "keeping": [
+    ["tap", "Show keeping"],
+    ["color", "screen", "10 2"],
+    ["color", "screen", "10 870"]
+  ]
+}

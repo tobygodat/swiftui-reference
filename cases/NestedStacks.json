@@ -1,0 +1,136 @@
+{
+  "direct": [
+    [
+      "tap",
+      "direct"
+    ],
+    [
+      "tap",
+      "Go on"
+    ],
+    [
+      "touch",
+      "Back"
+    ]
+  ],
+  "titled": [
+    [
+      "tap",
+      "titled"
+    ],
+    [
+      "tap",
+      "Go on"
+    ],
+    [
+      "tap",
+      "Dismiss"
+    ]
+  ],
+  "beside": [
+    [
+      "tap",
+      "beside"
+    ],
+    [
+      "tap",
+      "Go on"
+    ],
+    [
+      "tap",
+      "Dismiss"
+    ]
+  ],
+  "pushed": [
+    [
+      "tap",
+      "pushed"
+    ],
+    [
+      "tap",
+      "Open stack"
+    ],
+    [
+      "tap",
+      "Go on"
+    ],
+    [
+      "tap",
+      "Dismiss"
+    ]
+  ],
+  "value": [
+    [
+      "tap",
+      "value"
+    ],
+    [
+      "tap",
+      "Open 7"
+    ]
+  ],
+  "old": [
+    [
+      "tap",
+      "old"
+    ],
+    [
+      "tap",
+      "Go on"
+    ],
+    [
+      "tap",
+      "Dismiss"
+    ]
+  ],
+  "old-pushed": [
+    [
+      "tap",
+      "old pushed"
+    ],
+    [
+      "tap",
+      "Open view"
+    ],
+    [
+      "tap",
+      "Go on"
+    ],
+    [
+      "tap",
+      "Dismiss"
+    ]
+  ],
+  "mixed": [
+    [
+      "tap",
+      "mixed"
+    ],
+    [
+      "tap",
+      "Open view"
+    ],
+    [
+      "tap",
+      "Go on"
+    ],
+    [
+      "tap",
+      "Dismiss"
+    ]
+  ],
+  "tabs": [
+    [
+      "tap",
+      "tabs"
+    ],
+    [
+      "tap",
+      "Go on"
+    ],
+    [
+      "tap",
+      "Dismiss"
+    ]
+  ]
+}
