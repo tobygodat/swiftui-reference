@@ -1,0 +1,15 @@
+{
+  "tabs": [
+    ["tap", "Go 1"],
+    ["tap", "Add"],
+    ["tap", "Two"],
+    ["tap", "One"],
+    ["tap", "Back"]
+  ],
+  "sheet": [
+    ["tap", "Sheet"],
+    ["tap", "Go 1"],
+    ["tap", "Close"],
+    ["tap", "Sheet"]
+  ]
+}

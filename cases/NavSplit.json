@@ -1,0 +1,23 @@
+{
+  "two": [
+    ["select", "item 1"],
+    ["tap", "Add"],
+    ["tap", "Back"],
+    ["tap", "Set 2"],
+    ["tap", "Set 3"],
+    ["tap", "Clear"]
+  ],
+  "three": [
+    ["tap", "Next"],
+    ["select", "group 1"],
+    ["select", "leaf 1.2"],
+    ["tap", "Back"],
+    ["tap", "Back"]
+  ],
+  "detail": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Show list"],
+    ["tap", "Show detail"]
+  ]
+}

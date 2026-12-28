@@ -1,0 +1,21 @@
+{
+  "disclosure": [
+    ["tap", "Fruit"],
+    ["tap", "Open by code"],
+    ["tap", "Open by code"],
+    ["touch", "Fruit"]
+  ],
+  "outline": [
+    ["tap", "Next"],
+    ["tap", "Animals"],
+    ["tap", "Birds"],
+    ["tap", "Animals"],
+    ["tap", "Animals"]
+  ],
+  "sections": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Close section"],
+    ["tap", "Close section"]
+  ]
+}
