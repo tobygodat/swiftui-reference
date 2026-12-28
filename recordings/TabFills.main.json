@@ -1,0 +1,835 @@
+{
+ "case": "TabFills",
+ "scenario": "main",
+ "sourceSha256": "03c85e8bdfce2bc0f48fcdeb37ca9764749dc5c2bc2f6d8efa60dc7b3062eade",
+ "stepsSha256": "28825562400e29d8a73f61abd87113a72b7eaa808ac6475644ff492b5da0e3f3",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T06:45:00Z", "seconds": 132.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52236283139", "commit": "d314f925a42aa5d2cf93f65bd191b074b94d5199", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["color", "screen", "8 90"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "screen", "8 700"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "screen", "8 780"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "screen", "8 820"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "screen", "8 860"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "screen", "201 860"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 156.33, 50, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "screen", "8 90"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 156.33, 50, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "screen", "8 700"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 156.33, 50, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "screen", "8 780"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 156.33, 50, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "screen", "8 820"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 156.33, 50, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["color", "screen", "8 860"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 156.33, 50, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["color", "screen", "201 860"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 156.33, 50, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["color", "screen", "8 90"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["color", "screen", "8 700"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["color", "screen", "8 780"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["color", "screen", "8 820"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["color", "screen", "8 860"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["color", "screen", "201 860"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 22,
+   "command": ["color", "screen", "8 90"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 23,
+   "command": ["color", "screen", "8 700"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 24,
+   "command": ["color", "screen", "8 780"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 25,
+   "command": ["color", "screen", "8 820"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 26,
+   "command": ["color", "screen", "8 860"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 27,
+   "command": ["color", "screen", "201 860"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 28,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 156.33, 53.33, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 29,
+   "command": ["color", "screen", "8 90"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 156.33, 53.33, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 30,
+   "command": ["color", "screen", "8 700"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 156.33, 53.33, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 31,
+   "command": ["color", "screen", "8 780"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 156.33, 53.33, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 32,
+   "command": ["color", "screen", "8 820"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 156.33, 53.33, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 33,
+   "command": ["color", "screen", "8 860"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 156.33, 53.33, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 34,
+   "command": ["color", "screen", "201 860"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 156.33, 53.33, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 35,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 36,
+   "command": ["color", "screen", "8 90"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 37,
+   "command": ["color", "screen", "8 700"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 38,
+   "command": ["color", "screen", "8 780"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 39,
+   "command": ["color", "screen", "8 820"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 40,
+   "command": ["color", "screen", "8 860"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 41,
+   "command": ["color", "screen", "201 860"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 42,
+   "command": ["ink", "Tabs"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 156.33, 52.67, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 43,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 44,
+   "command": ["color", "screen", "8 90"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 45,
+   "command": ["color", "screen", "8 700"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 46,
+   "command": ["color", "screen", "8 780"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 47,
+   "command": ["color", "screen", "8 820"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 48,
+   "command": ["color", "screen", "8 860"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 49,
+   "command": ["color", "screen", "201 860"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 50,
+   "command": ["ink", "Tabs"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 6", "value": "", "enabled": true, "frame": [174.5, 156.33, 53, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 51,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 156.33, 52, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 52,
+   "command": ["color", "screen", "8 90"],
+   "color": "#34c759",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 156.33, 52, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 53,
+   "command": ["color", "screen", "8 700"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 156.33, 52, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 54,
+   "command": ["color", "screen", "8 780"],
+   "color": "#8e8e93",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 156.33, 52, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 55,
+   "command": ["color", "screen", "8 820"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 156.33, 52, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 56,
+   "command": ["color", "screen", "8 860"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 156.33, 52, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 57,
+   "command": ["color", "screen", "201 860"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 156.33, 52, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 58,
+   "command": ["ink", "Tabs"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Tabs", "value": "", "enabled": true, "frame": [182, 73.67, 38, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 116, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 7", "value": "", "enabled": true, "frame": [175, 156.33, 52, 20.33]},
+    {"kind": "element", "label": "Rest", "value": "", "enabled": true, "frame": [0, 196.67, 402, 594.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  }
+ ]
+}
