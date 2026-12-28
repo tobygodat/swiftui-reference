@@ -124,6 +124,10 @@ def play(sim, program, steps, limit, finger, look=None, read=None):
                 raise
             print(f"     {program.stem} did not launch: {error.cmd[2]} {type(error).__name__}", flush=True)
             time.sleep(3)
+            if attempt == 2:
+                print("     restarting the simulator", flush=True)
+                for verb in ("shutdown", "boot", "bootstatus"):
+                    subprocess.run(sim(verb), capture_output=True, timeout=600)
     if time.time() - start > 30:
         print(f"     launching {program.stem} took {time.time() - start:.0f} s", flush=True)
     end = time.time() + limit
@@ -263,7 +267,8 @@ def main():
                     unread.extend([] if shot else [place])
                     return (color if len(place) == 2 else ink)(shot or bytes(54), *place)
                 result = play(sim, program, steps, args.limit, folder, look, read)
-                if unread and not args.score:  # the simulator sometimes stops giving screenshots until the next launch
+                stuck = result["steps"][0].get("error", "").startswith("no result")
+                if (unread or stuck) and not args.score:  # the simulator sometimes stops giving screenshots or results until the next launch
                     print(f"     playing {plan.stem}.{scenario} again", flush=True)
                     unread.clear()
                     result = play(sim, program, steps, args.limit, folder, look, read)
