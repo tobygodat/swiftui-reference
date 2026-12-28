@@ -1,0 +1,144 @@
+{
+ "case": "AppearReturn",
+ "scenario": "still",
+ "sourceSha256": "0d477abe578cf2c5b0b4ce9acf15143ba1811d5bebf8eb5e8c9f00d45cb1187d",
+ "stepsSha256": "522effbf6eb1ecab5a826c9581dbfdb90e5903176b5f7f33079bac425f760523",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:41:14Z", "seconds": 56.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52359187869", "commit": "11a734be7cd8bafa90676571ca845f9345fd5368", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear root",
+    "appear e",
+    "appear item 2",
+    "appear item 1",
+    "appear d",
+    "appear no",
+    "appear c",
+    "appear b",
+    "appear row",
+    "appear a"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 340.33, 42, 20.33]},
+    {"kind": "button", "label": "Append", "value": "", "enabled": true, "frame": [171, 362.67, 60, 20.33]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 385, 41.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [196.5, 407.33, 9, 20.33]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [187.17, 429.67, 10.33, 20.33]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [205.5, 429.67, 9.33, 20.33]},
+    {"kind": "text", "label": "no", "value": "", "enabled": true, "frame": [191.33, 452, 19.33, 20.33]},
+    {"kind": "text", "label": "d", "value": "", "enabled": true, "frame": [195.83, 474.33, 10.33, 20.33]},
+    {"kind": "text", "label": "item 1", "value": "", "enabled": true, "frame": [178.5, 496.67, 45, 20.33]},
+    {"kind": "text", "label": "item 2", "value": "", "enabled": true, "frame": [177.33, 519, 47.33, 20.33]},
+    {"kind": "text", "label": "e", "value": "", "enabled": true, "frame": [196.33, 541.33, 9.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Open"],
+   "printed": [
+    "disappear root",
+    "disappear e",
+    "disappear item 2",
+    "disappear item 1",
+    "disappear d",
+    "disappear no",
+    "disappear c",
+    "disappear b",
+    "disappear row",
+    "disappear a"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Back", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "text", "label": "Detail", "value": "", "enabled": true, "frame": [179.17, 467.83, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Back"],
+   "printed": [
+    "appear root",
+    "appear e",
+    "appear item 2",
+    "appear item 1",
+    "appear d",
+    "appear no",
+    "appear c",
+    "appear b",
+    "appear row",
+    "appear a"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 340.33, 42, 20.33]},
+    {"kind": "button", "label": "Append", "value": "", "enabled": true, "frame": [171, 362.67, 60, 20.33]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 385, 41.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [196.5, 407.33, 9, 20.33]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [187.17, 429.67, 10.33, 20.33]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [205.5, 429.67, 9.33, 20.33]},
+    {"kind": "text", "label": "no", "value": "", "enabled": true, "frame": [191.33, 452, 19.33, 20.33]},
+    {"kind": "text", "label": "d", "value": "", "enabled": true, "frame": [195.83, 474.33, 10.33, 20.33]},
+    {"kind": "text", "label": "item 1", "value": "", "enabled": true, "frame": [178.5, 496.67, 45, 20.33]},
+    {"kind": "text", "label": "item 2", "value": "", "enabled": true, "frame": [177.33, 519, 47.33, 20.33]},
+    {"kind": "text", "label": "e", "value": "", "enabled": true, "frame": [196.33, 541.33, 9.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Open"],
+   "printed": [
+    "disappear root",
+    "disappear e",
+    "disappear item 2",
+    "disappear item 1",
+    "disappear d",
+    "disappear no",
+    "disappear c",
+    "disappear b",
+    "disappear row",
+    "disappear a"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Back", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "text", "label": "Detail", "value": "", "enabled": true, "frame": [179.17, 467.83, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Back"],
+   "printed": [
+    "appear root",
+    "appear e",
+    "appear item 2",
+    "appear item 1",
+    "appear d",
+    "appear no",
+    "appear c",
+    "appear b",
+    "appear row",
+    "appear a"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 340.33, 42, 20.33]},
+    {"kind": "button", "label": "Append", "value": "", "enabled": true, "frame": [171, 362.67, 60, 20.33]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 385, 41.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [196.5, 407.33, 9, 20.33]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [187.17, 429.67, 10.33, 20.33]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [205.5, 429.67, 9.33, 20.33]},
+    {"kind": "text", "label": "no", "value": "", "enabled": true, "frame": [191.33, 452, 19.33, 20.33]},
+    {"kind": "text", "label": "d", "value": "", "enabled": true, "frame": [195.83, 474.33, 10.33, 20.33]},
+    {"kind": "text", "label": "item 1", "value": "", "enabled": true, "frame": [178.5, 496.67, 45, 20.33]},
+    {"kind": "text", "label": "item 2", "value": "", "enabled": true, "frame": [177.33, 519, 47.33, 20.33]},
+    {"kind": "text", "label": "e", "value": "", "enabled": true, "frame": [196.33, 541.33, 9.33, 20.33]}
+   ]
+  }
+ ]
+}
