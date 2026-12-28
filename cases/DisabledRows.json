@@ -1,0 +1,35 @@
+{
+  "main": [
+    ["ink", "Next on"],
+    ["ink", "Site on"],
+    ["ink", "Plain on"],
+    ["ink", "Bar on"],
+    ["ink", "Next off"],
+    ["ink", "Site off"],
+    ["ink", "Plain off"],
+    ["ink", "Bar off"],
+    ["ink", "Pick on, Small"],
+    ["ink", "Pick off, Small"],
+    ["ink", "Step on, Decrement"],
+    ["ink", "Step on, Increment"],
+    ["ink", "Step off, Decrement"],
+    ["ink", "Step off, Increment"]
+  ],
+  "dark": [
+    ["tap", "Night"],
+    ["ink", "Next on"],
+    ["ink", "Site on"],
+    ["ink", "Plain on"],
+    ["ink", "Bar on"],
+    ["ink", "Next off"],
+    ["ink", "Site off"],
+    ["ink", "Plain off"],
+    ["ink", "Bar off"],
+    ["ink", "Pick on, Small"],
+    ["ink", "Pick off, Small"],
+    ["ink", "Step on, Decrement"],
+    ["ink", "Step on, Increment"],
+    ["ink", "Step off, Decrement"],
+    ["ink", "Step off, Increment"]
+  ]
+}
