@@ -1,0 +1,2441 @@
+{
+ "case": "HeldDigitKinds",
+ "scenario": "main",
+ "sourceSha256": "0f00085a99e0a7df3e22846c6a28b206a3e08da61378807f6aedda9f5707194c",
+ "stepsSha256": "76de361f958d8e36c4a9ee4896a4a30bcdee2796bf30ef98bb1e0bd1d253cbd5",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T09:03:37Z", "seconds": 644.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52258674373", "commit": "26932bf67820dfa351cdf383f5aa68424b2edb79", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "digit", "0 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "digit", "0 24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "digit", "12 -18"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "digit", "12 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "digit", "0 -30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["color", "digit", "0 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Seven"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "digit", "0 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "digit", "0 24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["color", "digit", "12 -18"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["color", "digit", "12 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["color", "digit", "0 -30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["color", "digit", "0 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["tap", "up"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["tap", "up"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 22,
+   "command": ["color", "digit", "0 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 23,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 24,
+   "command": ["tap", "up"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 25,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 26,
+   "command": ["color", "digit", "0 24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 27,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 28,
+   "command": ["tap", "up"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 29,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 30,
+   "command": ["color", "digit", "12 -18"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 31,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 32,
+   "command": ["tap", "up"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 33,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 34,
+   "command": ["color", "digit", "12 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 35,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 36,
+   "command": ["tap", "up"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 37,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 38,
+   "command": ["color", "digit", "0 -30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 39,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 40,
+   "command": ["tap", "up"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 41,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 42,
+   "command": ["color", "digit", "0 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 43,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 44,
+   "command": ["tap", "down"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 45,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 46,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 47,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 48,
+   "command": ["tap", "down"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 49,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 50,
+   "command": ["color", "digit", "0 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 51,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 52,
+   "command": ["tap", "down"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 53,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 54,
+   "command": ["color", "digit", "0 24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 55,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 56,
+   "command": ["tap", "down"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 57,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 58,
+   "command": ["color", "digit", "12 -18"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 59,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 60,
+   "command": ["tap", "down"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 61,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 62,
+   "command": ["color", "digit", "12 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 63,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 64,
+   "command": ["tap", "down"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 65,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 66,
+   "command": ["color", "digit", "0 -30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 67,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 68,
+   "command": ["tap", "down"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 69,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 70,
+   "command": ["color", "digit", "0 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 71,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 72,
+   "command": ["tap", "plain"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 73,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 74,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 75,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 76,
+   "command": ["tap", "plain"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 77,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 78,
+   "command": ["color", "digit", "0 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 79,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 80,
+   "command": ["tap", "plain"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 81,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 82,
+   "command": ["color", "digit", "0 24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 83,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 84,
+   "command": ["tap", "plain"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 85,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 86,
+   "command": ["color", "digit", "12 -18"],
+   "color": "#bfbfbf",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 87,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 88,
+   "command": ["tap", "plain"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 89,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 90,
+   "command": ["color", "digit", "12 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 91,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 92,
+   "command": ["tap", "plain"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 93,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 94,
+   "command": ["color", "digit", "0 -30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 95,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 96,
+   "command": ["tap", "plain"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 97,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 98,
+   "command": ["color", "digit", "0 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 99,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 100,
+   "command": ["tap", "interpolate"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 101,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 102,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 103,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 104,
+   "command": ["tap", "interpolate"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 105,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 106,
+   "command": ["color", "digit", "0 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 107,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 108,
+   "command": ["tap", "interpolate"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 109,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 110,
+   "command": ["color", "digit", "0 24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 111,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 112,
+   "command": ["tap", "interpolate"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 113,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 114,
+   "command": ["color", "digit", "12 -18"],
+   "color": "#bfbfbf",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 115,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 116,
+   "command": ["tap", "interpolate"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 117,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 118,
+   "command": ["color", "digit", "12 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 119,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 120,
+   "command": ["tap", "interpolate"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 121,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 122,
+   "command": ["color", "digit", "0 -30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 123,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 124,
+   "command": ["tap", "interpolate"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 125,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 126,
+   "command": ["color", "digit", "0 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 127,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 128,
+   "command": ["tap", "opacity"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 129,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 130,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 131,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 132,
+   "command": ["tap", "opacity"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 133,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 134,
+   "command": ["color", "digit", "0 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 135,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 136,
+   "command": ["tap", "opacity"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 137,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 138,
+   "command": ["color", "digit", "0 24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 139,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 140,
+   "command": ["tap", "opacity"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 141,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 142,
+   "command": ["color", "digit", "12 -18"],
+   "color": "#bfbfbf",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 143,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 144,
+   "command": ["tap", "opacity"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 145,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 146,
+   "command": ["color", "digit", "12 -24"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 147,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 148,
+   "command": ["tap", "opacity"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 149,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 150,
+   "command": ["color", "digit", "0 -30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 151,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 152,
+   "command": ["tap", "opacity"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 153,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 154,
+   "command": ["color", "digit", "0 30"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  },
+  {
+   "step": 155,
+   "command": ["color", "digit", "0 -12"],
+   "color": "#404040",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "up", "value": "", "enabled": true, "frame": [67.33, 350.67, 19.67, 20.33]},
+    {"kind": "button", "label": "down", "value": "", "enabled": true, "frame": [95, 350.67, 41.67, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [144.67, 350.67, 36.33, 20.33]},
+    {"kind": "button", "label": "interpolate", "value": "", "enabled": true, "frame": [189, 350.67, 81.67, 20.33]},
+    {"kind": "button", "label": "opacity", "value": "", "enabled": true, "frame": [278.67, 350.67, 56, 20.33]},
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [162.67, 391, 22, 20.33]},
+    {"kind": "button", "label": "Seven", "value": "", "enabled": true, "frame": [192.67, 391, 47, 20.33]},
+    {"kind": "element", "label": "digit", "value": "", "enabled": true, "frame": [171, 431.33, 60, 120]}
+   ]
+  }
+ ]
+}
