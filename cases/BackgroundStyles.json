@@ -1,0 +1,17 @@
+{
+  "main": [
+    ["color", "screen", "201 92"],
+    ["color", "screen", "201 152"],
+    ["color", "screen", "201 212"],
+    ["color", "screen", "201 272"],
+    ["color", "screen", "201 332"],
+    ["color", "screen", "201 392"],
+    ["color", "screen", "201 452"],
+    ["color", "screen", "201 512"],
+    ["color", "screen", "201 572"],
+    ["color", "screen", "201 632"],
+    ["color", "screen", "201 692"],
+    ["color", "screen", "20 632"],
+    ["color", "screen", "380 632"]
+  ]
+}
