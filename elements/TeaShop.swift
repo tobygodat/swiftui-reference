@@ -29,6 +29,7 @@ struct Teas: View {
                             VStack {
                                 Text("About \(tea)").accessibilityIdentifier("about")
                                 Button("Brew") {}
+                                Groups()
                             }
                             .navigationTitle(tea)
                             .toolbar { Button("Edit") {} }
@@ -133,9 +134,28 @@ struct More: View {
                 Button("Ask") { asking = true }
                     .confirmationDialog("Which tea?", isPresented: $asking, titleVisibility: .visible) { Button("Black") {}; Button("White") {} }
                 Button("Cover") { covering = true }
-                ForEach(1..<30) { Text("Line \($0)") }
+                ForEach(1..<60) { Text("Line \($0)") }
             }
         }
         .fullScreenCover(isPresented: $covering) { Button("Uncover") { covering = false } }
+    }
+}
+
+/// Views that are read out as one, or as a group.
+struct Groups: View {
+    var body: some View {
+        VStack {
+            HStack { Image(systemName: "leaf"); Text("Joined"); Text("Texts") }.accessibilityElement(children: .combine).accessibilityIdentifier("joined")
+            HStack { Text("Joined"); Button("Button") {} }.accessibilityElement(children: .combine).accessibilityIdentifier("joinedButton")
+            HStack { Text("Joined"); Text("Named") }.accessibilityElement(children: .combine).accessibilityLabel("Named together")
+            HStack { Text("Held"); Text("Texts") }.accessibilityElement(children: .contain).accessibilityIdentifier("held").accessibilityLabel("Holder")
+            HStack { Text("Left"); Text("Out") }.accessibilityElement(children: .ignore).accessibilityLabel("Ignored").accessibilityValue("3")
+            HStack { Text("Left"); Text("Out") }.accessibilityElement().accessibilityIdentifier("unnamed")
+            HStack { Text("Only"); Text("Label") }.accessibilityLabel("Said")
+            Text("Hidden").accessibilityHidden(true)
+            Text("Header").accessibilityAddTraits(.isHeader)
+            Text("Traits").accessibilityAddTraits(.isButton)
+            Button { } label: { Image(systemName: "gear"); Text("Two") }.accessibilityElement(children: .combine)
+        }
     }
 }

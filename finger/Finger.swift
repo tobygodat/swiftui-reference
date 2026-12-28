@@ -49,9 +49,9 @@ final class Elements: XCTestCase {
         func save() throws {
             try JSONSerialization.data(withJSONObject: screens, options: [.sortedKeys, .prettyPrinted]).write(to: folder.appendingPathComponent("elements.json"))
         }
-        func record(_ name: String, _ facts: [String: Any] = [:]) throws {
+        func record(_ name: String, _ facts: @autoclosure () -> [String: Any] = [:]) throws {
             Thread.sleep(forTimeInterval: 1)
-            screens.append(["screen": name, "facts": facts, "tree": told(try app.snapshot())])
+            screens.append(["screen": name, "facts": facts(), "tree": told(try app.snapshot())])
             try save()
         }
         /// Goes on after what isn't there, so that one run records everything else.
@@ -89,6 +89,10 @@ final class Elements: XCTestCase {
         name.doubleTap()
         name.typeText("Lady")
         try record("typed over", ["value": "\(name.value ?? "nil")"])
+        name.typeText(" Blue and a long name that fills the row")
+        name.doubleTap()
+        name.typeText("Lord")
+        try record("typed over a long name", ["value": "\(name.value ?? "nil")"])
         tap(app.buttons["Save"], "Save")
         try record("saved")
         tap(app.buttons["Edit"], "Edit")
@@ -98,6 +102,10 @@ final class Elements: XCTestCase {
         try record("order", ["gift": "\(app.switches["Gift"].value ?? "nil")"])
         tap(app.switches["Gift"], "Gift")
         try record("gift", ["gift": "\(app.switches["Gift"].value ?? "nil")"])
+        tap(app.switches["Gift"].switches.firstMatch, "the switch of Gift")
+        try record("gift switched", ["gift": "\(app.switches["Gift"].value ?? "nil")"])
+        app.switches["Gift"].coordinate(withNormalizedOffset: CGVector(dx: 0.9, dy: 0.5)).tap()
+        try record("gift switched back", ["gift": "\(app.switches["Gift"].value ?? "nil")"])
         tap(app.segmentedControls.buttons["Iced"], "Iced")
         let kind = app.textFields["kind"]
         tap(kind, "kind")
@@ -133,10 +141,22 @@ final class Elements: XCTestCase {
         start("More")
         app.swipeUp()
         try record("swiped up")
-        app.swipeUp(velocity: .slow)
-        try record("swiped up slowly")
-        app.staticTexts["Line 1"].tap()
-        try record("tapped out of view")
+        let speeds: [(String, XCUIGestureVelocity)] = [("slowly", .slow), ("fast", .fast), ("at 1000", 1000)]
+        for (name, speed) in speeds {
+            start("More")
+            app.swipeUp(velocity: speed)
+            try record("swiped up \(name)")
+        }
+        start("More")
+        app.staticTexts["Line 10"].swipeUp()
+        try record("swiped a line up")
+        app.swipeUp()
+        app.swipeUp()
+        tap(app.staticTexts["Tapped text"], "Tapped text out of view")
+        try record("tapped out of view", ["said": app.staticTexts["said"].label])
+        start("More")
+        tap(app.staticTexts["Line 25"], "Line 25 out of view")
+        try record("tapped below the screen")
         try save()
     }
 }
