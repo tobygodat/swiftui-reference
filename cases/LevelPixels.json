@@ -1,0 +1,18 @@
+{
+  "main": [
+    ["color", "Red"],
+    ["color", "Second"],
+    ["color", "Third"],
+    ["color", "Fourth"],
+    ["color", "Fifth"],
+    ["tap", "Next"],
+    ["color", "White second"],
+    ["color", "White third"],
+    ["color", "Shadow", "0 -22"],
+    ["color", "Shadow", "0 -30"],
+    ["color", "Shadow", "0 22"],
+    ["color", "Shadow", "0 26"],
+    ["color", "Shadow", "0 -15"],
+    ["ink", "Shadow"]
+  ]
+}

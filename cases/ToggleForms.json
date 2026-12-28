@@ -1,0 +1,14 @@
+{
+  "main": [
+    ["color", "Button", "0 -13"],
+    ["ink", "Button"],
+    ["color", "Symbol", "0 -13"],
+    ["ink", "Symbol"],
+    ["tap", "Button"],
+    ["color", "Button", "0 -13"],
+    ["ink", "Button"],
+    ["color", "Symbol", "0 -13"],
+    ["ink", "Symbol"],
+    ["action", "Box", "Untick"]
+  ]
+}
