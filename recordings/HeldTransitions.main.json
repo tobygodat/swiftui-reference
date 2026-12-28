@@ -1,0 +1,188 @@
+{
+ "case": "HeldTransitions",
+ "scenario": "main",
+ "sourceSha256": "34d074b31f41a174de433935501f418b0d8582cfd4addd15be99a3897a1a507c",
+ "stepsSha256": "0741aad2075a5225143340c1a83c2d1cec770a4fdf6566f5e28523625a2e98b5",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:41:24Z", "seconds": 31.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199171369", "commit": "9fbaa96c7076253250d15cbbb3c3c464a9fa472e", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 224.67, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 224.67, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 224.67, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 224.67, 29.33, 20.33]},
+    {"kind": "text", "label": "on false", "value": "", "enabled": true, "frame": [171.17, 248.83, 59.67, 20.33]},
+    {"kind": "element", "label": "above", "value": "", "enabled": true, "frame": [171, 609.33, 60, 20]},
+    {"kind": "element", "label": "below", "value": "", "enabled": true, "frame": [171, 633.33, 60, 20]},
+    {"kind": "text", "label": "swapped two", "value": "", "enabled": true, "frame": [150.5, 657.17, 101, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Go"],
+   "printed": [
+    "~ asymmetric appears",
+    "~ combined appears",
+    "~ identity appears",
+    "~ leading appears",
+    "~ modifier appears",
+    "~ offset appears",
+    "~ opacity appears",
+    "~ push appears",
+    "~ scale appears",
+    "~ scale half appears",
+    "~ slide appears",
+    "~ top appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 221.67, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 221.67, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 221.67, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 221.67, 29.33, 20.33]},
+    {"kind": "text", "label": "on true", "value": "", "enabled": true, "frame": [173.83, 236.83, 54.33, 20.33]},
+    {"kind": "element", "label": "opacity", "value": "", "enabled": true, "frame": [101, 263.33, 60, 20]},
+    {"kind": "element", "label": "leading", "value": "", "enabled": true, "frame": [56, 291.33, 60, 20]},
+    {"kind": "element", "label": "top", "value": "", "enabled": true, "frame": [101, 304.33, 60, 20]},
+    {"kind": "element", "label": "slide", "value": "", "enabled": true, "frame": [56, 347.33, 60, 20]},
+    {"kind": "element", "label": "scale", "value": "", "enabled": true, "frame": [123.5, 382.83, 15, 5]},
+    {"kind": "element", "label": "scale half", "value": "", "enabled": true, "frame": [101, 403.33, 37.5, 12.5]},
+    {"kind": "element", "label": "offset", "value": "", "enabled": true, "frame": [131, 438.83, 60, 20]},
+    {"kind": "element", "label": "push", "value": "", "enabled": true, "frame": [56, 459.33, 60, 20]},
+    {"kind": "element", "label": "identity", "value": "", "enabled": true, "frame": [101, 487.33, 60, 20]},
+    {"kind": "element", "label": "asymmetric", "value": "", "enabled": true, "frame": [56, 515.33, 60, 20]},
+    {"kind": "element", "label": "combined", "value": "", "enabled": true, "frame": [168.5, 550.83, 15, 5]},
+    {"kind": "element", "label": "modifier", "value": "", "enabled": true, "frame": [146, 571.33, 60, 20]},
+    {"kind": "element", "label": "above", "value": "", "enabled": true, "frame": [171, 606.33, 60, 20]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [171, 621.33, 60, 20]},
+    {"kind": "element", "label": "below", "value": "", "enabled": true, "frame": [171, 636.33, 60, 20]},
+    {"kind": "text", "label": "swapped one", "value": "", "enabled": true, "frame": [150.17, 669.17, 101.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Half"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 218.67, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 218.67, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 218.67, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 218.67, 29.33, 20.33]},
+    {"kind": "text", "label": "on true", "value": "", "enabled": true, "frame": [173.83, 236.83, 54.33, 20.33]},
+    {"kind": "element", "label": "opacity", "value": "", "enabled": true, "frame": [101, 263.33, 60, 20]},
+    {"kind": "element", "label": "leading", "value": "", "enabled": true, "frame": [71, 291.33, 60, 20]},
+    {"kind": "element", "label": "top", "value": "", "enabled": true, "frame": [101, 309.33, 60, 20]},
+    {"kind": "element", "label": "slide", "value": "", "enabled": true, "frame": [71, 347.33, 60, 20]},
+    {"kind": "element", "label": "scale", "value": "", "enabled": true, "frame": [116, 380.33, 30, 10]},
+    {"kind": "element", "label": "scale half", "value": "", "enabled": true, "frame": [101, 403.33, 45, 15]},
+    {"kind": "element", "label": "offset", "value": "", "enabled": true, "frame": [121, 436.33, 60, 20]},
+    {"kind": "element", "label": "push", "value": "", "enabled": true, "frame": [71, 459.33, 60, 20]},
+    {"kind": "element", "label": "identity", "value": "", "enabled": true, "frame": [101, 487.33, 60, 20]},
+    {"kind": "element", "label": "asymmetric", "value": "", "enabled": true, "frame": [71, 515.33, 60, 20]},
+    {"kind": "element", "label": "combined", "value": "", "enabled": true, "frame": [146, 548.33, 30, 10]},
+    {"kind": "element", "label": "modifier", "value": "", "enabled": true, "frame": [131, 571.33, 60, 20]},
+    {"kind": "element", "label": "above", "value": "", "enabled": true, "frame": [171, 603.33, 60, 20]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [171, 621.33, 60, 20]},
+    {"kind": "element", "label": "below", "value": "", "enabled": true, "frame": [171, 639.33, 60, 20]},
+    {"kind": "text", "label": "swapped one", "value": "", "enabled": true, "frame": [150.17, 669.17, 101.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "End"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 212.67, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 212.67, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 212.67, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 212.67, 29.33, 20.33]},
+    {"kind": "text", "label": "on true", "value": "", "enabled": true, "frame": [173.83, 236.83, 54.33, 20.33]},
+    {"kind": "element", "label": "opacity", "value": "", "enabled": true, "frame": [101, 263.33, 60, 20]},
+    {"kind": "element", "label": "leading", "value": "", "enabled": true, "frame": [101, 291.33, 60, 20]},
+    {"kind": "element", "label": "top", "value": "", "enabled": true, "frame": [101, 319.33, 60, 20]},
+    {"kind": "element", "label": "slide", "value": "", "enabled": true, "frame": [101, 347.33, 60, 20]},
+    {"kind": "element", "label": "scale", "value": "", "enabled": true, "frame": [101, 375.33, 60, 20]},
+    {"kind": "element", "label": "scale half", "value": "", "enabled": true, "frame": [101, 403.33, 60, 20]},
+    {"kind": "element", "label": "offset", "value": "", "enabled": true, "frame": [101, 431.33, 60, 20]},
+    {"kind": "element", "label": "push", "value": "", "enabled": true, "frame": [101, 459.33, 60, 20]},
+    {"kind": "element", "label": "identity", "value": "", "enabled": true, "frame": [101, 487.33, 60, 20]},
+    {"kind": "element", "label": "asymmetric", "value": "", "enabled": true, "frame": [101, 515.33, 60, 20]},
+    {"kind": "element", "label": "combined", "value": "", "enabled": true, "frame": [101, 543.33, 60, 20]},
+    {"kind": "element", "label": "modifier", "value": "", "enabled": true, "frame": [101, 571.33, 60, 20]},
+    {"kind": "element", "label": "above", "value": "", "enabled": true, "frame": [171, 597.33, 60, 20]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [171, 621.33, 60, 20]},
+    {"kind": "element", "label": "below", "value": "", "enabled": true, "frame": [171, 645.33, 60, 20]},
+    {"kind": "text", "label": "swapped one", "value": "", "enabled": true, "frame": [150.17, 669.17, 101.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Go"],
+   "printed": [
+    "~ identity disappears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 215.67, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 215.67, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 215.67, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 215.67, 29.33, 20.33]},
+    {"kind": "text", "label": "on false", "value": "", "enabled": true, "frame": [171.17, 248.83, 59.67, 20.33]},
+    {"kind": "element", "label": "above", "value": "", "enabled": true, "frame": [171, 600.33, 60, 20]},
+    {"kind": "element", "label": "below", "value": "", "enabled": true, "frame": [171, 642.33, 60, 20]},
+    {"kind": "text", "label": "swapped two", "value": "", "enabled": true, "frame": [150.5, 657.17, 101, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Half"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 218.67, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 218.67, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 218.67, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 218.67, 29.33, 20.33]},
+    {"kind": "text", "label": "on false", "value": "", "enabled": true, "frame": [171.17, 248.83, 59.67, 20.33]},
+    {"kind": "element", "label": "above", "value": "", "enabled": true, "frame": [171, 603.33, 60, 20]},
+    {"kind": "element", "label": "below", "value": "", "enabled": true, "frame": [171, 639.33, 60, 20]},
+    {"kind": "text", "label": "swapped two", "value": "", "enabled": true, "frame": [150.5, 657.17, 101, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "End"],
+   "printed": [
+    "~ asymmetric disappears",
+    "~ combined disappears",
+    "~ leading disappears",
+    "~ modifier disappears",
+    "~ offset disappears",
+    "~ opacity disappears",
+    "~ push disappears",
+    "~ scale disappears",
+    "~ scale half disappears",
+    "~ slide disappears",
+    "~ top disappears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 224.67, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 224.67, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 224.67, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 224.67, 29.33, 20.33]},
+    {"kind": "text", "label": "on false", "value": "", "enabled": true, "frame": [171.17, 248.83, 59.67, 20.33]},
+    {"kind": "element", "label": "above", "value": "", "enabled": true, "frame": [171, 609.33, 60, 20]},
+    {"kind": "element", "label": "below", "value": "", "enabled": true, "frame": [171, 633.33, 60, 20]},
+    {"kind": "text", "label": "swapped two", "value": "", "enabled": true, "frame": [150.5, 657.17, 101, 20.33]}
+   ]
+  }
+ ]
+}
