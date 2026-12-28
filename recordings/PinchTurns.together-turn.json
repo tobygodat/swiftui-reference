@@ -1,0 +1,111 @@
+{
+ "case": "PinchTurns",
+ "scenario": "together-turn",
+ "sourceSha256": "e5335cd2f07752c75ac5a1fab89a472a47684972c0d8057f649abb396fe94e20",
+ "stepsSha256": "d6b037c0987309832d1a21708b06afc7c398d19ff5a747c8f83048a1e4abdf31",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:55:58Z", "seconds": 37.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52379265359", "commit": "064ae3b781ea5597dd34c15b713b15cd4dae0649", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 310.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 351, 35.67, 20.33]},
+    {"kind": "element", "label": "Square", "value": "", "enabled": true, "frame": [101, 391.33, 200, 200]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["pinch", "Square", "1.5 30"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 310.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 351, 35.67, 20.33]},
+    {"kind": "element", "label": "Square", "value": "", "enabled": true, "frame": [101, 391.33, 200, 200]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Print"],
+   "printed": [
+    "prints"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 310.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 351, 35.67, 20.33]},
+    {"kind": "element", "label": "Square", "value": "", "enabled": true, "frame": [101, 391.33, 200, 200]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Next"],
+   "printed": [
+    "page 1"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 310.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 351, 35.67, 20.33]},
+    {"kind": "element", "label": "Square", "value": "", "enabled": true, "frame": [101, 391.33, 200, 200]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Next"],
+   "printed": [
+    "page 2"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 310.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 351, 35.67, 20.33]},
+    {"kind": "element", "label": "Square", "value": "", "enabled": true, "frame": [101, 391.33, 200, 200]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["pinch", "Square", "1 45"],
+   "printed": [
+    "changed no size, turn 1.528 from 0.500 0.500 at 100.000 100.000",
+    "ended no size, turn 45.000 from 0.500 0.500 at 100.000 100.000"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 310.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 351, 35.67, 20.33]},
+    {"kind": "element", "label": "Square", "value": "", "enabled": true, "frame": [101, 391.33, 200, 200]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["pinch", "Square", "1 45"],
+   "printed": [
+    "changed no size, turn 1.528 from 0.500 0.500 at 100.000 100.000",
+    "ended no size, turn 45.000 from 0.500 0.500 at 100.000 100.000"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 310.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 351, 35.67, 20.33]},
+    {"kind": "element", "label": "Square", "value": "", "enabled": true, "frame": [101, 391.33, 200, 200]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["pinch", "Square", "2 0"],
+   "printed": [
+    "changed size 1.033 from 0.500 0.500 at 100.000 100.000, no turn"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 310.67, 35.67, 20.33]},
+    {"kind": "button", "label": "Print", "value": "", "enabled": true, "frame": [183.33, 351, 35.67, 20.33]},
+    {"kind": "element", "label": "Square", "value": "", "enabled": true, "frame": [101, 391.33, 200, 200]}
+   ]
+  }
+ ]
+}
