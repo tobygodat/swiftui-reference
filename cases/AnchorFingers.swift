@@ -17,24 +17,21 @@ final class Place: @unchecked Sendable {
     }
 }
 
-/// Whether a scroll view goes back to its anchor when its content grows after a finger or `scrollTo` has moved it.
-struct AnchorFingers: View {
-    @State private var kind = "bottom"
+struct Scroller: View {
+    let kind: String
     @State private var count = 40
     @State private var place = Place()
 
     var body: some View {
-        VStack(spacing: 0) {
+        ScrollViewReader { reader in
             HStack {
-                Button("Center") { kind = "center" }
-                Button("Sizes") { kind = "sizes" }
                 Button("More") { count += 5 }
-                Button("Row") { kind += " to r5" }
+                Button("Row") { reader.scrollTo("r5") }
                 Button("Say moved") { place.say("moved") }
                 Button("Say grown") { place.say("grown") }
             }.frame(height: 40)
             Group {
-                switch kind.split(separator: " ")[0] {
+                switch kind {
                 case "center": rows.defaultScrollAnchor(.center, for: .initialOffset)
                 case "sizes": rows.defaultScrollAnchor(.bottom, for: .sizeChanges)
                 default: rows.defaultScrollAnchor(.bottom)
@@ -46,14 +43,25 @@ struct AnchorFingers: View {
     }
 
     private var rows: some View {
-        ScrollViewReader { reader in
-            ScrollView {
-                VStack(spacing: 0) {
-                    ForEach(0..<count, id: \.self) { row in Text("r\(row)").frame(maxWidth: .infinity).frame(height: 40).id("r\(row)") }
-                }.accessibilityHidden(true)
+        ScrollView {
+            VStack(spacing: 0) {
+                ForEach(0..<count, id: \.self) { row in Text("r\(row)").frame(maxWidth: .infinity).frame(height: 40).id("r\(row)") }
+            }.accessibilityHidden(true)
+        }
+        .onScrollGeometryChange(for: Double.self) { [place] in place.note($0) } action: { _, _ in }
+    }
+}
+
+/// Whether a scroll view goes back to its anchor when its content grows after a finger or `scrollTo` has moved it.
+struct AnchorFingers: View {
+    @State private var kind = ""
+    var body: some View {
+        VStack(spacing: 0) {
+            if kind.isEmpty {
+                ForEach(["bottom", "center", "sizes"], id: \.self) { name in Button("Show \(name)") { kind = name } }
+            } else {
+                Scroller(kind: kind)
             }
-            .onScrollGeometryChange(for: Double.self) { [place] in place.note($0) } action: { _, _ in }
-            .onChange(of: kind) { if kind.hasSuffix("r5") { reader.scrollTo("r5") } }
         }
     }
 }
