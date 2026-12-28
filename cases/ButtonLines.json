@@ -1,0 +1,19 @@
+{
+  "main": [
+    ["tap", "Show button"],
+    ["line", "Box", "-49.8"],
+    ["line", "Box", "-27.4"],
+    ["line", "Box", "-7.1"],
+    ["line", "Box", "13.2"],
+    ["tap", "Show plain"],
+    ["line", "Box", "-49.8"],
+    ["line", "Box", "-27.4"],
+    ["line", "Box", "-7.1"],
+    ["line", "Box", "13.2"],
+    ["tap", "Show bare"],
+    ["line", "Box", "-49.8"],
+    ["line", "Box", "-27.4"],
+    ["line", "Box", "-7.1"],
+    ["line", "Box", "13.2"]
+  ]
+}

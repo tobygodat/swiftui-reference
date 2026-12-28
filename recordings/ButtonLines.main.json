@@ -1,0 +1,211 @@
+{
+ "case": "ButtonLines",
+ "scenario": "main",
+ "sourceSha256": "8903e958d91b0bc01d0b5ea28368ef5fe9fdd612f483bac1ab332700756d6135",
+ "stepsSha256": "a86112875c504cfd5887187e58570a3644b2452998c5597aa39a7ffc48c77c3d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:15:53Z", "seconds": 42.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52344377818", "commit": "69002f9c6a0f99b3c2559192a9a7f3c0614846e8", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show button"],
+   "printed": [
+    "button: 91.00 433.33 179.33 64.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["line", "Box", "-49.8"],
+   "color": "91.00 #ffffff, 92.33 #94cdff, 92.67 #0088ff, 102.00 #badfff, 102.33 #ffffff, 104.33 #94cdff, 104.67 #0088ff, 114.00 #badfff, 114.33 #ffffff, 116.67 #94cdff, 117.00 #0088ff, 126.33 #badfff, 126.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["line", "Box", "-27.4"],
+   "color": "91.00 #ffffff, 94.33 #94cdff, 94.67 #0088ff, 104.00 #badfff, 104.33 #ffffff, 106.67 #94cdff, 107.00 #0088ff, 116.33 #badfff, 116.67 #ffffff, 118.67 #94cdff, 119.00 #0088ff, 128.33 #badfff, 128.67 #ffffff, 131.00 #94cdff, 131.33 #0088ff, 140.67 #badfff, 141.00 #ffffff, 143.00 #94cdff, 143.33 #0088ff, 152.67 #badfff, 153.00 #ffffff, 155.33 #94cdff, 155.67 #0088ff, 165.00 #badfff, 165.33 #ffffff, 167.33 #94cdff, 167.67 #0088ff, 177.00 #badfff, 177.33 #ffffff, 179.67 #94cdff, 180.00 #0088ff, 189.33 #badfff, 189.67 #ffffff, 192.00 #94cdff, 192.33 #0088ff, 201.67 #badfff, 202.00 #ffffff, 204.00 #94cdff, 204.33 #0088ff, 213.67 #badfff, 214.00 #ffffff, 220.67 #94cdff, 221.00 #0088ff, 230.33 #badfff, 230.67 #ffffff, 232.67 #94cdff, 233.00 #0088ff, 242.33 #badfff, 242.67 #ffffff, 245.00 #94cdff, 245.33 #0088ff, 254.67 #badfff, 255.00 #ffffff, 257.00 #94cdff, 257.33 #0088ff, 266.67 #badfff, 267.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["line", "Box", "-7.1"],
+   "color": "91.00 #ffffff, 108.67 #94cdff, 109.00 #0088ff, 110.33 #eff8ff, 110.67 #ffffff, 116.67 #c9e6ff, 117.00 #0088ff, 118.33 #badfff, 118.67 #ffffff, 121.00 #94cdff, 121.33 #0088ff, 122.67 #eff8ff, 123.00 #ffffff, 129.00 #c9e6ff, 129.33 #0088ff, 130.67 #badfff, 131.00 #ffffff, 133.00 #94cdff, 133.33 #0088ff, 134.67 #eff8ff, 135.00 #ffffff, 141.00 #c9e6ff, 141.33 #0088ff, 142.67 #badfff, 143.00 #ffffff, 145.33 #94cdff, 145.67 #0088ff, 147.00 #eff8ff, 147.33 #ffffff, 153.33 #c9e6ff, 153.67 #0088ff, 155.00 #badfff, 155.33 #ffffff, 157.33 #94cdff, 157.67 #0088ff, 159.00 #eff8ff, 159.33 #ffffff, 165.33 #c9e6ff, 165.67 #0088ff, 167.00 #badfff, 167.33 #ffffff, 169.67 #94cdff, 170.00 #0088ff, 171.33 #eff8ff, 171.67 #ffffff, 177.67 #c9e6ff, 178.00 #0088ff, 179.33 #badfff, 179.67 #ffffff, 182.00 #94cdff, 182.33 #0088ff, 183.67 #eff8ff, 184.00 #ffffff, 190.00 #c9e6ff, 190.33 #0088ff, 191.67 #badfff, 192.00 #ffffff, 194.00 #94cdff, 194.33 #0088ff, 195.67 #eff8ff, 196.00 #ffffff, 202.00 #c9e6ff, 202.33 #0088ff, 203.67 #badfff, 204.00 #ffffff, 206.33 #94cdff, 206.67 #0088ff, 208.00 #eff8ff, 208.33 #ffffff, 214.33 #c9e6ff, 214.67 #0088ff, 216.00 #badfff, 216.33 #ffffff, 218.33 #94cdff, 218.67 #0088ff, 220.00 #eff8ff, 220.33 #ffffff, 226.33 #c9e6ff, 226.67 #0088ff, 228.00 #badfff, 228.33 #ffffff, 230.67 #94cdff, 231.00 #0088ff, 232.33 #eff8ff, 232.67 #ffffff, 238.67 #c9e6ff, 239.00 #0088ff, 240.33 #badfff, 240.67 #ffffff, 242.67 #94cdff, 243.00 #0088ff, 244.33 #eff8ff, 244.67 #ffffff, 250.67 #c9e6ff, 251.00 #0088ff, 252.33 #badfff, 252.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["line", "Box", "13.2"],
+   "color": "91.00 #ffffff, 124.67 #94cdff, 125.00 #0088ff, 126.33 #eff8ff, 126.67 #ffffff, 132.67 #c9e6ff, 133.00 #0088ff, 134.33 #badfff, 134.67 #ffffff, 137.00 #94cdff, 137.33 #0088ff, 138.67 #eff8ff, 139.00 #ffffff, 145.00 #c9e6ff, 145.33 #0088ff, 146.67 #badfff, 147.00 #ffffff, 149.33 #94cdff, 149.67 #0088ff, 151.00 #eff8ff, 151.33 #ffffff, 157.33 #c9e6ff, 157.67 #0088ff, 159.00 #badfff, 159.33 #ffffff, 161.33 #94cdff, 161.67 #0088ff, 163.00 #eff8ff, 163.33 #ffffff, 169.33 #c9e6ff, 169.67 #0088ff, 171.00 #badfff, 171.33 #ffffff, 173.67 #94cdff, 174.00 #0088ff, 175.33 #eff8ff, 175.67 #ffffff, 181.67 #c9e6ff, 182.00 #0088ff, 183.33 #badfff, 183.67 #ffffff, 185.67 #94cdff, 186.00 #0088ff, 187.33 #eff8ff, 187.67 #ffffff, 193.67 #c9e6ff, 194.00 #0088ff, 195.33 #badfff, 195.67 #ffffff, 202.33 #94cdff, 202.67 #0088ff, 204.00 #eff8ff, 204.33 #ffffff, 210.33 #c9e6ff, 210.67 #0088ff, 212.00 #badfff, 212.33 #ffffff, 214.33 #94cdff, 214.67 #0088ff, 216.00 #eff8ff, 216.33 #ffffff, 222.33 #c9e6ff, 222.67 #0088ff, 224.00 #badfff, 224.33 #ffffff, 226.67 #94cdff, 227.00 #0088ff, 228.33 #eff8ff, 228.67 #ffffff, 234.67 #c9e6ff, 235.00 #0088ff, 236.33 #badfff, 236.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Show plain"],
+   "printed": [
+    "plain: 91.00 433.33 179.33 64.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["line", "Box", "-49.8"],
+   "color": "91.00 #ffffff, 92.33 #949494, 92.67 #000000, 102.00 #bababa, 102.33 #ffffff, 104.33 #949494, 104.67 #000000, 114.00 #bababa, 114.33 #ffffff, 116.67 #949494, 117.00 #000000, 126.33 #bababa, 126.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["line", "Box", "-27.4"],
+   "color": "91.00 #ffffff, 92.33 #949494, 92.67 #000000, 102.00 #bababa, 102.33 #ffffff, 104.33 #949494, 104.67 #000000, 114.00 #bababa, 114.33 #ffffff, 116.67 #949494, 117.00 #000000, 126.33 #bababa, 126.67 #ffffff, 128.67 #949494, 129.00 #000000, 138.33 #bababa, 138.67 #ffffff, 141.00 #949494, 141.33 #000000, 150.67 #bababa, 151.00 #ffffff, 153.00 #949494, 153.33 #000000, 162.67 #bababa, 163.00 #ffffff, 165.33 #949494, 165.67 #000000, 175.00 #bababa, 175.33 #ffffff, 177.33 #949494, 177.67 #000000, 187.00 #bababa, 187.33 #ffffff, 189.67 #949494, 190.00 #000000, 199.33 #bababa, 199.67 #ffffff, 202.00 #949494, 202.33 #000000, 211.67 #bababa, 212.00 #ffffff, 218.33 #949494, 218.67 #000000, 228.00 #bababa, 228.33 #ffffff, 230.67 #949494, 231.00 #000000, 240.33 #bababa, 240.67 #ffffff, 242.67 #949494, 243.00 #000000, 252.33 #bababa, 252.67 #ffffff, 255.00 #949494, 255.33 #000000, 264.67 #bababa, 265.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["line", "Box", "-7.1"],
+   "color": "91.00 #ffffff, 92.33 #949494, 92.67 #000000, 94.00 #efefef, 94.33 #ffffff, 100.33 #c9c9c9, 100.67 #000000, 102.00 #bababa, 102.33 #ffffff, 104.33 #949494, 104.67 #000000, 106.00 #efefef, 106.33 #ffffff, 112.33 #c9c9c9, 112.67 #000000, 114.00 #bababa, 114.33 #ffffff, 116.67 #949494, 117.00 #000000, 118.33 #efefef, 118.67 #ffffff, 124.67 #c9c9c9, 125.00 #000000, 126.33 #bababa, 126.67 #ffffff, 128.67 #949494, 129.00 #000000, 130.33 #efefef, 130.67 #ffffff, 136.67 #c9c9c9, 137.00 #000000, 138.33 #bababa, 138.67 #ffffff, 141.00 #949494, 141.33 #000000, 142.67 #efefef, 143.00 #ffffff, 149.00 #c9c9c9, 149.33 #000000, 150.67 #bababa, 151.00 #ffffff, 153.00 #949494, 153.33 #000000, 154.67 #efefef, 155.00 #ffffff, 161.00 #c9c9c9, 161.33 #000000, 162.67 #bababa, 163.00 #ffffff, 165.33 #949494, 165.67 #000000, 167.00 #efefef, 167.33 #ffffff, 173.33 #c9c9c9, 173.67 #000000, 175.00 #bababa, 175.33 #ffffff, 177.33 #949494, 177.67 #000000, 179.00 #efefef, 179.33 #ffffff, 185.33 #c9c9c9, 185.67 #000000, 187.00 #bababa, 187.33 #ffffff, 189.67 #949494, 190.00 #000000, 191.33 #efefef, 191.67 #ffffff, 197.67 #c9c9c9, 198.00 #000000, 199.33 #bababa, 199.67 #ffffff, 202.00 #949494, 202.33 #000000, 203.67 #efefef, 204.00 #ffffff, 210.00 #c9c9c9, 210.33 #000000, 211.67 #bababa, 212.00 #ffffff, 214.00 #949494, 214.33 #000000, 215.67 #efefef, 216.00 #ffffff, 222.00 #c9c9c9, 222.33 #000000, 223.67 #bababa, 224.00 #ffffff, 226.33 #949494, 226.67 #000000, 228.00 #efefef, 228.33 #ffffff, 234.33 #c9c9c9, 234.67 #000000, 236.00 #bababa, 236.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["line", "Box", "13.2"],
+   "color": "91.00 #ffffff, 92.33 #949494, 92.67 #000000, 94.00 #efefef, 94.33 #ffffff, 100.33 #c9c9c9, 100.67 #000000, 102.00 #bababa, 102.33 #ffffff, 104.33 #949494, 104.67 #000000, 106.00 #efefef, 106.33 #ffffff, 112.33 #c9c9c9, 112.67 #000000, 114.00 #bababa, 114.33 #ffffff, 116.67 #949494, 117.00 #000000, 118.33 #efefef, 118.67 #ffffff, 124.67 #c9c9c9, 125.00 #000000, 126.33 #bababa, 126.67 #ffffff, 128.67 #949494, 129.00 #000000, 130.33 #efefef, 130.67 #ffffff, 136.67 #c9c9c9, 137.00 #000000, 138.33 #bababa, 138.67 #ffffff, 141.00 #949494, 141.33 #000000, 142.67 #efefef, 143.00 #ffffff, 149.00 #c9c9c9, 149.33 #000000, 150.67 #bababa, 151.00 #ffffff, 153.00 #949494, 153.33 #000000, 154.67 #efefef, 155.00 #ffffff, 161.00 #c9c9c9, 161.33 #000000, 162.67 #bababa, 163.00 #ffffff, 169.67 #949494, 170.00 #000000, 171.33 #efefef, 171.67 #ffffff, 177.67 #c9c9c9, 178.00 #000000, 179.33 #bababa, 179.67 #ffffff, 181.67 #949494, 182.00 #000000, 183.33 #efefef, 183.67 #ffffff, 189.67 #c9c9c9, 190.00 #000000, 191.33 #bababa, 191.67 #ffffff, 194.00 #949494, 194.33 #000000, 195.67 #efefef, 196.00 #ffffff, 202.00 #c9c9c9, 202.33 #000000, 203.67 #bababa, 204.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Show bare"],
+   "printed": [
+    "bare: 91.00 433.33 179.33 64.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["line", "Box", "-49.8"],
+   "color": "91.00 #ffffff, 92.33 #949494, 92.67 #000000, 102.00 #bababa, 102.33 #ffffff, 104.33 #949494, 104.67 #000000, 114.00 #bababa, 114.33 #ffffff, 116.67 #949494, 117.00 #000000, 126.33 #bababa, 126.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["line", "Box", "-27.4"],
+   "color": "91.00 #ffffff, 92.33 #949494, 92.67 #000000, 102.00 #bababa, 102.33 #ffffff, 104.33 #949494, 104.67 #000000, 114.00 #bababa, 114.33 #ffffff, 116.67 #949494, 117.00 #000000, 126.33 #bababa, 126.67 #ffffff, 128.67 #949494, 129.00 #000000, 138.33 #bababa, 138.67 #ffffff, 141.00 #949494, 141.33 #000000, 150.67 #bababa, 151.00 #ffffff, 153.00 #949494, 153.33 #000000, 162.67 #bababa, 163.00 #ffffff, 165.33 #949494, 165.67 #000000, 175.00 #bababa, 175.33 #ffffff, 177.33 #949494, 177.67 #000000, 187.00 #bababa, 187.33 #ffffff, 189.67 #949494, 190.00 #000000, 199.33 #bababa, 199.67 #ffffff, 202.00 #949494, 202.33 #000000, 211.67 #bababa, 212.00 #ffffff, 218.33 #949494, 218.67 #000000, 228.00 #bababa, 228.33 #ffffff, 230.67 #949494, 231.00 #000000, 240.33 #bababa, 240.67 #ffffff, 242.67 #949494, 243.00 #000000, 252.33 #bababa, 252.67 #ffffff, 255.00 #949494, 255.33 #000000, 264.67 #bababa, 265.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["line", "Box", "-7.1"],
+   "color": "91.00 #ffffff, 92.33 #949494, 92.67 #000000, 94.00 #efefef, 94.33 #ffffff, 100.33 #c9c9c9, 100.67 #000000, 102.00 #bababa, 102.33 #ffffff, 104.33 #949494, 104.67 #000000, 106.00 #efefef, 106.33 #ffffff, 112.33 #c9c9c9, 112.67 #000000, 114.00 #bababa, 114.33 #ffffff, 116.67 #949494, 117.00 #000000, 118.33 #efefef, 118.67 #ffffff, 124.67 #c9c9c9, 125.00 #000000, 126.33 #bababa, 126.67 #ffffff, 128.67 #949494, 129.00 #000000, 130.33 #efefef, 130.67 #ffffff, 136.67 #c9c9c9, 137.00 #000000, 138.33 #bababa, 138.67 #ffffff, 141.00 #949494, 141.33 #000000, 142.67 #efefef, 143.00 #ffffff, 149.00 #c9c9c9, 149.33 #000000, 150.67 #bababa, 151.00 #ffffff, 153.00 #949494, 153.33 #000000, 154.67 #efefef, 155.00 #ffffff, 161.00 #c9c9c9, 161.33 #000000, 162.67 #bababa, 163.00 #ffffff, 165.33 #949494, 165.67 #000000, 167.00 #efefef, 167.33 #ffffff, 173.33 #c9c9c9, 173.67 #000000, 175.00 #bababa, 175.33 #ffffff, 177.33 #949494, 177.67 #000000, 179.00 #efefef, 179.33 #ffffff, 185.33 #c9c9c9, 185.67 #000000, 187.00 #bababa, 187.33 #ffffff, 189.67 #949494, 190.00 #000000, 191.33 #efefef, 191.67 #ffffff, 197.67 #c9c9c9, 198.00 #000000, 199.33 #bababa, 199.67 #ffffff, 202.00 #949494, 202.33 #000000, 203.67 #efefef, 204.00 #ffffff, 210.00 #c9c9c9, 210.33 #000000, 211.67 #bababa, 212.00 #ffffff, 214.00 #949494, 214.33 #000000, 215.67 #efefef, 216.00 #ffffff, 222.00 #c9c9c9, 222.33 #000000, 223.67 #bababa, 224.00 #ffffff, 226.33 #949494, 226.67 #000000, 228.00 #efefef, 228.33 #ffffff, 234.33 #c9c9c9, 234.67 #000000, 236.00 #bababa, 236.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["line", "Box", "13.2"],
+   "color": "91.00 #ffffff, 92.33 #949494, 92.67 #000000, 94.00 #efefef, 94.33 #ffffff, 100.33 #c9c9c9, 100.67 #000000, 102.00 #bababa, 102.33 #ffffff, 104.33 #949494, 104.67 #000000, 106.00 #efefef, 106.33 #ffffff, 112.33 #c9c9c9, 112.67 #000000, 114.00 #bababa, 114.33 #ffffff, 116.67 #949494, 117.00 #000000, 118.33 #efefef, 118.67 #ffffff, 124.67 #c9c9c9, 125.00 #000000, 126.33 #bababa, 126.67 #ffffff, 128.67 #949494, 129.00 #000000, 130.33 #efefef, 130.67 #ffffff, 136.67 #c9c9c9, 137.00 #000000, 138.33 #bababa, 138.67 #ffffff, 141.00 #949494, 141.33 #000000, 142.67 #efefef, 143.00 #ffffff, 149.00 #c9c9c9, 149.33 #000000, 150.67 #bababa, 151.00 #ffffff, 153.00 #949494, 153.33 #000000, 154.67 #efefef, 155.00 #ffffff, 161.00 #c9c9c9, 161.33 #000000, 162.67 #bababa, 163.00 #ffffff, 169.67 #949494, 170.00 #000000, 171.33 #efefef, 171.67 #ffffff, 177.67 #c9c9c9, 178.00 #000000, 179.33 #bababa, 179.67 #ffffff, 181.67 #949494, 182.00 #000000, 183.33 #efefef, 183.67 #ffffff, 189.67 #c9c9c9, 190.00 #000000, 191.33 #bababa, 191.67 #ffffff, 194.00 #949494, 194.33 #000000, 195.67 #efefef, 196.00 #ffffff, 202.00 #c9c9c9, 202.33 #000000, 203.67 #bababa, 204.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [63.33, 381, 96.33, 20.33]},
+    {"kind": "button", "label": "Show plain", "value": "", "enabled": true, "frame": [167.67, 381, 82.67, 20.33]},
+    {"kind": "button", "label": "Show bare", "value": "", "enabled": true, "frame": [258.33, 381, 80.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [91, 411, 220, 120]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "case": "BarMenuTint",
+ "scenario": "night",
+ "sourceSha256": "f4bfaef924eac0a535aaee158dae8a1e8fa9b4e63650d4bd044e46a56c46c118",
+ "stepsSha256": "179d9effc137df9c0d32c914b980b48cc59b302a18fc3c61aee835a9f256beb5",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:14:13Z", "seconds": 147.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52344377818", "commit": "69002f9c6a0f99b3c2559192a9a7f3c0614846e8", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show black", "value": "", "enabled": true, "frame": [157.33, 407.33, 87.33, 20.33]},
+    {"kind": "button", "label": "Show white", "value": "", "enabled": true, "frame": [157.33, 429.67, 87.33, 20.33]},
+    {"kind": "button", "label": "Show night", "value": "", "enabled": true, "frame": [158.67, 452, 85, 20.33]},
+    {"kind": "button", "label": "Show untinted", "value": "", "enabled": true, "frame": [146.33, 474.33, 109.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show night"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["line", "screen", "72.1"],
+   "color": "0.00 #000000, 345.33 #181818, 345.67 #2c2c2c, 346.00 #292929, 346.33 #242424, 346.67 #202020, 348.67 #1f1f1f, 379.33 #202020, 381.33 #242424, 381.67 #292929, 382.00 #2c2c2c, 382.33 #181818, 382.67 #000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["line", "screen", "78.1"],
+   "color": "0.00 #000000, 342.67 #111111, 343.00 #232323, 343.33 #212121, 343.67 #1f1f1f, 354.00 #ffffff, 359.00 #f8f8f8, 359.33 #202020, 367.67 #5d5d5d, 368.00 #dcdcdc, 368.33 #ffffff, 374.00 #353535, 374.33 #1f1f1f, 384.33 #212121, 384.67 #232323, 385.00 #111111, 385.33 #000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["line", "screen", "81.1"],
+   "color": "0.00 #000000, 342.00 #090909, 342.33 #1f1f1f, 353.67 #202020, 354.00 #ffffff, 359.00 #f8f8f8, 359.33 #202020, 362.33 #272727, 362.67 #8d8d8d, 363.00 #f6f6f6, 363.33 #ffffff, 374.00 #363636, 374.33 #1f1f1f, 385.67 #090909, 386.00 #000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["line", "screen", "84.1"],
+   "color": "0.00 #000000, 342.00 #1f1f1f, 351.33 #202020, 354.00 #ffffff, 374.00 #363636, 374.33 #202020, 376.67 #1f1f1f, 386.00 #000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["line", "screen", "87.1"],
+   "color": "0.00 #000000, 342.00 #050505, 342.33 #1f1f1f, 349.67 #202020, 354.00 #ffffff, 359.00 #f8f8f8, 359.33 #202020, 363.00 #464646, 363.33 #c4c4c4, 363.67 #ffffff, 374.00 #363636, 374.33 #202020, 378.33 #1f1f1f, 385.67 #050505, 386.00 #000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["line", "screen", "90.1"],
+   "color": "0.00 #000000, 342.67 #090909, 343.00 #232323, 343.33 #222222, 343.67 #202020, 344.00 #1f1f1f, 349.00 #202020, 354.00 #ffffff, 359.00 #f8f8f8, 359.33 #202020, 368.00 #2a2a2a, 368.33 #949494, 368.67 #f9f9f9, 369.00 #ffffff, 374.00 #363636, 374.33 #202020, 379.00 #1f1f1f, 384.00 #202020, 384.33 #222222, 384.67 #232323, 385.00 #090909, 385.33 #000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "case": "BarMenuTint",
+ "scenario": "white",
+ "sourceSha256": "f4bfaef924eac0a535aaee158dae8a1e8fa9b4e63650d4bd044e46a56c46c118",
+ "stepsSha256": "179d9effc137df9c0d32c914b980b48cc59b302a18fc3c61aee835a9f256beb5",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:11:46Z", "seconds": 19.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52344377818", "commit": "69002f9c6a0f99b3c2559192a9a7f3c0614846e8", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show black", "value": "", "enabled": true, "frame": [157.33, 407.33, 87.33, 20.33]},
+    {"kind": "button", "label": "Show white", "value": "", "enabled": true, "frame": [157.33, 429.67, 87.33, 20.33]},
+    {"kind": "button", "label": "Show night", "value": "", "enabled": true, "frame": [158.67, 452, 85, 20.33]},
+    {"kind": "button", "label": "Show untinted", "value": "", "enabled": true, "frame": [146.33, 474.33, 109.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show white"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["line", "screen", "72.1"],
+   "color": "0.00 #ffffff, 344.67 #e3e3e3, 345.00 #bebebe, 345.33 #ececec, 345.67 #fdfcfd, 346.00 #fcfcfc, 346.33 #fbfbfb, 348.67 #fafafa, 351.67 #faf9fa, 352.00 #faf9f9, 352.33 #f9f9f9, 375.67 #faf9f9, 376.00 #faf9fa, 376.33 #fafafa, 379.33 #fbfbfb, 381.67 #fcfcfc, 382.00 #fdfcfd, 382.33 #ececec, 382.67 #bebebe, 383.00 #e3e3e3, 383.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["line", "screen", "78.1"],
+   "color": "0.00 #ffffff, 342.00 #ebebeb, 342.33 #b3b3b3, 342.67 #e7e7e7, 343.00 #fbfafa, 343.33 #fafafa, 345.33 #faf9f9, 345.67 #f9f9f9, 354.00 #000000, 359.00 #080808, 359.33 #fbfbfb, 367.67 #b6b6b6, 368.00 #272727, 368.33 #000000, 374.00 #e1e1e1, 374.33 #f9f9f9, 382.33 #faf9f9, 382.67 #fafafa, 384.67 #fbfafa, 385.00 #e7e7e7, 385.33 #b3b3b3, 385.67 #ebebeb, 386.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["line", "screen", "81.1"],
+   "color": "0.00 #ffffff, 341.33 #f8f8f8, 341.67 #b1b1b1, 342.00 #dadada, 342.33 #fafafa, 343.33 #faf9fa, 343.67 #f9f9f9, 351.00 #faf9fa, 351.33 #fafafa, 353.67 #fbfafb, 354.00 #000000, 359.00 #080808, 359.33 #fcfcfc, 362.33 #f4f4f4, 362.67 #818080, 363.00 #0a0a0a, 363.33 #000000, 374.00 #e2e1e2, 374.33 #fafafa, 376.67 #faf9fa, 377.00 #f9f9f9, 384.33 #faf9fa, 384.67 #fafafa, 385.67 #dadada, 386.00 #b1b1b1, 386.33 #f8f8f8, 386.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["line", "screen", "84.1"],
+   "color": "0.00 #ffffff, 340.67 #fefefe, 341.33 #d7d7d7, 341.67 #b0b0b0, 342.00 #f9f9f9, 349.00 #faf9fa, 349.33 #fafafa, 351.33 #fbfbfb, 353.33 #fcfbfc, 353.67 #fcfcfc, 354.00 #000000, 374.00 #e3e3e3, 374.33 #fcfbfc, 374.67 #fbfbfb, 376.67 #fafafa, 378.67 #faf9fa, 379.00 #f9f9f9, 386.00 #b0b0b0, 386.33 #d7d7d7, 386.67 #fefefe, 387.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["line", "screen", "87.1"],
+   "color": "0.00 #ffffff, 339.67 #fefefe, 341.67 #bdbdbd, 342.00 #d0d0d0, 342.33 #f9f9f9, 347.67 #faf9f9, 348.00 #fafafa, 349.67 #fbfafa, 350.00 #fbfbfb, 351.67 #fcfbfc, 352.00 #fcfcfc, 354.00 #000000, 359.00 #080808, 359.33 #fdfdfd, 363.00 #d2d2d2, 363.33 #424242, 363.67 #000000, 374.00 #e3e3e3, 374.33 #fcfcfc, 376.00 #fcfbfc, 376.33 #fbfbfb, 378.00 #fbfafa, 378.33 #fafafa, 380.00 #faf9f9, 380.33 #f9f9f9, 385.67 #d0d0d0, 386.00 #bdbdbd, 386.33 #fefefe, 388.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["line", "screen", "90.1"],
+   "color": "0.00 #ffffff, 339.33 #fefefe, 342.00 #f7f7f7, 342.33 #bcbcbc, 342.67 #d6d6d6, 343.00 #fafafa, 343.33 #f9f9f9, 347.33 #fafafa, 349.00 #fbfafa, 349.33 #fbfbfb, 351.00 #fcfcfc, 353.33 #fdfcfd, 353.67 #fdfdfd, 354.00 #000000, 359.00 #080808, 359.33 #fdfdfd, 368.00 #f2f2f2, 368.33 #797979, 368.67 #070707, 369.00 #000000, 374.00 #e4e4e4, 374.33 #fdfcfd, 374.67 #fcfcfc, 377.00 #fbfbfb, 378.67 #fbfafa, 379.00 #fafafa, 380.67 #f9f9f9, 384.67 #fafafa, 385.00 #d6d6d6, 385.33 #bcbcbc, 385.67 #f7f7f7, 386.00 #fefefe, 388.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go To End", "value": "", "enabled": true, "frame": [349, 66, 30, 36]}
+   ]
+  }
+ ]
+}
