@@ -1,0 +1,24 @@
+{
+  "main": [
+    ["line", "Above", "25.2"],
+    ["line", "Above", "25.5"],
+    ["line", "Above", "25.8"],
+    ["line", "Above", "26.2"],
+    ["line", "Between", "-26.5"],
+    ["line", "Between", "-26.2"],
+    ["line", "Between", "-25.8"],
+    ["line", "Between", "-25.5"],
+    ["line", "Between", "25.2"],
+    ["line", "Between", "25.5"],
+    ["line", "Between", "25.8"],
+    ["line", "Between", "26.2"],
+    ["line", "Below", "-26.5"],
+    ["line", "Below", "-26.2"],
+    ["line", "Below", "-25.8"],
+    ["line", "Below", "-25.5"],
+    ["line", "Save", "-26.5"],
+    ["line", "Save", "-26.2"],
+    ["line", "Save", "-25.8"],
+    ["line", "Save", "-25.5"]
+  ]
+}

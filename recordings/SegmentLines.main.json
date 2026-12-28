@@ -1,0 +1,436 @@
+{
+ "case": "SegmentLines",
+ "scenario": "main",
+ "sourceSha256": "807f8b6d2c86a550b26433b01f82e0fa5b12d4d01d3a398665f22d02877a3587",
+ "stepsSha256": "5e832e7baafb0c2a0071da2ee6178da56c713c3663a8150267848203a59ed6b3",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:05:51Z", "seconds": 76.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52342491806", "commit": "f79d36b442be4b50d59ae8d3f23b78526535a4c1", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["line", "Above", "25.2"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["line", "Above", "25.5"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["line", "Above", "25.8"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["line", "Above", "26.2"],
+   "color": "16.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["line", "Between", "-26.5"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["line", "Between", "-26.2"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["line", "Between", "-25.8"],
+   "color": "16.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["line", "Between", "-25.5"],
+   "color": "16.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["line", "Between", "25.2"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["line", "Between", "25.5"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["line", "Between", "25.8"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["line", "Between", "26.2"],
+   "color": "16.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["line", "Below", "-26.5"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["line", "Below", "-26.2"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["line", "Below", "-25.8"],
+   "color": "16.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["line", "Below", "-25.5"],
+   "color": "16.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["line", "Save", "-26.5"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["line", "Save", "-26.2"],
+   "color": "16.00 #ffffff, 36.00 #e8e8e8, 366.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["line", "Save", "-25.8"],
+   "color": "16.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["line", "Save", "-25.5"],
+   "color": "16.00 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Above", "value": "", "enabled": true, "frame": [16, 97, 370, 52]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [36, 164, 110, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [146, 164, 110, 32]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [256, 164, 110, 32]},
+    {"kind": "text", "label": "Between", "value": "", "enabled": true, "frame": [16, 210, 370, 52]},
+    {"kind": "button", "label": "Favorite", "value": "selected", "enabled": true, "frame": [36, 277, 110, 32]},
+    {"kind": "button", "label": "Love", "value": "", "enabled": true, "frame": [146, 277, 110, 32]},
+    {"kind": "button", "label": "Notifications", "value": "", "enabled": true, "frame": [256, 277, 110, 32]},
+    {"kind": "text", "label": "Below", "value": "", "enabled": true, "frame": [16, 323, 370, 52]},
+    {"kind": "text", "label": "Born", "value": "", "enabled": true, "frame": [36, 432.17, 36.33, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 9, 2001", "enabled": true, "frame": [251.33, 425, 114.67, 34.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [16, 474.67, 370, 52]}
+   ]
+  }
+ ]
+}
