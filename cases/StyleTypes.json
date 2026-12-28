@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Labelled"]
+  ]
+}

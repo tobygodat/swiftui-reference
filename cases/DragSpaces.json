@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["drag", "local", "60 20"],
+    ["drag", "global", "60 20"],
+    ["drag", "named", "60 20"],
+    ["drag", "default", "60 20"],
+    ["drag", "moved", "60 20"]
+  ]
+}
