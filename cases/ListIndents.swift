@@ -5,6 +5,31 @@ struct Branch: Identifiable {
     var parts: [Branch]?
 }
 
+/// A text that prints its own frame.
+struct Mark: View {
+    let name: String
+    init(_ name: String) { self.name = name }
+    var body: some View { Text(name).background(Frame(name)) }
+}
+
+/// A view as wide as its row allows, which shows the trailing side too.
+struct Wide: View {
+    let name: String
+    init(_ name: String) { self.name = name }
+    var body: some View { Color.gray.frame(height: 20).background(Frame(name)) }
+}
+
+struct Frame: View {
+    let name: String
+    init(_ name: String) { self.name = name }
+    var body: some View {
+        Color.clear.onGeometryChange(for: String.self) { proxy in
+            let box = proxy.frame(in: .global)
+            return [box.minX, box.minY, box.width, box.height].map { String(format: "%.2f", $0) }.joined(separator: " ")
+        } action: { print("~\(name): \($0)") }
+    }
+}
+
 /// How far iOS moves the views inside a disclosure group, by the frames of the texts themselves. The accessibility tree has only whole rows.
 struct ListIndents: View {
     @State private var page = 0
@@ -42,30 +67,5 @@ struct ListIndents: View {
         } label: { Mark("label one") }
         Mark("after")
         Wide("wide after")
-    }
-}
-
-/// A text that prints its own frame.
-struct Mark: View {
-    let name: String
-    init(_ name: String) { self.name = name }
-    var body: some View { Text(name).background(Frame(name)) }
-}
-
-/// A view as wide as its row allows, which shows the trailing side too.
-struct Wide: View {
-    let name: String
-    init(_ name: String) { self.name = name }
-    var body: some View { Color.gray.frame(height: 20).background(Frame(name)) }
-}
-
-struct Frame: View {
-    let name: String
-    init(_ name: String) { self.name = name }
-    var body: some View {
-        Color.clear.onGeometryChange(for: String.self) { proxy in
-            let box = proxy.frame(in: .global)
-            return [box.minX, box.minY, box.width, box.height].map { String(format: "%.2f", $0) }.joined(separator: " ")
-        } action: { print("~\(name): \($0)") }
     }
 }
