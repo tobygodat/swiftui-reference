@@ -7,7 +7,7 @@ struct SwipeFingers: View {
     var body: some View {
         List {
             Text("Log \(log)")
-            Section("Delete") {
+            Section("Names") {
                 ForEach(names, id: \.self) { Text($0) }
                     .onDelete(perform: remove)
                     .onMove(perform: move)

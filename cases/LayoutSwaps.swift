@@ -6,6 +6,16 @@ struct Box: View {
     var body: some View { Color.gray.accessibilityElement().accessibilityLabel(name) }
 }
 
+struct Kept: View {
+    let name: String, width: CGFloat, height: CGFloat
+    @State private var count = 0
+    var body: some View {
+        Button("\(name) \(count)") { count += 1 }
+            .font(.caption2).frame(width: width, height: height).background(Box("box \(name)"))
+            .onAppear { print("\(name) appears") }.onDisappear { print("\(name) goes") }
+    }
+}
+
 struct LayoutSwaps: View {
     @State private var tall = false
     @State private var taps = 0
@@ -24,15 +34,5 @@ struct LayoutSwaps: View {
             ZStackLayout(alignment: .topTrailing) { Box("z1").frame(width: 60, height: 30); Box("z2").frame(width: 20, height: 10) }.background(Box("z"))
             GridLayout(horizontalSpacing: 5, verticalSpacing: 2) { GridRow { Box("g1").frame(width: 20, height: 10); Box("g2").frame(width: 30, height: 10) }; GridRow { Box("g3").frame(width: 40, height: 10) } }.background(Box("g"))
         }
-    }
-}
-
-struct Kept: View {
-    let name: String, width: CGFloat, height: CGFloat
-    @State private var count = 0
-    var body: some View {
-        Button("\(name) \(count)") { count += 1 }
-            .font(.caption2).frame(width: width, height: height).background(Box("box \(name)"))
-            .onAppear { print("\(name) appears") }.onDisappear { print("\(name) goes") }
     }
 }
