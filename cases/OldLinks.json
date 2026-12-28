@@ -1,0 +1,18 @@
+{
+  "main": [
+    ["tap", "Plain link"],
+    ["tap", "Leave"],
+    ["tap", "Text link"],
+    ["tap", "Leave"],
+    ["tap", "Active link"],
+    ["tap", "Leave"],
+    ["tap", "Set active"],
+    ["tap", "Leave"],
+    ["tap", "Tag one"],
+    ["tap", "Leave"],
+    ["tap", "Tag two"],
+    ["tap", "Leave"],
+    ["tap", "Pick two"],
+    ["tap", "Leave"]
+  ]
+}

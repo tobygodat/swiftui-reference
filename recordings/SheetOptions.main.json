@@ -1,0 +1,380 @@
+{
+ "case": "SheetOptions",
+ "scenario": "main",
+ "sourceSha256": "2a82c3ded9f4c7126ac5f9cb31777f209c36e410f44b4b44e555fbd593920abe",
+ "stepsSha256": "c6659d979ca2a72572f232262763042bdf0edf4aeeb792468d461f1590b28709",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T11:42:13Z", "seconds": 65.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52263722157", "commit": "3415b46836c7dbdda36765982d80e7808272c44b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Shown"],
+   "printed": [
+    "indicator appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Sheet Grabber", "value": "Half screen", "enabled": true, "frame": [152.99, 411.19, 96.02, 23.04]},
+    {"kind": "text", "label": "In indicator", "value": "", "enabled": true, "frame": [160.51, 592.98, 80.98, 19.52]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [147.07, 614.43, 107.86, 19.52]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 635.87, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Close"],
+   "printed": [
+    "dismissed",
+    "indicator goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Hidden"],
+   "printed": [
+    "hidden appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In hidden", "value": "", "enabled": true, "frame": [167.23, 592.98, 67.53, 19.52]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [147.07, 614.43, 107.86, 19.52]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 635.87, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Close"],
+   "printed": [
+    "hidden goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Two sizes"],
+   "printed": [
+    "sizes appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Sheet Grabber", "value": "Half screen", "enabled": true, "frame": [152.99, 411.19, 96.02, 23.04]},
+    {"kind": "text", "label": "In sizes", "value": "", "enabled": true, "frame": [173.79, 592.98, 54.41, 19.52]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [147.07, 614.43, 107.86, 19.52]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 635.87, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Close"],
+   "printed": [
+    "sizes goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Stuck"],
+   "printed": [
+    "stuck appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In stuck", "value": "", "enabled": true, "frame": [171.17, 418.5, 59.67, 20.33]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [144.83, 440.83, 112.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 463.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Close"],
+   "printed": [
+    "stuck goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Clear"],
+   "printed": [
+    "clear appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In clear", "value": "", "enabled": true, "frame": [174.43, 658.12, 53.13, 19.52]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [147.07, 679.56, 107.86, 19.52]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 701.17, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "screen", "40 700"],
+   "color": "#e7e6e7",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "In clear", "value": "", "enabled": true, "frame": [174.43, 658.12, 53.13, 19.52]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [147.07, 679.56, 107.86, 19.52]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 701.17, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Close"],
+   "printed": [
+    "clear goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Colored"],
+   "printed": [
+    "colored appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In colored", "value": "", "enabled": true, "frame": [164.83, 658.12, 72.33, 19.52]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [147.07, 679.56, 107.86, 19.52]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 701.17, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["color", "screen", "40 700"],
+   "color": "#34c759",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "In colored", "value": "", "enabled": true, "frame": [164.83, 658.12, 72.33, 19.52]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [147.07, 679.56, 107.86, 19.52]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [180.52, 701.17, 41.29, 19.52]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Close"],
+   "printed": [
+    "colored goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["tap", "Popover"],
+   "printed": [
+    "popover appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In popover", "value": "", "enabled": true, "frame": [160.33, 363.5, 80.67, 20.33]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [144.5, 385.83, 112.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.33, 408.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["tap", "Close"],
+   "printed": [
+    "popover goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["tap", "Plain popover"],
+   "printed": [
+    "adapted appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In adapted", "value": "", "enabled": true, "frame": [160.5, 418.5, 81, 20.33]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [144.83, 440.83, 112.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 463.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["tap", "Close"],
+   "printed": [
+    "adapted goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["tap", "Cover"],
+   "printed": [
+    "cover appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In cover", "value": "", "enabled": true, "frame": [170.83, 418.5, 60.33, 20.33]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [144.83, 440.83, 112.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 463.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["tap", "Close"],
+   "printed": [
+    "cover goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["tap", "Cover item"],
+   "printed": [
+    "cover nine appears"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "In cover nine", "value": "", "enabled": true, "frame": [152.67, 418.5, 96.67, 20.33]},
+    {"kind": "text", "label": "presented true", "value": "", "enabled": true, "frame": [144.83, 440.83, 112.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 463.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 22,
+   "command": ["tap", "Close"],
+   "printed": [
+    "cover nine goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Shown", "value": "", "enabled": true, "frame": [175.33, 299.33, 51.67, 20]},
+    {"kind": "button", "label": "Hidden", "value": "", "enabled": true, "frame": [173.67, 327.33, 55, 20.67]},
+    {"kind": "button", "label": "Two sizes", "value": "", "enabled": true, "frame": [164, 356, 74.33, 20]},
+    {"kind": "button", "label": "Stuck", "value": "", "enabled": true, "frame": [179.33, 384, 43.67, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [181, 412.33, 40, 20.33]},
+    {"kind": "button", "label": "Colored", "value": "", "enabled": true, "frame": [171, 440.67, 60, 20.33]},
+    {"kind": "button", "label": "Popover", "value": "", "enabled": true, "frame": [169.67, 469, 63, 20.33]},
+    {"kind": "button", "label": "Plain popover", "value": "", "enabled": true, "frame": [149.33, 497.33, 103.67, 20.33]},
+    {"kind": "button", "label": "Cover", "value": "", "enabled": true, "frame": [178.67, 525.67, 45, 20.33]},
+    {"kind": "button", "label": "Cover item", "value": "", "enabled": true, "frame": [160, 554, 82.33, 20.33]},
+    {"kind": "text", "label": "state ", "value": "", "enabled": true, "frame": [179.83, 582.5, 42.33, 20.33]}
+   ]
+  }
+ ]
+}
