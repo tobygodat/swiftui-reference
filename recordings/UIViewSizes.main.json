@@ -1,0 +1,68 @@
+{
+ "case": "UIViewSizes",
+ "scenario": "main",
+ "sourceSha256": "85d7f0c67d3951cbe34093f7e969b4948bc20d6db36f06c47683940bdfdf5fe6",
+ "stepsSha256": "34af08da89983ce7f0a986b0fc662b24fe28e8ac9a1bc7721ef0a44fd7b5f0fe",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:52:28Z", "seconds": 39.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199355146", "commit": "87d0cb0197bea2405faf66ce948ad682737e8c79", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 84.33, 53, 20.33]},
+    {"kind": "element", "label": "text view", "value": "Some words", "enabled": true, "frame": [0, 115.33, 402, 80]},
+    {"kind": "element", "label": "still text view", "value": "Some words", "enabled": true, "frame": [0, 203.33, 402, 418.67]},
+    {"kind": "field", "label": "", "value": "abc", "enabled": true, "frame": [186.67, 630, 29, 22]},
+    {"kind": "field", "label": "", "value": "abc", "enabled": true, "frame": [172.67, 660, 57, 34]},
+    {"kind": "element", "label": "medium spinner", "value": "1", "enabled": true, "frame": [191, 702, 20, 20]},
+    {"kind": "toggle", "label": "switch", "value": "off", "enabled": true, "frame": [170.67, 758, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "0%", "enabled": true, "frame": [0, 794, 402, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [0, 826, 402, 24]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 84.33, 50, 20.33]},
+    {"kind": "image", "label": "image", "value": "", "enabled": true, "frame": [0, 115.33, 402, 406]},
+    {"kind": "image", "label": "fixed image", "value": "", "enabled": true, "frame": [171, 529.33, 60, 40]},
+    {"kind": "image", "label": "hugging image", "value": "", "enabled": true, "frame": [0, 577.33, 402, 40]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [0, 625.33, 402, 64]},
+    {"kind": "button", "label": "button", "value": "", "enabled": true, "frame": [182, 697.33, 38, 30]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [0, 735.33, 201, 32]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [201, 735.33, 201, 32]},
+    {"kind": "element", "label": "stepper", "value": "", "enabled": true, "frame": [154, 774.33, 94, 32]},
+    {"kind": "element", "label": "page dots", "value": "1 of 3", "enabled": true, "frame": [164.67, 814.33, 73, 25.67]},
+    {"kind": "element", "label": "dots", "value": "page 1 of 3", "enabled": true, "frame": [164.67, 814.33, 73, 30.67]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 84.33, 52.67, 20.33]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [0, 115.33, 402, 312]},
+    {"kind": "text", "label": "wide label", "value": "", "enabled": true, "frame": [-57.67, 435.33, 517.67, 20.33]},
+    {"kind": "text", "label": "low label", "value": "", "enabled": true, "frame": [101, 463.67, 200, 312.33]},
+    {"kind": "element", "label": "framed view", "value": "", "enabled": true, "frame": [201, 784, 0, 0]},
+    {"kind": "element", "label": "blur", "value": "", "enabled": true, "frame": [0, 792, 402, 20]},
+    {"kind": "element", "label": "scroll view", "value": "", "enabled": true, "frame": [0, 820, 402, 20]}
+   ]
+  }
+ ]
+}

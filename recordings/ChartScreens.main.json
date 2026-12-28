@@ -1,0 +1,171 @@
+{
+ "case": "ChartScreens",
+ "scenario": "main",
+ "sourceSha256": "5d8263ee5fc1db430904c9313513ca1f2f554144c9cf098b0f622257117c3887",
+ "stepsSha256": "6569dc00d305f41238dae6626bb4a62b04d3f791c8d66680c19615cdbff6be9a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:48:52Z", "seconds": 76.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199355146", "commit": "87d0cb0197bea2405faf66ce948ad682737e8c79", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 346.68, 53, 20.33]},
+    {"kind": "text", "label": "plot 0 0 2,830 1,646", "value": "", "enabled": true, "frame": [51, 377.65, 154, 20.33]},
+    {"kind": "element", "label": "at 5", "value": "", "enabled": true, "frame": [333.67, 393.67, 1, 1]},
+    {"kind": "element", "label": "at 1", "value": "", "enabled": true, "frame": [192, 426.67, 1, 1]},
+    {"kind": "element", "label": "at 3", "value": "", "enabled": true, "frame": [50.67, 459.67, 1, 1]},
+    {"kind": "element", "label": "0 to 0.2", "value": "2 to 5, 2 Kinds", "enabled": true, "frame": [51, 377.67, 28.3, 164.68]},
+    {"kind": "element", "label": "1 to 1.2", "value": "7 to 1, 2 Kinds", "enabled": true, "frame": [192.5, 377.67, 28.3, 164.68]},
+    {"kind": "element", "label": "2 to 2.2", "value": "4 to 9, 2 Kinds", "enabled": true, "frame": [334, 377.67, 28.3, 164.68]},
+    {"kind": "element", "label": "at 2", "value": "", "enabled": true, "frame": [333.67, 476, 1, 1]},
+    {"kind": "element", "label": "at 0", "value": "", "enabled": true, "frame": [50.67, 509, 1, 1]},
+    {"kind": "element", "label": "at 4", "value": "", "enabled": true, "frame": [192, 525.33, 1, 1]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["color", "Page 0", "-60 60"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 346.68, 53, 20.33]},
+    {"kind": "text", "label": "plot 0 0 2,830 1,646", "value": "", "enabled": true, "frame": [51, 377.65, 154, 20.33]},
+    {"kind": "element", "label": "at 5", "value": "", "enabled": true, "frame": [333.67, 393.67, 1, 1]},
+    {"kind": "element", "label": "at 1", "value": "", "enabled": true, "frame": [192, 426.67, 1, 1]},
+    {"kind": "element", "label": "at 3", "value": "", "enabled": true, "frame": [50.67, 459.67, 1, 1]},
+    {"kind": "element", "label": "0 to 0.2", "value": "2 to 5, 2 Kinds", "enabled": true, "frame": [51, 377.67, 28.3, 164.68]},
+    {"kind": "element", "label": "1 to 1.2", "value": "7 to 1, 2 Kinds", "enabled": true, "frame": [192.5, 377.67, 28.3, 164.68]},
+    {"kind": "element", "label": "2 to 2.2", "value": "4 to 9, 2 Kinds", "enabled": true, "frame": [334, 377.67, 28.3, 164.68]},
+    {"kind": "element", "label": "at 2", "value": "", "enabled": true, "frame": [333.67, 476, 1, 1]},
+    {"kind": "element", "label": "at 0", "value": "", "enabled": true, "frame": [50.67, 509, 1, 1]},
+    {"kind": "element", "label": "at 4", "value": "", "enabled": true, "frame": [192, 525.33, 1, 1]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 346.68, 50, 20.33]},
+    {"kind": "element", "label": "Red", "value": "total 13", "enabled": true, "frame": [51, 377.67, 141.5, 182]},
+    {"kind": "element", "label": "Blue", "value": "total 15", "enabled": true, "frame": [192.5, 377.67, 141.5, 182]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "Page 1", "-80 200"],
+   "color": "#0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 346.68, 50, 20.33]},
+    {"kind": "element", "label": "Red", "value": "total 13", "enabled": true, "frame": [51, 377.67, 141.5, 182]},
+    {"kind": "element", "label": "Blue", "value": "total 15", "enabled": true, "frame": [192.5, 377.67, 141.5, 182]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 346.68, 52.67, 20.33]},
+    {"kind": "element", "label": "Red", "value": "total 13", "enabled": true, "frame": [51, 377.67, 300, 91]},
+    {"kind": "element", "label": "Blue", "value": "total 15", "enabled": true, "frame": [51, 468.67, 300, 91]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "Page 2", "-60 80"],
+   "color": "#0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 2", "value": "", "enabled": true, "frame": [174.67, 346.68, 52.67, 20.33]},
+    {"kind": "element", "label": "Red", "value": "total 13", "enabled": true, "frame": [51, 377.67, 300, 91]},
+    {"kind": "element", "label": "Blue", "value": "total 15", "enabled": true, "frame": [51, 468.67, 300, 91]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 346.68, 53, 20.33]},
+    {"kind": "element", "label": "Sep 21, 2026 at 12 PM to Sep 22, 2026 at 12 AM", "value": "15", "enabled": true, "frame": [74.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 22, 2026 at 12 PM to Sep 23, 2026 at 12 AM", "value": "14", "enabled": true, "frame": [121.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 23, 2026 at 12 PM to Sep 24, 2026 at 12 AM", "value": "13", "enabled": true, "frame": [168.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 24, 2026 at 12 PM to Sep 25, 2026 at 12 AM", "value": "12", "enabled": true, "frame": [215.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 25, 2026 at 12 PM to Sep 26, 2026 at 12 AM", "value": "11", "enabled": true, "frame": [262.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 26, 2026 at 12 PM to Sep 27, 2026 at 12 AM", "value": "10", "enabled": true, "frame": [309.5, 377.67, 23.5, 182]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["color", "Page 3", "-50 180"],
+   "color": "#0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 3", "value": "", "enabled": true, "frame": [174.5, 346.68, 53, 20.33]},
+    {"kind": "element", "label": "Sep 21, 2026 at 12 PM to Sep 22, 2026 at 12 AM", "value": "15", "enabled": true, "frame": [74.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 22, 2026 at 12 PM to Sep 23, 2026 at 12 AM", "value": "14", "enabled": true, "frame": [121.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 23, 2026 at 12 PM to Sep 24, 2026 at 12 AM", "value": "13", "enabled": true, "frame": [168.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 24, 2026 at 12 PM to Sep 25, 2026 at 12 AM", "value": "12", "enabled": true, "frame": [215.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 25, 2026 at 12 PM to Sep 26, 2026 at 12 AM", "value": "11", "enabled": true, "frame": [262.5, 377.67, 23.5, 182]},
+    {"kind": "element", "label": "Sep 26, 2026 at 12 PM to Sep 27, 2026 at 12 AM", "value": "10", "enabled": true, "frame": [309.5, 377.67, 23.5, 182]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 4", "value": "", "enabled": true, "frame": [174.33, 346.68, 53.33, 20.33]},
+    {"kind": "text", "label": "plot 0 0 3,000 1,820", "value": "", "enabled": true, "frame": [51, 377.65, 153.33, 20.33]},
+    {"kind": "element", "label": "0 to 0.2", "value": "2 to 5, 2 values", "enabled": true, "frame": [51, 377.67, 30, 182]},
+    {"kind": "element", "label": "1 to 1.2", "value": "7 to 1, 2 values", "enabled": true, "frame": [201, 377.67, 30, 182]},
+    {"kind": "element", "label": "2 to 2.2", "value": "4 to 9, 2 values", "enabled": true, "frame": [351, 377.67, 30, 182]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 346.68, 52.67, 20.33]},
+    {"kind": "element", "label": "0", "value": "2", "enabled": true, "frame": [203, 377.69, 72.02, 63.75]},
+    {"kind": "element", "label": "2", "value": "4", "enabled": true, "frame": [109.66, 377.69, 89.34, 121.83]},
+    {"kind": "element", "label": "1", "value": "7", "enabled": true, "frame": [116.33, 418.78, 176.04, 141.59]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "Page 5", "70 100"],
+   "color": "#34c759",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 324.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Page 5", "value": "", "enabled": true, "frame": [174.67, 346.68, 52.67, 20.33]},
+    {"kind": "element", "label": "0", "value": "2", "enabled": true, "frame": [203, 377.69, 72.02, 63.75]},
+    {"kind": "element", "label": "2", "value": "4", "enabled": true, "frame": [109.66, 377.69, 89.34, 121.83]},
+    {"kind": "element", "label": "1", "value": "7", "enabled": true, "frame": [116.33, 418.78, 176.04, 141.59]}
+   ]
+  }
+ ]
+}

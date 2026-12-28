@@ -1,0 +1,211 @@
+{
+ "case": "UIViewUpdates",
+ "scenario": "main",
+ "sourceSha256": "285711dc98f7768f9b67ac47b4991db445f3d4935c66baa55e35a782980bb6eb",
+ "stepsSha256": "d7cb96a3962258b79046cf4dfb0a281b94d7000e4d1bd880ce6bd86f6f74f9c5",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:53:29Z", "seconds": 39.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199355146", "commit": "87d0cb0197bea2405faf66ce948ad682737e8c79", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "init A",
+    "coordinator A",
+    "make A 0 0 0 in A",
+    "update A 0 0 0 animated false coordinator has 0",
+    "make quiet",
+    "update quiet",
+    "appear quiet",
+    "appear A",
+    "update A 0 0 7 animated false coordinator has 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 0 0 7", "value": "", "enabled": true, "frame": [174, 335, 54, 20.33]},
+    {"kind": "text", "label": "quiet", "value": "", "enabled": true, "frame": [182, 363.33, 38.33, 20.33]},
+    {"kind": "text", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 390.22, 58, 20.33]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [180, 412.67, 42, 20.33]},
+    {"kind": "button", "label": "Animated", "value": "", "enabled": true, "frame": [164.67, 435, 72.67, 20.33]},
+    {"kind": "button", "label": "Model", "value": "", "enabled": true, "frame": [177.33, 457.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 479.67, 43.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 502, 43, 20.33]},
+    {"kind": "button", "label": "New id", "value": "", "enabled": true, "frame": [175, 524.33, 52.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 546.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Value"],
+   "printed": [
+    "update A 1 0 7 animated false coordinator has 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 1 0 7", "value": "", "enabled": true, "frame": [175.33, 335, 51.33, 20.33]},
+    {"kind": "text", "label": "quiet", "value": "", "enabled": true, "frame": [182, 363.33, 38.33, 20.33]},
+    {"kind": "text", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 390.22, 58, 20.33]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [180, 412.67, 42, 20.33]},
+    {"kind": "button", "label": "Animated", "value": "", "enabled": true, "frame": [164.67, 435, 72.67, 20.33]},
+    {"kind": "button", "label": "Model", "value": "", "enabled": true, "frame": [177.33, 457.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 479.67, 43.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 502, 43, 20.33]},
+    {"kind": "button", "label": "New id", "value": "", "enabled": true, "frame": [175, 524.33, 52.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 546.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Animated"],
+   "printed": [
+    "update A 2 0 7 animated true coordinator has 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 2 0 7", "value": "", "enabled": true, "frame": [174.33, 335, 53.67, 20.33]},
+    {"kind": "text", "label": "quiet", "value": "", "enabled": true, "frame": [182, 363.33, 38.33, 20.33]},
+    {"kind": "text", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 390.22, 58, 20.33]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [180, 412.67, 42, 20.33]},
+    {"kind": "button", "label": "Animated", "value": "", "enabled": true, "frame": [164.67, 435, 72.67, 20.33]},
+    {"kind": "button", "label": "Model", "value": "", "enabled": true, "frame": [177.33, 457.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 479.67, 43.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 502, 43, 20.33]},
+    {"kind": "button", "label": "New id", "value": "", "enabled": true, "frame": [175, 524.33, 52.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 546.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Model"],
+   "printed": [
+    "init A",
+    "update A 2 1 7 animated false coordinator has 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 2 1 7", "value": "", "enabled": true, "frame": [175.67, 335, 50.67, 20.33]},
+    {"kind": "text", "label": "quiet", "value": "", "enabled": true, "frame": [182, 363.33, 38.33, 20.33]},
+    {"kind": "text", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 390.22, 58, 20.33]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [180, 412.67, 42, 20.33]},
+    {"kind": "button", "label": "Animated", "value": "", "enabled": true, "frame": [164.67, 435, 72.67, 20.33]},
+    {"kind": "button", "label": "Model", "value": "", "enabled": true, "frame": [177.33, 457.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 479.67, 43.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 502, 43, 20.33]},
+    {"kind": "button", "label": "New id", "value": "", "enabled": true, "frame": [175, 524.33, 52.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 546.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Other"],
+   "printed": [
+    "init A"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 2 1 7", "value": "", "enabled": true, "frame": [175.67, 335, 50.67, 20.33]},
+    {"kind": "text", "label": "quiet", "value": "", "enabled": true, "frame": [182, 363.33, 38.33, 20.33]},
+    {"kind": "text", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 390.22, 55.33, 20.33]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [180, 412.67, 42, 20.33]},
+    {"kind": "button", "label": "Animated", "value": "", "enabled": true, "frame": [164.67, 435, 72.67, 20.33]},
+    {"kind": "button", "label": "Model", "value": "", "enabled": true, "frame": [177.33, 457.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 479.67, 43.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 502, 43, 20.33]},
+    {"kind": "button", "label": "New id", "value": "", "enabled": true, "frame": [175, 524.33, 52.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 546.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Same"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "A 2 1 7", "value": "", "enabled": true, "frame": [175.67, 335, 50.67, 20.33]},
+    {"kind": "text", "label": "quiet", "value": "", "enabled": true, "frame": [182, 363.33, 38.33, 20.33]},
+    {"kind": "text", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 390.22, 55.33, 20.33]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [180, 412.67, 42, 20.33]},
+    {"kind": "button", "label": "Animated", "value": "", "enabled": true, "frame": [164.67, 435, 72.67, 20.33]},
+    {"kind": "button", "label": "Model", "value": "", "enabled": true, "frame": [177.33, 457.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 479.67, 43.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 502, 43, 20.33]},
+    {"kind": "button", "label": "New id", "value": "", "enabled": true, "frame": [175, 524.33, 52.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 546.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "New id"],
+   "printed": [
+    "init A",
+    "update A 2 1 7 animated false coordinator has 0",
+    "coordinator A",
+    "make A 2 1 0 in A",
+    "update A 2 1 0 animated false coordinator has 2",
+    "dismantle A",
+    "update A 2 1 7 animated false coordinator has 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 2 1 7", "value": "", "enabled": true, "frame": [175.67, 335, 50.67, 20.33]},
+    {"kind": "text", "label": "quiet", "value": "", "enabled": true, "frame": [182, 363.33, 38.33, 20.33]},
+    {"kind": "text", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 390.22, 55.33, 20.33]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [180, 412.67, 42, 20.33]},
+    {"kind": "button", "label": "Animated", "value": "", "enabled": true, "frame": [164.67, 435, 72.67, 20.33]},
+    {"kind": "button", "label": "Model", "value": "", "enabled": true, "frame": [177.33, 457.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 479.67, 43.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 502, 43, 20.33]},
+    {"kind": "button", "label": "New id", "value": "", "enabled": true, "frame": [175, 524.33, 52.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 546.67, 44.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Sheet"],
+   "printed": [
+    "init B",
+    "coordinator B",
+    "make B 2 1 0 in B",
+    "update B 2 1 0 animated false coordinator has 2",
+    "update B 2 1 7 animated false coordinator has 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "B 2 1 7", "value": "", "enabled": true, "frame": [176, 416.33, 50.33, 20.33]},
+    {"kind": "button", "label": "In sheet", "value": "", "enabled": true, "frame": [171, 443, 60.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 465.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "In sheet"],
+   "printed": [
+    "update A 3 1 7 animated false coordinator has 2",
+    "update B 3 1 7 animated false coordinator has 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "B 3 1 7", "value": "", "enabled": true, "frame": [175.67, 416.33, 51, 20.33]},
+    {"kind": "button", "label": "In sheet", "value": "", "enabled": true, "frame": [171, 443, 60.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 465.33, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Close"],
+   "printed": [
+    "dismantle B"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "A 3 1 7", "value": "", "enabled": true, "frame": [175.67, 335, 51, 20.33]},
+    {"kind": "text", "label": "quiet", "value": "", "enabled": true, "frame": [182, 363.33, 38.33, 20.33]},
+    {"kind": "text", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 390.22, 55.33, 20.33]},
+    {"kind": "button", "label": "Value", "value": "", "enabled": true, "frame": [180, 412.67, 42, 20.33]},
+    {"kind": "button", "label": "Animated", "value": "", "enabled": true, "frame": [164.67, 435, 72.67, 20.33]},
+    {"kind": "button", "label": "Model", "value": "", "enabled": true, "frame": [177.33, 457.33, 47.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [179.33, 479.67, 43.33, 20.33]},
+    {"kind": "button", "label": "Same", "value": "", "enabled": true, "frame": [179.67, 502, 43, 20.33]},
+    {"kind": "button", "label": "New id", "value": "", "enabled": true, "frame": [175, 524.33, 52.33, 20.33]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 546.67, 44.33, 20.33]}
+   ]
+  }
+ ]
+}

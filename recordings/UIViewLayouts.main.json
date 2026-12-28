@@ -1,0 +1,51 @@
+{
+ "case": "UIViewLayouts",
+ "scenario": "main",
+ "sourceSha256": "f1ae7c85bbf8840fdeb2a5c2d24cc88e2294db8d7e84825097e57a3c33109c55",
+ "stepsSha256": "2c4420bf17f6b634e012e7842062475f313e32f3218bd29fc52723119986b89a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:49:09Z", "seconds": 17.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199355146", "commit": "87d0cb0197bea2405faf66ce948ad682737e8c79", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "layout 90.0 33.0",
+    "layout 120.0 44.0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 302.33, 35.67, 20.33]},
+    {"kind": "text", "label": "Pinned", "value": "", "enabled": true, "frame": [71, 342.67, 52.67, 20.33]},
+    {"kind": "element", "label": "dot", "value": "", "enabled": true, "frame": [131.67, 347, 211.33, 12]},
+    {"kind": "element", "label": "middle", "value": "", "enabled": true, "frame": [126, 395.33, 150, 37.33]},
+    {"kind": "element", "label": "inside", "value": "", "enabled": true, "frame": [101, 442.67, 200, 50]},
+    {"kind": "element", "label": "sized", "value": "", "enabled": true, "frame": [201, 502.67, 0, 0]},
+    {"kind": "element", "label": "inner", "value": "", "enabled": true, "frame": [146, 517.67, 110, 34]},
+    {"kind": "element", "label": "stretch", "value": "", "enabled": true, "frame": [141, 556.67, 130, 10]},
+    {"kind": "element", "label": "inner", "value": "", "enabled": true, "frame": [161, 571.67, 80, 23]},
+    {"kind": "element", "label": "stretch", "value": "", "enabled": true, "frame": [156, 599.67, 100, 10]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 411, 35.67, 20.33]},
+    {"kind": "text", "label": "First", "value": "", "enabled": true, "frame": [201, 441.33, 0, 0]},
+    {"kind": "text", "label": "3", "value": "", "enabled": true, "frame": [201, 441.33, 0, 0]},
+    {"kind": "text", "label": "Second one", "value": "", "enabled": true, "frame": [201, 447.33, 0, 0]},
+    {"kind": "text", "label": "First", "value": "", "enabled": true, "frame": [51, 461.33, 96, 20.33]},
+    {"kind": "text", "label": "Second one", "value": "", "enabled": true, "frame": [153, 461.33, 96, 20.33]},
+    {"kind": "text", "label": "3", "value": "", "enabled": true, "frame": [255, 461.33, 96, 20.33]}
+   ]
+  }
+ ]
+}
