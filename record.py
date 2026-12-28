@@ -257,8 +257,16 @@ def main():
                 if memory is None and any(step[0] in ("color", "ink") for step in steps):
                     memory = Memory()
                     memory.screen(device, "bmp")  # the first screenshot can take minutes
-                read = lambda place: (color if len(place) == 2 else ink)(memory.screen(device, "bmp") or bytes(54), *place)
+                unread = []
+                def read(place):
+                    shot = memory.screen(device, "bmp")
+                    unread.extend([] if shot else [place])
+                    return (color if len(place) == 2 else ink)(shot or bytes(54), *place)
                 result = play(sim, program, steps, args.limit, folder, look, read)
+                if unread and not args.score:  # the simulator sometimes stops giving screenshots until the next launch
+                    print(f"     playing {plan.stem}.{scenario} again", flush=True)
+                    unread.clear()
+                    result = play(sim, program, steps, args.limit, folder, look, read)
                 if args.score:
                     looker.finish(result["steps"])
                 for step in result["steps"]:
