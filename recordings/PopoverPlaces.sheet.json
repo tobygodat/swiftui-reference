@@ -1,0 +1,51 @@
+{
+ "case": "PopoverPlaces",
+ "scenario": "sheet",
+ "sourceSha256": "0d7d8e727baf0cda4e65bf51ad1aba379c044d41ba980790373d713e1c514246",
+ "stepsSha256": "90906fe6b8a60a0c13e1affedde995426500f39a4560afff0c7eb440ae1d703d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T19:14:16Z", "seconds": 15.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52352059439", "commit": "ed8223d21fc24f739f418855e86a0e7337872250", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "top", "value": "", "enabled": true, "frame": [188.33, 385, 25.33, 20.33]},
+    {"kind": "button", "label": "left", "value": "", "enabled": true, "frame": [188.67, 407.33, 24.67, 20.33]},
+    {"kind": "button", "label": "long", "value": "", "enabled": true, "frame": [184.67, 429.67, 33, 20.33]},
+    {"kind": "button", "label": "tall", "value": "", "enabled": true, "frame": [189.67, 452, 22.67, 20.33]},
+    {"kind": "button", "label": "sheet", "value": "", "enabled": true, "frame": [179.67, 474.33, 42.67, 20.33]},
+    {"kind": "button", "label": "outside", "value": "", "enabled": true, "frame": [173, 496.67, 56.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "sheet"],
+   "printed": [
+    "~button: 180.17 440.83 41.67 20.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 441, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Open"],
+   "printed": [
+    "~content: 0.00 62.00 402.00 778.00"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "content", "value": "", "enabled": true, "frame": [171.83, 429.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Close", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  }
+ ]
+}

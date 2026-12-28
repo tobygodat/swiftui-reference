@@ -1,0 +1,47 @@
+{
+ "case": "TableRows",
+ "scenario": "order",
+ "sourceSha256": "8a89400a022e8b2fa28a91a8f199b80cdde135ca712b1af030d78fa1e3001215",
+ "stepsSha256": "0c9ecc52c9ef361527f7b4ebddb02a56a0dabe87affb46581c32c7d9d9abfbcb",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T19:15:15Z", "seconds": 16.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52352059439", "commit": "ed8223d21fc24f739f418855e86a0e7337872250", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "~Ada is compact",
+    "~Bob is compact",
+    "~Cleo is compact"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Chosen none", "value": "", "enabled": true, "frame": [150.67, 62, 100.67, 20.33]},
+    {"kind": "button", "label": "By age", "value": "", "enabled": true, "frame": [175, 82.33, 52.33, 20.33]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [0, 102.67, 402, 52]},
+    {"kind": "text", "label": "Bob", "value": "", "enabled": true, "frame": [0, 154.67, 402, 52]},
+    {"kind": "text", "label": "Cleo", "value": "", "enabled": true, "frame": [0, 206.67, 402, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "By age"],
+   "printed": [
+    "order changed"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Chosen none", "value": "", "enabled": true, "frame": [150.67, 62, 100.67, 20.33]},
+    {"kind": "button", "label": "By age", "value": "", "enabled": true, "frame": [175, 82.33, 52.33, 20.33]},
+    {"kind": "text", "label": "Bob", "value": "", "enabled": true, "frame": [0, 102.67, 402, 52]},
+    {"kind": "text", "label": "Ada", "value": "", "enabled": true, "frame": [0, 154.67, 402, 52]},
+    {"kind": "text", "label": "Cleo", "value": "", "enabled": true, "frame": [0, 206.67, 402, 52]}
+   ]
+  }
+ ]
+}
