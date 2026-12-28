@@ -1,0 +1,28 @@
+{
+  "top": [
+    ["tap", "top"],
+    ["tap", "Open"]
+  ],
+  "left": [
+    ["tap", "left"],
+    ["tap", "Open"]
+  ],
+  "long": [
+    ["tap", "long"],
+    ["tap", "Open"]
+  ],
+  "tall": [
+    ["tap", "tall"],
+    ["tap", "Open"]
+  ],
+  "sheet": [
+    ["tap", "sheet"],
+    ["tap", "Open"]
+  ],
+  "outside": [
+    ["tap", "outside"],
+    ["tap", "Open"],
+    ["touch", "content", "0 300"],
+    ["touch", "Below"]
+  ]
+}

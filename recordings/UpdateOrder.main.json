@@ -1,0 +1,109 @@
+{
+ "case": "UpdateOrder",
+ "scenario": "main",
+ "sourceSha256": "bb14f213b6d5f47838745981377201f26a5345ef0011f97ae4f7058b7512ee23",
+ "stepsSha256": "7d32a2b1c57548058098b5841f81f44ffeb69be86d7a804d34421720c3835fdb",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T19:09:17Z", "seconds": 28.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52352059439", "commit": "ed8223d21fc24f739f418855e86a0e7337872250", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "parent body",
+    "property init 1",
+    "update: given 1, kept 0, stored 1",
+    "child body: given 1, kept 0, stored 1",
+    "child appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 407.33, 101.33, 20.33]},
+    {"kind": "button", "label": "Pass another", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "button", "label": "Pass the same", "value": "", "enabled": true, "frame": [146, 452, 110.33, 20.33]},
+    {"kind": "text", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 474.33, 58, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Change state"],
+   "printed": [
+    "changed",
+    "update: given 1, kept 1, stored 1",
+    "child body: given 1, kept 1, stored 1"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 407.33, 101.33, 20.33]},
+    {"kind": "button", "label": "Pass another", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "button", "label": "Pass the same", "value": "", "enabled": true, "frame": [146, 452, 110.33, 20.33]},
+    {"kind": "text", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 474.33, 58, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Change state"],
+   "printed": [
+    "changed",
+    "update: given 1, kept 2, stored 1",
+    "child body: given 1, kept 2, stored 1"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 407.33, 101.33, 20.33]},
+    {"kind": "button", "label": "Pass another", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "button", "label": "Pass the same", "value": "", "enabled": true, "frame": [146, 452, 110.33, 20.33]},
+    {"kind": "text", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 474.33, 58, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Pass another"],
+   "printed": [
+    "parent body",
+    "property init 2",
+    "update: given 2, kept 2, stored 1",
+    "child body: given 2, kept 2, stored 1"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 407.33, 101.33, 20.33]},
+    {"kind": "button", "label": "Pass another", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "button", "label": "Pass the same", "value": "", "enabled": true, "frame": [146, 452, 110.33, 20.33]},
+    {"kind": "text", "label": "Other 0", "value": "", "enabled": true, "frame": [172, 474.33, 58, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Pass the same"],
+   "printed": [
+    "parent body",
+    "property init 2"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 407.33, 101.33, 20.33]},
+    {"kind": "button", "label": "Pass another", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "button", "label": "Pass the same", "value": "", "enabled": true, "frame": [146, 452, 110.33, 20.33]},
+    {"kind": "text", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 474.33, 55.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Change state"],
+   "printed": [
+    "changed",
+    "update: given 2, kept 3, stored 1",
+    "child body: given 2, kept 3, stored 1"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Change state", "value": "", "enabled": true, "frame": [150.33, 407.33, 101.33, 20.33]},
+    {"kind": "button", "label": "Pass another", "value": "", "enabled": true, "frame": [151.67, 429.67, 99, 20.33]},
+    {"kind": "button", "label": "Pass the same", "value": "", "enabled": true, "frame": [146, 452, 110.33, 20.33]},
+    {"kind": "text", "label": "Other 1", "value": "", "enabled": true, "frame": [173.33, 474.33, 55.33, 20.33]}
+   ]
+  }
+ ]
+}
