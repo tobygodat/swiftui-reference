@@ -1,0 +1,337 @@
+{
+ "case": "MarginSides",
+ "scenario": "main",
+ "sourceSha256": "80bcf5b590354eb28e496319cbf02e7a0af90d37fe28dcc14ef6a4505cc0f090",
+ "stepsSha256": "7703d29013cc3c64638d90124b74dbd1b06bc1c04e4b06784479e0c124498527",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T12:26:50Z", "seconds": 48.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52276981475", "commit": "bee73681574063a003fbc005dce5e7c92838f4bd", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [16, 137, 370, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [16, 197, 370, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [16, 274.67, 370, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [16, 315, 370, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [16, 410, 370, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [16, 470, 370, 29.67]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [60, 137, 326, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [60, 197, 326, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [60, 274.67, 326, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [60, 315, 326, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [60, 410, 326, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [60, 470, 326, 29.67]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [16, 137, 326, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [16, 197, 326, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [16, 274.67, 326, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [16, 315, 326, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [16, 410, 326, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [16, 470, 326, 29.67]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [16, 102, 370, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [16, 162, 370, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [16, 239.67, 370, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [16, 280, 370, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [16, 375, 370, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [16, 435, 370, 29.67]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [16, 172, 370, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [16, 232, 370, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [16, 309.67, 370, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [16, 350, 370, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [16, 445, 370, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [16, 505, 370, 29.67]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [0, 102, 402, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [0, 162, 402, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [0, 244, 402, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [0, 284.33, 402, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [0, 344.33, 402, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [0, 404.33, 402, 52]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [60, 102, 342, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [60, 162, 342, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [0, 244, 402, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [60, 284.33, 342, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [60, 344.33, 342, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [60, 404.33, 342, 52]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [16, 137, 370, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [16, 197, 370, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [16, 274.67, 370, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [16, 315, 370, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [16, 410, 370, 60]},
+    {"kind": "element", "label": "d1", "value": "", "enabled": true, "frame": [16, 470, 370, 60]},
+    {"kind": "element", "label": "d2", "value": "", "enabled": true, "frame": [16, 530, 370, 60]},
+    {"kind": "element", "label": "d3", "value": "", "enabled": true, "frame": [16, 590, 370, 60]},
+    {"kind": "element", "label": "d4", "value": "", "enabled": true, "frame": [16, 650, 370, 60]},
+    {"kind": "element", "label": "d5", "value": "", "enabled": true, "frame": [16, 710, 370, 60]},
+    {"kind": "element", "label": "d6", "value": "", "enabled": true, "frame": [16, 770, 370, 60]},
+    {"kind": "element", "label": "d7", "value": "", "enabled": true, "frame": [16, 830, 370, 60]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["scroll", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "d6", "value": "", "enabled": true, "frame": [16, 70.33, 370, 60]},
+    {"kind": "element", "label": "d7", "value": "", "enabled": true, "frame": [16, 130.33, 370, 60]},
+    {"kind": "element", "label": "d8", "value": "", "enabled": true, "frame": [16, 190.33, 370, 60]},
+    {"kind": "element", "label": "d9", "value": "", "enabled": true, "frame": [16, 250.33, 370, 60]},
+    {"kind": "element", "label": "d10", "value": "", "enabled": true, "frame": [16, 310.33, 370, 60]},
+    {"kind": "element", "label": "d11", "value": "", "enabled": true, "frame": [16, 370.33, 370, 60]},
+    {"kind": "element", "label": "d12", "value": "", "enabled": true, "frame": [16, 430.33, 370, 60]},
+    {"kind": "element", "label": "d13", "value": "", "enabled": true, "frame": [16, 490.33, 370, 60]},
+    {"kind": "element", "label": "d14", "value": "", "enabled": true, "frame": [16, 550.33, 370, 60]},
+    {"kind": "element", "label": "d15", "value": "", "enabled": true, "frame": [16, 610.33, 370, 60]},
+    {"kind": "element", "label": "d16", "value": "", "enabled": true, "frame": [16, 670.33, 370, 60]},
+    {"kind": "element", "label": "d17", "value": "", "enabled": true, "frame": [16, 730.33, 370, 60]},
+    {"kind": "element", "label": "d18", "value": "", "enabled": true, "frame": [16, 790.33, 370, 60]},
+    {"kind": "element", "label": "d19", "value": "", "enabled": true, "frame": [16, 850.33, 370, 60]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["scroll", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "d7", "value": "", "enabled": true, "frame": [16, 42.33, 370, 60]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "d8", "value": "", "enabled": true, "frame": [16, 102.33, 370, 60]},
+    {"kind": "element", "label": "d9", "value": "", "enabled": true, "frame": [16, 162.33, 370, 60]},
+    {"kind": "element", "label": "d10", "value": "", "enabled": true, "frame": [16, 222.33, 370, 60]},
+    {"kind": "element", "label": "d11", "value": "", "enabled": true, "frame": [16, 282.33, 370, 60]},
+    {"kind": "element", "label": "d12", "value": "", "enabled": true, "frame": [16, 342.33, 370, 60]},
+    {"kind": "element", "label": "d13", "value": "", "enabled": true, "frame": [16, 402.33, 370, 60]},
+    {"kind": "element", "label": "d14", "value": "", "enabled": true, "frame": [16, 462.33, 370, 60]},
+    {"kind": "element", "label": "d15", "value": "", "enabled": true, "frame": [16, 522.33, 370, 60]},
+    {"kind": "element", "label": "d16", "value": "", "enabled": true, "frame": [16, 582.33, 370, 60]},
+    {"kind": "element", "label": "d17", "value": "", "enabled": true, "frame": [16, 642.33, 370, 60]},
+    {"kind": "element", "label": "d18", "value": "", "enabled": true, "frame": [16, 702.33, 370, 60]},
+    {"kind": "element", "label": "d19", "value": "", "enabled": true, "frame": [16, 762.33, 370, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [16, 822.33, 370, 29.67]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "a", "value": "", "enabled": true, "frame": [16, 137, 370, 60]},
+    {"kind": "element", "label": "b", "value": "", "enabled": true, "frame": [16, 197, 370, 60]},
+    {"kind": "text", "label": "Head", "value": "", "enabled": true, "frame": [16, 274.67, 370, 40.33]},
+    {"kind": "element", "label": "c", "value": "", "enabled": true, "frame": [16, 315, 370, 60]},
+    {"kind": "element", "label": "d0", "value": "", "enabled": true, "frame": [16, 410, 370, 60]},
+    {"kind": "element", "label": "d1", "value": "", "enabled": true, "frame": [16, 470, 370, 60]},
+    {"kind": "element", "label": "d2", "value": "", "enabled": true, "frame": [16, 530, 370, 60]},
+    {"kind": "element", "label": "d3", "value": "", "enabled": true, "frame": [16, 590, 370, 60]},
+    {"kind": "element", "label": "d4", "value": "", "enabled": true, "frame": [16, 650, 370, 60]},
+    {"kind": "element", "label": "d5", "value": "", "enabled": true, "frame": [16, 710, 370, 60]},
+    {"kind": "element", "label": "d6", "value": "", "enabled": true, "frame": [16, 770, 370, 60]},
+    {"kind": "element", "label": "d7", "value": "", "enabled": true, "frame": [16, 830, 370, 60]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["scroll", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "d8", "value": "", "enabled": true, "frame": [16, 90.33, 370, 60]},
+    {"kind": "element", "label": "d9", "value": "", "enabled": true, "frame": [16, 150.33, 370, 60]},
+    {"kind": "element", "label": "d10", "value": "", "enabled": true, "frame": [16, 210.33, 370, 60]},
+    {"kind": "element", "label": "d11", "value": "", "enabled": true, "frame": [16, 270.33, 370, 60]},
+    {"kind": "element", "label": "d12", "value": "", "enabled": true, "frame": [16, 330.33, 370, 60]},
+    {"kind": "element", "label": "d13", "value": "", "enabled": true, "frame": [16, 390.33, 370, 60]},
+    {"kind": "element", "label": "d14", "value": "", "enabled": true, "frame": [16, 450.33, 370, 60]},
+    {"kind": "element", "label": "d15", "value": "", "enabled": true, "frame": [16, 510.33, 370, 60]},
+    {"kind": "element", "label": "d16", "value": "", "enabled": true, "frame": [16, 570.33, 370, 60]},
+    {"kind": "element", "label": "d17", "value": "", "enabled": true, "frame": [16, 630.33, 370, 60]},
+    {"kind": "element", "label": "d18", "value": "", "enabled": true, "frame": [16, 690.33, 370, 60]},
+    {"kind": "element", "label": "d19", "value": "", "enabled": true, "frame": [16, 750.33, 370, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [16, 810.33, 370, 29.67]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["scroll", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "d9", "value": "", "enabled": true, "frame": [16, 50.33, 370, 60]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "d10", "value": "", "enabled": true, "frame": [16, 110.33, 370, 60]},
+    {"kind": "element", "label": "d11", "value": "", "enabled": true, "frame": [16, 170.33, 370, 60]},
+    {"kind": "element", "label": "d12", "value": "", "enabled": true, "frame": [16, 230.33, 370, 60]},
+    {"kind": "element", "label": "d13", "value": "", "enabled": true, "frame": [16, 290.33, 370, 60]},
+    {"kind": "element", "label": "d14", "value": "", "enabled": true, "frame": [16, 350.33, 370, 60]},
+    {"kind": "element", "label": "d15", "value": "", "enabled": true, "frame": [16, 410.33, 370, 60]},
+    {"kind": "element", "label": "d16", "value": "", "enabled": true, "frame": [16, 470.33, 370, 60]},
+    {"kind": "element", "label": "d17", "value": "", "enabled": true, "frame": [16, 530.33, 370, 60]},
+    {"kind": "element", "label": "d18", "value": "", "enabled": true, "frame": [16, 590.33, 370, 60]},
+    {"kind": "element", "label": "d19", "value": "", "enabled": true, "frame": [16, 650.33, 370, 60]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [16, 710.33, 370, 29.67]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [176.33, 102.01, 49.33, 20.33]},
+    {"kind": "element", "label": "wide", "value": "", "enabled": true, "frame": [50, 133, 302, 30]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [201.33, 102.01, 49.33, 20.33]},
+    {"kind": "element", "label": "wide", "value": "", "enabled": true, "frame": [50, 133, 352, 30]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 102, 43.33, 20.33]},
+    {"kind": "element", "label": "in 0", "value": "", "enabled": true, "frame": [0, 133, 100, 30]},
+    {"kind": "element", "label": "in 1", "value": "", "enabled": true, "frame": [108, 133, 100, 30]},
+    {"kind": "element", "label": "in 2", "value": "", "enabled": true, "frame": [216, 133, 100, 30]},
+    {"kind": "element", "label": "in 3", "value": "", "enabled": true, "frame": [324, 133, 100, 30]},
+    {"kind": "element", "label": "in 4", "value": "", "enabled": true, "frame": [432, 133, 100, 30]},
+    {"kind": "element", "label": "in 5", "value": "", "enabled": true, "frame": [540, 133, 100, 30]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 102, 43.33, 20.33]},
+    {"kind": "element", "label": "in 0", "value": "", "enabled": true, "frame": [40, 133, 100, 30]},
+    {"kind": "element", "label": "in 1", "value": "", "enabled": true, "frame": [148, 133, 100, 30]},
+    {"kind": "element", "label": "in 2", "value": "", "enabled": true, "frame": [256, 133, 100, 30]},
+    {"kind": "element", "label": "in 3", "value": "", "enabled": true, "frame": [364, 133, 100, 30]},
+    {"kind": "element", "label": "in 4", "value": "", "enabled": true, "frame": [472, 133, 100, 30]},
+    {"kind": "element", "label": "in 5", "value": "", "enabled": true, "frame": [580, 133, 100, 30]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["scroll", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "text", "label": "Outer", "value": "", "enabled": true, "frame": [179.33, 102, 43.33, 20.33]},
+    {"kind": "element", "label": "in 0", "value": "", "enabled": true, "frame": [-278, 133, 100, 30]},
+    {"kind": "element", "label": "in 1", "value": "", "enabled": true, "frame": [-170, 133, 100, 30]},
+    {"kind": "element", "label": "in 2", "value": "", "enabled": true, "frame": [-62, 133, 100, 30]},
+    {"kind": "element", "label": "in 3", "value": "", "enabled": true, "frame": [46, 133, 100, 30]},
+    {"kind": "element", "label": "in 4", "value": "", "enabled": true, "frame": [154, 133, 100, 30]},
+    {"kind": "element", "label": "in 5", "value": "", "enabled": true, "frame": [262, 133, 100, 30]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "upper 0", "value": "", "enabled": true, "frame": [40, 102, 100, 30]},
+    {"kind": "element", "label": "upper 1", "value": "", "enabled": true, "frame": [148, 102, 100, 30]},
+    {"kind": "element", "label": "upper 2", "value": "", "enabled": true, "frame": [256, 102, 100, 30]},
+    {"kind": "element", "label": "upper 3", "value": "", "enabled": true, "frame": [364, 102, 100, 30]},
+    {"kind": "element", "label": "upper 4", "value": "", "enabled": true, "frame": [472, 102, 100, 30]},
+    {"kind": "element", "label": "upper 5", "value": "", "enabled": true, "frame": [580, 102, 100, 30]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [176.33, 140.01, 49.33, 20.33]},
+    {"kind": "element", "label": "wide", "value": "", "enabled": true, "frame": [40, 171, 322, 30]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["scroll", "3000"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 72, 35.67, 20.33]},
+    {"kind": "element", "label": "upper 0", "value": "", "enabled": true, "frame": [-278, 102, 100, 30]},
+    {"kind": "element", "label": "upper 1", "value": "", "enabled": true, "frame": [-170, 102, 100, 30]},
+    {"kind": "element", "label": "upper 2", "value": "", "enabled": true, "frame": [-62, 102, 100, 30]},
+    {"kind": "element", "label": "upper 3", "value": "", "enabled": true, "frame": [46, 102, 100, 30]},
+    {"kind": "element", "label": "upper 4", "value": "", "enabled": true, "frame": [154, 102, 100, 30]},
+    {"kind": "element", "label": "upper 5", "value": "", "enabled": true, "frame": [262, 102, 100, 30]},
+    {"kind": "text", "label": "Words", "value": "", "enabled": true, "frame": [176.33, 140.01, 49.33, 20.33]},
+    {"kind": "element", "label": "wide", "value": "", "enabled": true, "frame": [40, 171, 322, 30]}
+   ]
+  }
+ ]
+}

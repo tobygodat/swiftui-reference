@@ -1,0 +1,85 @@
+{
+ "case": "HiddenTabOrder",
+ "scenario": "root",
+ "sourceSha256": "43670de512458db50143d0ef7e8dbfc27b53effc0354595b9c8a7062ec406457",
+ "stepsSha256": "2114b285a64e46171938b8de49f4dfbd1023eb1971a53c2f49491037d7d0d346",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T12:25:08Z", "seconds": 20.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52276981475", "commit": "bee73681574063a003fbc005dce5e7c92838f4bd", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Texts", "value": "", "enabled": true, "frame": [181, 429.67, 40.33, 20.33]},
+    {"kind": "button", "label": "Stack", "value": "", "enabled": true, "frame": [179.67, 452, 43, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Stack"],
+   "printed": [
+    "appear stack",
+    "appear root"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [16, 119.67, 69, 40.67]},
+    {"kind": "text", "label": "Root", "value": "", "enabled": true, "frame": [183.17, 458.17, 35.67, 20.33]},
+    {"kind": "button", "label": "Go 1", "value": "", "enabled": true, "frame": [184, 480.67, 34, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Two"],
+   "printed": [
+    "appear second",
+    "disappear root",
+    "disappear stack"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [172, 416.33, 58, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "selected", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "One"],
+   "printed": [
+    "appear root",
+    "appear stack",
+    "disappear second"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [16, 119.67, 69, 40.67]},
+    {"kind": "text", "label": "Root", "value": "", "enabled": true, "frame": [183.17, 458.17, 35.67, 20.33]},
+    {"kind": "button", "label": "Go 1", "value": "", "enabled": true, "frame": [184, 480.67, 34, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Two"],
+   "printed": [
+    "appear second",
+    "disappear root",
+    "disappear stack"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [172, 416.33, 58, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "selected", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  }
+ ]
+}
