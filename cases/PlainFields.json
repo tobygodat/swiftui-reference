@@ -1,0 +1,31 @@
+{
+  "redraw": [
+    ["touch", "Plain"],
+    ["tap", "Type"],
+    ["tap", "Turn"],
+    ["tap", "Type"],
+    ["tap", "Leave"],
+    ["tap", "Turn"]
+  ],
+  "leave": [
+    ["touch", "Plain"],
+    ["tap", "Type"],
+    ["tap", "Leave"],
+    ["tap", "Turn"]
+  ],
+  "announced": [
+    ["touch", "Plain"],
+    ["tap", "Type"],
+    ["touch", "Announced"],
+    ["tap", "Type"],
+    ["tap", "Leave"]
+  ],
+  "toggle": [
+    ["touch", "Switch", "153 0"],
+    ["color", "Switch", "136 0"],
+    ["color", "Switch", "171 0"],
+    ["tap", "Turn"],
+    ["color", "Switch", "136 0"],
+    ["color", "Switch", "171 0"]
+  ]
+}
