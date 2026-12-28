@@ -1,0 +1,18 @@
+{
+  "main": [
+    ["color", "screen", "340 822"],
+    ["tap", "Two"],
+    ["tap", "Search"],
+    ["color", "screen", "340 822"],
+    ["tap", "One"]
+  ],
+  "find": [
+    ["tap", "Next"],
+    ["tap", "Find"]
+  ],
+  "look": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Search"]
+  ]
+}

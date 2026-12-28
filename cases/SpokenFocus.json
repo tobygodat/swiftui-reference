@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Read"],
+    ["tap", "Set flag"],
+    ["tap", "Read"],
+    ["tap", "Set place"],
+    ["tap", "Read"],
+    ["tap", "Set spoken"],
+    ["tap", "Read"]
+  ]
+}
