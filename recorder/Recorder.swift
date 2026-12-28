@@ -207,7 +207,7 @@ struct Node: Equatable {
     func perform(_ command: [String]) -> String? {
         autoreleasepool {
             let all = nodes(), shown = all.map { $0.kind == "field" && $0.value != "" ? $0.value : $0.label }
-            guard command.count == (["value", "enter", "action", "slide", "adjust", "pick"].contains(command[0]) ? 3 : 2) else { return "Malformed step" }
+            guard command.count == (["value", "enter", "action", "slide", "adjust", "pick"].contains(command[0]) ? 3 : 2) || command[0] == "tap" && command.count == 3 else { return "Malformed step" }
             switch command[0] {
             case "expect":
                 return shown.contains(command[1]) ? nil : "Expected \"\(command[1])\", screen shows \(shown)"
@@ -218,8 +218,9 @@ struct Node: Equatable {
                 guard hits.count == 1 else { return "\(hits.count) controls named \(command[1])" }
                 return hits[0].value == command[2] ? nil : "Expected \"\(command[2])\", got \"\(hits[0].value)\""
             case "tap":
-                let hits = all.filter { $0.label == command[1] && $0.enabled
+                var hits = all.filter { $0.label == command[1] && $0.enabled
                     && (["button", "toggle"].contains($0.kind) || $0.object?.accessibilityTraits.contains(.link) == true) }
+                if command.count == 3, let place = Int(command[2]), hits.indices.contains(place - 1) { hits = [hits[place - 1]] }
                 guard hits.count == 1 else { return "\(hits.count) enabled controls named \(command[1])" }
                 if let control = hits[0].object as? UISwitch {
                     control.setOn(!control.isOn, animated: false)

@@ -1,0 +1,118 @@
+{
+ "case": "RepeatedIDs",
+ "scenario": "column",
+ "sourceSha256": "4989a5a371f3693bb3d1054fef1bf0ec41bb23dba7ace11c740e2d27171ac47a",
+ "stepsSha256": "2e36dee211aa95ea4d536a57eab87c5caef71cd4ee008c209cbcecd541ea56ea",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:25:14Z", "seconds": 21.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199108511", "commit": "90612302e9e57ac91132ee192f9afb88b0442209", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Column", "value": "", "enabled": true, "frame": [132, 418.67, 58.67, 20.33]},
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [198.67, 418.67, 27.33, 20.33]},
+    {"kind": "button", "label": "Lazy", "value": "", "enabled": true, "frame": [234, 418.67, 36, 20.33]},
+    {"kind": "button", "label": "Remove first", "value": "", "enabled": true, "frame": [153.67, 441, 95, 20.33]},
+    {"kind": "text", "label": "Pick one", "value": "", "enabled": true, "frame": [168.5, 463.17, 65, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Column"],
+   "printed": [
+    "appear Rice",
+    "appear Salt"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Column", "value": "", "enabled": true, "frame": [132, 374, 58.67, 20.33]},
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [198.67, 374, 27.33, 20.33]},
+    {"kind": "button", "label": "Lazy", "value": "", "enabled": true, "frame": [234, 374, 36, 20.33]},
+    {"kind": "button", "label": "Remove first", "value": "", "enabled": true, "frame": [153.67, 396.33, 95, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [160.67, 418.5, 29, 20.33]},
+    {"kind": "button", "label": "Salt 0", "value": "", "enabled": true, "frame": [197.67, 418.67, 43.67, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [160.67, 440.83, 29, 20.33]},
+    {"kind": "button", "label": "Salt 0", "value": "", "enabled": true, "frame": [197.67, 441, 43.67, 20.33]},
+    {"kind": "text", "label": "Rice", "value": "", "enabled": true, "frame": [156.67, 463.17, 33, 20.33]},
+    {"kind": "button", "label": "Rice 0", "value": "", "enabled": true, "frame": [197.67, 463.33, 47.67, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [160.67, 485.5, 29, 20.33]},
+    {"kind": "button", "label": "Salt 0", "value": "", "enabled": true, "frame": [197.67, 485.67, 43.67, 20.33]},
+    {"kind": "text", "label": "Rice", "value": "", "enabled": true, "frame": [156.67, 507.83, 33, 20.33]},
+    {"kind": "button", "label": "Rice 0", "value": "", "enabled": true, "frame": [197.67, 508, 47.67, 20]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Salt 0", "2"],
+   "printed": [
+    "tapped Salt"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Column", "value": "", "enabled": true, "frame": [132, 374, 58.67, 20.33]},
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [198.67, 374, 27.33, 20.33]},
+    {"kind": "button", "label": "Lazy", "value": "", "enabled": true, "frame": [234, 374, 36, 20.33]},
+    {"kind": "button", "label": "Remove first", "value": "", "enabled": true, "frame": [153.67, 396.33, 95, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [162, 418.5, 29, 20.33]},
+    {"kind": "button", "label": "Salt 1", "value": "", "enabled": true, "frame": [199, 418.67, 41, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [162, 440.83, 29, 20.33]},
+    {"kind": "button", "label": "Salt 1", "value": "", "enabled": true, "frame": [199, 441, 41, 20.33]},
+    {"kind": "text", "label": "Rice", "value": "", "enabled": true, "frame": [156.67, 463.17, 33, 20.33]},
+    {"kind": "button", "label": "Rice 0", "value": "", "enabled": true, "frame": [197.67, 463.33, 47.67, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [162, 485.5, 29, 20.33]},
+    {"kind": "button", "label": "Salt 1", "value": "", "enabled": true, "frame": [199, 485.67, 41, 20.33]},
+    {"kind": "text", "label": "Rice", "value": "", "enabled": true, "frame": [156.67, 507.83, 33, 20.33]},
+    {"kind": "button", "label": "Rice 0", "value": "", "enabled": true, "frame": [197.67, 508, 47.67, 20]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Rice 0", "2"],
+   "printed": [
+    "tapped Rice"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Column", "value": "", "enabled": true, "frame": [132, 374, 58.67, 20.33]},
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [198.67, 374, 27.33, 20.33]},
+    {"kind": "button", "label": "Lazy", "value": "", "enabled": true, "frame": [234, 374, 36, 20.33]},
+    {"kind": "button", "label": "Remove first", "value": "", "enabled": true, "frame": [153.67, 396.33, 95, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [162, 418.5, 29, 20.33]},
+    {"kind": "button", "label": "Salt 1", "value": "", "enabled": true, "frame": [199, 418.67, 41, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [162, 440.83, 29, 20.33]},
+    {"kind": "button", "label": "Salt 1", "value": "", "enabled": true, "frame": [199, 441, 41, 20.33]},
+    {"kind": "text", "label": "Rice", "value": "", "enabled": true, "frame": [158.17, 463.17, 33, 20.33]},
+    {"kind": "button", "label": "Rice 1", "value": "", "enabled": true, "frame": [199.33, 463.33, 44.67, 20.33]},
+    {"kind": "text", "label": "Salt", "value": "", "enabled": true, "frame": [162, 485.5, 29, 20.33]},
+    {"kind": "button", "label": "Salt 1", "value": "", "enabled": true, "frame": [199, 485.67, 41, 20.33]},
+    {"kind": "text", "label": "Rice", "value": "", "enabled": true, "frame": [158.17, 507.83, 33, 20.33]},
+    {"kind": "button", "label": "Rice 1", "value": "", "enabled": true, "frame": [199.33, 508, 44.67, 20]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Remove first"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Column", "value": "", "enabled": true, "frame": [132, 385, 58.67, 20.33]},
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [198.67, 385, 27.33, 20.33]},
+    {"kind": "button", "label": "Lazy", "value": "", "enabled": true, "frame": [234, 385, 36, 20.33]},
+    {"kind": "button", "label": "Remove first", "value": "", "enabled": true, "frame": [153.67, 407.33, 95, 20.33]},
+    {"kind": "text", "label": "Oil", "value": "", "enabled": true, "frame": [170.67, 429.67, 20.33, 20.33]},
+    {"kind": "button", "label": "Oil 1", "value": "", "enabled": true, "frame": [199, 429.67, 32.33, 20.33]},
+    {"kind": "text", "label": "Rice", "value": "", "enabled": true, "frame": [158.17, 452, 33, 20.33]},
+    {"kind": "button", "label": "Rice 1", "value": "", "enabled": true, "frame": [199.33, 452, 44.67, 20.33]},
+    {"kind": "text", "label": "Oil", "value": "", "enabled": true, "frame": [170.67, 474.33, 20.33, 20.33]},
+    {"kind": "button", "label": "Oil 1", "value": "", "enabled": true, "frame": [199, 474.33, 32.33, 20.33]},
+    {"kind": "text", "label": "Rice", "value": "", "enabled": true, "frame": [158.17, 496.67, 33, 20.33]},
+    {"kind": "button", "label": "Rice 1", "value": "", "enabled": true, "frame": [199.33, 496.67, 44.67, 20.33]}
+   ]
+  }
+ ]
+}

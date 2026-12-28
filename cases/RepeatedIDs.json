@@ -1,0 +1,20 @@
+{
+  "column": [
+    ["tap", "Column"],
+    ["tap", "Salt 0", "2"],
+    ["tap", "Rice 0", "2"],
+    ["tap", "Remove first"]
+  ],
+  "list": [
+    ["tap", "List"],
+    ["tap", "Salt 0", "2"],
+    ["tap", "Rice 0", "2"],
+    ["tap", "Remove first"]
+  ],
+  "lazy": [
+    ["tap", "Lazy"],
+    ["tap", "Salt 0"],
+    ["tap", "Rice 0"],
+    ["tap", "Remove first"]
+  ]
+}
