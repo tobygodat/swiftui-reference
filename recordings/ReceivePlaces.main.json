@@ -1,0 +1,76 @@
+{
+ "case": "ReceivePlaces",
+ "scenario": "main",
+ "sourceSha256": "dd06f1acb3b25acef237ba441ed05f46b7763ae3b265d9cb58eefcc2f48f2141",
+ "stepsSha256": "a00b5541fd686057358a349c44efa850f730f5c811e5af4319e180fbd5de2c33",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:42:13Z", "seconds": 15.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52359187869", "commit": "11a734be7cd8bafa90676571ca845f9345fd5368", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "own receive",
+    "f receive",
+    "e receive",
+    "d receive",
+    "c receive",
+    "b receive",
+    "a receive",
+    "root appear",
+    "root receive",
+    "g receive",
+    "g appear",
+    "own appear",
+    "f appear",
+    "d change",
+    "c task",
+    "b appear",
+    "a appear"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [196.5, 351.5, 9, 20.33]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [195.83, 373.83, 10.33, 20.33]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [196.33, 396.17, 9.33, 20.33]},
+    {"kind": "text", "label": "d", "value": "", "enabled": true, "frame": [195.83, 418.5, 10.33, 20.33]},
+    {"kind": "text", "label": "e", "value": "", "enabled": true, "frame": [196.33, 440.83, 9.33, 20.33]},
+    {"kind": "text", "label": "f", "value": "", "enabled": true, "frame": [198, 463.17, 6, 20.33]},
+    {"kind": "text", "label": "own", "value": "", "enabled": true, "frame": [185.17, 485.5, 31.67, 20.33]},
+    {"kind": "text", "label": "g", "value": "", "enabled": true, "frame": [196, 507.83, 10, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 530, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Add"],
+   "printed": [
+    "f receive",
+    "e receive",
+    "d change",
+    "d receive",
+    "c receive",
+    "b receive",
+    "a receive",
+    "root receive"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [196.5, 351.5, 9, 20.33]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [195.83, 373.83, 10.33, 20.33]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [196.33, 396.17, 9.33, 20.33]},
+    {"kind": "text", "label": "d", "value": "", "enabled": true, "frame": [195.83, 418.5, 10.33, 20.33]},
+    {"kind": "text", "label": "e", "value": "", "enabled": true, "frame": [196.33, 440.83, 9.33, 20.33]},
+    {"kind": "text", "label": "f", "value": "", "enabled": true, "frame": [198, 463.17, 6, 20.33]},
+    {"kind": "text", "label": "own", "value": "", "enabled": true, "frame": [185.17, 485.5, 31.67, 20.33]},
+    {"kind": "text", "label": "g", "value": "", "enabled": true, "frame": [196, 507.83, 10, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 530, 30.67, 20.33]}
+   ]
+  }
+ ]
+}
