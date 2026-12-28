@@ -1,0 +1,199 @@
+{
+ "case": "FieldFormats",
+ "scenario": "price-more",
+ "sourceSha256": "4cdc2c21eb28b7fa27afef47d36f46f73cedf798c9f17e8f84ffd8cf6831de56",
+ "stepsSha256": "48fccd31615bb8c71e2414fac15df8301bd00a814fdfd9cea96f280bad880861",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T12:45:59Z", "seconds": 45.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52277515724", "commit": "960b36cdd1bf45659a7a9e72a386977987f76475", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "$9.90", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 9.9 3 2.0", "value": "", "enabled": true, "frame": [148.5, 180.43, 105, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Price"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "$9.90", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 9.9 3 2.0", "value": "", "enabled": true, "frame": [148.5, 180.43, 105, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Type 7.5"],
+   "printed": [
+    "price 9.9 to 7.5"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "7.5", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 7.5 3 2.0", "value": "", "enabled": true, "frame": [149.67, 180.43, 102.67, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Count"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "$7.50", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 7.5 3 2.0", "value": "", "enabled": true, "frame": [149.67, 180.43, 102.67, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Price"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "$7.50", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 7.5 3 2.0", "value": "", "enabled": true, "frame": [149.67, 180.43, 102.67, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Type abc"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "abc", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 7.5 3 2.0", "value": "", "enabled": true, "frame": [149.67, 180.43, 102.67, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["touch", "Count"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "$7.50", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 7.5 3 2.0", "value": "", "enabled": true, "frame": [149.67, 180.43, 102.67, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["touch", "Price"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "$7.50", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 7.5 3 2.0", "value": "", "enabled": true, "frame": [149.67, 180.43, 102.67, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Type "],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 7.5 3 2.0", "value": "", "enabled": true, "frame": [149.67, 180.43, 102.67, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["touch", "Count"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Share", "value": "25%", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "field", "label": "Price", "value": "$7.50", "enabled": true, "frame": [0, 92, 402, 22]},
+    {"kind": "field", "label": "Count", "value": "3", "enabled": true, "frame": [0, 122, 402, 22]},
+    {"kind": "field", "label": "Any", "value": "2", "enabled": true, "frame": [0, 152, 402, 22]},
+    {"kind": "text", "label": "0.25 7.5 3 2.0", "value": "", "enabled": true, "frame": [149.67, 180.43, 102.67, 20.33]},
+    {"kind": "button", "label": "Type 50", "value": "", "enabled": true, "frame": [14, 213.67, 62, 20.33]},
+    {"kind": "button", "label": "Type 40%", "value": "", "enabled": true, "frame": [84, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type $7.25", "value": "", "enabled": true, "frame": [133.67, 213.67, 83.67, 20.33]},
+    {"kind": "button", "label": "Type 7.5", "value": "", "enabled": true, "frame": [225.33, 213.67, 63.33, 20.33]},
+    {"kind": "button", "label": "Type abc", "value": "", "enabled": true, "frame": [296.67, 202.67, 41.67, 42.33]},
+    {"kind": "button", "label": "Type ", "value": "", "enabled": true, "frame": [346.33, 213.67, 41.67, 20.33]}
+   ]
+  }
+ ]
+}
