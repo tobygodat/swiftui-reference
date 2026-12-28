@@ -1,0 +1,119 @@
+{
+ "case": "ButtonInside",
+ "scenario": "row",
+ "sourceSha256": "79efb6d28aa8916ff903e6c6da653fb0376f5c87ced49a3e2d07e270899ba0a1",
+ "stepsSha256": "2a52b46275faa9800099acbf44ea7306f3b290f02c6727ecf832fc4a324d648a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:16:56Z", "seconds": 33.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52353629799", "commit": "3dfd43837a437ef14ad419ef5bd2c13379b47711", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "Spot inner", "value": "", "enabled": true, "frame": [-35, -2, 4, 4]},
+    {"kind": "element", "label": "Spot middle", "value": "", "enabled": true, "frame": [-2, -2, 4, 4]},
+    {"kind": "element", "label": "Spot card", "value": "", "enabled": true, "frame": [28, -2, 4, 4]},
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 72, 43.33, 20.33]},
+    {"kind": "title", "label": "Cards", "value": "", "enabled": true, "frame": [177.33, 123.67, 47.33, 20.67]},
+    {"kind": "button", "label": "Show link plain", "value": "", "enabled": true, "frame": [144.67, 437, 112.67, 20.33]},
+    {"kind": "button", "label": "Show link", "value": "", "enabled": true, "frame": [165, 459.33, 72.33, 20.33]},
+    {"kind": "button", "label": "Show row", "value": "", "enabled": true, "frame": [164, 481.67, 74.33, 20.33]},
+    {"kind": "button", "label": "Show button", "value": "", "enabled": true, "frame": [153, 504, 96.33, 20.33]},
+    {"kind": "button", "label": "Show toggle", "value": "", "enabled": true, "frame": [153.67, 526.33, 94.67, 20.33]},
+    {"kind": "button", "label": "Show text", "value": "", "enabled": true, "frame": [163.33, 548.67, 75.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show row"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 72, 43.33, 20.33]},
+    {"kind": "title", "label": "Cards", "value": "", "enabled": true, "frame": [177.33, 123.67, 47.33, 20.67]},
+    {"kind": "button", "label": "Card", "value": "", "enabled": true, "frame": [16, 201, 370, 96], "actions": ["Save"]},
+    {"kind": "element", "label": "Spot card", "value": "", "enabled": true, "frame": [64, 247, 4, 4]},
+    {"kind": "element", "label": "Spot middle", "value": "", "enabled": true, "frame": [188, 247, 4, 4]},
+    {"kind": "element", "label": "Spot inner", "value": "", "enabled": true, "frame": [309, 247, 4, 4]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Spot card"],
+   "printed": [
+    "page appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 72, 43.33, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Cards", "enabled": true, "frame": [16, 112, 44, 44]},
+    {"kind": "element", "label": "Spot card", "value": "", "enabled": true, "frame": [64, 247, 4, 4]},
+    {"kind": "element", "label": "Spot middle", "value": "", "enabled": true, "frame": [188, 247, 4, 4]},
+    {"kind": "element", "label": "Spot inner", "value": "", "enabled": true, "frame": [309, 247, 4, 4]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 492.83, 50, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Reset"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 72, 43.33, 20.33]},
+    {"kind": "title", "label": "Cards", "value": "", "enabled": true, "frame": [177.33, 123.67, 47.33, 20.67]},
+    {"kind": "button", "label": "Card", "value": "", "enabled": true, "frame": [16, 201, 370, 96], "actions": ["Save"]},
+    {"kind": "element", "label": "Spot card", "value": "", "enabled": true, "frame": [64, 247, 4, 4]},
+    {"kind": "element", "label": "Spot middle", "value": "", "enabled": true, "frame": [188, 247, 4, 4]},
+    {"kind": "element", "label": "Spot inner", "value": "", "enabled": true, "frame": [309, 247, 4, 4]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Spot inner"],
+   "printed": [
+    "saved"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 72, 43.33, 20.33]},
+    {"kind": "title", "label": "Cards", "value": "", "enabled": true, "frame": [177.33, 123.67, 47.33, 20.67]},
+    {"kind": "button", "label": "Card", "value": "", "enabled": true, "frame": [16, 201, 370, 96], "actions": ["Save"]},
+    {"kind": "element", "label": "Spot card", "value": "", "enabled": true, "frame": [64, 247, 4, 4]},
+    {"kind": "element", "label": "Spot middle", "value": "", "enabled": true, "frame": [188, 247, 4, 4]},
+    {"kind": "element", "label": "Spot inner", "value": "", "enabled": true, "frame": [309, 247, 4, 4]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Reset"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 72, 43.33, 20.33]},
+    {"kind": "title", "label": "Cards", "value": "", "enabled": true, "frame": [177.33, 123.67, 47.33, 20.67]},
+    {"kind": "button", "label": "Card", "value": "", "enabled": true, "frame": [16, 201, 370, 96], "actions": ["Save"]},
+    {"kind": "element", "label": "Spot card", "value": "", "enabled": true, "frame": [64, 247, 4, 4]},
+    {"kind": "element", "label": "Spot middle", "value": "", "enabled": true, "frame": [188, 247, 4, 4]},
+    {"kind": "element", "label": "Spot inner", "value": "", "enabled": true, "frame": [309, 247, 4, 4]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["touch", "Spot middle"],
+   "printed": [
+    "page appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Reset", "value": "", "enabled": true, "frame": [179.33, 72, 43.33, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Cards", "enabled": true, "frame": [16, 112, 44, 44]},
+    {"kind": "element", "label": "Spot card", "value": "", "enabled": true, "frame": [64, 247, 4, 4]},
+    {"kind": "element", "label": "Spot middle", "value": "", "enabled": true, "frame": [188, 247, 4, 4]},
+    {"kind": "element", "label": "Spot inner", "value": "", "enabled": true, "frame": [309, 247, 4, 4]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 492.83, 50, 20.33]}
+   ]
+  }
+ ]
+}
