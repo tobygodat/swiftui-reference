@@ -1,0 +1,13 @@
+{
+  "main": [
+    ["tap", "Other"],
+    ["tap", "Home"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["line", "screen", "84"],
+    ["line", "screen", "68"],
+    ["tap", "Next"],
+    ["line", "screen", "84"],
+    ["line", "screen", "68"]
+  ]
+}
