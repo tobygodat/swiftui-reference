@@ -1,0 +1,63 @@
+{
+  "left": [
+    ["drag", "Shelf", "-60 0 0.5"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-130 0 100"],
+    ["drag", "Shelf", "60 0 0.5"]
+  ],
+  "leftmargin": [
+    ["tap", "Next"],
+    ["drag", "Shelf", "-60 0 0.5"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-130 0 100"],
+    ["drag", "Shelf", "60 0 0.5"]
+  ],
+  "never": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["drag", "Shelf", "-60 0 0.5"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-80 0 100"],
+    ["pull", "Shelf", "80 0 100"]
+  ],
+  "always": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["drag", "Shelf", "-60 0 0.5"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-80 0 100"],
+    ["drag", "Shelf", "60 0 0.5"]
+  ],
+  "paging": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["drag", "Shelf", "-60 0 0.5"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-180 0 100"],
+    ["drag", "Shelf", "60 0 0.5"]
+  ],
+  "free": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-80 0 100"],
+    ["pull", "Shelf", "60 0 100"]
+  ],
+  "center": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-80 0 100"],
+    ["pull", "Shelf", "60 0 100"]
+  ]
+}
