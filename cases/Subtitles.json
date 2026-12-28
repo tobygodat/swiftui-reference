@@ -1,0 +1,16 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Open"]
+  ],
+  "colors": [
+    ["line", "screen", "138"],
+    ["line", "screen", "172"],
+    ["tap", "Next"],
+    ["line", "screen", "78"],
+    ["line", "screen", "96"]
+  ]
+}
