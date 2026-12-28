@@ -2,18 +2,6 @@
  "host": "227191812b3ffd58899a0650b30be5bcee31707b",
  "engine": "default",
  "drawings": {
-  "Badges.colors.0": "differs",
-  "Badges.main.0": "differs",
-  "HeldFrames.letters.1": "differs",
-  "HeldFrames.letters.2": "differs",
-  "HeldFrames.letters.3": "differs",
-  "HeldFrames.letters.4": "differs",
-  "HeldFrames.rows.1": "differs",
-  "LevelPixels.main.6": "differs",
-  "TintPixels.main.0": "differs",
-  "TintPixels.main.1": "differs",
-  "TintPixels.main.2": "differs",
-  "TintPixels.main.3": "differs",
   "UIViewLayouts.main.0": "differs",
   "UIViewLayouts.main.1": "differs"
  }
