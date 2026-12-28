@@ -1,0 +1,173 @@
+{
+ "case": "NestedButtons",
+ "scenario": "buttons",
+ "sourceSha256": "e1194afee16b17b01b192e5a8d32ffc9dc0627564f952419bf23ca9ab38cc1a5",
+ "stepsSha256": "6944881661acc1adffe5642fcd4413af755e23cb4e65dafc5302eedf3ba3fb2b",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:11:57Z", "seconds": 46.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52360222746", "commit": "373a335e61eef10c37f40261ae60b1e5c2eb9063", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Button d", "185 0"],
+   "printed": [
+    "inner d"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Button d", "0 0"],
+   "printed": [
+    "outer d"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Button d", "-180 0"],
+   "printed": [
+    "outer d"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Button e, tapped e", "185 0"],
+   "printed": [
+    "inner e"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "Button e, tapped e", "0 0"],
+   "printed": [
+    "outer e"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["touch", "Button e, tapped e", "-180 0"],
+   "printed": [
+    "outer e"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["touch", "Button f", "170 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["touch", "Button f", "0 0"],
+   "printed": [
+    "outer f"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["touch", "Button f", "-180 0"],
+   "printed": [
+    "outer f"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [321.33, 66, 60.67, 36]},
+    {"kind": "button", "label": "Link a", "value": "", "enabled": true, "frame": [0, 388.33, 402, 20.33], "actions": ["in a"]},
+    {"kind": "button", "label": "Link b", "value": "", "enabled": true, "frame": [0, 418.5, 402, 20.33], "actions": ["in b"]},
+    {"kind": "button", "label": "Link c", "value": "", "enabled": true, "frame": [0, 449, 402, 20.33], "actions": ["in c"]},
+    {"kind": "button", "label": "Button d", "value": "", "enabled": true, "frame": [0, 479.33, 402, 20.33], "actions": ["in d"]},
+    {"kind": "button", "label": "Button e, tapped e", "value": "", "enabled": true, "frame": [0, 509.67, 402, 20]},
+    {"kind": "toggle", "label": "Button f", "value": "off", "enabled": true, "frame": [0, 539.67, 402, 28], "actions": ["switch f"]}
+   ]
+  }
+ ]
+}
