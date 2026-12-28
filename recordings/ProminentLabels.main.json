@@ -1,0 +1,169 @@
+{
+ "case": "ProminentLabels",
+ "scenario": "main",
+ "sourceSha256": "1b506fd16148e91a60543ba1298fdd1836ab4685f64f7bb305d5946692514e40",
+ "stepsSha256": "49fdefc55b3ecb9caafc813dea1ee9cf758f52a6c1ecf8629ac5f7b209bc3a79",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:17:09Z", "seconds": 68.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52372519332", "commit": "ef61e50d7e1fb1de0d619fe1a561e63a1f1f73bf", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["line", "H black on white", "0"],
+   "color": "73.33 #fefffe, 73.67 #ffffff, 86.67 #191919, 87.00 #000000, 105.00 #474747, 105.33 #ffffff, 113.67 #5c5c5c, 114.00 #000000, 119.67 #b2b2b2, 120.00 #ffffff, 123.67 #888888, 124.00 #000000, 129.67 #b5b5b5, 130.00 #ffffff, 132.00 #5c5c5c, 132.33 #000000, 137.67 #d1d1d1, 138.00 #ffffff, 148.00 #fdfdfd, 148.33 #eeeeee, 148.67 #adadad, 149.00 #000000, 154.33 #676767, 154.67 #ffffff, 156.67 #9c9c9c, 157.00 #000000, 162.33 #303030, 162.67 #ffffff, 166.33 #efefef, 166.67 #020202, 167.00 #000000, 171.67 #949494, 172.00 #ffffff, 174.00 #5c5c5c, 174.33 #000000, 179.67 #070707, 180.00 #000000, 185.00 #252525, 185.33 #f1f1f1, 185.67 #ffffff, 196.33 #a1a1a1, 196.67 #000000, 202.00 #232323, 202.33 #ffffff, 206.00 #c2c2c2, 206.33 #000000, 211.67 #010101, 212.00 #fafafa, 212.33 #ffffff, 214.33 #282828, 214.67 #000000, 220.00 #646464, 220.33 #ffffff, 224.00 #424242, 224.33 #000000, 229.67 #737373, 230.00 #ffffff, 238.00 #a0a0a0, 238.33 #000000, 243.00 #020202, 243.33 #f7f7f7, 243.67 #ffffff, 245.00 #323232, 245.33 #000000, 248.33 #2b2b2b, 248.67 #717171, 249.00 #000000, 252.33 #2f2f2f, 252.67 #ffffff, 254.00 #fdfdfd, 254.33 #080808, 254.67 #000000, 259.00 #030303, 259.33 #f1f1f1, 259.67 #ffffff, 262.33 #5c5c5c, 262.67 #000000, 268.00 #2f2f2f, 268.33 #ffffff, 272.00 #777777, 272.33 #000000, 277.67 #3f3f3f, 278.00 #ffffff, 280.33 #282828, 280.67 #000000, 285.67 #060606, 286.00 #ffffff, 289.67 #373737, 290.00 #000000, 295.33 #f6f6f6, 295.67 #ffffff, 300.00 #9c9c9c, 300.33 #000000, 305.33 #2e2e2e, 305.67 #9d9d9d, 310.00 #3f3f3f, 310.33 #000000, 315.00 #4e4e4e, 315.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["line", "H accent on white", "0"],
+   "color": "63.33 #fefffe, 63.67 #ffffff, 76.67 #1994ff, 77.00 #0088ff, 95.00 #47a9ff, 95.33 #ffffff, 112.33 #c6e4ff, 112.67 #0088ff, 118.00 #67b8ff, 118.33 #ffffff, 120.33 #bee1ff, 120.67 #0088ff, 126.33 #cee8ff, 126.67 #ffffff, 130.00 #b4dcff, 130.33 #0088ff, 135.33 #b5dcff, 135.67 #ffffff, 137.00 #bee1ff, 137.33 #0088ff, 143.00 #cee8ff, 143.33 #ffffff, 146.67 #b4dcff, 147.00 #0088ff, 152.00 #b5dcff, 152.33 #ffffff, 154.00 #bde0ff, 154.33 #0088ff, 159.33 #1190ff, 159.67 #fbfdff, 160.00 #ffffff, 164.00 #279aff, 164.33 #0088ff, 169.00 #6ab9ff, 169.33 #ffffff, 171.33 #289bff, 171.67 #0088ff, 177.00 #1692ff, 177.33 #e3f2ff, 177.67 #ffffff, 180.67 #c7e5ff, 181.00 #0088ff, 186.67 #7bc1ff, 187.00 #ffffff, 190.67 #37a2ff, 191.00 #0088ff, 196.33 #f6fbff, 196.67 #ffffff, 206.67 #c4e3ff, 207.00 #0088ff, 212.67 #bde0ff, 213.00 #ffffff, 216.33 #5ab2ff, 216.67 #0088ff, 222.00 #1d96ff, 222.33 #ffffff, 224.33 #289bff, 224.67 #0088ff, 230.00 #1692ff, 230.33 #e3f2ff, 230.67 #ffffff, 233.67 #c7e5ff, 234.00 #0088ff, 239.67 #7bc1ff, 240.00 #ffffff, 248.33 #5fb4ff, 248.67 #0088ff, 253.33 #2197ff, 253.67 #ffffff, 255.33 #64b7ff, 255.67 #0088ff, 258.67 #0188ff, 259.00 #0d8eff, 259.33 #0088ff, 262.67 #62b6ff, 263.00 #ffffff, 264.67 #2d9dff, 265.00 #0088ff, 269.67 #b4dcff, 270.00 #ffffff, 272.67 #5cb3ff, 273.00 #0088ff, 278.33 #0389ff, 278.67 #c2e3ff, 279.00 #ffffff, 282.00 #edf7ff, 282.33 #0e8fff, 282.67 #0088ff, 288.00 #49aaff, 288.33 #ffffff, 290.67 #289bff, 291.00 #0088ff, 296.00 #068bff, 296.33 #ffffff, 300.00 #37a2ff, 300.33 #0088ff, 305.67 #f6fbff, 306.00 #ffffff, 310.33 #bde0ff, 310.67 #0088ff, 315.67 #1190ff, 316.00 #fbfdff, 316.33 #ffffff, 320.33 #279aff, 320.67 #0088ff, 325.33 #6ab9ff, 325.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["line", "H black", "0"],
+   "color": "136.67 #0088ff, 150.00 #000d19, 150.33 #000000, 168.33 #002647, 168.67 #0088ff, 177.00 #00315c, 177.33 #000000, 183.00 #00162a, 183.33 #0086fc, 183.67 #0088ff, 186.67 #007eed, 187.00 #000910, 187.33 #000000, 193.00 #006cca, 193.33 #0088ff, 195.33 #00315c, 195.67 #000000, 201.00 #006fd1, 201.33 #0088ff, 212.00 #006ac6, 212.33 #000000, 217.67 #003767, 218.00 #0088ff, 220.00 #0065be, 220.33 #000000, 226.00 #006ece, 226.33 #0088ff, 229.67 #0060b4, 230.00 #000000, 235.00 #0061b5, 235.33 #0088ff, 237.33 #00315c, 237.67 #000000, 243.00 #005cad, 243.33 #00050a, 243.67 #000000, 248.67 #002b50, 249.00 #0087fe, 249.33 #0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["line", "H outer black", "0"],
+   "color": "95.67 #0088fe, 96.00 #0088ff, 109.00 #000d19, 109.33 #000000, 127.33 #002647, 127.67 #0088ff, 135.67 #0069c4, 136.00 #000000, 141.67 #0065bd, 142.00 #0088ff, 145.33 #00305a, 145.67 #000000, 151.00 #000f1d, 151.33 #0088ff, 153.33 #0082f3, 153.67 #000000, 159.00 #001f3a, 159.33 #0088ff, 163.33 #004786, 163.67 #000000, 169.00 #005aa8, 169.33 #0088ff, 172.67 #001d37, 173.00 #000000, 178.33 #0083f6, 178.67 #0088ff, 183.00 #0065bd, 183.33 #000000, 188.33 #000911, 188.67 #0086fb, 189.00 #0088ff, 193.00 #001527, 193.33 #000000, 198.00 #00396a, 198.33 #0088ff, 200.33 #001528, 200.67 #000000, 206.33 #000c16, 206.67 #007be7, 207.00 #0088ff, 218.33 #00315c, 218.67 #000000, 224.33 #00162a, 224.67 #0086fc, 225.00 #0088ff, 228.00 #007eed, 228.33 #000910, 228.67 #000000, 234.33 #006cca, 234.67 #0088ff, 236.33 #00315c, 236.67 #000000, 242.00 #006fd1, 242.33 #0088ff, 253.33 #006ac6, 253.67 #000000, 259.00 #003767, 259.33 #0088ff, 261.33 #0065be, 261.67 #000000, 267.33 #006ece, 267.67 #0088ff, 271.00 #0060b4, 271.33 #000000, 276.33 #0061b5, 276.67 #0088ff, 278.67 #00315c, 279.00 #000000, 284.33 #005cad, 284.67 #00050a, 285.00 #000000, 290.00 #002b50, 290.33 #0087fe, 290.67 #0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["line", "H inner black", "0"],
+   "color": "97.33 #0088ff, 110.67 #000d19, 111.00 #000000, 129.00 #002647, 129.33 #0088ff, 137.67 #001528, 138.00 #000000, 143.00 #000306, 143.33 #0088ff, 145.67 #001528, 146.00 #000000, 151.33 #000c16, 151.67 #0079e3, 152.00 #0088ff, 155.00 #006ac7, 155.33 #000000, 161.00 #00427b, 161.33 #0088ff, 163.67 #001528, 164.00 #000000, 169.33 #000c16, 169.67 #0079e3, 170.00 #0088ff, 173.00 #006ac7, 173.33 #000000, 179.00 #00427b, 179.33 #0088ff, 181.33 #0065bd, 181.67 #000000, 186.67 #000911, 187.00 #0086fb, 187.33 #0088ff, 191.33 #001527, 191.67 #000000, 196.33 #00396a, 196.67 #0088ff, 198.67 #001528, 199.00 #000000, 204.67 #000c16, 205.00 #007be7, 205.33 #0088ff, 216.33 #00315c, 216.67 #000000, 222.33 #00162a, 222.67 #0086fc, 223.00 #0088ff, 226.00 #007eed, 226.33 #000910, 226.67 #000000, 232.33 #006cca, 232.67 #0088ff, 234.67 #00315c, 235.00 #000000, 240.33 #006fd1, 240.67 #0088ff, 251.67 #006ac6, 252.00 #000000, 257.33 #003767, 257.67 #0088ff, 259.67 #0065be, 260.00 #000000, 265.67 #006ece, 266.00 #0088ff, 269.33 #0060b4, 269.67 #000000, 274.67 #0061b5, 275.00 #0088ff, 276.67 #00315c, 277.00 #000000, 282.33 #005cad, 282.67 #00050a, 283.00 #000000, 288.00 #002b50, 288.33 #0087fe, 288.67 #0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["line", "H on white", "0"],
+   "color": "115.00 #fefffe, 115.33 #ffffff, 287.00 #fefffe",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["line", "H plain", "0"],
+   "color": "140.67 #0088fe, 141.00 #0088ff, 154.00 #e6f3ff, 154.33 #ffffff, 172.33 #b8deff, 172.67 #0088ff, 181.00 #d7ecff, 181.33 #ffffff, 187.00 #fbfdff, 187.33 #51aeff, 187.67 #0088ff, 190.33 #2298ff, 190.67 #e3f2ff, 191.00 #ffffff, 196.67 #b3dcff, 197.00 #0088ff, 199.33 #a3d4ff, 199.67 #ffffff, 205.00 #2e9dff, 205.33 #0088ff, 207.33 #1692ff, 207.67 #86c7ff, 212.33 #76bfff, 212.67 #0088ff, 216.00 #50adff, 216.33 #ffffff, 221.67 #97ceff, 222.00 #0088ff, 224.33 #d7ecff, 224.67 #ffffff, 229.67 #f9fcff, 230.00 #0088ff, 232.67 #d7ecff, 233.00 #ffffff, 238.67 #d0e9ff, 239.00 #0c8eff, 239.33 #0088ff, 241.67 #0389ff, 242.00 #bee1ff, 242.33 #ffffff, 248.00 #74beff, 248.33 #0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["line", "H on yellow", "0"],
+   "color": "108.67 #fdcc00, 109.00 #ffcc00, 122.00 #fffae6, 122.33 #ffffff, 140.33 #fff1b8, 140.67 #ffcc00, 148.67 #ffdf5e, 149.00 #ffffff, 154.33 #fff8dc, 154.67 #ffcc00, 158.33 #ffd83d, 158.67 #ffffff, 164.00 #fffffe, 164.33 #ffcd05, 164.67 #ffcc00, 166.67 #fff7d7, 167.00 #ffffff, 172.33 #ffeb9b, 172.67 #ffcc00, 176.33 #fff2bd, 176.67 #ffffff, 182.00 #ffe88c, 182.33 #ffcc00, 190.67 #fff3c5, 191.00 #ffffff, 196.00 #fff1bb, 196.33 #ffcc00, 198.33 #ffd324, 198.67 #ffffff, 203.67 #fffcf0, 204.00 #ffcd05, 204.33 #ffcc00, 206.33 #ffe063, 206.67 #ffffff, 211.67 #fff6d1, 212.00 #ffe062, 216.33 #fff2c0, 216.67 #ffffff, 221.33 #ffefb1, 221.67 #ffcc00, 223.67 #ffeda3, 224.00 #ffffff, 229.33 #ffd52e, 229.67 #ffcc00, 232.00 #ffeda3, 232.33 #ffffff, 237.67 #ffd52e, 238.00 #ffcc00, 240.00 #ffdf5e, 240.33 #ffffff, 245.67 #fff8dc, 246.00 #ffcc00, 249.67 #ffd83d, 250.00 #ffffff, 255.33 #fffffe, 255.67 #ffcd05, 256.00 #ffcc00, 257.67 #ffdf5f, 258.00 #ffffff, 262.67 #fffffd, 263.00 #ffce08, 263.33 #ffcc00, 264.67 #fff5cd, 265.00 #ffffff, 268.00 #fff6d4, 268.33 #ffe88e, 268.67 #ffffff, 272.00 #fff6d0, 272.33 #ffcc00, 273.67 #ffcc02, 274.00 #fffdf7, 274.33 #ffffff, 278.67 #fffefc, 279.00 #ffcf0e, 279.33 #ffcc00, 293.00 #fdcc00",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 210, 35.67, 20.33]},
+    {"kind": "button", "label": "H black on white", "value": "", "enabled": true, "frame": [73.33, 240.33, 255.33, 48]},
+    {"kind": "button", "label": "H accent on white", "value": "", "enabled": true, "frame": [63.33, 298.33, 275.67, 47.67]},
+    {"kind": "button", "label": "H black", "value": "", "enabled": true, "frame": [136.67, 356, 128.67, 47.67]},
+    {"kind": "button", "label": "H outer black", "value": "", "enabled": true, "frame": [95.67, 413.67, 211, 47.67]},
+    {"kind": "button", "label": "H inner black", "value": "", "enabled": true, "frame": [97.33, 471.33, 207.67, 47.67]},
+    {"kind": "button", "label": "H on white", "value": "", "enabled": true, "frame": [115, 529, 172.33, 47.67]},
+    {"kind": "button", "label": "H plain", "value": "", "enabled": true, "frame": [140.67, 586.67, 121, 47.33]},
+    {"kind": "button", "label": "H on yellow", "value": "", "enabled": true, "frame": [108.67, 644, 184.67, 48]}
+   ]
+  }
+ ]
+}
