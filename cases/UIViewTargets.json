@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Press"],
+    ["tap", "Closure"],
+    ["tap", "Toggle"],
+    ["enter", "Find", "cat"],
+    ["enter", "Notes", "new"]
+  ]
+}
