@@ -1,0 +1,45 @@
+{
+ "case": "MissingImages",
+ "scenario": "main",
+ "sourceSha256": "5ba2349ab557c3a5c896a5636c0bb4cfd386af6a3f4b83f12d646ba40b4063da",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T23:55:23Z", "seconds": 193.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52189752335", "commit": "6710811927f8b07b06f87fe377809bd95ad97d3d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "empty bare in 200 by 120: 0.0 0.0, alone: 0.0 0.0",
+    "empty resizable in 200 by 120: 200.0 120.0, alone: 0.0 0.0",
+    "empty framed in 200 by 120: 100.0 100.0, alone: 100.0 100.0",
+    "missing bare in 200 by 120: 0.0 0.0, alone: 0.0 0.0",
+    "missing resizable in 200 by 120: 200.0 120.0, alone: 0.0 0.0",
+    "missing framed in 200 by 120: 100.0 100.0, alone: 100.0 100.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "empty bare", "value": "", "enabled": true, "frame": [157.67, 144.96, 86.67, 20.33]},
+    {"kind": "text", "label": "empty resizable", "value": "", "enabled": true, "frame": [140.67, 233.3, 120.67, 20.33]},
+    {"kind": "text", "label": "empty framed", "value": "", "enabled": true, "frame": [147.5, 321.63, 107, 20.33]},
+    {"kind": "text", "label": "missing bare", "value": "", "enabled": true, "frame": [152.67, 409.96, 96.67, 20.33]},
+    {"kind": "image", "label": "nowhere", "value": "", "enabled": true, "frame": [101, 434.3, 0, 0]},
+    {"kind": "text", "label": "missing resizable", "value": "", "enabled": true, "frame": [135.67, 498.3, 130.67, 20.33]},
+    {"kind": "image", "label": "nowhere", "value": "", "enabled": true, "frame": [101, 522.67, 200, 60]},
+    {"kind": "text", "label": "missing framed", "value": "", "enabled": true, "frame": [142.5, 586.63, 117, 20.33]},
+    {"kind": "image", "label": "nowhere", "value": "", "enabled": true, "frame": [101, 611, 100, 100]},
+    {"kind": "text", "label": "before", "value": "", "enabled": true, "frame": [150.5, 674.96, 49.33, 20.33]},
+    {"kind": "text", "label": "after", "value": "", "enabled": true, "frame": [215.83, 674.96, 35.67, 20.33]},
+    {"kind": "text", "label": "above", "value": "", "enabled": true, "frame": [178, 699.3, 46, 20.33]},
+    {"kind": "image", "label": "nowhere", "value": "", "enabled": true, "frame": [201, 730.27, 0, 0]},
+    {"kind": "text", "label": "below", "value": "", "enabled": true, "frame": [178.33, 736.7, 45.33, 20.33]}
+   ]
+  }
+ ]
+}

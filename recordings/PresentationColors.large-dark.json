@@ -1,0 +1,85 @@
+{
+ "case": "PresentationColors",
+ "scenario": "large-dark",
+ "sourceSha256": "93fc39fe1ff657474414e652bb000888eba15bc08830952328653c33da200684",
+ "stepsSha256": "d89fa5f6956bc82bb871b25e5cfc0fa4955f5236875198bed809a07cd609604d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T00:00:30Z", "seconds": 21.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52189752335", "commit": "6710811927f8b07b06f87fe377809bd95ad97d3d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 190, 36, 20.33]},
+    {"kind": "button", "label": "Alert", "value": "", "enabled": true, "frame": [183, 240.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Half sheet", "value": "", "enabled": true, "frame": [162.33, 290.67, 77.67, 20.33]},
+    {"kind": "button", "label": "Large sheet", "value": "", "enabled": true, "frame": [156, 341, 90, 20.33]},
+    {"kind": "button", "label": "Dialog", "value": "", "enabled": true, "frame": [177, 793.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Dark"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 190, 36, 20.33]},
+    {"kind": "button", "label": "Alert", "value": "", "enabled": true, "frame": [183, 240.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Half sheet", "value": "", "enabled": true, "frame": [162.33, 290.67, 77.67, 20.33]},
+    {"kind": "button", "label": "Large sheet", "value": "", "enabled": true, "frame": [156, 341, 90, 20.33]},
+    {"kind": "button", "label": "Dialog", "value": "", "enabled": true, "frame": [177, 793.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Large sheet"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Large content", "value": "", "enabled": true, "frame": [148, 440.83, 106, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "screen", "60 8"],
+   "color": "#858585",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Large content", "value": "", "enabled": true, "frame": [148, 440.83, 106, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "screen", "201 8"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Large content", "value": "", "enabled": true, "frame": [148, 440.83, 106, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "screen", "350 8"],
+   "color": "#434343",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Large content", "value": "", "enabled": true, "frame": [148, 440.83, 106, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "Large content", "0 60"],
+   "color": "#1c1c1e",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Large content", "value": "", "enabled": true, "frame": [148, 440.83, 106, 20.33]}
+   ]
+  }
+ ]
+}

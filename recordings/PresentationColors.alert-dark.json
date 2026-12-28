@@ -1,0 +1,274 @@
+{
+ "case": "PresentationColors",
+ "scenario": "alert-dark",
+ "sourceSha256": "93fc39fe1ff657474414e652bb000888eba15bc08830952328653c33da200684",
+ "stepsSha256": "d89fa5f6956bc82bb871b25e5cfc0fa4955f5236875198bed809a07cd609604d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-27T23:58:04Z", "seconds": 35.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52189752335", "commit": "6710811927f8b07b06f87fe377809bd95ad97d3d", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 190, 36, 20.33]},
+    {"kind": "button", "label": "Alert", "value": "", "enabled": true, "frame": [183, 240.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Half sheet", "value": "", "enabled": true, "frame": [162.33, 290.67, 77.67, 20.33]},
+    {"kind": "button", "label": "Large sheet", "value": "", "enabled": true, "frame": [156, 341, 90, 20.33]},
+    {"kind": "button", "label": "Dialog", "value": "", "enabled": true, "frame": [177, 793.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Dark"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [183, 190, 36, 20.33]},
+    {"kind": "button", "label": "Alert", "value": "", "enabled": true, "frame": [183, 240.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Half sheet", "value": "", "enabled": true, "frame": [162.33, 290.67, 77.67, 20.33]},
+    {"kind": "button", "label": "Large sheet", "value": "", "enabled": true, "frame": [156, 341, 90, 20.33]},
+    {"kind": "button", "label": "Dialog", "value": "", "enabled": true, "frame": [177, 793.67, 48.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Alert"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "screen", "60 110"],
+   "color": "#858585",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "screen", "201 110"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "screen", "350 110"],
+   "color": "#434343",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "screen", "8 500"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["color", "Notice", "0 -14"],
+   "color": "#1f2123",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "Notice", "0 16"],
+   "color": "#1f2223",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["ink", "Notice"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["ink", "Message"],
+   "color": "#6d6d6d",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "Normal", "-60 0"],
+   "color": "#3c3c3c",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["color", "Normal", "0 -20"],
+   "color": "#3c3c3c",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["ink", "Normal"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["color", "Cancel", "-60 0"],
+   "color": "#3c3c3c",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["color", "Cancel", "0 -20"],
+   "color": "#3c3c3c",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["ink", "Cancel"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["color", "Delete", "-60 0"],
+   "color": "#3c3c3c",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["color", "Delete", "0 -20"],
+   "color": "#3c3c3c",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["ink", "Delete"],
+   "color": "#ff686b",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Notice", "value": "", "enabled": true, "frame": [71, 341, 260, 20.33]},
+    {"kind": "text", "label": "Message", "value": "", "enabled": true, "frame": [71, 368.67, 260, 18]},
+    {"kind": "button", "label": "Normal", "value": "", "enabled": true, "frame": [57, 407, 288, 48]},
+    {"kind": "button", "label": "Delete", "value": "", "enabled": true, "frame": [57, 463, 288, 48]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 519, 288, 48]}
+   ]
+  }
+ ]
+}
