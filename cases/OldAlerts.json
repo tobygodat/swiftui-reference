@@ -1,0 +1,18 @@
+{
+  "main": [
+    ["tap", "Two"],
+    ["tap", "Remove"],
+    ["tap", "Two"],
+    ["tap", "Keep"],
+    ["tap", "One"],
+    ["tap", "Cancel"],
+    ["tap", "Bare"],
+    ["tap", "OK"],
+    ["tap", "Item"],
+    ["tap", "Fine"],
+    ["tap", "Item"],
+    ["tap", "Drop"],
+    ["tap", "Fail"],
+    ["tap", "Retry"]
+  ]
+}

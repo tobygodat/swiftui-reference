@@ -1,0 +1,26 @@
+{
+  "main": [
+    ["tap", "Shown"],
+    ["tap", "Close"],
+    ["tap", "Hidden"],
+    ["tap", "Close"],
+    ["tap", "Two sizes"],
+    ["tap", "Close"],
+    ["tap", "Stuck"],
+    ["tap", "Close"],
+    ["tap", "Clear"],
+    ["color", "screen", "40 700"],
+    ["tap", "Close"],
+    ["tap", "Colored"],
+    ["color", "screen", "40 700"],
+    ["tap", "Close"],
+    ["tap", "Popover"],
+    ["tap", "Close"],
+    ["tap", "Plain popover"],
+    ["tap", "Close"],
+    ["tap", "Cover"],
+    ["tap", "Close"],
+    ["tap", "Cover item"],
+    ["tap", "Close"]
+  ]
+}
