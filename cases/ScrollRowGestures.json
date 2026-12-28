@@ -1,0 +1,21 @@
+{
+  "main": [
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"],
+    ["tap", "drag"],
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"],
+    ["tap", "both"],
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"],
+    ["tap", "long"],
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"],
+    ["tap", "watched"],
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"],
+    ["tap", "tapped"],
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"]
+  ]
+}

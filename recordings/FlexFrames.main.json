@@ -1,0 +1,46 @@
+{
+ "case": "FlexFrames",
+ "scenario": "main",
+ "sourceSha256": "ca4cfdd5eab82141399d028a623e9ce3cc7ed711b8da7c0d5d0ffcbb1f82b32c",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T19:43:49Z", "seconds": 13.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52360769732", "commit": "a9ce1ed947f9106dd63909a3bf2d466ee17483a4", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "a in", "value": "", "enabled": true, "frame": [0, 136, 402, 60]},
+    {"kind": "element", "label": "a out", "value": "", "enabled": true, "frame": [0, 136, 402, 60]},
+    {"kind": "text", "label": "height 60", "value": "", "enabled": true, "frame": [0, 206, 73, 20.33]},
+    {"kind": "element", "label": "b out", "value": "", "enabled": true, "frame": [0, 206, 402, 60]},
+    {"kind": "element", "label": "c in", "value": "", "enabled": true, "frame": [0, 276, 402, 10]},
+    {"kind": "element", "label": "c out", "value": "", "enabled": true, "frame": [0, 276, 402, 10]},
+    {"kind": "element", "label": "d in", "value": "", "enabled": true, "frame": [0, 296, 402, 60]},
+    {"kind": "element", "label": "d out", "value": "", "enabled": true, "frame": [0, 296, 402, 60]},
+    {"kind": "element", "label": "e out", "value": "", "enabled": true, "frame": [171.33, 366, 59.33, 60]},
+    {"kind": "text", "label": "one line", "value": "", "enabled": true, "frame": [171.33, 385.83, 59.33, 20.33]},
+    {"kind": "element", "label": "f in", "value": "", "enabled": true, "frame": [0, 436, 402, 75]},
+    {"kind": "element", "label": "f out", "value": "", "enabled": true, "frame": [0, 436, 402, 75]},
+    {"kind": "element", "label": "g in", "value": "", "enabled": true, "frame": [0, 521, 402, 10]},
+    {"kind": "element", "label": "g out", "value": "", "enabled": true, "frame": [0, 521, 402, 10]},
+    {"kind": "element", "label": "h in", "value": "", "enabled": true, "frame": [0, 541, 402, 10]},
+    {"kind": "element", "label": "h out", "value": "", "enabled": true, "frame": [0, 541, 402, 10]},
+    {"kind": "text", "label": "several words in one line", "value": "", "enabled": true, "frame": [0, 725.83, 186, 20.33]},
+    {"kind": "element", "label": "i out", "value": "", "enabled": true, "frame": [0, 726, 186, 20.33]},
+    {"kind": "element", "label": "j in", "value": "", "enabled": true, "frame": [196, 706, 60, 60]},
+    {"kind": "element", "label": "j out", "value": "", "enabled": true, "frame": [196, 706, 60, 60]},
+    {"kind": "element", "label": "k in", "value": "", "enabled": true, "frame": [266, 706, 10, 60]},
+    {"kind": "element", "label": "k out", "value": "", "enabled": true, "frame": [266, 706, 10, 60]}
+   ]
+  }
+ ]
+}

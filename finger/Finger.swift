@@ -26,7 +26,7 @@ final class Finger: XCTestCase {
         }
     }
 
-    /// Puts two fingers 100 points apart beside each other, and moves them in ten equal jumps, a tenth of a second apart.
+    /// Puts two fingers 100 points apart beside each other, and moves them evenly for a second.
     @MainActor func pinch(around middle: CGPoint, to scale: Double, turning degrees: Double) throws {
         let event = XCSynthesizedEventRecord(name: "pinch")
         for side in [-50.0, 50.0] {

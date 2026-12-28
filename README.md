@@ -50,7 +50,7 @@ Text, buttons, toggles and fields are compared in order: kind, label, enabled st
 | `["press", "Card", "0.5"]` | Holds the finger there for that many seconds |
 | `["drag", "Card", "60 20"]` | Moves the finger from there by that many points right and down. A third number holds it still for that many seconds first |
 | `["pull", "Card", "0 -60 40"]` | Moves the finger as `drag` does, at the speed of the third number, then holds it still for half a second before it lifts, so that nothing keeps moving |
-| `["pinch", "Card", "2 45"]` | Puts two fingers beside each other, 50 points from its middle, and moves them until their distance is that many times as large and turned by that many degrees clockwise. They move in ten equal jumps, a tenth of a second apart |
+| `["pinch", "Card", "2 45"]` | Puts two fingers beside each other, 50 points from its middle, and moves them until their distance is that many times as large and turned by that many degrees clockwise. They move evenly for a second |
 | `["color", "Card", "20 -5"]` | Records the color of one pixel of the simulator's screen, that many points right of and below the middle of the element. `["color", "screen", "20 400"]` counts from the top left corner |
 | `["ink", "Card"]` | Records the color in the frame of the element that differs most from its most common color, such as the color of its letters |
 | `["line", "Card", "25.8"]` | Records every color along one row of pixels across the element's frame, that many points below its middle, each after the point where it starts. `["line", "screen", "846"]` reads the whole width at that height |

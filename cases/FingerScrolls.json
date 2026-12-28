@@ -1,0 +1,41 @@
+{
+  "scroll": [
+    ["pull", "Area", "0 -4 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -8 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -10 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -12 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -16 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"]
+  ],
+  "list": [
+    ["tap", "List"],
+    ["pull", "Area", "0 -4 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -8 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -10 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -12 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -16 40"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 -60 40"],
+    ["tap", "Say"]
+  ]
+}
