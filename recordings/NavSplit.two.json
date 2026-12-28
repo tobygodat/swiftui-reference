@@ -1,0 +1,166 @@
+{
+ "case": "NavSplit",
+ "scenario": "two",
+ "sourceSha256": "4c9880d1dfd2bd8e8d135d4194eada224a2f08d4e81c559193d979e65d8f7f22",
+ "stepsSha256": "8495c3a4c07476ad6172407b9e485adab8b13f9c6f5b3534415861d1e4016e21",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:13:05Z", "seconds": 25.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52216000529", "commit": "222708f3363ab957fcf4b94e0bb2b6de07233dbc", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear Nothing"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "item 0 group 0 leaf none column detail", "value": "", "enabled": true, "frame": [55, 62, 292, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [111.33, 82.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Set 2", "value": "", "enabled": true, "frame": [155, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Set 3", "value": "", "enabled": true, "frame": [202.67, 82.33, 40.33, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [251, 82.33, 40, 20.33]},
+    {"kind": "button", "label": "Show list", "value": "", "enabled": true, "frame": [119, 102.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Show detail", "value": "", "enabled": true, "frame": [195.33, 102.67, 88, 20.33]},
+    {"kind": "title", "label": "Items", "value": "", "enabled": true, "frame": [16, 190.67, 88.67, 40.67]},
+    {"kind": "text", "label": "item 1", "value": "", "enabled": true, "frame": [16, 239, 370, 52]},
+    {"kind": "text", "label": "item 2", "value": "", "enabled": true, "frame": [16, 291, 370, 52]},
+    {"kind": "text", "label": "item 3", "value": "", "enabled": true, "frame": [16, 343, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["select", "item 1"],
+   "printed": [
+    "item 0 to 1",
+    "appear Item 1",
+    "disappear Nothing"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "item 1 group 0 leaf none column detail", "value": "", "enabled": true, "frame": [56.33, 62, 289.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [111.33, 82.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Set 2", "value": "", "enabled": true, "frame": [155, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Set 3", "value": "", "enabled": true, "frame": [202.67, 82.33, 40.33, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [251, 82.33, 40, 20.33]},
+    {"kind": "button", "label": "Show list", "value": "", "enabled": true, "frame": [119, 102.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Show detail", "value": "", "enabled": true, "frame": [195.33, 102.67, 88, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Items", "enabled": true, "frame": [16, 133, 44, 44]},
+    {"kind": "title", "label": "Item 1", "value": "", "enabled": true, "frame": [16, 190.67, 94.67, 40.67]},
+    {"kind": "text", "label": "Item 1 count 0", "value": "", "enabled": true, "frame": [147.17, 518.17, 107.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 540.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "item 1 group 0 leaf none column detail", "value": "", "enabled": true, "frame": [56.33, 62, 289.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [111.33, 82.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Set 2", "value": "", "enabled": true, "frame": [155, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Set 3", "value": "", "enabled": true, "frame": [202.67, 82.33, 40.33, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [251, 82.33, 40, 20.33]},
+    {"kind": "button", "label": "Show list", "value": "", "enabled": true, "frame": [119, 102.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Show detail", "value": "", "enabled": true, "frame": [195.33, 102.67, 88, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Items", "enabled": true, "frame": [16, 133, 44, 44]},
+    {"kind": "title", "label": "Item 1", "value": "", "enabled": true, "frame": [16, 190.67, 94.67, 40.67]},
+    {"kind": "text", "label": "Item 1 count 1", "value": "", "enabled": true, "frame": [148.5, 518.17, 105, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 540.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Back"],
+   "printed": [
+    "item 1 to 0",
+    "appear Nothing",
+    "disappear Item 1",
+    "disappear Nothing"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "item 0 group 0 leaf none column detail", "value": "", "enabled": true, "frame": [55, 62, 292, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [111.33, 82.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Set 2", "value": "", "enabled": true, "frame": [155, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Set 3", "value": "", "enabled": true, "frame": [202.67, 82.33, 40.33, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [251, 82.33, 40, 20.33]},
+    {"kind": "button", "label": "Show list", "value": "", "enabled": true, "frame": [119, 102.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Show detail", "value": "", "enabled": true, "frame": [195.33, 102.67, 88, 20.33]},
+    {"kind": "title", "label": "Items", "value": "", "enabled": true, "frame": [16, 190.67, 88.67, 40.67]},
+    {"kind": "text", "label": "item 1", "value": "", "enabled": true, "frame": [16, 239, 370, 52]},
+    {"kind": "text", "label": "item 2", "value": "", "enabled": true, "frame": [16, 291, 370, 52]},
+    {"kind": "text", "label": "item 3", "value": "", "enabled": true, "frame": [16, 343, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Set 2"],
+   "printed": [
+    "item 0 to 2",
+    "appear Item 2",
+    "disappear Item 2",
+    "appear Item 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "item 2 group 0 leaf none column detail", "value": "", "enabled": true, "frame": [55.17, 62, 291.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [111.33, 82.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Set 2", "value": "", "enabled": true, "frame": [155, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Set 3", "value": "", "enabled": true, "frame": [202.67, 82.33, 40.33, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [251, 82.33, 40, 20.33]},
+    {"kind": "button", "label": "Show list", "value": "", "enabled": true, "frame": [119, 102.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Show detail", "value": "", "enabled": true, "frame": [195.33, 102.67, 88, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Items", "enabled": true, "frame": [16, 133, 44, 44]},
+    {"kind": "title", "label": "Item 2", "value": "", "enabled": true, "frame": [16, 190.67, 98.67, 40.67]},
+    {"kind": "text", "label": "Item 2 count 0", "value": "", "enabled": true, "frame": [146, 518.17, 110, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 540.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Set 3"],
+   "printed": [
+    "item 2 to 3"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "item 3 group 0 leaf none column detail", "value": "", "enabled": true, "frame": [55, 62, 292, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [111.33, 82.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Set 2", "value": "", "enabled": true, "frame": [155, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Set 3", "value": "", "enabled": true, "frame": [202.67, 82.33, 40.33, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [251, 82.33, 40, 20.33]},
+    {"kind": "button", "label": "Show list", "value": "", "enabled": true, "frame": [119, 102.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Show detail", "value": "", "enabled": true, "frame": [195.33, 102.67, 88, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Items", "enabled": true, "frame": [16, 133, 44, 44]},
+    {"kind": "title", "label": "Item 3", "value": "", "enabled": true, "frame": [16, 190.67, 99.67, 40.67]},
+    {"kind": "text", "label": "Item 3 count 0", "value": "", "enabled": true, "frame": [145.67, 518.17, 110.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 540.67, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Clear"],
+   "printed": [
+    "item 3 to 0",
+    "appear Nothing",
+    "disappear Item 3",
+    "disappear Nothing"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "item 0 group 0 leaf none column detail", "value": "", "enabled": true, "frame": [55, 62, 292, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [111.33, 82.33, 35.67, 20.33]},
+    {"kind": "button", "label": "Set 2", "value": "", "enabled": true, "frame": [155, 82.33, 39.67, 20.33]},
+    {"kind": "button", "label": "Set 3", "value": "", "enabled": true, "frame": [202.67, 82.33, 40.33, 20.33]},
+    {"kind": "button", "label": "Clear", "value": "", "enabled": true, "frame": [251, 82.33, 40, 20.33]},
+    {"kind": "button", "label": "Show list", "value": "", "enabled": true, "frame": [119, 102.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Show detail", "value": "", "enabled": true, "frame": [195.33, 102.67, 88, 20.33]},
+    {"kind": "title", "label": "Items", "value": "", "enabled": true, "frame": [16, 190.67, 88.67, 40.67]},
+    {"kind": "text", "label": "item 1", "value": "", "enabled": true, "frame": [16, 239, 370, 52]},
+    {"kind": "text", "label": "item 2", "value": "", "enabled": true, "frame": [16, 291, 370, 52]},
+    {"kind": "text", "label": "item 3", "value": "", "enabled": true, "frame": [16, 343, 370, 52]}
+   ]
+  }
+ ]
+}

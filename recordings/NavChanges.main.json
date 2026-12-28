@@ -1,0 +1,225 @@
+{
+ "case": "NavChanges",
+ "scenario": "main",
+ "sourceSha256": "0a72e7f3ca89d5ce3a2e229797f2fc3f100f51ad66cca9fb61165be18a29d88b",
+ "stepsSha256": "d39a1078eeefa0bb4aa4223360d1d239898b341a097ae43575334fbb055e3a19",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:11:39Z", "seconds": 34.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52216000529", "commit": "222708f3363ab957fcf4b94e0bb2b6de07233dbc", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [113.67, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [200.33, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path ", "value": "", "enabled": true, "frame": [249.67, 62, 38.67, 20.33]},
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 150, 94.33, 40.67]},
+    {"kind": "text", "label": "Home", "value": "", "enabled": true, "frame": [178.17, 509, 45.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Push 1 2 3"],
+   "printed": [
+    "appear 3",
+    "task 3",
+    "appear 1",
+    "task 1",
+    "appear 2",
+    "task 2"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [96, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [182.67, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path 1,2,3", "value": "", "enabled": true, "frame": [232, 62, 74, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Screen 2", "enabled": true, "frame": [16, 92.33, 44, 44]},
+    {"kind": "title", "label": "Screen 3", "value": "", "enabled": true, "frame": [16, 150, 140.33, 40.67]},
+    {"kind": "text", "label": "Screen 3 level 0 count 0", "value": "", "enabled": true, "frame": [109, 442, 184, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 464.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Drop middle", "value": "", "enabled": true, "frame": [154.67, 486.67, 93, 20.33]},
+    {"kind": "button", "label": "Drop two", "value": "", "enabled": true, "frame": [166.33, 509, 69.67, 20.33]},
+    {"kind": "button", "label": "Replace last", "value": "", "enabled": true, "frame": [155, 531.33, 92.33, 20.33]},
+    {"kind": "button", "label": "Swap all", "value": "", "enabled": true, "frame": [169.67, 553.67, 63, 20.33]},
+    {"kind": "button", "label": "Root", "value": "", "enabled": true, "frame": [183.33, 576, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [96, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [182.67, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path 1,2,3", "value": "", "enabled": true, "frame": [232, 62, 74, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Screen 2", "enabled": true, "frame": [16, 92.33, 44, 44]},
+    {"kind": "title", "label": "Screen 3", "value": "", "enabled": true, "frame": [16, 150, 140.33, 40.67]},
+    {"kind": "text", "label": "Screen 3 level 0 count 1", "value": "", "enabled": true, "frame": [110.33, 442, 181.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 464.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Drop middle", "value": "", "enabled": true, "frame": [154.67, 486.67, 93, 20.33]},
+    {"kind": "button", "label": "Drop two", "value": "", "enabled": true, "frame": [166.33, 509, 69.67, 20.33]},
+    {"kind": "button", "label": "Replace last", "value": "", "enabled": true, "frame": [155, 531.33, 92.33, 20.33]},
+    {"kind": "button", "label": "Swap all", "value": "", "enabled": true, "frame": [169.67, 553.67, 63, 20.33]},
+    {"kind": "button", "label": "Root", "value": "", "enabled": true, "frame": [183.33, 576, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Drop middle"],
+   "printed": [
+    "task 3",
+    "~ cancelled 2",
+    "disappear 3",
+    "~ cancelled 3"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [103, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [189.67, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path 1,3", "value": "", "enabled": true, "frame": [239, 62, 60, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Screen 1", "enabled": true, "frame": [16, 92.33, 44, 44]},
+    {"kind": "title", "label": "Screen 3", "value": "", "enabled": true, "frame": [16, 150, 140.33, 40.67]},
+    {"kind": "text", "label": "Screen 3 level 0 count 0", "value": "", "enabled": true, "frame": [109, 442, 184, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 464.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Drop middle", "value": "", "enabled": true, "frame": [154.67, 486.67, 93, 20.33]},
+    {"kind": "button", "label": "Drop two", "value": "", "enabled": true, "frame": [166.33, 509, 69.67, 20.33]},
+    {"kind": "button", "label": "Replace last", "value": "", "enabled": true, "frame": [155, 531.33, 92.33, 20.33]},
+    {"kind": "button", "label": "Swap all", "value": "", "enabled": true, "frame": [169.67, 553.67, 63, 20.33]},
+    {"kind": "button", "label": "Root", "value": "", "enabled": true, "frame": [183.33, 576, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Drop two"],
+   "printed": [
+    "disappear 1",
+    "~ cancelled 1",
+    "disappear 3",
+    "~ cancelled 3"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [113.67, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [200.33, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path ", "value": "", "enabled": true, "frame": [249.67, 62, 38.67, 20.33]},
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 150, 94.33, 40.67]},
+    {"kind": "text", "label": "Home", "value": "", "enabled": true, "frame": [178.17, 509, 45.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Push 1 2 3"],
+   "printed": [
+    "appear 3",
+    "task 3",
+    "appear 1",
+    "task 1",
+    "appear 2",
+    "task 2"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [96, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [182.67, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path 1,2,3", "value": "", "enabled": true, "frame": [232, 62, 74, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Screen 2", "enabled": true, "frame": [16, 92.33, 44, 44]},
+    {"kind": "title", "label": "Screen 3", "value": "", "enabled": true, "frame": [16, 150, 140.33, 40.67]},
+    {"kind": "text", "label": "Screen 3 level 0 count 0", "value": "", "enabled": true, "frame": [109, 442, 184, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 464.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Drop middle", "value": "", "enabled": true, "frame": [154.67, 486.67, 93, 20.33]},
+    {"kind": "button", "label": "Drop two", "value": "", "enabled": true, "frame": [166.33, 509, 69.67, 20.33]},
+    {"kind": "button", "label": "Replace last", "value": "", "enabled": true, "frame": [155, 531.33, 92.33, 20.33]},
+    {"kind": "button", "label": "Swap all", "value": "", "enabled": true, "frame": [169.67, 553.67, 63, 20.33]},
+    {"kind": "button", "label": "Root", "value": "", "enabled": true, "frame": [183.33, 576, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Replace last"],
+   "printed": [
+    "task 9",
+    "~ cancelled 3"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [96, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [182.67, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path 1,2,9", "value": "", "enabled": true, "frame": [232, 62, 74, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Screen 2", "enabled": true, "frame": [16, 92.33, 44, 44]},
+    {"kind": "title", "label": "Screen 9", "value": "", "enabled": true, "frame": [16, 150, 141.33, 40.67]},
+    {"kind": "text", "label": "Screen 9 level 0 count 0", "value": "", "enabled": true, "frame": [108.83, 442, 184.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 464.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Drop middle", "value": "", "enabled": true, "frame": [154.67, 486.67, 93, 20.33]},
+    {"kind": "button", "label": "Drop two", "value": "", "enabled": true, "frame": [166.33, 509, 69.67, 20.33]},
+    {"kind": "button", "label": "Replace last", "value": "", "enabled": true, "frame": [155, 531.33, 92.33, 20.33]},
+    {"kind": "button", "label": "Swap all", "value": "", "enabled": true, "frame": [169.67, 553.67, 63, 20.33]},
+    {"kind": "button", "label": "Root", "value": "", "enabled": true, "frame": [183.33, 576, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Swap all"],
+   "printed": [
+    "task 8",
+    "task 7",
+    "~ cancelled 1",
+    "~ cancelled 2",
+    "disappear 9",
+    "~ cancelled 9"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [102.67, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [189.33, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path 7,8", "value": "", "enabled": true, "frame": [238.67, 62, 60.67, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Screen 7", "enabled": true, "frame": [16, 92.33, 44, 44]},
+    {"kind": "title", "label": "Screen 8", "value": "", "enabled": true, "frame": [16, 150, 141, 40.67]},
+    {"kind": "text", "label": "Screen 8 level 0 count 0", "value": "", "enabled": true, "frame": [108.83, 442, 184.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 464.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Drop middle", "value": "", "enabled": true, "frame": [154.67, 486.67, 93, 20.33]},
+    {"kind": "button", "label": "Drop two", "value": "", "enabled": true, "frame": [166.33, 509, 69.67, 20.33]},
+    {"kind": "button", "label": "Replace last", "value": "", "enabled": true, "frame": [155, 531.33, 92.33, 20.33]},
+    {"kind": "button", "label": "Swap all", "value": "", "enabled": true, "frame": [169.67, 553.67, 63, 20.33]},
+    {"kind": "button", "label": "Root", "value": "", "enabled": true, "frame": [183.33, 576, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Raise"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [102.67, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [189.33, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path 7,8", "value": "", "enabled": true, "frame": [238.67, 62, 60.67, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Screen 7", "enabled": true, "frame": [16, 92.33, 44, 44]},
+    {"kind": "title", "label": "Screen 8", "value": "", "enabled": true, "frame": [16, 150, 141, 40.67]},
+    {"kind": "text", "label": "Screen 8 level 1 count 0", "value": "", "enabled": true, "frame": [110.33, 442, 181.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 464.33, 30.67, 20.33]},
+    {"kind": "button", "label": "Drop middle", "value": "", "enabled": true, "frame": [154.67, 486.67, 93, 20.33]},
+    {"kind": "button", "label": "Drop two", "value": "", "enabled": true, "frame": [166.33, 509, 69.67, 20.33]},
+    {"kind": "button", "label": "Replace last", "value": "", "enabled": true, "frame": [155, 531.33, 92.33, 20.33]},
+    {"kind": "button", "label": "Swap all", "value": "", "enabled": true, "frame": [169.67, 553.67, 63, 20.33]},
+    {"kind": "button", "label": "Root", "value": "", "enabled": true, "frame": [183.33, 576, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Root"],
+   "printed": [
+    "disappear 7",
+    "~ cancelled 7",
+    "disappear 8",
+    "~ cancelled 8"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Push 1 2 3", "value": "", "enabled": true, "frame": [113.67, 62, 78.67, 20.33]},
+    {"kind": "button", "label": "Raise", "value": "", "enabled": true, "frame": [200.33, 62, 41.33, 20.33]},
+    {"kind": "text", "label": "path ", "value": "", "enabled": true, "frame": [249.67, 62, 38.67, 20.33]},
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 150, 94.33, 40.67]},
+    {"kind": "text", "label": "Home", "value": "", "enabled": true, "frame": [178.17, 509, 45.67, 20.33]}
+   ]
+  }
+ ]
+}

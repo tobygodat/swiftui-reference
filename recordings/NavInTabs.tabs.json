@@ -1,0 +1,110 @@
+{
+ "case": "NavInTabs",
+ "scenario": "tabs",
+ "sourceSha256": "6912dd85978f4a3d8f184a9e6e390b1602f6653719d964e7caf174947236e26b",
+ "stepsSha256": "197717b96d1edf0beb2a83b0a9462e5c92fbd4169f146666872a6b6e1391ba07",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:12:04Z", "seconds": 25.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52216000529", "commit": "222708f3363ab957fcf4b94e0bb2b6de07233dbc", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear First stack",
+    "appear First root"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 62, 44.33, 20.33]},
+    {"kind": "title", "label": "First", "value": "", "enabled": true, "frame": [16, 160.67, 71, 40.67]},
+    {"kind": "text", "label": "First root", "value": "", "enabled": true, "frame": [166.83, 478.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Go 1", "value": "", "enabled": true, "frame": [184, 501, 34, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Go 1"],
+   "printed": [
+    "appear leaf 1",
+    "disappear First root"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 62, 44.33, 20.33]},
+    {"kind": "button", "label": "Back", "value": "First", "enabled": true, "frame": [16, 103, 44, 44]},
+    {"kind": "title", "label": "Leaf 1", "value": "", "enabled": true, "frame": [16, 160.67, 93.33, 40.67]},
+    {"kind": "text", "label": "Leaf 1 count 0", "value": "", "enabled": true, "frame": [147.5, 478.67, 107, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 501, 30.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 62, 44.33, 20.33]},
+    {"kind": "button", "label": "Back", "value": "First", "enabled": true, "frame": [16, 103, 44, 44]},
+    {"kind": "title", "label": "Leaf 1", "value": "", "enabled": true, "frame": [16, 160.67, 93.33, 40.67]},
+    {"kind": "text", "label": "Leaf 1 count 1", "value": "", "enabled": true, "frame": [148.83, 478.67, 104.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 501, 30.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Two"],
+   "printed": [
+    "disappear leaf 1",
+    "disappear First stack"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Second", "value": "", "enabled": true, "frame": [172, 416.33, 58, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "selected", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "One"],
+   "printed": [
+    "appear leaf 1",
+    "appear First stack"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 62, 44.33, 20.33]},
+    {"kind": "button", "label": "Back", "value": "First", "enabled": true, "frame": [16, 103, 44, 44]},
+    {"kind": "title", "label": "Leaf 1", "value": "", "enabled": true, "frame": [16, 160.67, 93.33, 40.67]},
+    {"kind": "text", "label": "Leaf 1 count 1", "value": "", "enabled": true, "frame": [148.83, 478.67, 104.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 501, 30.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Back"],
+   "printed": [
+    "appear First root",
+    "disappear leaf 1"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [179, 62, 44.33, 20.33]},
+    {"kind": "title", "label": "First", "value": "", "enabled": true, "frame": [16, 160.67, 71, 40.67]},
+    {"kind": "text", "label": "First root", "value": "", "enabled": true, "frame": [166.83, 478.67, 68.33, 20.33]},
+    {"kind": "button", "label": "Go 1", "value": "", "enabled": true, "frame": [184, 501, 34, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  }
+ ]
+}

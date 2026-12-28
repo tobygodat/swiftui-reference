@@ -1,0 +1,128 @@
+{
+ "case": "NavSwipeBack",
+ "scenario": "main",
+ "sourceSha256": "3a8ef113e6fb54e5ced90742da8ccc5a1feb7b73a365585054d5da806d6a5564",
+ "stepsSha256": "634ded245c49c75db58cabfe88f6ffd49f691e437ceb0c1688c77b5d95624230",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:17:27Z", "seconds": 31.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52216000529", "commit": "222708f3363ab957fcf4b94e0bb2b6de07233dbc", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear Home"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 119.67, 94.33, 40.67]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 494, 41.67, 20]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Open"],
+   "printed": [
+    "appear Page",
+    "disappear Home"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Page", "value": "", "enabled": true, "frame": [16, 119.67, 79, 40.67]},
+    {"kind": "text", "label": "Page count 0", "value": "", "enabled": true, "frame": [150.67, 446.18, 100.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 468.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Open hidden", "value": "", "enabled": true, "frame": [152, 491, 98, 20.33]},
+    {"kind": "element", "label": "edge", "value": "", "enabled": true, "frame": [0, 521.67, 6, 40]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Add"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Page", "value": "", "enabled": true, "frame": [16, 119.67, 79, 40.67]},
+    {"kind": "text", "label": "Page count 1", "value": "", "enabled": true, "frame": [152, 446.18, 98, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 468.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Open hidden", "value": "", "enabled": true, "frame": [152, 491, 98, 20.33]},
+    {"kind": "element", "label": "edge", "value": "", "enabled": true, "frame": [0, 521.67, 6, 40]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["drag", "edge", "40 0"],
+   "printed": [
+    "appear Home",
+    "disappear Home"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Page", "value": "", "enabled": true, "frame": [16, 119.67, 79, 40.67]},
+    {"kind": "text", "label": "Page count 1", "value": "", "enabled": true, "frame": [152, 446.18, 98, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 468.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Open hidden", "value": "", "enabled": true, "frame": [152, 491, 98, 20.33]},
+    {"kind": "element", "label": "edge", "value": "", "enabled": true, "frame": [0, 521.67, 6, 40]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["drag", "edge", "330 0"],
+   "printed": [
+    "appear Home",
+    "disappear Page"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Home", "value": "", "enabled": true, "frame": [16, 119.67, 94.33, 40.67]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [180.33, 494, 41.67, 20]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Open"],
+   "printed": [
+    "appear Page",
+    "disappear Home"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Home", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Page", "value": "", "enabled": true, "frame": [16, 119.67, 79, 40.67]},
+    {"kind": "text", "label": "Page count 0", "value": "", "enabled": true, "frame": [150.67, 446.18, 100.67, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 468.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Open hidden", "value": "", "enabled": true, "frame": [152, 491, 98, 20.33]},
+    {"kind": "element", "label": "edge", "value": "", "enabled": true, "frame": [0, 521.67, 6, 40]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Open hidden"],
+   "printed": [
+    "appear Hidden",
+    "disappear Page"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "Hidden", "value": "", "enabled": true, "frame": [16, 119.67, 114.33, 40.67]},
+    {"kind": "text", "label": "Hidden count 0", "value": "", "enabled": true, "frame": [142.33, 446.18, 117.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 468.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Open hidden", "value": "", "enabled": true, "frame": [152, 491, 98, 20.33]},
+    {"kind": "element", "label": "edge", "value": "", "enabled": true, "frame": [0, 521.67, 6, 40]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["drag", "edge", "330 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Hidden", "value": "", "enabled": true, "frame": [16, 119.67, 114.33, 40.67]},
+    {"kind": "text", "label": "Hidden count 0", "value": "", "enabled": true, "frame": [142.33, 446.18, 117.33, 20.33]},
+    {"kind": "button", "label": "Add", "value": "", "enabled": true, "frame": [185.67, 468.67, 30.67, 20.33]},
+    {"kind": "button", "label": "Open hidden", "value": "", "enabled": true, "frame": [152, 491, 98, 20.33]},
+    {"kind": "element", "label": "edge", "value": "", "enabled": true, "frame": [0, 521.67, 6, 40]}
+   ]
+  }
+ ]
+}
