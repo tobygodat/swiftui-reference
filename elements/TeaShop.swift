@@ -115,6 +115,7 @@ struct Order: View {
 struct More: View {
     @State private var asking = false
     @State private var covering = false
+    @State private var warning = false
     @State private var said = "Quiet"
     var body: some View {
         ScrollView {
@@ -135,6 +136,8 @@ struct More: View {
                 Button("Ask") { asking = true }
                     .confirmationDialog("Which tea?", isPresented: $asking, titleVisibility: .visible) { Button("Black") {}; Button("White") {} }
                 Button("Cover") { covering = true }
+                    .alert("Out of tea", isPresented: $warning) { Button("OK") { said = "OK" } }
+                Button("Warn") { warning = true }
                 ForEach(1..<60) { Text("Line \($0)") }
             }
         }
