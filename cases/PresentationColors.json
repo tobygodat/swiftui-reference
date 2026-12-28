@@ -1,0 +1,123 @@
+{
+  "alone": [
+    ["color", "screen", "60 8"],
+    ["color", "screen", "201 8"],
+    ["color", "screen", "350 8"],
+    ["color", "screen", "60 110"],
+    ["color", "screen", "201 110"],
+    ["color", "screen", "350 110"],
+    ["color", "screen", "20 500"]
+  ],
+  "alone-dark": [
+    ["tap", "Dark"],
+    ["color", "screen", "60 8"],
+    ["color", "screen", "201 8"],
+    ["color", "screen", "350 8"],
+    ["color", "screen", "60 110"],
+    ["color", "screen", "201 110"],
+    ["color", "screen", "350 110"],
+    ["color", "screen", "20 500"]
+  ],
+  "alert": [
+    ["tap", "Alert"],
+    ["color", "screen", "60 110"],
+    ["color", "screen", "201 110"],
+    ["color", "screen", "350 110"],
+    ["color", "screen", "8 500"],
+    ["color", "Notice", "0 -14"],
+    ["color", "Notice", "0 16"],
+    ["ink", "Notice"],
+    ["ink", "Message"],
+    ["color", "Normal", "-60 0"],
+    ["color", "Normal", "0 -20"],
+    ["ink", "Normal"],
+    ["color", "Cancel", "-60 0"],
+    ["color", "Cancel", "0 -20"],
+    ["ink", "Cancel"],
+    ["color", "Delete", "-60 0"],
+    ["color", "Delete", "0 -20"],
+    ["ink", "Delete"]
+  ],
+  "alert-dark": [
+    ["tap", "Dark"],
+    ["tap", "Alert"],
+    ["color", "screen", "60 110"],
+    ["color", "screen", "201 110"],
+    ["color", "screen", "350 110"],
+    ["color", "screen", "8 500"],
+    ["color", "Notice", "0 -14"],
+    ["color", "Notice", "0 16"],
+    ["ink", "Notice"],
+    ["ink", "Message"],
+    ["color", "Normal", "-60 0"],
+    ["color", "Normal", "0 -20"],
+    ["ink", "Normal"],
+    ["color", "Cancel", "-60 0"],
+    ["color", "Cancel", "0 -20"],
+    ["ink", "Cancel"],
+    ["color", "Delete", "-60 0"],
+    ["color", "Delete", "0 -20"],
+    ["ink", "Delete"]
+  ],
+  "dialog": [
+    ["tap", "Dialog"],
+    ["color", "screen", "60 110"],
+    ["color", "screen", "201 110"],
+    ["color", "screen", "350 110"],
+    ["color", "screen", "8 500"],
+    ["ink", "Question"],
+    ["color", "Question", "0 14"],
+    ["color", "Normal", "-60 0"],
+    ["ink", "Normal"],
+    ["color", "Delete", "-60 0"],
+    ["ink", "Delete"]
+  ],
+  "dialog-dark": [
+    ["tap", "Dark"],
+    ["tap", "Dialog"],
+    ["color", "screen", "60 110"],
+    ["color", "screen", "201 110"],
+    ["color", "screen", "350 110"],
+    ["color", "screen", "8 500"],
+    ["ink", "Question"],
+    ["color", "Question", "0 14"],
+    ["color", "Normal", "-60 0"],
+    ["ink", "Normal"],
+    ["color", "Delete", "-60 0"],
+    ["ink", "Delete"]
+  ],
+  "half": [
+    ["tap", "Half sheet"],
+    ["color", "screen", "60 110"],
+    ["color", "screen", "201 110"],
+    ["color", "screen", "350 110"],
+    ["color", "screen", "20 400"],
+    ["color", "Half content", "0 60"],
+    ["ink", "Half content"]
+  ],
+  "half-dark": [
+    ["tap", "Dark"],
+    ["tap", "Half sheet"],
+    ["color", "screen", "60 110"],
+    ["color", "screen", "201 110"],
+    ["color", "screen", "350 110"],
+    ["color", "screen", "20 400"],
+    ["color", "Half content", "0 60"],
+    ["ink", "Half content"]
+  ],
+  "large": [
+    ["tap", "Large sheet"],
+    ["color", "screen", "60 8"],
+    ["color", "screen", "201 8"],
+    ["color", "screen", "350 8"],
+    ["color", "Large content", "0 60"]
+  ],
+  "large-dark": [
+    ["tap", "Dark"],
+    ["tap", "Large sheet"],
+    ["color", "screen", "60 8"],
+    ["color", "screen", "201 8"],
+    ["color", "screen", "350 8"],
+    ["color", "Large content", "0 60"]
+  ]
+}

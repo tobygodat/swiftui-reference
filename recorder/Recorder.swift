@@ -194,11 +194,12 @@ struct Node: Equatable {
         return Array(lines.dropFirst(linesSeen))
     }
 
-    func record(_ command: [String]?, _ error: String?) {
+    func record(_ command: [String]?, _ error: String?, color: String? = nil) {
         autoreleasepool {
             var step: [String: Any] = ["step": steps.count, "printed": printed(), "nodes": nodes().map(\.json)]
             if let command { step["command"] = command }
             if let error { step["error"] = error }
+            if let color { step["color"] = color }
             steps.append(step)
         }
     }
@@ -347,6 +348,48 @@ struct Node: Equatable {
         }
     }
 
+    /// When pictures are scored, waits until record.py has looked at this screen.
+    func look() async {
+        let environment = ProcessInfo.processInfo.environment
+        guard environment["LOOK"] != nil else { return }
+        let file = URL(filePath: environment["FINGER"]!).appending(path: "screen")
+        try! "\(steps.count - 1)".write(to: file, atomically: true, encoding: .utf8)
+        for _ in 0..<6000 {
+            if !FileManager.default.fileExists(atPath: file.path) { return }
+            try? await Task.sleep(for: .seconds(0.05))
+        }
+    }
+
+    /// Asks record.py for a color of the simulator's screen. `color` takes one pixel, beside the middle of the element or that far from
+    /// the top left corner of `screen`. `ink` takes the color in the element's frame that differs most from its most common one.
+    func color(_ command: [String]) async -> (error: String?, color: String?) {
+        let numbers = command.dropFirst(2).flatMap { $0.split(separator: " ") }.compactMap { Double($0) }
+        let whole = command.count == 2 && command[1] == "screen", box = command[0] == "ink"
+        guard command.count > 1, !whole, numbers.count == (command.count == 3 ? 2 : 0), !box || command.count == 2 else { return ("Malformed step", nil) }
+        var frame = CGRect.zero
+        if command[1] != "screen" {
+            let hits = nodes().filter { $0.label == command[1] }
+            guard hits.count == 1 else { return ("\(hits.count) elements named \(command[1])", nil) }
+            frame = hits[0].frame
+        }
+        frame = window.convert(frame, to: window.screen.coordinateSpace)
+        var places = [frame.midX, frame.midY]
+        if numbers.count == 2 { places = [places[0] + numbers[0], places[1] + numbers[1]] }
+        if box { places = [frame.minX, frame.minY, frame.maxX, frame.maxY] }
+        let folder = URL(filePath: ProcessInfo.processInfo.environment["FINGER"]!), scale = window.screen.scale
+        let file = folder.appending(path: "point"), answer = folder.appending(path: "color")
+        let text = places.map { "\(Int($0 * scale))" }.joined(separator: " ")
+        do { try text.write(to: file, atomically: true, encoding: .utf8) } catch { return ("\(error)", nil) }
+        for _ in 0..<3000 {
+            try? await Task.sleep(for: .seconds(0.05))
+            if !FileManager.default.fileExists(atPath: file.path) {
+                let color = (try? String(contentsOf: answer, encoding: .utf8)) ?? "none"
+                return color == "none" ? ("No color there", nil) : (nil, color)
+            }
+        }
+        return ("No answer about a color", nil)
+    }
+
     /// Steps for a real finger, and how many numbers each takes.
     let fingerWords = ["touch": [0, 2], "touch twice": [0], "press": [1], "drag": [2, 3]]
 
@@ -379,10 +422,18 @@ struct Node: Equatable {
         let input = Data(ProcessInfo.processInfo.environment["STEPS"]!.utf8)
         let commands = try! JSONDecoder().decode([[String]].self, from: input)
         record(nil, nil)
+        await look()
         for command in commands {
+            if ["color", "ink"].contains(command[0]) {
+                let (error, color) = await color(command)
+                record(command, error, color: color)
+                if error != nil { break }
+                continue
+            }
             let error = fingerWords[command[0]] == nil ? perform(command) : await touch(command)
             await settle()
             record(command, error)
+            await look()
             if error != nil { break }
         }
         let result: [String: Any] = [
