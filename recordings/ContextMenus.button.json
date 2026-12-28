@@ -1,0 +1,64 @@
+{
+ "case": "ContextMenus",
+ "scenario": "button",
+ "sourceSha256": "fb2b149ecada3fb567b3a025e66dc28f89ee3b731564e8aad13169cf6e83aeb2",
+ "stepsSha256": "77fccd1762aa6c2c8396dcc75183a49b8098b11cc3dce1968027fecaafc11b25",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T06:31:26Z", "seconds": 22.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52237665979", "commit": "1d9e7ae11a3192c426a79b15349d22a29f245d4b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last none", "value": "", "enabled": true, "frame": [163.67, 314, 74.67, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 374.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 434.67, 36.67, 20.33]},
+    {"kind": "text", "label": "Shown", "value": "", "enabled": true, "frame": [175.17, 479, 51.67, 20.33]},
+    {"kind": "text", "label": "Nothing", "value": "", "enabled": true, "frame": [170.83, 523.33, 60.33, 20.33]},
+    {"kind": "text", "label": "Loud no", "value": "", "enabled": true, "frame": [170.17, 567.67, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["press", "Plain", "1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Rename", "value": "", "enabled": true, "frame": [76, 482.67, 250, 42]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Rename"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last renamed", "value": "", "enabled": true, "frame": [149, 314, 104, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 374.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 434.67, 36.67, 20.33]},
+    {"kind": "text", "label": "Shown", "value": "", "enabled": true, "frame": [175.17, 479, 51.67, 20.33]},
+    {"kind": "text", "label": "Nothing", "value": "", "enabled": true, "frame": [170.83, 523.33, 60.33, 20.33]},
+    {"kind": "text", "label": "Loud no", "value": "", "enabled": true, "frame": [170.17, 567.67, 61.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["expect", "Last renamed"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Last renamed", "value": "", "enabled": true, "frame": [149, 314, 104, 20.33]},
+    {"kind": "text", "label": "Card", "value": "", "enabled": true, "frame": [182.67, 374.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Plain", "value": "", "enabled": true, "frame": [182.67, 434.67, 36.67, 20.33]},
+    {"kind": "text", "label": "Shown", "value": "", "enabled": true, "frame": [175.17, 479, 51.67, 20.33]},
+    {"kind": "text", "label": "Nothing", "value": "", "enabled": true, "frame": [170.83, 523.33, 60.33, 20.33]},
+    {"kind": "text", "label": "Loud no", "value": "", "enabled": true, "frame": [170.17, 567.67, 61.67, 20.33]}
+   ]
+  }
+ ]
+}
