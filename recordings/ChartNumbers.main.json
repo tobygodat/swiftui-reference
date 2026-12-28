@@ -1,0 +1,385 @@
+{
+ "case": "ChartNumbers",
+ "scenario": "main",
+ "sourceSha256": "bf1fe78cb421b07b7de78de0202c99fa8d77f959f891695c45a4c6d4ec1f8b56",
+ "stepsSha256": "54774869ca9a48b523c4bf0b706165be9f72312fbd36543bd58736f3ef610e88",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T12:38:55Z", "seconds": 44.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52279357193", "commit": "8bc635c70fe770ecca65b178ad186f41103dbaed", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "1", "enabled": true, "frame": [31, 366.33, 109.67, 182]},
+    {"kind": "element", "label": "Bob", "value": "3", "enabled": true, "frame": [140.67, 366.33, 109.67, 182]},
+    {"kind": "element", "label": "Cleo", "value": "2", "enabled": true, "frame": [250.33, 366.33, 109.67, 182]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [
+    "0 chart: 31 366.49 340 200",
+    "0 plot: 0 -0.15 329 182",
+    "0 range: 0 3",
+    "0 y 00: 0 at 0 0 7 13.33",
+    "0 y 01: 1 at 0 0 5.33 13.33",
+    "0 y 02: 2 at 0 0 7 13.33",
+    "0 y 03: 3 at 0 0 7 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "4", "enabled": true, "frame": [31, 366.33, 109.33, 182]},
+    {"kind": "element", "label": "Bob", "value": "7", "enabled": true, "frame": [140.33, 366.33, 109.33, 182]},
+    {"kind": "element", "label": "Cleo", "value": "5", "enabled": true, "frame": [249.67, 366.33, 109.33, 182]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [
+    "1 chart: 31 366.49 340 200",
+    "1 plot: 0 -0.15 328 182",
+    "1 range: 0 8",
+    "1 y 00: 0 at 0 0 7 13.33",
+    "1 y 01: 2 at 0 0 7 13.33",
+    "1 y 02: 4 at 0 0 7.33 13.33",
+    "1 y 03: 6 at 0 0 7.33 13.33",
+    "1 y 04: 8 at 0 0 7.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "12", "enabled": true, "frame": [31, 366.33, 107.33, 182]},
+    {"kind": "element", "label": "Bob", "value": "23", "enabled": true, "frame": [138.33, 366.33, 107.33, 182]},
+    {"kind": "element", "label": "Cleo", "value": "18", "enabled": true, "frame": [245.67, 366.33, 107.33, 182]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [
+    "2 chart: 31 366.49 340 200",
+    "2 plot: 0 -0.15 322 182",
+    "2 range: 0 30",
+    "2 y 00: 0 at 0 0 7 13.33",
+    "2 y 01: 10 at 0 0 12.33 13.33",
+    "2 y 02: 20 at 0 0 14 13.33",
+    "2 y 03: 30 at 0 0 14 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "60", "enabled": true, "frame": [31, 366.33, 105.33, 182]},
+    {"kind": "element", "label": "Bob", "value": "97", "enabled": true, "frame": [136.33, 366.33, 105.33, 182]},
+    {"kind": "element", "label": "Cleo", "value": "40", "enabled": true, "frame": [241.67, 366.33, 105.33, 182]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [
+    "3 chart: 31 366.49 340 200",
+    "3 plot: 0 -0.15 316 182",
+    "3 range: 0 100",
+    "3 y 00: 0 at 0 0 7 13.33",
+    "3 y 01: 25 at 0 0 13.67 13.33",
+    "3 y 02: 50 at 0 0 14 13.33",
+    "3 y 03: 75 at 0 0 13.33 13.33",
+    "3 y 04: 100 at 0 0 19.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "90", "enabled": true, "frame": [31, 366.33, 105.33, 182]},
+    {"kind": "element", "label": "Bob", "value": "140", "enabled": true, "frame": [136.33, 366.33, 105.33, 182]},
+    {"kind": "element", "label": "Cleo", "value": "120", "enabled": true, "frame": [241.67, 366.33, 105.33, 182]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [
+    "4 chart: 31 366.49 340 200",
+    "4 plot: 0 -0.15 316 182",
+    "4 range: 0 150",
+    "4 y 00: 0 at 0 0 7 13.33",
+    "4 y 01: 50 at 0 0 14 13.33",
+    "4 y 02: 100 at 0 0 19.33 13.33",
+    "4 y 03: 150 at 0 0 19.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "800", "enabled": true, "frame": [31, 366.33, 103, 182]},
+    {"kind": "element", "label": "Bob", "value": "1,234", "enabled": true, "frame": [134, 366.33, 103, 182]},
+    {"kind": "element", "label": "Cleo", "value": "500", "enabled": true, "frame": [237, 366.33, 103, 182]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [
+    "5 chart: 31 366.49 340 200",
+    "5 plot: 0 -0.15 309 182",
+    "5 range: 0 1500",
+    "5 y 00: 0 at 0 0 7 13.33",
+    "5 y 01: 500 at 0 0 21 13.33",
+    "5 y 02: 1000 at 0 0 26.33 13.33",
+    "5 y 03: 1500 at 0 0 26.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "250,000", "enabled": true, "frame": [31, 366.33, 147, 182]},
+    {"kind": "element", "label": "Bob", "value": "90,000", "enabled": true, "frame": [178, 366.33, 147, 182]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [
+    "6 chart: 31 366.49 340 200",
+    "6 plot: 0 -0.15 294 182",
+    "6 range: 0 300000",
+    "6 y 00: 0 at 0 0 7 13.33",
+    "6 y 01: 100000 at 0 0 40.33 13.33",
+    "6 y 02: 200000 at 0 0 42 13.33",
+    "6 y 03: 300000 at 0 0 42 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "0.1", "enabled": true, "frame": [31, 366.33, 106.33, 182]},
+    {"kind": "element", "label": "Bob", "value": "0.42", "enabled": true, "frame": [137.33, 366.33, 106.33, 182]},
+    {"kind": "element", "label": "Cleo", "value": "0.3", "enabled": true, "frame": [243.67, 366.33, 106.33, 182]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Next"],
+   "printed": [
+    "7 chart: 31 366.49 340 200",
+    "7 plot: 0 -0.15 319 182",
+    "7 range: 0 0.6",
+    "7 y 00: 0 at 0 0 7 13.33",
+    "7 y 01: 0.2 at 0 0 16.67 13.33",
+    "7 y 02: 0.4 at 0 0 17 13.33",
+    "7 y 03: 0.6 at 0 0 16.67 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "-50", "enabled": true, "frame": [31, 366.33, 105.33, 182]},
+    {"kind": "element", "label": "Bob", "value": "80", "enabled": true, "frame": [136.33, 366.33, 105.33, 182]},
+    {"kind": "element", "label": "Cleo", "value": "20", "enabled": true, "frame": [241.67, 366.33, 105.33, 182]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Next"],
+   "printed": [
+    "8 chart: 31 366.49 340 200",
+    "8 plot: 0 -0.15 316 182",
+    "8 range: -50 100",
+    "8 y 00: -50 at 0 0 19.33 13.33",
+    "8 y 01: 0 at 0 0 7 13.33",
+    "8 y 02: 50 at 0 0 14 13.33",
+    "8 y 03: 100 at 0 0 19.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 395.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "60", "enabled": true, "frame": [31, 426.33, 105.33, 62]},
+    {"kind": "element", "label": "Bob", "value": "97", "enabled": true, "frame": [136.33, 426.33, 105.33, 62]},
+    {"kind": "element", "label": "Cleo", "value": "40", "enabled": true, "frame": [241.67, 426.33, 105.33, 62]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Next"],
+   "printed": [
+    "9 chart: 31 426.49 340 80",
+    "9 plot: 0 -0.15 316 62",
+    "9 range: 0 100",
+    "9 y 00: 0 at 0 0 7 13.33",
+    "9 y 01: 25 at 0 0 13.67 13.33",
+    "9 y 02: 50 at 0 0 14 13.33",
+    "9 y 03: 75 at 0 0 13.33 13.33",
+    "9 y 04: 100 at 0 0 19.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 375.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "60", "enabled": true, "frame": [31, 406.33, 105.33, 102]},
+    {"kind": "element", "label": "Bob", "value": "97", "enabled": true, "frame": [136.33, 406.33, 105.33, 102]},
+    {"kind": "element", "label": "Cleo", "value": "40", "enabled": true, "frame": [241.67, 406.33, 105.33, 102]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Next"],
+   "printed": [
+    "10 chart: 31 406.49 340 120",
+    "10 plot: 0 -0.15 316 102",
+    "10 range: 0 100",
+    "10 y 00: 0 at 0 0 7 13.33",
+    "10 y 01: 25 at 0 0 13.67 13.33",
+    "10 y 02: 50 at 0 0 14 13.33",
+    "10 y 03: 75 at 0 0 13.33 13.33",
+    "10 y 04: 100 at 0 0 19.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 235.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "60", "enabled": true, "frame": [31, 266.33, 105.33, 382]},
+    {"kind": "element", "label": "Bob", "value": "97", "enabled": true, "frame": [136.33, 266.33, 105.33, 382]},
+    {"kind": "element", "label": "Cleo", "value": "40", "enabled": true, "frame": [241.67, 266.33, 105.33, 382]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Next"],
+   "printed": [
+    "11 chart: 31 266.49 340 400",
+    "11 plot: 0 -0.15 316 382",
+    "11 range: 0 100",
+    "11 y 00: 0 at 0 0 7 13.33",
+    "11 y 01: 25 at 0 0 13.67 13.33",
+    "11 y 02: 50 at 0 0 14 13.33",
+    "11 y 03: 75 at 0 0 13.33 13.33",
+    "11 y 04: 100 at 0 0 19.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "0 to 0.2", "value": "60", "enabled": true, "frame": [31, 366.33, 31.6, 182]},
+    {"kind": "element", "label": "1 to 1.2", "value": "97", "enabled": true, "frame": [189, 366.33, 31.6, 182]},
+    {"kind": "element", "label": "2 to 2.2", "value": "80", "enabled": true, "frame": [347, 366.33, 31.6, 182]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Next"],
+   "printed": [
+    "12 chart: 31 366.49 340 200",
+    "12 plot: 0 -0.15 316 182",
+    "12 range: 0 100",
+    "12 x 00: 0 at 0 0 7 13.33",
+    "12 x 01: 0.5 at 0 0 16.67 13.33",
+    "12 x 02: 1 at 0 0 5.33 13.33",
+    "12 x 03: 1.5 at 0 0 15 13.33",
+    "12 x 04: 2 at 0 0 7 13.33",
+    "12 x range: 0 2",
+    "12 y 00: 0 at 0 0 7 13.33",
+    "12 y 01: 25 at 0 0 13.67 13.33",
+    "12 y 02: 50 at 0 0 14 13.33",
+    "12 y 03: 75 at 0 0 13.33 13.33",
+    "12 y 04: 100 at 0 0 19.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "0 to 0.2", "value": "1,000", "enabled": true, "frame": [31, 366.33, 30.9, 182]},
+    {"kind": "element", "label": "1 to 1.2", "value": "1,040", "enabled": true, "frame": [185.5, 366.33, 30.9, 182]},
+    {"kind": "element", "label": "2 to 2.2", "value": "1,015", "enabled": true, "frame": [340, 366.33, 30.9, 182]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Next"],
+   "printed": [
+    "13 chart: 31 366.49 340 200",
+    "13 plot: 0 -0.15 309 182",
+    "13 range: 0 1500",
+    "13 x 00: 0 at 0 0 7 13.33",
+    "13 x 01: 0.5 at 0 0 16.67 13.33",
+    "13 x 02: 1 at 0 0 5.33 13.33",
+    "13 x 03: 1.5 at 0 0 15 13.33",
+    "13 x 04: 2 at 0 0 7 13.33",
+    "13 x range: 0 2",
+    "13 y 00: 0 at 0 0 7 13.33",
+    "13 y 01: 500 at 0 0 21 13.33",
+    "13 y 02: 1000 at 0 0 26.33 13.33",
+    "13 y 03: 1500 at 0 0 26.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "0 to 0.2", "value": "-3", "enabled": true, "frame": [31, 366.33, 32.3, 182]},
+    {"kind": "element", "label": "1 to 1.2", "value": "-8", "enabled": true, "frame": [192.5, 366.33, 32.3, 182]},
+    {"kind": "element", "label": "2 to 2.2", "value": "-5", "enabled": true, "frame": [354, 366.33, 32.3, 182]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["tap", "Next"],
+   "printed": [
+    "14 chart: 31 366.49 340 200",
+    "14 plot: 0 -0.15 323 182",
+    "14 range: -8 0",
+    "14 x 00: 0 at 0 0 7 13.33",
+    "14 x 01: 0.5 at 0 0 16.67 13.33",
+    "14 x 02: 1 at 0 0 5.33 13.33",
+    "14 x 03: 1.5 at 0 0 15 13.33",
+    "14 x 04: 2 at 0 0 7 13.33",
+    "14 x range: 0 2",
+    "14 y 00: -8 at 0 0 12.67 13.33",
+    "14 y 01: -6 at 0 0 12.33 13.33",
+    "14 y 02: -4 at 0 0 12.67 13.33",
+    "14 y 03: -2 at 0 0 12 13.33",
+    "14 y 04: 0 at 0 0 7 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "0 to 0.2", "value": "5", "enabled": true, "frame": [31, 366.33, 32.8, 182]},
+    {"kind": "element", "label": "1 to 1.2", "value": "5", "enabled": true, "frame": [195, 366.33, 32.8, 182]},
+    {"kind": "element", "label": "2 to 2.2", "value": "5", "enabled": true, "frame": [359, 366.33, 32.8, 182]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["tap", "Next"],
+   "printed": [
+    "15 chart: 31 366.49 340 200",
+    "15 plot: 0 -0.15 328 182",
+    "15 range: 0 6",
+    "15 x 00: 0 at 0 0 7 13.33",
+    "15 x 01: 0.5 at 0 0 16.67 13.33",
+    "15 x 02: 1 at 0 0 5.33 13.33",
+    "15 x 03: 1.5 at 0 0 15 13.33",
+    "15 x 04: 2 at 0 0 7 13.33",
+    "15 x range: 0 2",
+    "15 y 00: 0 at 0 0 7 13.33",
+    "15 y 01: 2 at 0 0 7 13.33",
+    "15 y 02: 4 at 0 0 7.33 13.33",
+    "15 y 03: 6 at 0 0 7.33 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "0 to 0.1", "value": "0.001", "enabled": true, "frame": [31, 366.33, 32.9, 182]},
+    {"kind": "element", "label": "1 to 1.1", "value": "0.004", "enabled": true, "frame": [360, 366.33, 32.9, 182]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["tap", "Next"],
+   "printed": [
+    "16 chart: 31 366.49 340 200",
+    "16 plot: 0 -0.15 329 182",
+    "16 range: 0 0",
+    "16 x 00: 0 at 0 0 7 13.33",
+    "16 x 01: 0.5 at 0 0 16.67 13.33",
+    "16 x 02: 1 at 0 0 5.33 13.33",
+    "16 x range: 0 1",
+    "16 y 00: 0 at 0 0 7 13.33",
+    "16 y 01: 0 at 0 0 7 13.33",
+    "16 y 02: 0 at 0 0 7 13.33",
+    "16 y 03: 0 at 0 0 7 13.33",
+    "16 y 04: 0 at 0 0 7 13.33"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 335.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Ada", "value": "1", "enabled": true, "frame": [31, 366.33, 109.67, 182]},
+    {"kind": "element", "label": "Bob", "value": "3", "enabled": true, "frame": [140.67, 366.33, 109.67, 182]},
+    {"kind": "element", "label": "Cleo", "value": "2", "enabled": true, "frame": [250.33, 366.33, 109.67, 182]}
+   ]
+  }
+ ]
+}

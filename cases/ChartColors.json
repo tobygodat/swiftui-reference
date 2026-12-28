@@ -1,0 +1,25 @@
+{
+  "main": [
+    ["color", "Ada bar"],
+    ["color", "Bob bar"],
+    ["color", "Cleo bar"],
+    ["color", "Dan bar"],
+    ["color", "Eve bar"],
+    ["color", "Finn bar"],
+    ["color", "Gus bar"],
+    ["color", "Hal bar"],
+    ["color", "plain bar"],
+    ["color", "off line"],
+    ["tap", "Dark"],
+    ["color", "Ada bar"],
+    ["color", "Bob bar"],
+    ["color", "Cleo bar"],
+    ["color", "Dan bar"],
+    ["color", "Eve bar"],
+    ["color", "Finn bar"],
+    ["color", "Gus bar"],
+    ["color", "Hal bar"],
+    ["color", "plain bar"],
+    ["color", "off line"]
+  ]
+}
