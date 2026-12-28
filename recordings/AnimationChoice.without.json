@@ -1,0 +1,108 @@
+{
+ "case": "AnimationChoice",
+ "scenario": "without",
+ "sourceSha256": "297d1783b422e2a17b4d04e313ed00205b608b862825626f3967d99e99320020",
+ "stepsSha256": "a7f99d76065f1e5422066f1b74267e879b80a6529cdba1eda469d6dd2cc18387",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 5,
+ "swift6Errors": ["conformance of 'Number' to protocol 'Animatable' crosses into main actor-isolated code and can cause data races [#ConformanceIsolation]"],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:29:51Z", "seconds": 15.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199184701", "commit": "f9eb32a121ac7eb1378e69628f39d84c2cdd096c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "With", "value": "", "enabled": true, "frame": [86.67, 292, 35.33, 20.33]},
+    {"kind": "button", "label": "Without", "value": "", "enabled": true, "frame": [129.67, 292, 60.33, 20.33]},
+    {"kind": "button", "label": "Disabled", "value": "", "enabled": true, "frame": [198, 292, 66.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [272.33, 292, 43, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [119, 314.33, 29.33, 20.33]},
+    {"kind": "button", "label": "Hold", "value": "", "enabled": true, "frame": [156.33, 314.33, 36, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [200.33, 314.33, 36, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [244.33, 314.33, 38.67, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "off", "enabled": true, "frame": [0, 336.67, 402, 28]},
+    {"kind": "text", "label": "plain 0", "value": "", "enabled": true, "frame": [175.67, 366.5, 50.67, 20.33]},
+    {"kind": "text", "label": "other 0", "value": "", "enabled": true, "frame": [173.5, 388.83, 55, 20.33]},
+    {"kind": "text", "label": "value 0", "value": "", "enabled": true, "frame": [173.67, 411.17, 54.67, 20.33]},
+    {"kind": "text", "label": "other value 0", "value": "", "enabled": true, "frame": [151.33, 433.5, 99.33, 20.33]},
+    {"kind": "text", "label": "nil value 0", "value": "", "enabled": true, "frame": [162.83, 455.83, 76.33, 20.33]},
+    {"kind": "text", "label": "always 0", "value": "", "enabled": true, "frame": [168.17, 478.17, 65.67, 20.33]},
+    {"kind": "text", "label": "inner outer 0", "value": "", "enabled": true, "frame": [152.33, 500.5, 97.33, 20.33]},
+    {"kind": "text", "label": "cleared 0", "value": "", "enabled": true, "frame": [165.5, 522.83, 71, 20.33]},
+    {"kind": "text", "label": "set 0", "value": "", "enabled": true, "frame": [181.83, 545.17, 38.33, 20.33]},
+    {"kind": "text", "label": "cleared for 0", "value": "", "enabled": true, "frame": [152.83, 567.5, 96.33, 20.33]},
+    {"kind": "text", "label": "child 0", "value": "", "enabled": true, "frame": [123.83, 589.83, 51, 20.33]},
+    {"kind": "text", "label": "child value 0", "value": "", "enabled": true, "frame": [182.83, 589.83, 95.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Without"],
+   "printed": [
+    "~ inner outer: near",
+    "~ inner outer: none",
+    "~ plain: none"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "With", "value": "", "enabled": true, "frame": [86.67, 292, 35.33, 20.33]},
+    {"kind": "button", "label": "Without", "value": "", "enabled": true, "frame": [129.67, 292, 60.33, 20.33]},
+    {"kind": "button", "label": "Disabled", "value": "", "enabled": true, "frame": [198, 292, 66.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [272.33, 292, 43, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [119, 314.33, 29.33, 20.33]},
+    {"kind": "button", "label": "Hold", "value": "", "enabled": true, "frame": [156.33, 314.33, 36, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [200.33, 314.33, 36, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [244.33, 314.33, 38.67, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 336.67, 402, 28]},
+    {"kind": "text", "label": "plain 100", "value": "", "enabled": true, "frame": [166.67, 366.5, 68.67, 20.33]},
+    {"kind": "text", "label": "other 0", "value": "", "enabled": true, "frame": [173.5, 388.83, 55, 20.33]},
+    {"kind": "text", "label": "value 50", "value": "", "enabled": true, "frame": [168.5, 411.17, 65, 20.33]},
+    {"kind": "text", "label": "other value 100", "value": "", "enabled": true, "frame": [142.5, 433.5, 117, 20.33]},
+    {"kind": "text", "label": "nil value 100", "value": "", "enabled": true, "frame": [154, 455.83, 94, 20.33]},
+    {"kind": "text", "label": "always 50", "value": "", "enabled": true, "frame": [163.17, 478.17, 75.67, 20.33]},
+    {"kind": "text", "label": "inner outer 50", "value": "", "enabled": true, "frame": [147.33, 500.5, 107.33, 20.33]},
+    {"kind": "text", "label": "cleared 100", "value": "", "enabled": true, "frame": [156.67, 522.83, 88.67, 20.33]},
+    {"kind": "text", "label": "set 50", "value": "", "enabled": true, "frame": [176.83, 545.17, 48.33, 20.33]},
+    {"kind": "text", "label": "cleared for 100", "value": "", "enabled": true, "frame": [144, 567.5, 114, 20.33]},
+    {"kind": "text", "label": "child 50", "value": "", "enabled": true, "frame": [113.5, 589.83, 61.33, 20.33]},
+    {"kind": "text", "label": "child value 50", "value": "", "enabled": true, "frame": [182.83, 589.83, 105.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "End"],
+   "printed": [
+    "~ always asked to merge",
+    "~ set asked to merge"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "With", "value": "", "enabled": true, "frame": [86.67, 292, 35.33, 20.33]},
+    {"kind": "button", "label": "Without", "value": "", "enabled": true, "frame": [129.67, 292, 60.33, 20.33]},
+    {"kind": "button", "label": "Disabled", "value": "", "enabled": true, "frame": [198, 292, 66.33, 20.33]},
+    {"kind": "button", "label": "Other", "value": "", "enabled": true, "frame": [272.33, 292, 43, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [119, 314.33, 29.33, 20.33]},
+    {"kind": "button", "label": "Hold", "value": "", "enabled": true, "frame": [156.33, 314.33, 36, 20.33]},
+    {"kind": "button", "label": "Both", "value": "", "enabled": true, "frame": [200.33, 314.33, 36, 20.33]},
+    {"kind": "button", "label": "Inner", "value": "", "enabled": true, "frame": [244.33, 314.33, 38.67, 20.33]},
+    {"kind": "toggle", "label": "Bound", "value": "on", "enabled": true, "frame": [0, 336.67, 402, 28]},
+    {"kind": "text", "label": "plain 100", "value": "", "enabled": true, "frame": [166.67, 366.5, 68.67, 20.33]},
+    {"kind": "text", "label": "other 0", "value": "", "enabled": true, "frame": [173.5, 388.83, 55, 20.33]},
+    {"kind": "text", "label": "value 100", "value": "", "enabled": true, "frame": [164.67, 411.17, 72.67, 20.33]},
+    {"kind": "text", "label": "other value 100", "value": "", "enabled": true, "frame": [142.5, 433.5, 117, 20.33]},
+    {"kind": "text", "label": "nil value 100", "value": "", "enabled": true, "frame": [154, 455.83, 94, 20.33]},
+    {"kind": "text", "label": "always 100", "value": "", "enabled": true, "frame": [159.33, 478.17, 83.33, 20.33]},
+    {"kind": "text", "label": "inner outer 100", "value": "", "enabled": true, "frame": [143.5, 500.5, 115, 20.33]},
+    {"kind": "text", "label": "cleared 100", "value": "", "enabled": true, "frame": [156.67, 522.83, 88.67, 20.33]},
+    {"kind": "text", "label": "set 100", "value": "", "enabled": true, "frame": [173, 545.17, 56, 20.33]},
+    {"kind": "text", "label": "cleared for 100", "value": "", "enabled": true, "frame": [144, 567.5, 114, 20.33]},
+    {"kind": "text", "label": "child 100", "value": "", "enabled": true, "frame": [106, 589.83, 68.67, 20.33]},
+    {"kind": "text", "label": "child value 100", "value": "", "enabled": true, "frame": [182.67, 589.83, 113.33, 20.33]}
+   ]
+  }
+ ]
+}

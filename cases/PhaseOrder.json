@@ -1,0 +1,11 @@
+{
+  "main": [
+    ["tap", "Phases"],
+    ["tap", "Phases"],
+    ["tap", "Keys"],
+    ["tap", "Keys"],
+    ["tap", "Forever"],
+    ["tap", "Forever"],
+    ["tap", "Clock"]
+  ]
+}

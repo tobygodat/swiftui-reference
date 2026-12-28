@@ -1,0 +1,166 @@
+{
+ "case": "PhaseOrder",
+ "scenario": "main",
+ "sourceSha256": "6e1b6665c6f53f87099fdcbaf52dda44830c7614bb4d85b2f39b07ebbe6bbd21",
+ "stepsSha256": "b4ba487cc98a1a3c67758f3c1dacb75fd3421debad80540a7988cb07ec06c1c6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:37:58Z", "seconds": 25.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199184701", "commit": "f9eb32a121ac7eb1378e69628f39d84c2cdd096c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "shows start",
+    "shows start"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "count 0, keys 0", "value": "", "enabled": true, "frame": [143.17, 362.67, 115.67, 20.33]},
+    {"kind": "button", "label": "Phases", "value": "", "enabled": true, "frame": [173.33, 385, 55.33, 20.33]},
+    {"kind": "button", "label": "Keys", "value": "", "enabled": true, "frame": [183, 407.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 429.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "text", "label": "phase start", "value": "", "enabled": true, "frame": [158.17, 474.33, 85.67, 20.33]},
+    {"kind": "text", "label": "modified", "value": "", "enabled": true, "frame": [167.67, 496.67, 66.67, 20.33]},
+    {"kind": "text", "label": "keyframes", "value": "", "enabled": true, "frame": [161.33, 519, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Phases"],
+   "printed": [
+    "tapped",
+    "animation for middle",
+    "shows middle",
+    "animation for end",
+    "shows end",
+    "animation for start",
+    "shows start",
+    "shows start"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "count 1, keys 0", "value": "", "enabled": true, "frame": [144.5, 362.67, 113, 20.33]},
+    {"kind": "button", "label": "Phases", "value": "", "enabled": true, "frame": [173.33, 385, 55.33, 20.33]},
+    {"kind": "button", "label": "Keys", "value": "", "enabled": true, "frame": [183, 407.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 429.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "text", "label": "phase start", "value": "", "enabled": true, "frame": [158.17, 474.33, 85.67, 20.33]},
+    {"kind": "text", "label": "modified", "value": "", "enabled": true, "frame": [167.67, 496.67, 66.67, 20.33]},
+    {"kind": "text", "label": "keyframes", "value": "", "enabled": true, "frame": [161.33, 519, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Phases"],
+   "printed": [
+    "tapped",
+    "animation for middle",
+    "shows middle",
+    "animation for end",
+    "shows end",
+    "animation for start",
+    "shows start",
+    "shows start"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "count 2, keys 0", "value": "", "enabled": true, "frame": [143.17, 362.67, 115.67, 20.33]},
+    {"kind": "button", "label": "Phases", "value": "", "enabled": true, "frame": [173.33, 385, 55.33, 20.33]},
+    {"kind": "button", "label": "Keys", "value": "", "enabled": true, "frame": [183, 407.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 429.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "text", "label": "phase start", "value": "", "enabled": true, "frame": [158.17, 474.33, 85.67, 20.33]},
+    {"kind": "text", "label": "modified", "value": "", "enabled": true, "frame": [167.67, 496.67, 66.67, 20.33]},
+    {"kind": "text", "label": "keyframes", "value": "", "enabled": true, "frame": [161.33, 519, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Keys"],
+   "printed": [
+    "keyframes from 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "count 2, keys 1", "value": "", "enabled": true, "frame": [144.67, 362.67, 112.67, 20.33]},
+    {"kind": "button", "label": "Phases", "value": "", "enabled": true, "frame": [173.33, 385, 55.33, 20.33]},
+    {"kind": "button", "label": "Keys", "value": "", "enabled": true, "frame": [183, 407.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 429.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "text", "label": "phase start", "value": "", "enabled": true, "frame": [158.17, 474.33, 85.67, 20.33]},
+    {"kind": "text", "label": "modified", "value": "", "enabled": true, "frame": [167.67, 496.67, 66.67, 20.33]},
+    {"kind": "text", "label": "keyframes", "value": "", "enabled": true, "frame": [181.33, 519, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Keys"],
+   "printed": [
+    "keyframes from 0.0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "count 2, keys 2", "value": "", "enabled": true, "frame": [143.5, 362.67, 115, 20.33]},
+    {"kind": "button", "label": "Phases", "value": "", "enabled": true, "frame": [173.33, 385, 55.33, 20.33]},
+    {"kind": "button", "label": "Keys", "value": "", "enabled": true, "frame": [183, 407.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 429.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "text", "label": "phase start", "value": "", "enabled": true, "frame": [158.17, 474.33, 85.67, 20.33]},
+    {"kind": "text", "label": "modified", "value": "", "enabled": true, "frame": [167.67, 496.67, 66.67, 20.33]},
+    {"kind": "text", "label": "keyframes", "value": "", "enabled": true, "frame": [181.33, 519, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Forever"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "count 2, keys 2", "value": "", "enabled": true, "frame": [143.5, 352.35, 115, 20.33]},
+    {"kind": "button", "label": "Phases", "value": "", "enabled": true, "frame": [173.33, 374.67, 55.33, 20.33]},
+    {"kind": "button", "label": "Keys", "value": "", "enabled": true, "frame": [183, 397, 36.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 419.33, 57.67, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 441.67, 43.33, 20.33]},
+    {"kind": "text", "label": "phase start", "value": "", "enabled": true, "frame": [158.17, 464.01, 85.67, 20.33]},
+    {"kind": "text", "label": "modified", "value": "", "enabled": true, "frame": [167.67, 486.35, 66.67, 20.33]},
+    {"kind": "text", "label": "keyframes", "value": "", "enabled": true, "frame": [181.33, 508.68, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Forever"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "count 2, keys 2", "value": "", "enabled": true, "frame": [143.5, 362.67, 115, 20.33]},
+    {"kind": "button", "label": "Phases", "value": "", "enabled": true, "frame": [173.33, 385, 55.33, 20.33]},
+    {"kind": "button", "label": "Keys", "value": "", "enabled": true, "frame": [183, 407.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 429.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 452, 43.33, 20.33]},
+    {"kind": "text", "label": "phase start", "value": "", "enabled": true, "frame": [158.17, 474.33, 85.67, 20.33]},
+    {"kind": "text", "label": "modified", "value": "", "enabled": true, "frame": [167.67, 496.67, 66.67, 20.33]},
+    {"kind": "text", "label": "keyframes", "value": "", "enabled": true, "frame": [181.33, 519, 79.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Clock"],
+   "printed": [
+    "explicit 0.0 minutes",
+    "explicit 0.2 minutes"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "count 2, keys 2", "value": "", "enabled": true, "frame": [143.5, 351.5, 115, 20.33]},
+    {"kind": "button", "label": "Phases", "value": "", "enabled": true, "frame": [173.33, 374, 55.33, 20.33]},
+    {"kind": "button", "label": "Keys", "value": "", "enabled": true, "frame": [183, 396.33, 36.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 418.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 441, 43.33, 20]},
+    {"kind": "text", "label": "phase start", "value": "", "enabled": true, "frame": [158.17, 463.17, 85.67, 20.33]},
+    {"kind": "text", "label": "modified", "value": "", "enabled": true, "frame": [167.67, 485.5, 66.67, 20.33]},
+    {"kind": "text", "label": "keyframes", "value": "", "enabled": true, "frame": [181.33, 507.83, 79.33, 20.33]},
+    {"kind": "text", "label": "explicit", "value": "", "enabled": true, "frame": [174.17, 530.17, 53.67, 20.33]}
+   ]
+  }
+ ]
+}
