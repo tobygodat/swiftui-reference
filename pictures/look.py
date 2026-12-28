@@ -13,6 +13,7 @@ class Looker:
         index = drawings / "index.json"
         self.index = json.loads(index.read_text()) if index.exists() and not self.checks else {"drawings": {}}
         self.scores, self.failed = {}, False
+        self.others = {} if self.checks else {folder.name: {} for folder in sorted((drawings.parent / "variants").iterdir())}
         self.memory = Memory()
 
     def knows(self, case):
@@ -39,6 +40,9 @@ class Looker:
             else:
                 other = reduce((self.folder / f"{self.key}.{step}.png").read_bytes())
             self.scores[f"{self.key}.{step}"] = compare(screen, other, nodes[step])
+            for name, scores in self.others.items():
+                if (picture := self.folder.parent / "variants" / name / f"{self.key}.{step}.png").exists():
+                    scores[f"{self.key}.{step}"] = compare(screen, reduce(picture.read_bytes()), nodes[step])
         if self.checks:
             self.check()
         self.screens = {}
@@ -62,5 +66,7 @@ class Looker:
     def write(self, path, environment):
         path.parent.mkdir(parents=True, exist_ok=True)
         about = {key: value for key, value in self.index.items() if key != "drawings"}
-        path.write_text(json.dumps({"apple": environment, "drawings": about, "scores": self.scores}, indent=1, ensure_ascii=False) + "\n")
+        for name, scores in {"": self.scores, **self.others}.items():
+            file = path.with_stem(f"{path.stem}-{name}") if name else path
+            file.write_text(json.dumps({"apple": environment, "drawings": about, "scores": scores}, indent=1, ensure_ascii=False) + "\n")
         return self.failed
