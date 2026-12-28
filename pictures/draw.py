@@ -8,6 +8,7 @@ import base64
 import hashlib
 import io
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -19,14 +20,22 @@ from PIL import Image
 from score import HEIGHT, SCALE, WIDTH
 
 ROOT = Path(__file__).resolve().parent.parent
-PAGE = """<!doctype html><meta charset="utf-8"><style>@font-face {{ font-family: Inter; font-weight: 100 900;
-src: url(data:font/woff2;base64,{font}) }} body {{ margin: 0; overflow: hidden }} svg {{ display: block }}</style>{svg}"""
+PAGE = """<!doctype html><meta charset="utf-8"><style>{fonts} body {{ margin: 0; overflow: hidden }} svg {{ display: block }}</style>{svg}"""
 
 
-def rasterize(svg, font, folder):
+def faces(host):
+    """The fonts that the host's own preview brings, with their files inside."""
+    def inside(link):
+        return f"url(data:font/woff2;base64,{base64.b64encode((host / 'font' / link[1]).read_bytes()).decode()})"
+
+    found = re.findall(r"@font-face \{[^}]*\}", (host / "recorder/preview.css").read_text())
+    return "".join(re.sub(r"url\(/([^)]*)\)", inside, face) for face in found)
+
+
+def rasterize(svg, fonts, folder):
     """The drawing as Chromium shows it at 3 pixels per point, averaged down to 1."""
     page, picture = folder / "page.html", folder / "page.png"
-    page.write_text(PAGE.format(font=font, svg=svg))
+    page.write_text(PAGE.format(fonts=fonts, svg=svg))
     subprocess.run(["chromium", "--headless", "--disable-gpu", "--hide-scrollbars", f"--force-device-scale-factor={SCALE}",
                     f"--window-size={WIDTH},{HEIGHT}", f"--user-data-dir={folder / 'profile'}", "--virtual-time-budget=2000",
                     "--force-color-profile=srgb", f"--screenshot={picture}", page.as_uri()], check=True, capture_output=True, timeout=120)
@@ -51,7 +60,7 @@ def main():
     sys.path.insert(0, str(host))
     from render import render
 
-    font = base64.b64encode((host / "font/Inter.woff2").read_bytes()).decode()
+    fonts = faces(host)
     with tempfile.TemporaryDirectory() as temp:
         temp = Path(temp)
         done = subprocess.run([sys.executable, "-B", host / "conformance/run", *args.cases, "--json", "--reference", ROOT,
@@ -73,7 +82,7 @@ def main():
         def draw(svg):
             key = hashlib.sha256(svg.encode()).hexdigest()
             (temp / key).mkdir()
-            return key, rasterize(svg, font, temp / key)
+            return key, rasterize(svg, fonts, temp / key)
 
         with ThreadPoolExecutor(4) as pool:
             pictures = dict(pool.map(draw, dict.fromkeys(jobs.values())))
