@@ -1,0 +1,244 @@
+{
+ "case": "SheetShades",
+ "scenario": "light",
+ "sourceSha256": "8b31038b71b2222083a10aee88bfaa074b2bec585af1ea04a07bb5b5f825c53c",
+ "stepsSha256": "74e49905d9ce78c5d304e17c16450f3da593f0a8aa2fb2c8f5c9079740d73e87",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T06:24:32Z", "seconds": 34.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52236296356", "commit": "54ecf36f789a54270e67d294b826229ba84bc6da", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["color", "system"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "secondary"],
+   "color": "#f2f2f7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "tertiary"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "grouped"],
+   "color": "#f2f2f7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "secondary grouped"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "tertiary grouped"],
+   "color": "#f2f2f7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["color", "gray 6"],
+   "color": "#f2f2f7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "Street", "60 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "Street", "60 -16.8"],
+   "color": "#cccccc",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "Street", "60 -16.5"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "Street", "60 -18"],
+   "color": "#3380cc",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [146.33, 237.67, 36, 20.33]},
+    {"kind": "button", "label": "Full", "value": "", "enabled": true, "frame": [190.33, 237.67, 26.67, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [225, 237.67, 31, 20.33]},
+    {"kind": "element", "label": "system", "value": "", "enabled": true, "frame": [101, 268.33, 200, 40]},
+    {"kind": "element", "label": "secondary", "value": "", "enabled": true, "frame": [101, 314.33, 200, 40]},
+    {"kind": "element", "label": "tertiary", "value": "", "enabled": true, "frame": [101, 360.33, 200, 40]},
+    {"kind": "element", "label": "grouped", "value": "", "enabled": true, "frame": [101, 406.33, 200, 40]},
+    {"kind": "element", "label": "secondary grouped", "value": "", "enabled": true, "frame": [101, 452.33, 200, 40]},
+    {"kind": "element", "label": "tertiary grouped", "value": "", "enabled": true, "frame": [101, 498.33, 200, 40]},
+    {"kind": "element", "label": "gray 6", "value": "", "enabled": true, "frame": [101, 544.33, 200, 40]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [101, 610.33, 200, 34]}
+   ]
+  }
+ ]
+}
