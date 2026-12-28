@@ -1,0 +1,22 @@
+{
+  "texts": [
+    ["tap", "Texts"],
+    ["tap", "Two"],
+    ["tap", "One"],
+    ["tap", "Two"]
+  ],
+  "root": [
+    ["tap", "Stack"],
+    ["tap", "Two"],
+    ["tap", "One"],
+    ["tap", "Two"]
+  ],
+  "pushed": [
+    ["tap", "Stack"],
+    ["tap", "Go 1"],
+    ["tap", "Go 2"],
+    ["tap", "Two"],
+    ["tap", "One"],
+    ["tap", "Two"]
+  ]
+}
