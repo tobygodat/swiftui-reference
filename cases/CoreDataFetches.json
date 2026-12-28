@@ -1,0 +1,18 @@
+{
+  "main": [
+    ["tap", "Add"],
+    ["tap", "Add"],
+    ["tap", "Raise first"],
+    ["tap", "Save"],
+    ["tap", "Add"],
+    ["tap", "Roll back"],
+    ["tap", "Above 2"],
+    ["tap", "Only odd"],
+    ["tap", "All"],
+    ["tap", "Backwards"],
+    ["tap", "Raise first"],
+    ["tap", "Delete first"],
+    ["tap", "Behind"],
+    ["tap", "Save"]
+  ]
+}

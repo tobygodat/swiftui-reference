@@ -1,0 +1,49 @@
+{
+  "plain": [
+    ["tap", "To 10"],
+    ["tap", "To y 95"],
+    ["tap", "To end"],
+    ["scroll", "-100"],
+    ["tap", "To top"]
+  ],
+  "margins": [
+    ["tap", "Next"],
+    ["tap", "To 10"],
+    ["tap", "To y 95"],
+    ["tap", "To end"],
+    ["scroll", "-100"],
+    ["tap", "To top"]
+  ],
+  "inset": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "To 10"],
+    ["tap", "To y 95"],
+    ["tap", "To end"],
+    ["scroll", "-100"],
+    ["tap", "To top"]
+  ],
+  "anchors": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ],
+  "ids": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "To 10"],
+    ["scroll", "95"],
+    ["tap", "To top"],
+    ["tap", "Next"],
+    ["tap", "To 10"],
+    ["scroll", "95"]
+  ]
+}
