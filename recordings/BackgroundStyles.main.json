@@ -1,0 +1,114 @@
+{
+ "case": "BackgroundStyles",
+ "scenario": "main",
+ "sourceSha256": "6daeb9103e50e3fd37d265b8ae45f43bab56c665d142c9e859219543e0abc801",
+ "stepsSha256": "70d4c02a40a24fb7fc2101fd8365ae6a9fabd0760620c1f69ee0245069009cac",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:39:37Z", "seconds": 52.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52356848631", "commit": "6364e6cdabe25035a236de56f49f088e2d936223", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 1,
+   "command": ["color", "screen", "201 92"],
+   "color": "#ff0000",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 2,
+   "command": ["color", "screen", "201 152"],
+   "color": "#ff0000",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 3,
+   "command": ["color", "screen", "201 212"],
+   "color": "#ff0000",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 4,
+   "command": ["color", "screen", "201 272"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 5,
+   "command": ["color", "screen", "201 332"],
+   "color": "#ff0000",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 6,
+   "command": ["color", "screen", "201 392"],
+   "color": "#00ff00",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 7,
+   "command": ["color", "screen", "201 452"],
+   "color": "#ff8080",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 8,
+   "command": ["color", "screen", "201 512"],
+   "color": "#ff0000",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 9,
+   "command": ["color", "screen", "201 572"],
+   "color": "#ff8080",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 10,
+   "command": ["color", "screen", "201 632"],
+   "color": "#8c54a2",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 11,
+   "command": ["color", "screen", "201 692"],
+   "color": "#00ff00",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 12,
+   "command": ["color", "screen", "20 632"],
+   "color": "#f42130",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 13,
+   "command": ["color", "screen", "380 632"],
+   "color": "#0523f6",
+   "printed": [],
+   "nodes": []
+  }
+ ]
+}

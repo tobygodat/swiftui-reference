@@ -1,0 +1,23 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Linked"],
+    ["tap", "Cloudy"]
+  ],
+  "menu": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Closed picker"],
+    ["touch", "Cloudy"]
+  ],
+  "rows": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Closed picker"],
+    ["touch", "Red dot"]
+  ]
+}

@@ -7,7 +7,7 @@ from pathlib import Path
 from compare import settle_order
 
 sys.path.insert(0, str(Path(__file__).resolve().parent / "pictures"))
-from memory import Memory, color, ink
+from memory import Memory, color, ink, line
 
 ROOT = Path(__file__).resolve().parent
 RUNTIME = os.environ.get("RUNTIME", "27.2")
@@ -258,14 +258,14 @@ def main():
                 if args.score:
                     looker.start(plan.stem, scenario)
                     look = lambda step: looker.look(step, device)
-                if memory is None and any(step[0] in ("color", "ink") for step in steps):
+                if memory is None and any(step[0] in ("color", "ink", "line") for step in steps):
                     memory = Memory()
                     memory.screen(device, "bmp")  # the first screenshot can take minutes
                 unread = []
                 def read(place):
                     shot = memory.screen(device, "bmp")
                     unread.extend([] if shot else [place])
-                    return (color if len(place) == 2 else ink)(shot or bytes(54), *place)
+                    return {2: color, 4: ink, 5: line}[len(place)](shot or bytes(54), *place)
                 result = play(sim, program, steps, args.limit, folder, look, read)
                 stuck = result["steps"][0].get("error", "").startswith("no result")
                 if (unread or stuck) and not args.score:  # the simulator sometimes stops giving screenshots or results until the next launch

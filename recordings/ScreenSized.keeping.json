@@ -1,0 +1,56 @@
+{
+ "case": "ScreenSized",
+ "scenario": "keeping",
+ "sourceSha256": "605c67ee42b8b487066758b35bf669a04aea5ae7ca0077901a52cd27acaae7db",
+ "stepsSha256": "1064c16661cff3e301e3ee52e6ed824a461cd05b7447eb6e8d43c3c72f99c539",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:40:08Z", "seconds": 15.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52356848631", "commit": "6364e6cdabe25035a236de56f49f088e2d936223", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show ignoring", "value": "", "enabled": true, "frame": [146.67, 429.67, 108.67, 20.33]},
+    {"kind": "button", "label": "Show keeping", "value": "", "enabled": true, "frame": [147.67, 452, 106.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show keeping"],
+   "printed": [
+    "~rectangle: 0.00 14.00 402.00 874.00",
+    "~stack: 0.00 14.00 402.00 874.00",
+    "~text: 193.00 440.83 16.00 20.33"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Hi", "value": "", "enabled": true, "frame": [193, 440.83, 16, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "screen", "10 2"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Hi", "value": "", "enabled": true, "frame": [193, 440.83, 16, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "screen", "10 870"],
+   "color": "#0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Hi", "value": "", "enabled": true, "frame": [193, 440.83, 16, 20.33]}
+   ]
+  }
+ ]
+}

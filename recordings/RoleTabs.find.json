@@ -1,0 +1,80 @@
+{
+ "case": "RoleTabs",
+ "scenario": "find",
+ "sourceSha256": "1189e2de61bc32db44d5b0ffd6d60ae65ddaf59d6072e31e64e7d8b0f1d01727",
+ "stepsSha256": "4b797b17472987a83a789972f5e6247d358c3a046b02413c179ddce83d141665",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:43:51Z", "seconds": 18.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52356848631", "commit": "6364e6cdabe25035a236de56f49f088e2d936223", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "appear first"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "first", "value": "", "enabled": true, "frame": [186.17, 405.17, 29.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 427.67, 35.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [68, 795, 94, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [154, 795, 94, 54]},
+    {"kind": "button", "label": "Search", "value": "", "enabled": true, "frame": [240, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [
+    "appear camera"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "camera", "value": "", "enabled": true, "frame": [172.67, 405.17, 56.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 427.67, 35.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [25, 795, 77, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [93.75, 795, 77, 54]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [162.5, 795, 77, 54]},
+    {"kind": "button", "label": "Four", "value": "", "enabled": true, "frame": [231.25, 795, 77, 54]},
+    {"kind": "button", "label": "Find", "value": "selected", "enabled": true, "frame": [300, 795, 77, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "One"],
+   "printed": [
+    "appear first"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "first", "value": "", "enabled": true, "frame": [186.17, 405.17, 29.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 427.67, 35.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "selected", "enabled": true, "frame": [25, 795, 77, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [93.75, 795, 77, 54]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [162.5, 795, 77, 54]},
+    {"kind": "button", "label": "Four", "value": "", "enabled": true, "frame": [231.25, 795, 77, 54]},
+    {"kind": "button", "label": "Find", "value": "", "enabled": true, "frame": [300, 795, 77, 54]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Find"],
+   "printed": [
+    "appear camera",
+    "appear fourth"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "camera", "value": "", "enabled": true, "frame": [172.67, 405.17, 56.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 427.67, 35.67, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [25, 795, 77, 54]},
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [93.75, 795, 77, 54]},
+    {"kind": "button", "label": "Three", "value": "", "enabled": true, "frame": [162.5, 795, 77, 54]},
+    {"kind": "button", "label": "Four", "value": "", "enabled": true, "frame": [231.25, 795, 77, 54]},
+    {"kind": "button", "label": "Find", "value": "selected", "enabled": true, "frame": [300, 795, 77, 54]}
+   ]
+  }
+ ]
+}

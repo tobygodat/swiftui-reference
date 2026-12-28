@@ -363,10 +363,11 @@ struct Node: Equatable {
 
     /// Asks record.py for a color of the simulator's screen. `color` takes one pixel, beside the middle of the element or that far from
     /// the top left corner of `screen`. `ink` takes the color in the element's frame that differs most from its most common one.
+    /// `line` takes every color across the element's frame, that far below its middle, or across the screen at that height.
     func color(_ command: [String]) async -> (error: String?, color: String?) {
         let numbers = command.dropFirst(2).flatMap { $0.split(separator: " ") }.compactMap { Double($0) }
-        let whole = command.count == 2 && command[1] == "screen", box = command[0] == "ink"
-        guard command.count > 1, !whole, numbers.count == (command.count == 3 ? 2 : 0), !box || command.count == 2 else { return ("Malformed step", nil) }
+        let whole = command.count == 2 && command[1] == "screen", box = command[0] == "ink", line = command[0] == "line"
+        guard command.count > 1, !whole, numbers.count == (line ? 1 : command.count == 3 ? 2 : 0), !box || command.count == 2, !line || command.count == 3 else { return ("Malformed step", nil) }
         var frame = CGRect.zero
         if command[1] != "screen" {
             let hits = nodes().filter { $0.label == command[1] }
@@ -377,6 +378,10 @@ struct Node: Equatable {
         var places = [frame.midX, frame.midY]
         if numbers.count == 2 { places = [places[0] + numbers[0], places[1] + numbers[1]] }
         if box { places = [frame.minX, frame.minY, frame.maxX, frame.maxY] }
+        if line {
+            let whole = command[1] == "screen", top = (whole ? 0 : frame.midY) + numbers[0], scale = window.screen.scale
+            places = [whole ? 0 : frame.minX, top, whole ? window.screen.bounds.width : frame.maxX, top + 1 / scale, 1]
+        }
         let folder = URL(filePath: ProcessInfo.processInfo.environment["FINGER"]!), scale = window.screen.scale
         let file = folder.appending(path: "point"), answer = folder.appending(path: "color")
         let text = places.map { "\(Int($0 * scale))" }.joined(separator: " ")
@@ -437,7 +442,7 @@ struct Node: Equatable {
         record(nil, nil)
         await look()
         for command in commands {
-            if ["color", "ink"].contains(command[0]) {
+            if ["color", "ink", "line"].contains(command[0]) {
                 let (error, color) = await color(command)
                 record(command, error, color: color)
                 if error != nil { break }

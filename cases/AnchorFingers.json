@@ -1,0 +1,243 @@
+{
+ "bottom": [
+  [
+   "tap",
+   "Show bottom"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 300"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "tap",
+   "More"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "tap",
+   "More"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ]
+ ],
+ "center": [
+  [
+   "tap",
+   "Show center"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 300"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "tap",
+   "More"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "tap",
+   "More"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ]
+ ],
+ "sizes": [
+  [
+   "tap",
+   "Show sizes"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -150"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "tap",
+   "More"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "drag",
+   "Area",
+   "0 -300"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "tap",
+   "More"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ]
+ ],
+ "row": [
+  [
+   "tap",
+   "Show bottom"
+  ],
+  [
+   "tap",
+   "Say moved"
+  ],
+  [
+   "tap",
+   "Row"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ],
+  [
+   "tap",
+   "More"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ],
+  [
+   "tap",
+   "More"
+  ],
+  [
+   "tap",
+   "Say grown"
+  ]
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "case": "TitleMenus",
+ "scenario": "large",
+ "sourceSha256": "843ca3a67561f0aacad24ebae528294e5c2323c801194dc4971dd2519cb62e4c",
+ "stepsSha256": "772fb7a85abf1eabd46a1618d84ae95e65beb2325c67d5fecdbf498d66f4879f",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T19:15:56Z", "seconds": 21.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52352059439", "commit": "ed8223d21fc24f739f418855e86a0e7337872250", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "inline", "value": "", "enabled": true, "frame": [181.33, 396.33, 39.67, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 418.67, 38, 20.33]},
+    {"kind": "button", "label": "modifier", "value": "", "enabled": true, "frame": [169.67, 441, 62.67, 20.33]},
+    {"kind": "button", "label": "modifier large", "value": "", "enabled": true, "frame": [148.67, 463.33, 105, 20.33]},
+    {"kind": "button", "label": "none", "value": "", "enabled": true, "frame": [182, 485.67, 38, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "large"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [16, 119.67, 69, 40.67]},
+    {"kind": "text", "label": "row", "value": "", "enabled": true, "frame": [16, 168, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "row", "-150 -54"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [16, 119.67, 69, 40.67]},
+    {"kind": "text", "label": "row", "value": "", "enabled": true, "frame": [16, 168, 370, 52]}
+   ]
+  }
+ ]
+}

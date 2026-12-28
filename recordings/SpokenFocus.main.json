@@ -1,0 +1,138 @@
+{
+ "case": "SpokenFocus",
+ "scenario": "main",
+ "sourceSha256": "a86cd9298affc7f349af15b714cfb6549f5fe117528f785dbadc421e00208862",
+ "stepsSha256": "1249e304575826fc09d17ce6aeef4acd1e864d5dec436b114efcfc6243ccd463",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:40:30Z", "seconds": 22.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52356848631", "commit": "6364e6cdabe25035a236de56f49f088e2d936223", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "start false nil false",
+    "set on appear false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Title off", "value": "", "enabled": true, "frame": [171.83, 340, 58.33, 20.33]},
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [173.5, 380.33, 55, 20.33]},
+    {"kind": "button", "label": "Set flag", "value": "", "enabled": true, "frame": [172, 420.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Set place", "value": "", "enabled": true, "frame": [165.67, 461, 71, 20.33]},
+    {"kind": "button", "label": "Set spoken", "value": "", "enabled": true, "frame": [158.67, 501.33, 85, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 541.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Read"],
+   "printed": [
+    "later false nil false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Title off", "value": "", "enabled": true, "frame": [171.83, 340, 58.33, 20.33]},
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [173.5, 380.33, 55, 20.33]},
+    {"kind": "button", "label": "Set flag", "value": "", "enabled": true, "frame": [172, 420.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Set place", "value": "", "enabled": true, "frame": [165.67, 461, 71, 20.33]},
+    {"kind": "button", "label": "Set spoken", "value": "", "enabled": true, "frame": [158.67, 501.33, 85, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 541.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Set flag"],
+   "printed": [
+    "at once false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Title off", "value": "", "enabled": true, "frame": [171.83, 340, 58.33, 20.33]},
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [173.5, 380.33, 55, 20.33]},
+    {"kind": "button", "label": "Set flag", "value": "", "enabled": true, "frame": [172, 420.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Set place", "value": "", "enabled": true, "frame": [165.67, 461, 71, 20.33]},
+    {"kind": "button", "label": "Set spoken", "value": "", "enabled": true, "frame": [158.67, 501.33, 85, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 541.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Read"],
+   "printed": [
+    "later false nil false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Title off", "value": "", "enabled": true, "frame": [171.83, 340, 58.33, 20.33]},
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [173.5, 380.33, 55, 20.33]},
+    {"kind": "button", "label": "Set flag", "value": "", "enabled": true, "frame": [172, 420.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Set place", "value": "", "enabled": true, "frame": [165.67, 461, 71, 20.33]},
+    {"kind": "button", "label": "Set spoken", "value": "", "enabled": true, "frame": [158.67, 501.33, 85, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 541.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Set place"],
+   "printed": [
+    "at once nil"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Title off", "value": "", "enabled": true, "frame": [171.83, 340, 58.33, 20.33]},
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [173.5, 380.33, 55, 20.33]},
+    {"kind": "button", "label": "Set flag", "value": "", "enabled": true, "frame": [172, 420.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Set place", "value": "", "enabled": true, "frame": [165.67, 461, 71, 20.33]},
+    {"kind": "button", "label": "Set spoken", "value": "", "enabled": true, "frame": [158.67, 501.33, 85, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 541.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Read"],
+   "printed": [
+    "later false nil false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Title off", "value": "", "enabled": true, "frame": [171.83, 340, 58.33, 20.33]},
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [173.5, 380.33, 55, 20.33]},
+    {"kind": "button", "label": "Set flag", "value": "", "enabled": true, "frame": [172, 420.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Set place", "value": "", "enabled": true, "frame": [165.67, 461, 71, 20.33]},
+    {"kind": "button", "label": "Set spoken", "value": "", "enabled": true, "frame": [158.67, 501.33, 85, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 541.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Set spoken"],
+   "printed": [
+    "at once false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Title off", "value": "", "enabled": true, "frame": [171.83, 340, 58.33, 20.33]},
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [173.5, 380.33, 55, 20.33]},
+    {"kind": "button", "label": "Set flag", "value": "", "enabled": true, "frame": [172, 420.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Set place", "value": "", "enabled": true, "frame": [165.67, 461, 71, 20.33]},
+    {"kind": "button", "label": "Set spoken", "value": "", "enabled": true, "frame": [158.67, 501.33, 85, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 541.67, 38.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Read"],
+   "printed": [
+    "later false nil false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Title off", "value": "", "enabled": true, "frame": [171.83, 340, 58.33, 20.33]},
+    {"kind": "text", "label": "Named", "value": "", "enabled": true, "frame": [173.5, 380.33, 55, 20.33]},
+    {"kind": "button", "label": "Set flag", "value": "", "enabled": true, "frame": [172, 420.67, 58.33, 20.33]},
+    {"kind": "button", "label": "Set place", "value": "", "enabled": true, "frame": [165.67, 461, 71, 20.33]},
+    {"kind": "button", "label": "Set spoken", "value": "", "enabled": true, "frame": [158.67, 501.33, 85, 20.33]},
+    {"kind": "button", "label": "Read", "value": "", "enabled": true, "frame": [181.67, 541.67, 38.67, 20.33]}
+   ]
+  }
+ ]
+}

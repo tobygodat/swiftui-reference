@@ -1,0 +1,573 @@
+{
+ "case": "RelativeShapes",
+ "scenario": "uses",
+ "sourceSha256": "561e6e4fa6a520818975c60f9f21c52242272da02023e5301d1fac2d5fab6d4c",
+ "stepsSha256": "8f1c88f1896f215d50997c174694026b74394643993ed34fcace132baacd9965",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T18:25:05Z", "seconds": 346.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52343878343", "commit": "f710b9a68071376222e851ea9af557c6f3ca0349", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show clip"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["line", "Box", "-89.8"],
+   "color": "101.00 #ffffff, 142.33 #fff8f8, 142.67 #fff0f0, 143.00 #ffe7e8, 143.33 #ffe0e0, 143.67 #ffd8d9, 144.00 #ffd1d2, 144.33 #ffcacb, 144.67 #ffc4c5, 145.00 #ffbebf, 145.33 #ffb8ba, 145.67 #ffb3b4, 146.00 #ffadaf, 146.33 #ffa8aa, 146.67 #ffa3a5, 147.00 #ff9fa1, 147.33 #ff9a9c, 147.67 #ff9598, 148.00 #ff9193, 148.33 #ff8d8f, 148.67 #ff888b, 149.00 #ff8487, 149.33 #ff8083, 149.67 #ff7c7e, 150.00 #ff787a, 150.33 #ff7476, 150.67 #ff7072, 151.00 #ff6b6e, 151.33 #ff676b, 151.67 #ff6367, 152.00 #ff5f63, 152.33 #ff5c5f, 152.67 #ff585b, 153.00 #ff5457, 153.33 #ff5054, 153.67 #ff4d50, 154.00 #ff494d, 154.33 #ff464a, 154.67 #ff4347, 155.00 #ff4044, 155.33 #ff3e42, 155.67 #ff3c40, 156.00 #ff3a3e, 156.33 #ff393d, 156.67 #ff383c, 245.33 #ff393d, 245.67 #ff3a3e, 246.00 #ff3c40, 246.33 #ff3e42, 246.67 #ff4044, 247.00 #ff4347, 247.33 #ff464a, 247.67 #ff494d, 248.00 #ff4d50, 248.33 #ff5054, 248.67 #ff5457, 249.00 #ff585b, 249.33 #ff5c5f, 249.67 #ff5f63, 250.00 #ff6367, 250.33 #ff676b, 250.67 #ff6b6e, 251.00 #ff7072, 251.33 #ff7476, 251.67 #ff787a, 252.00 #ff7c7e, 252.33 #ff8083, 252.67 #ff8487, 253.00 #ff888b, 253.33 #ff8d8f, 253.67 #ff9193, 254.00 #ff9598, 254.33 #ff9a9c, 254.67 #ff9fa1, 255.00 #ffa3a5, 255.33 #ffa8aa, 255.67 #ffadaf, 256.00 #ffb3b4, 256.33 #ffb8ba, 256.67 #ffbebf, 257.00 #ffc4c5, 257.33 #ffcacb, 257.67 #ffd1d2, 258.00 #ffd8d9, 258.33 #ffe0e0, 258.67 #ffe7e8, 259.00 #fff0f0, 259.33 #fff8f8, 259.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["line", "Box", "-87.8"],
+   "color": "101.00 #ffffff, 129.67 #fffbfb, 130.00 #ffcacb, 130.33 #ff999b, 130.67 #ff696c, 131.00 #ff3b3f, 131.33 #ff383c, 270.67 #ff3b3f, 271.00 #ff696c, 271.33 #ff999b, 271.67 #ffcacb, 272.00 #fffbfb, 272.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["line", "Box", "-84.8"],
+   "color": "101.00 #ffffff, 123.67 #fff1f1, 124.00 #ffa1a3, 124.33 #ff5356, 124.67 #ff383c, 277.33 #ff5356, 277.67 #ffa1a3, 278.00 #fff1f1, 278.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["line", "Box", "-79.8"],
+   "color": "101.00 #ffffff, 118.33 #ff9a9c, 118.67 #ff383c, 283.33 #ff9a9c, 283.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["line", "Box", "-69.8"],
+   "color": "101.00 #ffffff, 112.67 #ffd5d6, 113.00 #ff3b3e, 113.33 #ff383c, 288.67 #ff3b3e, 289.00 #ffd5d6, 289.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["line", "Box", "-59.8"],
+   "color": "101.00 #ffffff, 111.33 #ff6568, 111.67 #ff383c, 290.33 #ff6568, 290.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["line", "Box", "79.8"],
+   "color": "101.00 #ffffff, 118.33 #ff9a9c, 118.67 #ff383c, 283.33 #ff9a9c, 283.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["line", "Box", "87.8"],
+   "color": "101.00 #ffffff, 129.67 #fffbfb, 130.00 #ffcacb, 130.33 #ff999b, 130.67 #ff696c, 131.00 #ff3b3f, 131.33 #ff383c, 270.67 #ff3b3f, 271.00 #ff696c, 271.33 #ff999b, 271.67 #ffcacb, 272.00 #fffbfb, 272.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Show back"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["line", "Box", "-89.8"],
+   "color": "101.00 #ffffff, 142.33 #fff8f8, 142.67 #fff0f0, 143.00 #ffe7e8, 143.33 #ffe0e0, 143.67 #ffd8d9, 144.00 #ffd1d2, 144.33 #ffcacb, 144.67 #ffc4c5, 145.00 #ffbebf, 145.33 #ffb8ba, 145.67 #ffb3b4, 146.00 #ffadaf, 146.33 #ffa8aa, 146.67 #ffa3a5, 147.00 #ff9fa1, 147.33 #ff9a9c, 147.67 #ff9598, 148.00 #ff9193, 148.33 #ff8d8f, 148.67 #ff888b, 149.00 #ff8487, 149.33 #ff8083, 149.67 #ff7c7e, 150.00 #ff787a, 150.33 #ff7476, 150.67 #ff7072, 151.00 #ff6b6e, 151.33 #ff676b, 151.67 #ff6367, 152.00 #ff5f63, 152.33 #ff5c5f, 152.67 #ff585b, 153.00 #ff5457, 153.33 #ff5054, 153.67 #ff4d50, 154.00 #ff494d, 154.33 #ff464a, 154.67 #ff4347, 155.00 #ff4044, 155.33 #ff3e42, 155.67 #ff3c40, 156.00 #ff3a3e, 156.33 #ff393d, 156.67 #ff383c, 245.33 #ff393d, 245.67 #ff3a3e, 246.00 #ff3c40, 246.33 #ff3e42, 246.67 #ff4044, 247.00 #ff4347, 247.33 #ff464a, 247.67 #ff494d, 248.00 #ff4d50, 248.33 #ff5054, 248.67 #ff5457, 249.00 #ff585b, 249.33 #ff5c5f, 249.67 #ff5f63, 250.00 #ff6367, 250.33 #ff676b, 250.67 #ff6b6e, 251.00 #ff7072, 251.33 #ff7476, 251.67 #ff787a, 252.00 #ff7c7e, 252.33 #ff8083, 252.67 #ff8487, 253.00 #ff888b, 253.33 #ff8d8f, 253.67 #ff9193, 254.00 #ff9598, 254.33 #ff9a9c, 254.67 #ff9fa1, 255.00 #ffa3a5, 255.33 #ffa8aa, 255.67 #ffadaf, 256.00 #ffb3b4, 256.33 #ffb8ba, 256.67 #ffbebf, 257.00 #ffc4c5, 257.33 #ffcacb, 257.67 #ffd1d2, 258.00 #ffd8d9, 258.33 #ffe0e0, 258.67 #ffe7e8, 259.00 #fff0f0, 259.33 #fff8f8, 259.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["line", "Box", "-87.8"],
+   "color": "101.00 #ffffff, 129.67 #fffbfb, 130.00 #ffcacb, 130.33 #ff999b, 130.67 #ff696c, 131.00 #ff3b3f, 131.33 #ff383c, 270.67 #ff3b3f, 271.00 #ff696c, 271.33 #ff999b, 271.67 #ffcacb, 272.00 #fffbfb, 272.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["line", "Box", "-84.8"],
+   "color": "101.00 #ffffff, 123.67 #fff1f1, 124.00 #ffa1a3, 124.33 #ff5356, 124.67 #ff383c, 277.33 #ff5356, 277.67 #ffa1a3, 278.00 #fff1f1, 278.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["line", "Box", "-79.8"],
+   "color": "101.00 #ffffff, 118.33 #ff9a9c, 118.67 #ff383c, 283.33 #ff9a9c, 283.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["line", "Box", "-69.8"],
+   "color": "101.00 #ffffff, 112.67 #ffd5d6, 113.00 #ff3b3e, 113.33 #ff383c, 288.67 #ff3b3e, 289.00 #ffd5d6, 289.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["line", "Box", "-59.8"],
+   "color": "101.00 #ffffff, 111.33 #ff6568, 111.67 #ff383c, 290.33 #ff6568, 290.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["line", "Box", "79.8"],
+   "color": "101.00 #ffffff, 118.33 #ff9a9c, 118.67 #ff383c, 283.33 #ff9a9c, 283.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["line", "Box", "87.8"],
+   "color": "101.00 #ffffff, 129.67 #fffbfb, 130.00 #ffcacb, 130.33 #ff999b, 130.67 #ff696c, 131.00 #ff3b3f, 131.33 #ff383c, 270.67 #ff3b3f, 271.00 #ff696c, 271.33 #ff999b, 271.67 #ffcacb, 272.00 #fffbfb, 272.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["tap", "Show inset"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["line", "Box", "-89.8"],
+   "color": "101.00 #ffffff, 142.33 #fff8f8, 142.67 #fff0f0, 143.00 #ffe7e8, 143.33 #ffe0e0, 143.67 #ffd8d9, 144.00 #ffd1d2, 144.33 #ffcacb, 144.67 #ffc4c5, 145.00 #ffbebf, 145.33 #ffb8ba, 145.67 #ffb3b4, 146.00 #ffadaf, 146.33 #ffa8aa, 146.67 #ffa3a5, 147.00 #ff9fa1, 147.33 #ff9a9c, 147.67 #ff9598, 148.00 #ff9193, 148.33 #ff8d8f, 148.67 #ff888b, 149.00 #ff8487, 149.33 #ff8083, 149.67 #ff7c7e, 150.00 #ff787a, 150.33 #ff7476, 150.67 #ff7072, 151.00 #ff6b6e, 151.33 #ff676b, 151.67 #ff6367, 152.00 #ff5f63, 152.33 #ff5c5f, 152.67 #ff585b, 153.00 #ff5457, 153.33 #ff5054, 153.67 #ff4d50, 154.00 #ff494d, 154.33 #ff464a, 154.67 #ff4347, 155.00 #ff4044, 155.33 #ff3e42, 155.67 #ff3c40, 156.00 #ff3a3e, 156.33 #ff393d, 156.67 #ff383c, 245.33 #ff393d, 245.67 #ff3a3e, 246.00 #ff3c40, 246.33 #ff3e42, 246.67 #ff4044, 247.00 #ff4347, 247.33 #ff464a, 247.67 #ff494d, 248.00 #ff4d50, 248.33 #ff5054, 248.67 #ff5457, 249.00 #ff585b, 249.33 #ff5c5f, 249.67 #ff5f63, 250.00 #ff6367, 250.33 #ff676b, 250.67 #ff6b6e, 251.00 #ff7072, 251.33 #ff7476, 251.67 #ff787a, 252.00 #ff7c7e, 252.33 #ff8083, 252.67 #ff8487, 253.00 #ff888b, 253.33 #ff8d8f, 253.67 #ff9193, 254.00 #ff9598, 254.33 #ff9a9c, 254.67 #ff9fa1, 255.00 #ffa3a5, 255.33 #ffa8aa, 255.67 #ffadaf, 256.00 #ffb3b4, 256.33 #ffb8ba, 256.67 #ffbebf, 257.00 #ffc4c5, 257.33 #ffcacb, 257.67 #ffd1d2, 258.00 #ffd8d9, 258.33 #ffe0e0, 258.67 #ffe7e8, 259.00 #fff0f0, 259.33 #fff8f8, 259.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["line", "Box", "-87.8"],
+   "color": "101.00 #ffffff, 129.67 #fffbfb, 130.00 #ffcacb, 130.33 #ff999b, 130.67 #ff696c, 131.00 #ff3b3f, 131.33 #ff383c, 270.67 #ff3b3f, 271.00 #ff696c, 271.33 #ff999b, 271.67 #ffcacb, 272.00 #fffbfb, 272.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 22,
+   "command": ["line", "Box", "-84.8"],
+   "color": "101.00 #ffffff, 123.67 #fff1f1, 124.00 #ffa1a3, 124.33 #ff5356, 124.67 #ff383c, 277.33 #ff5356, 277.67 #ffa1a3, 278.00 #fff1f1, 278.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 23,
+   "command": ["line", "Box", "-79.8"],
+   "color": "101.00 #ffffff, 118.33 #ff9a9c, 118.67 #ff383c, 283.33 #ff9a9c, 283.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 24,
+   "command": ["line", "Box", "-69.8"],
+   "color": "101.00 #ffffff, 112.67 #ffd5d6, 113.00 #ff3b3e, 113.33 #ff383c, 288.67 #ff3b3e, 289.00 #ffd5d6, 289.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 25,
+   "command": ["line", "Box", "-59.8"],
+   "color": "101.00 #ffffff, 111.33 #ff6568, 111.67 #ff383c, 290.33 #ff6568, 290.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 26,
+   "command": ["line", "Box", "79.8"],
+   "color": "101.00 #ffffff, 118.33 #ff9a9c, 118.67 #ff383c, 283.33 #ff9a9c, 283.67 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  },
+  {
+   "step": 27,
+   "command": ["line", "Box", "87.8"],
+   "color": "101.00 #ffffff, 129.67 #fffbfb, 130.00 #ffcacb, 130.33 #ff999b, 130.67 #ff696c, 131.00 #ff3b3f, 131.33 #ff383c, 270.67 #ff3b3f, 271.00 #ff696c, 271.33 #ff999b, 271.67 #ffcacb, 272.00 #fffbfb, 272.33 #ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show none", "value": "", "enabled": true, "frame": [34.33, 311, 84.33, 20.33]},
+    {"kind": "button", "label": "Show own", "value": "", "enabled": true, "frame": [126.67, 311, 78, 20.33]},
+    {"kind": "button", "label": "Show ten", "value": "", "enabled": true, "frame": [212.67, 311, 71, 20.33]},
+    {"kind": "button", "label": "Show fifty", "value": "", "enabled": true, "frame": [291.67, 311, 76.33, 20.33]},
+    {"kind": "button", "label": "Show leading", "value": "", "enabled": true, "frame": [3.67, 341, 101.67, 20.33]},
+    {"kind": "button", "label": "Show grid", "value": "", "enabled": true, "frame": [113.33, 341, 76.33, 20.33]},
+    {"kind": "button", "label": "Show capsule", "value": "", "enabled": true, "frame": [197.67, 341, 105.67, 20.33]},
+    {"kind": "button", "label": "Show circle", "value": "", "enabled": true, "frame": [311.33, 341, 87.33, 20.33]},
+    {"kind": "button", "label": "Show clip", "value": "", "enabled": true, "frame": [73.33, 371, 73, 20.33]},
+    {"kind": "button", "label": "Show back", "value": "", "enabled": true, "frame": [154.33, 371, 83.33, 20.33]},
+    {"kind": "button", "label": "Show inset", "value": "", "enabled": true, "frame": [245.67, 371, 83.33, 20.33]},
+    {"kind": "element", "label": "Box", "value": "", "enabled": true, "frame": [101, 396, 200, 200]}
+   ]
+  }
+ ]
+}
