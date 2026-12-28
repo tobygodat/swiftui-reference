@@ -1,0 +1,146 @@
+{
+ "case": "CompletionOrder",
+ "scenario": "main",
+ "sourceSha256": "d74bb5f435474f54e9e475cf72ef41531ded6b3dfb6000245face452985b3107",
+ "stepsSha256": "12b9390baa7a76aa170be856f169fd3aa81577b8e827ad84eac48fcfcb70a2df",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:35:41Z", "seconds": 51.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199184701", "commit": "f9eb32a121ac7eb1378e69628f39d84c2cdd096c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 374.67, 31.33, 20.33]},
+    {"kind": "button", "label": "Criteria", "value": "", "enabled": true, "frame": [173.33, 397, 55.33, 20.33]},
+    {"kind": "button", "label": "Interrupted", "value": "", "enabled": true, "frame": [158.33, 419.33, 85.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 441.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 464, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 486.33, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Two"],
+   "printed": [
+    "short ends",
+    "long ends"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 374.67, 31.33, 20.33]},
+    {"kind": "button", "label": "Criteria", "value": "", "enabled": true, "frame": [173.33, 397, 55.33, 20.33]},
+    {"kind": "button", "label": "Interrupted", "value": "", "enabled": true, "frame": [158.33, 419.33, 85.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 441.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 464, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 486.33, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Criteria"],
+   "printed": [
+    "removed",
+    "logically complete"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 374.67, 31.33, 20.33]},
+    {"kind": "button", "label": "Criteria", "value": "", "enabled": true, "frame": [173.33, 397, 55.33, 20.33]},
+    {"kind": "button", "label": "Interrupted", "value": "", "enabled": true, "frame": [158.33, 419.33, 85.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 441.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 464, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 486.33, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Interrupted"],
+   "printed": [
+    "second ends",
+    "first ends"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 374.67, 31.33, 20.33]},
+    {"kind": "button", "label": "Criteria", "value": "", "enabled": true, "frame": [173.33, 397, 55.33, 20.33]},
+    {"kind": "button", "label": "Interrupted", "value": "", "enabled": true, "frame": [158.33, 419.33, 85.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 441.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 464, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 486.33, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Show"],
+   "printed": [
+    "after true",
+    "changed to true",
+    "appears",
+    "task starts",
+    "shown true ends"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 361.33, 31.33, 20.33]},
+    {"kind": "button", "label": "Criteria", "value": "", "enabled": true, "frame": [173.33, 383.67, 55.33, 20.33]},
+    {"kind": "button", "label": "Interrupted", "value": "", "enabled": true, "frame": [158.33, 406, 85.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 428.33, 57.67, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 450.67, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 473, 43.67, 20.33]},
+    {"kind": "text", "label": "shown", "value": "", "enabled": true, "frame": [176.17, 520.37, 49.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Show"],
+   "printed": [
+    "after false",
+    "changed to false",
+    "shown false ends",
+    "disappears",
+    "task ends, cancelled true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 374.67, 31.33, 20.33]},
+    {"kind": "button", "label": "Criteria", "value": "", "enabled": true, "frame": [173.33, 397, 55.33, 20.33]},
+    {"kind": "button", "label": "Interrupted", "value": "", "enabled": true, "frame": [158.33, 419.33, 85.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 441.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 464, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 486.33, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Chain"],
+   "printed": [
+    "one ends",
+    "two ends"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 374.67, 31.33, 20.33]},
+    {"kind": "button", "label": "Criteria", "value": "", "enabled": true, "frame": [173.33, 397, 55.33, 20.33]},
+    {"kind": "button", "label": "Interrupted", "value": "", "enabled": true, "frame": [158.33, 419.33, 85.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 441.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 464, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 486.33, 43.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Forever"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 374.67, 31.33, 20.33]},
+    {"kind": "button", "label": "Criteria", "value": "", "enabled": true, "frame": [173.33, 397, 55.33, 20.33]},
+    {"kind": "button", "label": "Interrupted", "value": "", "enabled": true, "frame": [158.33, 419.33, 85.33, 20.33]},
+    {"kind": "button", "label": "Forever", "value": "", "enabled": true, "frame": [172.33, 441.67, 57.67, 20.33]},
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 464, 42, 20.33]},
+    {"kind": "button", "label": "Chain", "value": "", "enabled": true, "frame": [179.33, 486.33, 43.67, 20.33]}
+   ]
+  }
+ ]
+}

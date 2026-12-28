@@ -1,0 +1,143 @@
+{
+ "case": "HeldHero",
+ "scenario": "main",
+ "sourceSha256": "259241f68f4dfc7ac9a68887b30f43ebeacc8aa59122e19c1001b1ef055a8f56",
+ "stepsSha256": "f0e4b1c27ddb40362e5d47c16cc902d607d69793051fdf05547aed56422b1bc2",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:36:04Z", "seconds": 23.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199184701", "commit": "f9eb32a121ac7eb1378e69628f39d84c2cdd096c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [51, 311, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [81, 311, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [120, 311, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [166.33, 311, 29.33, 20.33]},
+    {"kind": "element", "label": "small", "value": "", "enabled": true, "frame": [51, 341.33, 40, 40]},
+    {"kind": "element", "label": "follows place", "value": "", "enabled": true, "frame": [71, 486.33, 10, 10]},
+    {"kind": "element", "label": "follows", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "one", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "two", "value": "", "enabled": true, "frame": [111, 481.33, 80, 30]},
+    {"kind": "element", "label": "follows size", "value": "", "enabled": true, "frame": [51, 561.33, 40, 30]},
+    {"kind": "element", "label": "after", "value": "", "enabled": true, "frame": [51, 581.33, 10, 10]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [51, 311, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [81, 311, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [120, 311, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [166.33, 311, 29.33, 20.33]},
+    {"kind": "element", "label": "large", "value": "", "enabled": true, "frame": [96, 353.67, 60, 50]},
+    {"kind": "element", "label": "follows place", "value": "", "enabled": true, "frame": [91, 486.33, 10, 10]},
+    {"kind": "element", "label": "one", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "follows", "value": "", "enabled": true, "frame": [66, 481.33, 50, 30]},
+    {"kind": "element", "label": "two", "value": "", "enabled": true, "frame": [111, 481.33, 80, 30]},
+    {"kind": "element", "label": "follows size", "value": "", "enabled": true, "frame": [51, 561.33, 50, 30]},
+    {"kind": "element", "label": "after", "value": "", "enabled": true, "frame": [51, 581.33, 10, 10]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Half"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [51, 311, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [81, 311, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [120, 311, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [166.33, 311, 29.33, 20.33]},
+    {"kind": "element", "label": "large", "value": "", "enabled": true, "frame": [141, 366.33, 80, 60]},
+    {"kind": "element", "label": "follows place", "value": "", "enabled": true, "frame": [111, 486.33, 10, 10]},
+    {"kind": "element", "label": "one", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "follows", "value": "", "enabled": true, "frame": [81, 481.33, 60, 30]},
+    {"kind": "element", "label": "two", "value": "", "enabled": true, "frame": [111, 481.33, 80, 30]},
+    {"kind": "element", "label": "follows size", "value": "", "enabled": true, "frame": [51, 561.33, 60, 30]},
+    {"kind": "element", "label": "after", "value": "", "enabled": true, "frame": [51, 581.33, 10, 10]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "End"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [51, 311, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [81, 311, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [120, 311, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [166.33, 311, 29.33, 20.33]},
+    {"kind": "element", "label": "large", "value": "", "enabled": true, "frame": [231, 391.33, 120, 80]},
+    {"kind": "element", "label": "follows place", "value": "", "enabled": true, "frame": [151, 486.33, 10, 10]},
+    {"kind": "element", "label": "one", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "follows", "value": "", "enabled": true, "frame": [111, 481.33, 80, 30]},
+    {"kind": "element", "label": "two", "value": "", "enabled": true, "frame": [111, 481.33, 80, 30]},
+    {"kind": "element", "label": "follows size", "value": "", "enabled": true, "frame": [51, 561.33, 80, 30]},
+    {"kind": "element", "label": "after", "value": "", "enabled": true, "frame": [51, 581.33, 10, 10]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [51, 311, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [81, 311, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [120, 311, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [166.33, 311, 29.33, 20.33]},
+    {"kind": "element", "label": "small", "value": "", "enabled": true, "frame": [186, 378.67, 100, 70]},
+    {"kind": "element", "label": "follows place", "value": "", "enabled": true, "frame": [131, 486.33, 10, 10]},
+    {"kind": "element", "label": "one", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "follows", "value": "", "enabled": true, "frame": [96, 481.33, 70, 30]},
+    {"kind": "element", "label": "two", "value": "", "enabled": true, "frame": [111, 481.33, 80, 30]},
+    {"kind": "element", "label": "follows size", "value": "", "enabled": true, "frame": [51, 561.33, 70, 30]},
+    {"kind": "element", "label": "after", "value": "", "enabled": true, "frame": [51, 581.33, 10, 10]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Half"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [51, 311, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [81, 311, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [120, 311, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [166.33, 311, 29.33, 20.33]},
+    {"kind": "element", "label": "small", "value": "", "enabled": true, "frame": [141, 366.33, 80, 60]},
+    {"kind": "element", "label": "follows place", "value": "", "enabled": true, "frame": [111, 486.33, 10, 10]},
+    {"kind": "element", "label": "one", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "follows", "value": "", "enabled": true, "frame": [81, 481.33, 60, 30]},
+    {"kind": "element", "label": "two", "value": "", "enabled": true, "frame": [111, 481.33, 80, 30]},
+    {"kind": "element", "label": "follows size", "value": "", "enabled": true, "frame": [51, 561.33, 60, 30]},
+    {"kind": "element", "label": "after", "value": "", "enabled": true, "frame": [51, 581.33, 10, 10]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "End"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [51, 311, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [81, 311, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [120, 311, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [166.33, 311, 29.33, 20.33]},
+    {"kind": "element", "label": "small", "value": "", "enabled": true, "frame": [51, 341.33, 40, 40]},
+    {"kind": "element", "label": "follows place", "value": "", "enabled": true, "frame": [71, 486.33, 10, 10]},
+    {"kind": "element", "label": "follows", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "one", "value": "", "enabled": true, "frame": [51, 481.33, 40, 30]},
+    {"kind": "element", "label": "two", "value": "", "enabled": true, "frame": [111, 481.33, 80, 30]},
+    {"kind": "element", "label": "follows size", "value": "", "enabled": true, "frame": [51, 561.33, 40, 30]},
+    {"kind": "element", "label": "after", "value": "", "enabled": true, "frame": [51, 581.33, 10, 10]}
+   ]
+  }
+ ]
+}
