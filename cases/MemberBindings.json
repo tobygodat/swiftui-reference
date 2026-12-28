@@ -1,0 +1,13 @@
+{
+  "main": [
+    ["tap", "Change state object"],
+    ["tap", "Change observed"],
+    ["tap", "Change environment"],
+    ["tap", "Change state"],
+    ["tap", "Change index"],
+    ["tap", "Change binding"],
+    ["tap", "Change bindable"],
+    ["tap", "On"],
+    ["tap", "Change state object"]
+  ]
+}
