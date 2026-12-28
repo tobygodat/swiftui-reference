@@ -1,5 +1,35 @@
 import SwiftUI
 
+struct InnerStack: View {
+    var body: some View {
+        NavigationStack {
+            List { NavigationLink("Go on") { Leaf(name: "Leaf") } }
+                .navigationTitle("Inner")
+                .toolbar { Button("Inner item") { print("inner item") } }
+                .onAppear { print("appear inner root") }.onDisappear { print("disappear inner root") }
+        }
+        .onAppear { print("appear inner stack") }.onDisappear { print("disappear inner stack") }
+    }
+}
+
+struct InnerOld: View {
+    var body: some View {
+        NavigationView {
+            List { NavigationLink("Go on", destination: Leaf(name: "Leaf")) }.navigationBarTitle("Inner")
+                .onAppear { print("appear inner root") }.onDisappear { print("disappear inner root") }
+        }
+    }
+}
+
+struct Leaf: View {
+    let name: String
+    @Environment(\.dismiss) private var dismiss
+    var body: some View {
+        VStack { Text("text of \(name)"); Button("Dismiss") { dismiss() } }.navigationTitle(name)
+            .onAppear { print("appear \(name)") }.onDisappear { print("disappear \(name)") }
+    }
+}
+
 /// What iOS shows when one navigation container is inside another: whose bar, title and items, and which one goes back.
 struct NestedStacks: View {
     @State private var kind = ""
@@ -49,35 +79,5 @@ struct NestedStacks: View {
         }
         .onChange(of: outer) { print("outer path \(outer)") }
         .onChange(of: inner) { print("inner path \(inner)") }
-    }
-}
-
-struct InnerStack: View {
-    var body: some View {
-        NavigationStack {
-            List { NavigationLink("Go on") { Leaf(name: "Leaf") } }
-                .navigationTitle("Inner")
-                .toolbar { Button("Inner item") { print("inner item") } }
-                .onAppear { print("appear inner root") }.onDisappear { print("disappear inner root") }
-        }
-        .onAppear { print("appear inner stack") }.onDisappear { print("disappear inner stack") }
-    }
-}
-
-struct InnerOld: View {
-    var body: some View {
-        NavigationView {
-            List { NavigationLink("Go on", destination: Leaf(name: "Leaf")) }.navigationBarTitle("Inner")
-                .onAppear { print("appear inner root") }.onDisappear { print("disappear inner root") }
-        }
-    }
-}
-
-struct Leaf: View {
-    let name: String
-    @Environment(\.dismiss) private var dismiss
-    var body: some View {
-        VStack { Text("text of \(name)"); Button("Dismiss") { dismiss() } }.navigationTitle(name)
-            .onAppear { print("appear \(name)") }.onDisappear { print("disappear \(name)") }
     }
 }
