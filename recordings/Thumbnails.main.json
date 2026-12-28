@@ -1,0 +1,36 @@
+{
+ "case": "Thumbnails",
+ "scenario": "main",
+ "sourceSha256": "b0db6d494706de5ec8665abd4e3aa9ba1b52cdb9b7edb8b6a2ec410e27a4859e",
+ "stepsSha256": "be49e37fdf0262e82380701066ce2353ed97e981fee23664bd83d6963403c8e6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T21:34:31Z", "seconds": 14.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52388649717", "commit": "fe7138e990fcfc40ee0414f1077a9f8978e57cfe", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "100 x 100 (100.0, 100.0) 3.0 300 300 left red, upper right green",
+    "  40 x 20 (40.0, 40.0) 3.0 120 120 left red, upper right green",
+    "  20 x 40 (40.0, 40.0) 3.0 120 120 left red, upper right green",
+    "  300 x 300 (300.0, 300.0) 3.0 900 900 left red, upper right green",
+    "  0 x 0 nil",
+    "200 x 100 (200.0, 100.0) 3.0 600 300 left red, upper right green",
+    "  40 x 20 (40.0, 20.0) 3.0 120 60 left red, upper right green",
+    "  20 x 40 (40.0, 20.0) 3.0 120 60 left red, upper right green",
+    "  300 x 300 (300.0, 150.0) 3.0 900 450 left red, upper right green",
+    "  0 x 0 nil"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Pictures", "value": "", "enabled": true, "frame": [169.83, 440.83, 62.33, 20.33]}
+   ]
+  }
+ ]
+}
