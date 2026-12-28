@@ -1,0 +1,33 @@
+{
+  "plain": [
+    ["touch", "Steppers"],
+    ["touch", "Count, Increment"],
+    ["touch", "Count, Decrement"],
+    ["touch", "Count, Decrement"],
+    ["touch", "Count, Decrement", "-150 0"],
+    ["touch", "Limited, Increment"],
+    ["touch", "Limited, Increment"],
+    ["touch", "Limited, Decrement"],
+    ["touch", "Own, Increment"],
+    ["touch", "Own, Decrement"],
+    ["touch twice", "Count, Increment"],
+    ["drag", "Count, Increment", "0 100"],
+    ["drag", "Count, Increment", "-47 0"]
+  ],
+  "form": [
+    ["tap", "Form"],
+    ["touch", "Steppers"],
+    ["touch", "Count, Increment"],
+    ["touch", "Count, Decrement"],
+    ["touch", "Count, Decrement"],
+    ["touch", "Count, Decrement", "-150 0"],
+    ["touch", "Limited, Increment"],
+    ["touch", "Limited, Increment"],
+    ["touch", "Limited, Decrement"],
+    ["touch", "Own, Increment"],
+    ["touch", "Own, Decrement"],
+    ["touch twice", "Count, Increment"],
+    ["drag", "Count, Increment", "0 100"],
+    ["drag", "Count, Increment", "-47 0"]
+  ]
+}

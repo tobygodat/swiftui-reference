@@ -1,0 +1,272 @@
+{
+ "case": "StepperFingers",
+ "scenario": "plain",
+ "sourceSha256": "c6d02124878ebf6b4492e5a569b3f0e68b48f3d489bab0be9a60f37103b174b8",
+ "stepsSha256": "e8b5e72a72e3e428237a14710c42ff923149ba981de9ba655694812673b7c21c",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T22:02:00Z", "seconds": 44.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52387004135", "commit": "b414727820fde069a9f40a910f9682107d02f6a0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "1", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "1", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Steppers"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "1", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "1", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Count, Increment"],
+   "printed": [
+    "count editing true at 1",
+    "count editing false at 2",
+    "count 1 to 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "2", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "2", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Count, Decrement"],
+   "printed": [
+    "count editing true at 2",
+    "count editing false at 1",
+    "count 2 to 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "1", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "1", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Count, Decrement"],
+   "printed": [
+    "count editing true at 1",
+    "count editing false at 0",
+    "count 1 to 0"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "0", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "0", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "Count, Decrement", "-150 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "0", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "0", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["touch", "Limited, Increment"],
+   "printed": [
+    "limited editing true at 9",
+    "limited editing false at 10",
+    "limited 9 to 10"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "0", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "0", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "10", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "10", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["touch", "Limited, Increment"],
+   "printed": [
+    "limited editing true at 10",
+    "limited editing false at 10"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "0", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "0", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "10", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "10", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["touch", "Limited, Decrement"],
+   "printed": [
+    "limited editing true at 10",
+    "limited editing false at 9",
+    "limited 10 to 9"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "0", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "0", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["touch", "Own, Increment"],
+   "printed": [
+    "own editing true",
+    "up",
+    "own editing false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "0", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "0", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["touch", "Own, Decrement"],
+   "printed": [
+    "own editing true",
+    "down",
+    "own editing false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "0", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "0", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["touch twice", "Count, Increment"],
+   "printed": [
+    "count editing true at 0",
+    "count editing false at 1",
+    "count editing true at 1",
+    "count 0 to 1",
+    "count editing false at 2",
+    "count 1 to 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "2", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "2", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["drag", "Count, Increment", "0 100"],
+   "printed": [
+    "count editing true at 2",
+    "count editing false at 2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "2", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "2", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["drag", "Count, Increment", "-47 0"],
+   "printed": [
+    "count editing true at 2",
+    "count editing false at 1",
+    "count 2 to 1"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Steppers", "value": "", "enabled": true, "frame": [166.5, 342.67, 69, 20.33]},
+    {"kind": "button", "label": "Form", "value": "", "enabled": true, "frame": [181.33, 383, 39.67, 20.33]},
+    {"kind": "button", "label": "Count, Decrement", "value": "1", "enabled": true, "frame": [292, 423.33, 47, 32]},
+    {"kind": "button", "label": "Count, Increment", "value": "1", "enabled": true, "frame": [339, 423.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Decrement", "value": "9", "enabled": true, "frame": [292, 475.33, 47, 32]},
+    {"kind": "button", "label": "Limited, Increment", "value": "9", "enabled": true, "frame": [339, 475.33, 47, 32]},
+    {"kind": "button", "label": "Own, Decrement", "value": "", "enabled": true, "frame": [292, 527.33, 47, 32]},
+    {"kind": "button", "label": "Own, Increment", "value": "", "enabled": true, "frame": [339, 527.33, 47, 32]}
+   ]
+  }
+ ]
+}
