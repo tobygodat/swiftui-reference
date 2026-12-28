@@ -6,11 +6,6 @@ import SwiftUI
     init(_ text: String) { self.text = text }
 }
 
-/// When the main context saves by itself after a change. The times are rounded, because they vary.
-struct SwiftDataAutosave: View {
-    var body: some View { Memos().modelContainer(for: Memo.self, inMemory: true) }
-}
-
 struct Memos: View {
     @Query private var memos: [Memo]
     @Environment(\.modelContext) private var context
@@ -42,4 +37,9 @@ struct Memos: View {
             phase = "\(name) done"
         }
     }
+}
+
+/// When the main context saves by itself after a change. The times are rounded, because they vary.
+struct SwiftDataAutosave: View {
+    var body: some View { Memos().modelContainer(for: Memo.self, inMemory: true) }
 }
