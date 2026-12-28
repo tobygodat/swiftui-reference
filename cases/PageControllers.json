@@ -1,0 +1,1 @@
+{"turn": [["expect", "Shown 0"], ["drag", "page one", "-250 0"], ["drag", "page two", "-250 0"], ["drag", "page three", "-250 0"], ["drag", "page three", "250 0"], ["tap", "First"], ["drag", "page one", "-40 0 1"], ["tap", "Dots"], ["drag", "page a", "-250 0"]]}
