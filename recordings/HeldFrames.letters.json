@@ -1,0 +1,115 @@
+{
+ "case": "HeldFrames",
+ "scenario": "letters",
+ "sourceSha256": "2ab3015758b7a4a17363ce9cbdcfdee22f80838d86f22396c8b35a287ac1a819",
+ "stepsSha256": "ae666be5a299a953fa5591f0d513cd516010a2a45e2a5a08e464d932711edac2",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:40:03Z", "seconds": 23.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52199171369", "commit": "9fbaa96c7076253250d15cbbb3c3c464a9fa472e", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 270.33, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 270.33, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 270.33, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 270.33, 29.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 292.67, 35.67, 20.33]},
+    {"kind": "element", "label": "offset", "value": "", "enabled": true, "frame": [31, 323.67, 20, 20]},
+    {"kind": "element", "label": "width", "value": "", "enabled": true, "frame": [31, 347.67, 40, 20]},
+    {"kind": "element", "label": "height", "value": "", "enabled": true, "frame": [31, 371.67, 40, 20]},
+    {"kind": "element", "label": "padding", "value": "", "enabled": true, "frame": [31, 395.67, 20, 20]},
+    {"kind": "element", "label": "aligned", "value": "", "enabled": true, "frame": [31, 419.67, 20, 20]},
+    {"kind": "element", "label": "scale", "value": "", "enabled": true, "frame": [31, 443.67, 20, 20]},
+    {"kind": "element", "label": "rotate", "value": "", "enabled": true, "frame": [31, 467.67, 60, 20]},
+    {"kind": "element", "label": "positioned", "value": "", "enabled": true, "frame": [41, 491.67, 20, 20]},
+    {"kind": "element", "label": "ratio", "value": "", "enabled": true, "frame": [31, 515.67, 20, 20]},
+    {"kind": "element", "label": "left", "value": "", "enabled": true, "frame": [31, 539.67, 20, 20]},
+    {"kind": "element", "label": "right", "value": "", "enabled": true, "frame": [51, 539.67, 20, 20]},
+    {"kind": "element", "label": "pushed", "value": "", "enabled": true, "frame": [31, 563.67, 20, 20]},
+    {"kind": "element", "label": "limits", "value": "", "enabled": true, "frame": [31, 587.67, 60, 20]},
+    {"kind": "element", "label": "width or none", "value": "", "enabled": true, "frame": [31, 611.67, 340, 20]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 348, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 348, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 348, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 348, 29.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 370.33, 35.67, 20.33]},
+    {"kind": "text", "label": "font size", "value": "", "enabled": true, "frame": [31, 390.67, 64.67, 20.33]},
+    {"kind": "text", "label": "text", "value": "", "enabled": true, "frame": [31, 415, 29, 20.33]},
+    {"kind": "text", "label": "wraps when the text around it gets less space", "value": "", "enabled": true, "frame": [67.33, 439.33, 267.33, 42.33]},
+    {"kind": "text", "label": "in a column", "value": "", "enabled": true, "frame": [31, 485.67, 87, 20.33]},
+    {"kind": "element", "label": "branch", "value": "", "enabled": true, "frame": [31, 510, 20, 20]},
+    {"kind": "element", "label": "under", "value": "", "enabled": true, "frame": [31, 534, 20, 20]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Go"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 342.75, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 342.75, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 342.75, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 342.75, 29.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 365.08, 35.67, 20.33]},
+    {"kind": "text", "label": "font size", "value": "", "enabled": true, "frame": [31, 369.5, 121, 40.67]},
+    {"kind": "text", "label": "a longer text", "value": "", "enabled": true, "frame": [31, 414.17, 94.67, 20.33]},
+    {"kind": "text", "label": "wraps when the text around it gets less space", "value": "", "enabled": true, "frame": [32, 438.5, 158, 64.33]},
+    {"kind": "text", "label": "in a column", "value": "", "enabled": true, "frame": [284, 506.83, 87, 20.33]},
+    {"kind": "element", "label": "branch", "value": "", "enabled": true, "frame": [31, 531, 100, 20]},
+    {"kind": "element", "label": "under", "value": "", "enabled": true, "frame": [31, 539.25, 20, 20]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Half"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 337.5, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 337.5, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 337.5, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 337.5, 29.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 359.83, 35.67, 20.33]},
+    {"kind": "text", "label": "font size", "value": "", "enabled": true, "frame": [31, 369.5, 121, 40.67]},
+    {"kind": "text", "label": "a longer text", "value": "", "enabled": true, "frame": [31, 414.17, 94.67, 20.33]},
+    {"kind": "text", "label": "wraps when the text around it gets less space", "value": "", "enabled": true, "frame": [32, 438.5, 158, 64.33]},
+    {"kind": "text", "label": "in a column", "value": "", "enabled": true, "frame": [284, 506.83, 87, 20.33]},
+    {"kind": "element", "label": "branch", "value": "", "enabled": true, "frame": [31, 531, 100, 20]},
+    {"kind": "element", "label": "under", "value": "", "enabled": true, "frame": [31, 544.5, 20, 20]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "End"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Go", "value": "", "enabled": true, "frame": [128.67, 327, 22, 20.33]},
+    {"kind": "button", "label": "Half", "value": "", "enabled": true, "frame": [158.67, 327, 31, 20.33]},
+    {"kind": "button", "label": "Most", "value": "", "enabled": true, "frame": [197.67, 327, 38.33, 20.33]},
+    {"kind": "button", "label": "End", "value": "", "enabled": true, "frame": [244, 327, 29.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 349.33, 35.67, 20.33]},
+    {"kind": "text", "label": "font size", "value": "", "enabled": true, "frame": [31, 369.5, 121, 40.67]},
+    {"kind": "text", "label": "a longer text", "value": "", "enabled": true, "frame": [31, 414.17, 94.67, 20.33]},
+    {"kind": "text", "label": "wraps when the text around it gets less space", "value": "", "enabled": true, "frame": [32, 438.5, 158, 64.33]},
+    {"kind": "text", "label": "in a column", "value": "", "enabled": true, "frame": [284, 506.83, 87, 20.33]},
+    {"kind": "element", "label": "branch", "value": "", "enabled": true, "frame": [31, 531, 100, 20]},
+    {"kind": "element", "label": "under", "value": "", "enabled": true, "frame": [31, 555, 20, 20]}
+   ]
+  }
+ ]
+}
