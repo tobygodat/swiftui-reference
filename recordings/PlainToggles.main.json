@@ -1,0 +1,287 @@
+{
+ "case": "PlainToggles",
+ "scenario": "main",
+ "sourceSha256": "505d4105d1b4cea8353391ac4cd381083215742c7108e6eaaf5e6373c743e5e5",
+ "stepsSha256": "af23c6f8adf5dca36d5aca61629e5d1caa05f98e17aa9d683e6e487ba9ef6109",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T20:27:12Z", "seconds": 83.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52371381060", "commit": "07ec6df8880b03d1fd98f3db5d12de17c9be3a2c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "switches read true true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 413, 49, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "on", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Turn 0"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 413, 49, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "on", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "Plain", "136 0"],
+   "color": "#34c759",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 413, 49, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "on", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "Plain", "171 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 413, 49, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "on", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Plain", "153 0"],
+   "printed": [
+    "plain is false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 413, 49, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "Plain", "136 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 413, 49, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "Plain", "171 0"],
+   "color": "#c5c5c7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 0", "value": "", "enabled": true, "frame": [176.5, 413, 49, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Turn"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "Plain", "136 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "Plain", "171 0"],
+   "color": "#c5c5c7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["touch", "Plain", "153 0"],
+   "printed": [
+    "plain is true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "on", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "Plain", "136 0"],
+   "color": "#34c759",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "on", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["color", "Plain", "171 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "on", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["touch", "Plain", "153 0"],
+   "printed": [
+    "plain is false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "on", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads true true", "value": "", "enabled": true, "frame": [142.5, 549.33, 117, 20.33]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["touch", "Announced", "153 0"],
+   "printed": [
+    "announced is false",
+    "switches read false false"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "off", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads false false", "value": "", "enabled": true, "frame": [137, 549.33, 128, 20.33]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["color", "Plain", "136 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "off", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads false false", "value": "", "enabled": true, "frame": [137, 549.33, 128, 20.33]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["color", "Plain", "171 0"],
+   "color": "#c5c5c7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "off", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads false false", "value": "", "enabled": true, "frame": [137, 549.33, 128, 20.33]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["color", "Announced", "136 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "off", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads false false", "value": "", "enabled": true, "frame": [137, 549.33, 128, 20.33]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["color", "Announced", "171 0"],
+   "color": "#c5c5c7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "List", "value": "", "enabled": true, "frame": [187.33, 332.33, 27.33, 20.33]},
+    {"kind": "button", "label": "Turn", "value": "", "enabled": true, "frame": [184, 372.67, 34.33, 20.33]},
+    {"kind": "text", "label": "Turn 1", "value": "", "enabled": true, "frame": [177.83, 413, 46.33, 20.33]},
+    {"kind": "toggle", "label": "Plain", "value": "off", "enabled": true, "frame": [16, 453.33, 370, 28]},
+    {"kind": "toggle", "label": "Announced", "value": "off", "enabled": true, "frame": [16, 501.33, 370, 28]},
+    {"kind": "text", "label": "Reads false false", "value": "", "enabled": true, "frame": [137, 549.33, 128, 20.33]}
+   ]
+  }
+ ]
+}
