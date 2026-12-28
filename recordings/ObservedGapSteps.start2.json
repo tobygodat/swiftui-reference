@@ -1,0 +1,79 @@
+{
+ "case": "ObservedGapSteps",
+ "scenario": "start2",
+ "sourceSha256": "6095f5bfa3d0192acaa7c827c98a964b9bd0a18eeab3714941fca757a65f60d9",
+ "stepsSha256": "1fc88972648f846d6c8d20a11804573aa1255b6316138d296a8637cb83be47ca",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T10:50:42Z", "seconds": 19.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52263557197", "commit": "913027a7b9f441646411bb7b78e3fc3ffdbf337c", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "body reads count 0, isOver false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 0", "value": "", "enabled": true, "frame": [170.5, 418.5, 61, 20.33]},
+    {"kind": "text", "label": "Running", "value": "", "enabled": true, "frame": [169.83, 440.83, 62.33, 20.33]},
+    {"kind": "button", "label": "Start", "value": "", "enabled": true, "frame": [182.33, 463.33, 37.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Start"],
+   "printed": [
+    "tapped",
+    "body reads count 1, isOver false",
+    "isOver is set",
+    "0.1 s later"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 418.5, 58, 20.33]},
+    {"kind": "text", "label": "Running", "value": "", "enabled": true, "frame": [169.83, 440.83, 62.33, 20.33]},
+    {"kind": "button", "label": "Start", "value": "", "enabled": true, "frame": [182.33, 463.33, 37.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["expect", "Count 1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 418.5, 58, 20.33]},
+    {"kind": "text", "label": "Running", "value": "", "enabled": true, "frame": [169.83, 440.83, 62.33, 20.33]},
+    {"kind": "button", "label": "Start", "value": "", "enabled": true, "frame": [182.33, 463.33, 37.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["expect", "Count 1"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 418.5, 58, 20.33]},
+    {"kind": "text", "label": "Running", "value": "", "enabled": true, "frame": [169.83, 440.83, 62.33, 20.33]},
+    {"kind": "button", "label": "Start", "value": "", "enabled": true, "frame": [182.33, 463.33, 37.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Start"],
+   "printed": [
+    "tapped",
+    "body reads count 2, isOver true",
+    "isOver is set",
+    "0.1 s later"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 2", "value": "", "enabled": true, "frame": [170.83, 418.5, 60.33, 20.33]},
+    {"kind": "text", "label": "Over", "value": "", "enabled": true, "frame": [182.67, 440.83, 36.67, 20.33]},
+    {"kind": "button", "label": "Start", "value": "", "enabled": true, "frame": [182.33, 463.33, 37.33, 20.33]}
+   ]
+  }
+ ]
+}
