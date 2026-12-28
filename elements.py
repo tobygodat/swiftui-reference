@@ -6,10 +6,11 @@ from pathlib import Path
 from record import DEVICE, ROOT, RUNTIME, SDK, out
 
 
-def main(target):
+def main(target, only=None):
     work = Path(tempfile.mkdtemp())
     folder = work / "elements"
     folder.mkdir()
+    shutil.copy(ROOT / "elements/symbols.txt", folder)
     program = work / "TeaShop.app"
     program.mkdir()
     out("xcrun", "--sdk", SDK, "swiftc", "-swift-version", "6", "-target", f"arm64-apple-ios{RUNTIME}-simulator", "-parse-as-library",
@@ -25,10 +26,13 @@ def main(target):
         out(*simctl, "bootstatus", device)
         out(*simctl, "install", device, program, timeout=300)
         done = subprocess.run(
-            ["xcodebuild", "test", "-project", str(ROOT / "finger/Finger.xcodeproj"), "-scheme", "Finger", "-only-testing:Finger/Elements",
+            ["xcodebuild", "test", "-project", str(ROOT / "finger/Finger.xcodeproj"), "-scheme", "Finger", f"-only-testing:Finger/Elements/{only or 'testScreens'}",
              "-destination", f"id={device}", "-derivedDataPath", str(work / "build")],
             env={**os.environ, "TEST_RUNNER_ELEMENTS": str(folder)}, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, timeout=2400)
         print(done.stdout[-12000:], flush=True)
+        if only == "testSymbols":
+            target.write_text((folder / "symbols.json").read_text())
+            return done.returncode
         screens = json.loads((folder / "elements.json").read_text())
         target.write_text(json.dumps({"runtime": f"iOS {RUNTIME}", "device": DEVICE.replace("-", " "), "screens": screens}, ensure_ascii=False, indent=1) + "\n")
         return done.returncode
@@ -38,4 +42,4 @@ def main(target):
 
 
 if __name__ == "__main__":
-    sys.exit(main(Path(sys.argv[1])))
+    sys.exit(main(Path(sys.argv[1]), *sys.argv[2:]))

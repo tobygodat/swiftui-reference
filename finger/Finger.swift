@@ -139,4 +139,22 @@ final class Elements: XCTestCase {
         try record("tapped out of view")
         try save()
     }
+
+    /// What XCUITest calls each SF Symbol of elements/symbols.txt.
+    @MainActor func testSymbols() throws {
+        guard let folder = ProcessInfo.processInfo.environment["ELEMENTS"].map(URL.init(fileURLWithPath:)) else { throw XCTSkip("elements.py asks for this") }
+        let names = try String(contentsOf: folder.appendingPathComponent("symbols.txt"), encoding: .utf8).split(separator: "\n").map(String.init)
+        let app = XCUIApplication(bundleIdentifier: "reference.TeaShop")
+        var labels: [String: String] = [:]
+        for start in stride(from: 0, to: names.count, by: 200) {
+            app.launchEnvironment["SYMBOLS"] = names[start..<min(start + 200, names.count)].joined(separator: " ")
+            app.launch()
+            func visit(_ element: any XCUIElementSnapshot) {
+                if element.elementType == .image { labels[element.identifier] = element.label }
+                element.children.forEach(visit)
+            }
+            visit(try app.snapshot())
+            try JSONSerialization.data(withJSONObject: labels, options: [.sortedKeys, .prettyPrinted]).write(to: folder.appendingPathComponent("symbols.json"))
+        }
+    }
 }

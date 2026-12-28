@@ -4,12 +4,20 @@ import SwiftUI
 @main struct TeaShop: App {
     var body: some Scene {
         WindowGroup {
+            if let names = ProcessInfo.processInfo.environment["SYMBOLS"] {
+                ScrollView { VStack { ForEach(names.split(separator: " ").map(String.init), id: \.self) { Image(systemName: $0) } } }
+            } else {
+                shop
+            }
+        }
+    }
+
+    private var shop: some View {
             TabView {
                 Teas().tabItem { Label("Teas", systemImage: "leaf") }
                 Order().tabItem { Label("Order", systemImage: "cart") }
                 More().tabItem { Label("More", systemImage: "ellipsis") }
             }
-        }
     }
 }
 
