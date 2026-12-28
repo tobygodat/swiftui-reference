@@ -1,0 +1,101 @@
+{
+  "timed": [
+    ["tap", "Linear"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Ease"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"]
+  ],
+  "springs": [
+    ["tap", "Smooth"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Smooth"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Smooth"],
+    ["tap", "Wait"],
+    ["tap", "Wait"]
+  ],
+  "other-spring": [
+    ["tap", "Smooth"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Bouncy"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"]
+  ],
+  "into-spring": [
+    ["tap", "Linear"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Bouncy"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"]
+  ],
+  "out-of-spring": [
+    ["tap", "Bouncy"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Linear"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"]
+  ],
+  "physics": [
+    ["tap", "Physics"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Physics"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"]
+  ],
+  "three": [
+    ["tap", "Linear"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Ease"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Linear"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"]
+  ],
+  "at-once": [
+    ["tap", "Linear"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "Wait"],
+    ["tap", "None"],
+    ["tap", "Wait"]
+  ]
+}
