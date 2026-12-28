@@ -1,0 +1,59 @@
+{
+  "light": [
+    ["color", "system"],
+    ["color", "secondary"],
+    ["color", "tertiary"],
+    ["color", "grouped"],
+    ["color", "secondary grouped"],
+    ["color", "tertiary grouped"],
+    ["color", "gray 6"],
+    ["color", "Street", "60 0"],
+    ["color", "Street", "60 -16.8"],
+    ["color", "Street", "60 -16.5"],
+    ["color", "Street", "60 -18"]
+  ],
+  "dark": [
+    ["tap", "Dark"],
+    ["color", "system"],
+    ["color", "secondary"],
+    ["color", "tertiary"],
+    ["color", "grouped"],
+    ["color", "secondary grouped"],
+    ["color", "tertiary grouped"],
+    ["color", "gray 6"],
+    ["color", "Street", "60 0"],
+    ["color", "Street", "60 -16.8"],
+    ["color", "Street", "60 -16.5"],
+    ["color", "Street", "60 -18"]
+  ],
+  "full": [
+    ["tap", "Dark"],
+    ["tap", "Full"],
+    ["color", "system"],
+    ["color", "secondary"],
+    ["color", "tertiary"],
+    ["color", "grouped"],
+    ["color", "secondary grouped"],
+    ["color", "tertiary grouped"],
+    ["color", "gray 6"],
+    ["color", "Town", "60 0"],
+    ["color", "Town", "60 -16.8"],
+    ["color", "Town", "60 -16.5"],
+    ["color", "Town", "60 -18"]
+  ],
+  "half": [
+    ["tap", "Dark"],
+    ["tap", "Half"],
+    ["color", "system"],
+    ["color", "secondary"],
+    ["color", "tertiary"],
+    ["color", "grouped"],
+    ["color", "secondary grouped"],
+    ["color", "tertiary grouped"],
+    ["color", "gray 6"],
+    ["color", "Town", "60 0"],
+    ["color", "Town", "60 -16.8"],
+    ["color", "Town", "60 -16.5"],
+    ["color", "Town", "60 -18"]
+  ]
+}
