@@ -1,0 +1,79 @@
+{
+ "case": "ChartSectors",
+ "scenario": "main",
+ "sourceSha256": "7dfa2775535f48818825de325fb4b487ee4769b45ba6b80b7ed82496260b9955",
+ "stepsSha256": "595c44f5e170885ba541973211e8d0dd36f3016c37289b13c41c5708451f2573",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T12:40:04Z", "seconds": 25.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52279357193", "commit": "8bc635c70fe770ecca65b178ad186f41103dbaed", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 325.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Cleo", "value": "20", "enabled": true, "frame": [104.62, 356.33, 96.38, 101.34]},
+    {"kind": "element", "label": "Ada", "value": "50", "enabled": true, "frame": [201, 356.33, 101.34, 202.68]},
+    {"kind": "element", "label": "Bob", "value": "30", "enabled": true, "frame": [99.63, 426.36, 101.37, 132.66]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [
+    "0 chart: 31 356.49 340 220",
+    "0 plot: 0 -0.15 340 203"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 325.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Cleo", "value": "20", "enabled": true, "frame": [74.2, 356.34, 103.3, 92.05]},
+    {"kind": "element", "label": "Ada", "value": "50", "enabled": true, "frame": [179.5, 356.34, 109, 219.99]},
+    {"kind": "element", "label": "Bob", "value": "30", "enabled": true, "frame": [68.47, 433.29, 109.03, 143.03]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [
+    "1 chart: 31 356.49 340 220",
+    "1 plot: 0 -0.15 295 220"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 325.67, 35.67, 20.33]},
+    {"kind": "text", "label": "Middle", "value": "", "enabled": true, "frame": [175.17, 456.32, 51.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [
+    "2 chart: 31 356.49 340 220",
+    "2 plot: 0 -0.15 340 220"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 325.67, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [
+    "3 chart: 31 356.49 340 220",
+    "3 plot: 0 -0.15 340 220"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 325.67, 35.67, 20.33]},
+    {"kind": "element", "label": "Cleo", "value": "20", "enabled": true, "frame": [104.62, 356.33, 96.38, 101.34]},
+    {"kind": "element", "label": "Ada", "value": "50", "enabled": true, "frame": [201, 356.33, 101.34, 202.68]},
+    {"kind": "element", "label": "Bob", "value": "30", "enabled": true, "frame": [99.63, 426.36, 101.37, 132.66]}
+   ]
+  }
+ ]
+}
