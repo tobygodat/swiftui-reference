@@ -1,13 +1,15 @@
 {
   "left": [
     ["drag", "Shelf", "-60 0 0.5"],
-    ["drag", "Shelf", "-20 0 0.5"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-130 0 100"],
     ["drag", "Shelf", "60 0 0.5"]
   ],
   "leftmargin": [
     ["tap", "Next"],
     ["drag", "Shelf", "-60 0 0.5"],
-    ["drag", "Shelf", "-20 0 0.5"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-130 0 100"],
     ["drag", "Shelf", "60 0 0.5"]
   ],
   "never": [
@@ -23,7 +25,8 @@
     ["tap", "Next"],
     ["tap", "Next"],
     ["drag", "Shelf", "-60 0 0.5"],
-    ["drag", "Shelf", "-20 0 0.5"],
+    ["pull", "Shelf", "-60 0 100"],
+    ["pull", "Shelf", "-80 0 100"],
     ["drag", "Shelf", "60 0 0.5"]
   ],
   "paging": [
