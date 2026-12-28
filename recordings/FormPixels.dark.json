@@ -1,0 +1,223 @@
+{
+ "case": "FormPixels",
+ "scenario": "dark",
+ "sourceSha256": "107785874c2ed9c6340d1a5711cf72dcb13002b07809043ccd236cde9ceb7b57",
+ "stepsSha256": "f1c6e45f023dcc00a3c336ea4230697853930fac3ac7c03138fe99f2ad6fce79",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T15:30:15Z", "seconds": 47.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52322225604", "commit": "260bd593448684c5797ed24ae3ff5d00d440ceda", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Dark"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "border", "-45 0"],
+   "color": "#252526",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "border", "-25 0"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "radial", "0 -49"],
+   "color": "#ff4245",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "radial", "0 -20"],
+   "color": "#b62f31",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "radial", "0 0"],
+   "color": "#6d1c1e",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["color", "radial", "0 25"],
+   "color": "#120505",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "radial", "0 40"],
+   "color": "#010000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "linear", "-40 40"],
+   "color": "#f05560",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "linear", "0 0"],
+   "color": "#ae7faa",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "linear", "40 -40"],
+   "color": "#4a90ef",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["color", "linear", "-40 -40"],
+   "color": "#ae7fab",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [161.33, 321, 35.67, 20.33]},
+    {"kind": "button", "label": "Dark", "value": "", "enabled": true, "frame": [205, 321, 36, 20.33]},
+    {"kind": "element", "label": "linear", "value": "", "enabled": true, "frame": [31, 361.33, 100, 100]},
+    {"kind": "element", "label": "angular", "value": "", "enabled": true, "frame": [151, 361.33, 100, 100]},
+    {"kind": "element", "label": "radial", "value": "", "enabled": true, "frame": [271, 361.33, 100, 100]},
+    {"kind": "element", "label": "any", "value": "", "enabled": true, "frame": [31, 481.33, 100, 100]},
+    {"kind": "element", "label": "border", "value": "", "enabled": true, "frame": [151, 481.33, 100, 100]},
+    {"kind": "element", "label": "elliptical", "value": "", "enabled": true, "frame": [271, 481.33, 100, 100]}
+   ]
+  }
+ ]
+}

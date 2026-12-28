@@ -1,0 +1,153 @@
+{
+ "case": "ActionNames",
+ "scenario": "focus",
+ "sourceSha256": "3cade033486b4af85d85e34a0950d54593b5fa6ecc04149e24da71f2e3f69a43",
+ "stepsSha256": "c4708c60313ec8c49487e2d6adb510b2109d8210ac87abc71c99fb60809ac0db",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T15:36:57Z", "seconds": 29.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52322225604", "commit": "260bd593448684c5797ed24ae3ff5d00d440ceda", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Count 0 number 0", "value": "", "enabled": true, "frame": [131.67, 219.17, 138.67, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 251.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 284, 39.33, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [184.33, 316.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Second", "value": "", "enabled": true, "frame": [172, 348.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 381, 40.67, 20.33]},
+    {"kind": "field", "label": "One", "value": "", "enabled": true, "frame": [0, 413.33, 402, 22]},
+    {"kind": "field", "label": "Two", "value": "", "enabled": true, "frame": [0, 447.33, 402, 22]},
+    {"kind": "text", "label": "Tapped", "value": "", "enabled": true, "frame": [172.5, 481.17, 57, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 513.5, 44.33, 20.33]},
+    {"kind": "text", "label": "Both", "value": "", "enabled": true, "frame": [183, 545.83, 36, 20.33]},
+    {"kind": "text", "label": "Local", "value": "", "enabled": true, "frame": [180.83, 588, 40.33, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 630.33, 43.33, 20.33]},
+    {"kind": "text", "label": "stopped", "value": "", "enabled": true, "frame": [169.5, 662.5, 63, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "First"],
+   "printed": [
+    "focus none to first"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 0 number 0", "value": "", "enabled": true, "frame": [131.67, 72.17, 138.67, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 104.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 137, 39.33, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [184.33, 169.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Second", "value": "", "enabled": true, "frame": [172, 201.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 234, 40.67, 20.33]},
+    {"kind": "field", "label": "One", "value": "", "enabled": true, "frame": [0, 266.33, 402, 22]},
+    {"kind": "field", "label": "Two", "value": "", "enabled": true, "frame": [0, 300.33, 402, 22]},
+    {"kind": "text", "label": "Tapped", "value": "", "enabled": true, "frame": [172.5, 334.17, 57, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 366.5, 44.33, 20.33]},
+    {"kind": "text", "label": "Both", "value": "", "enabled": true, "frame": [183, 398.83, 36, 20.33]},
+    {"kind": "text", "label": "Local", "value": "", "enabled": true, "frame": [180.83, 441, 40.33, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 483.33, 43.33, 20.33]},
+    {"kind": "text", "label": "stopped", "value": "", "enabled": true, "frame": [169.5, 515.5, 63, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Second"],
+   "printed": [
+    "focus first to second"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 0 number 0", "value": "", "enabled": true, "frame": [131.67, 72.17, 138.67, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 104.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 137, 39.33, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [184.33, 169.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Second", "value": "", "enabled": true, "frame": [172, 201.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 234, 40.67, 20.33]},
+    {"kind": "field", "label": "One", "value": "", "enabled": true, "frame": [0, 266.33, 402, 22]},
+    {"kind": "field", "label": "Two", "value": "", "enabled": true, "frame": [0, 300.33, 402, 22]},
+    {"kind": "text", "label": "Tapped", "value": "", "enabled": true, "frame": [172.5, 334.17, 57, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 366.5, 44.33, 20.33]},
+    {"kind": "text", "label": "Both", "value": "", "enabled": true, "frame": [183, 398.83, 36, 20.33]},
+    {"kind": "text", "label": "Local", "value": "", "enabled": true, "frame": [180.83, 441, 40.33, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 483.33, 43.33, 20.33]},
+    {"kind": "text", "label": "stopped", "value": "", "enabled": true, "frame": [169.5, 515.5, 63, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "None"],
+   "printed": [
+    "focus second to none"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 0 number 0", "value": "", "enabled": true, "frame": [131.67, 219.17, 138.67, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 251.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 284, 39.33, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [184.33, 316.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Second", "value": "", "enabled": true, "frame": [172, 348.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 381, 40.67, 20.33]},
+    {"kind": "field", "label": "One", "value": "", "enabled": true, "frame": [0, 413.33, 402, 22]},
+    {"kind": "field", "label": "Two", "value": "", "enabled": true, "frame": [0, 447.33, 402, 22]},
+    {"kind": "text", "label": "Tapped", "value": "", "enabled": true, "frame": [172.5, 481.17, 57, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 513.5, 44.33, 20.33]},
+    {"kind": "text", "label": "Both", "value": "", "enabled": true, "frame": [183, 545.83, 36, 20.33]},
+    {"kind": "text", "label": "Local", "value": "", "enabled": true, "frame": [180.83, 588, 40.33, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 630.33, 43.33, 20.33]},
+    {"kind": "text", "label": "stopped", "value": "", "enabled": true, "frame": [169.5, 662.5, 63, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "Two"],
+   "printed": [
+    "focus none to second"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 0 number 0", "value": "", "enabled": true, "frame": [131.67, 72.17, 138.67, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 104.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 137, 39.33, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [184.33, 169.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Second", "value": "", "enabled": true, "frame": [172, 201.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 234, 40.67, 20.33]},
+    {"kind": "field", "label": "One", "value": "", "enabled": true, "frame": [0, 266.33, 402, 22]},
+    {"kind": "field", "label": "Two", "value": "", "enabled": true, "frame": [0, 300.33, 402, 22]},
+    {"kind": "text", "label": "Tapped", "value": "", "enabled": true, "frame": [172.5, 334.17, 57, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 366.5, 44.33, 20.33]},
+    {"kind": "text", "label": "Both", "value": "", "enabled": true, "frame": [183, 398.83, 36, 20.33]},
+    {"kind": "text", "label": "Local", "value": "", "enabled": true, "frame": [180.83, 441, 40.33, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 483.33, 43.33, 20.33]},
+    {"kind": "text", "label": "stopped", "value": "", "enabled": true, "frame": [169.5, 515.5, 63, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "One"],
+   "printed": [
+    "focus second to first"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Count 0 number 0", "value": "", "enabled": true, "frame": [131.67, 72.17, 138.67, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 104.67, 46.33, 20.33]},
+    {"kind": "button", "label": "Send", "value": "", "enabled": true, "frame": [181.33, 137, 39.33, 20.33]},
+    {"kind": "button", "label": "First", "value": "", "enabled": true, "frame": [184.33, 169.33, 33.33, 20.33]},
+    {"kind": "button", "label": "Second", "value": "", "enabled": true, "frame": [172, 201.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [180.67, 234, 40.67, 20.33]},
+    {"kind": "field", "label": "One", "value": "", "enabled": true, "frame": [0, 266.33, 402, 22]},
+    {"kind": "field", "label": "Two", "value": "", "enabled": true, "frame": [0, 300.33, 402, 22]},
+    {"kind": "text", "label": "Tapped", "value": "", "enabled": true, "frame": [172.5, 334.17, 57, 20.33]},
+    {"kind": "text", "label": "Twice", "value": "", "enabled": true, "frame": [178.83, 366.5, 44.33, 20.33]},
+    {"kind": "text", "label": "Both", "value": "", "enabled": true, "frame": [183, 398.83, 36, 20.33]},
+    {"kind": "text", "label": "Local", "value": "", "enabled": true, "frame": [180.83, 441, 40.33, 20.33]},
+    {"kind": "button", "label": "Clock", "value": "", "enabled": true, "frame": [179.33, 483.33, 43.33, 20.33]},
+    {"kind": "text", "label": "stopped", "value": "", "enabled": true, "frame": [169.5, 515.5, 63, 20.33]}
+   ]
+  }
+ ]
+}
