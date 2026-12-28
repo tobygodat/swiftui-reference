@@ -1,0 +1,72 @@
+{
+ "case": "KeyboardPlaces",
+ "scenario": "decimal",
+ "sourceSha256": "a8ada69aaaedbbb7d1cd9e3809b99f738ad64653886fa879688b464fe85343f4",
+ "stepsSha256": "4af7dd4fc5be62e2f166cde6767125cc1be620391200a2692287835b82116dd7",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T21:49:33Z", "seconds": 21.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52387004135", "commit": "b414727820fde069a9f40a910f9682107d02f6a0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "form", "value": "", "enabled": true, "frame": [183.33, 295.67, 35.67, 20.33]},
+    {"kind": "button", "label": "scroll", "value": "", "enabled": true, "frame": [180.67, 318, 41, 20.33]},
+    {"kind": "button", "label": "chat", "value": "", "enabled": true, "frame": [184.33, 340.33, 33.67, 20.33]},
+    {"kind": "button", "label": "bars", "value": "", "enabled": true, "frame": [184.33, 362.67, 33.33, 20.33]},
+    {"kind": "button", "label": "tabs", "value": "", "enabled": true, "frame": [184.33, 385, 33.33, 20.33]},
+    {"kind": "button", "label": "centered", "value": "", "enabled": true, "frame": [167, 407.33, 68, 20.33]},
+    {"kind": "button", "label": "ignored", "value": "", "enabled": true, "frame": [172, 429.67, 58, 20.33]},
+    {"kind": "button", "label": "all edges", "value": "", "enabled": true, "frame": [167, 452, 68, 20.33]},
+    {"kind": "button", "label": "medium", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.33, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 496.67, 38, 20.33]},
+    {"kind": "button", "label": "number", "value": "", "enabled": true, "frame": [171.67, 519, 59, 20.33]},
+    {"kind": "button", "label": "decimal", "value": "", "enabled": true, "frame": [171.33, 541.33, 59.33, 20.33]},
+    {"kind": "button", "label": "email", "value": "", "enabled": true, "frame": [181, 563.67, 40.33, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [183, 586, 36.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "decimal"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 90.33, 44.67, 20.33]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 819.67, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Street"],
+   "printed": [
+    "focused true"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 90.33, 44.67, 20.33]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 551.67, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Leave"],
+   "printed": [
+    "focused false"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 62, 402, 22]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 90.33, 44.67, 20.33]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 819.67, 34.33, 20.33]}
+   ]
+  }
+ ]
+}

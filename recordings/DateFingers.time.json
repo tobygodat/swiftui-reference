@@ -1,0 +1,137 @@
+{
+ "case": "DateFingers",
+ "scenario": "time",
+ "sourceSha256": "4dec893817c9ea609aa6575b9ddb9858de40ad1d8a8a02c8d3f0362c8c171ca2",
+ "stepsSha256": "d5180a839619111efeede961829ce10d68e76090baba3ea4bce41eaf658a63bd",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T21:43:49Z", "seconds": 25.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52387004135", "commit": "b414727820fde069a9f40a910f9682107d02f6a0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Dates", "value": "", "enabled": true, "frame": [178.83, 393.5, 44.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 434, 35.67, 20.33]},
+    {"kind": "text", "label": "Day", "value": "", "enabled": true, "frame": [16, 481.17, 29.67, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 21, 2026", "enabled": true, "frame": [261.67, 474.33, 124.33, 34.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Dates", "value": "", "enabled": true, "frame": [178.83, 392.67, 44.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 433, 35.67, 20.33]},
+    {"kind": "text", "label": "Time", "value": "", "enabled": true, "frame": [16, 481.17, 37.67, 20.33]},
+    {"kind": "button", "label": "Time Picker", "value": "2:13 PM", "enabled": true, "frame": [299.67, 473.33, 86.33, 36]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Dates"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Dates", "value": "", "enabled": true, "frame": [178.83, 392.67, 44.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 433, 35.67, 20.33]},
+    {"kind": "text", "label": "Time", "value": "", "enabled": true, "frame": [16, 481.17, 37.67, 20.33]},
+    {"kind": "button", "label": "Time Picker", "value": "2:13 PM", "enabled": true, "frame": [299.67, 473.33, 86.33, 36]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Time Picker"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "11 o’clock", "value": "", "enabled": true, "frame": [134.46, 306.4, 53.91, 9.41]},
+    {"kind": "element", "label": "10 minutes", "value": "", "enabled": true, "frame": [192.15, 306.4, 48.08, 9.41]},
+    {"kind": "element", "label": "12 o’clock", "value": "", "enabled": true, "frame": [132.26, 316.21, 55.06, 20.7]},
+    {"kind": "element", "label": "11 minutes", "value": "", "enabled": true, "frame": [191.42, 316.21, 49.3, 20.7]},
+    {"kind": "element", "label": "1 o’clock", "value": "", "enabled": true, "frame": [131, 336.94, 55, 29.59]},
+    {"kind": "element", "label": "1 o’clock", "value": "", "enabled": true, "frame": [131.01, 337.56, 55.46, 28.97]},
+    {"kind": "element", "label": "12 minutes", "value": "", "enabled": true, "frame": [191, 336.94, 50, 29.59]},
+    {"kind": "element", "label": "12 minutes", "value": "", "enabled": true, "frame": [191, 337.56, 49.99, 28.97]},
+    {"kind": "element", "label": "AM", "value": "", "enabled": true, "frame": [245.66, 337.56, 65.32, 28.97]},
+    {"kind": "element", "label": "AM", "value": "", "enabled": true, "frame": [246, 336.94, 65, 29.59]},
+    {"kind": "element", "label": "2 o’clock", "value": "", "enabled": true, "frame": [131, 367.33, 55, 32]},
+    {"kind": "element", "label": "2 o’clock", "value": "", "enabled": true, "frame": [131, 367.33, 55, 32]},
+    {"kind": "element", "label": "2 o’clock", "value": "", "enabled": true, "frame": [131, 367.33, 55, 32]},
+    {"kind": "element", "label": "Hours", "value": "2 o’clock", "enabled": false, "frame": [131, 368.33, 29, 29.67]},
+    {"kind": "element", "label": "13 minutes", "value": "", "enabled": true, "frame": [191, 367.33, 50, 32]},
+    {"kind": "element", "label": "13 minutes", "value": "", "enabled": true, "frame": [191, 367.33, 50, 32]},
+    {"kind": "element", "label": "13 minutes", "value": "", "enabled": true, "frame": [191, 367.33, 50, 32]},
+    {"kind": "element", "label": "Minutes", "value": "13 minutes", "enabled": false, "frame": [202, 368.33, 29, 29.67]},
+    {"kind": "element", "label": "PM", "value": "", "enabled": true, "frame": [246, 367.33, 65, 32]},
+    {"kind": "element", "label": "PM", "value": "", "enabled": true, "frame": [246, 367.33, 65, 32]},
+    {"kind": "element", "label": "PM", "value": "", "enabled": true, "frame": [246, 367.33, 65, 32]},
+    {"kind": "element", "label": "3 o’clock", "value": "", "enabled": true, "frame": [131, 400.15, 55, 29.54]},
+    {"kind": "element", "label": "3 o’clock", "value": "", "enabled": true, "frame": [131.02, 400.14, 55.46, 28.91]},
+    {"kind": "element", "label": "14 minutes", "value": "", "enabled": true, "frame": [191, 400.15, 50, 29.54]},
+    {"kind": "element", "label": "14 minutes", "value": "", "enabled": true, "frame": [191.01, 400.14, 49.99, 28.91]},
+    {"kind": "button", "label": "dismiss popup", "value": "", "enabled": true, "frame": [0, 0, 402, 874]},
+    {"kind": "element", "label": "4 o’clock", "value": "", "enabled": true, "frame": [132.28, 429.7, 55.06, 20.59]},
+    {"kind": "element", "label": "15 minutes", "value": "", "enabled": true, "frame": [191.43, 429.7, 49.29, 20.59]},
+    {"kind": "element", "label": "5 o’clock", "value": "", "enabled": true, "frame": [134.49, 450.68, 53.9, 9.29]},
+    {"kind": "element", "label": "16 minutes", "value": "", "enabled": true, "frame": [192.16, 450.68, 48.06, 9.29]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "dismiss popup", "-43 -23"],
+   "printed": [
+    "date 1790000000 to 1790003580"
+   ],
+   "nodes": [
+    {"kind": "element", "label": "12 o’clock", "value": "", "enabled": true, "frame": [134.46, 306.4, 53.91, 9.41]},
+    {"kind": "element", "label": "10 minutes", "value": "", "enabled": true, "frame": [192.15, 306.4, 48.08, 9.41]},
+    {"kind": "element", "label": "1 o’clock", "value": "", "enabled": true, "frame": [132.26, 316.21, 55.06, 20.7]},
+    {"kind": "element", "label": "11 minutes", "value": "", "enabled": true, "frame": [191.42, 316.21, 49.3, 20.7]},
+    {"kind": "element", "label": "2 o’clock", "value": "", "enabled": true, "frame": [131, 336.94, 55, 29.59]},
+    {"kind": "element", "label": "2 o’clock", "value": "", "enabled": true, "frame": [131.01, 337.56, 55.46, 28.97]},
+    {"kind": "element", "label": "12 minutes", "value": "", "enabled": true, "frame": [191, 336.94, 50, 29.59]},
+    {"kind": "element", "label": "12 minutes", "value": "", "enabled": true, "frame": [191, 337.56, 49.99, 28.97]},
+    {"kind": "element", "label": "AM", "value": "", "enabled": true, "frame": [245.66, 337.56, 65.32, 28.97]},
+    {"kind": "element", "label": "AM", "value": "", "enabled": true, "frame": [246, 336.94, 65, 29.59]},
+    {"kind": "element", "label": "3 o’clock", "value": "", "enabled": true, "frame": [131, 367.33, 55, 32]},
+    {"kind": "element", "label": "3 o’clock", "value": "", "enabled": true, "frame": [131, 367.33, 55, 32]},
+    {"kind": "element", "label": "3 o’clock", "value": "", "enabled": true, "frame": [131, 367.33, 55, 32]},
+    {"kind": "element", "label": "Hours", "value": "3 o’clock", "enabled": false, "frame": [131, 368.33, 29, 29.67]},
+    {"kind": "element", "label": "13 minutes", "value": "", "enabled": true, "frame": [191, 367.33, 50, 32]},
+    {"kind": "element", "label": "13 minutes", "value": "", "enabled": true, "frame": [191, 367.33, 50, 32]},
+    {"kind": "element", "label": "13 minutes", "value": "", "enabled": true, "frame": [191, 367.33, 50, 32]},
+    {"kind": "element", "label": "Minutes", "value": "13 minutes", "enabled": false, "frame": [202, 368.33, 29, 29.67]},
+    {"kind": "element", "label": "PM", "value": "", "enabled": true, "frame": [246, 367.33, 65, 32]},
+    {"kind": "element", "label": "PM", "value": "", "enabled": true, "frame": [246, 367.33, 65, 32]},
+    {"kind": "element", "label": "PM", "value": "", "enabled": true, "frame": [246, 367.33, 65, 32]},
+    {"kind": "element", "label": "4 o’clock", "value": "", "enabled": true, "frame": [131, 400.15, 55, 29.54]},
+    {"kind": "element", "label": "4 o’clock", "value": "", "enabled": true, "frame": [131.02, 400.14, 55.46, 28.91]},
+    {"kind": "element", "label": "14 minutes", "value": "", "enabled": true, "frame": [191, 400.15, 50, 29.54]},
+    {"kind": "element", "label": "14 minutes", "value": "", "enabled": true, "frame": [191.01, 400.14, 49.99, 28.91]},
+    {"kind": "button", "label": "dismiss popup", "value": "", "enabled": true, "frame": [0, 0, 402, 874]},
+    {"kind": "element", "label": "5 o’clock", "value": "", "enabled": true, "frame": [132.28, 429.7, 55.06, 20.59]},
+    {"kind": "element", "label": "15 minutes", "value": "", "enabled": true, "frame": [191.43, 429.7, 49.29, 20.59]},
+    {"kind": "element", "label": "6 o’clock", "value": "", "enabled": true, "frame": [134.49, 450.68, 53.9, 9.29]},
+    {"kind": "element", "label": "16 minutes", "value": "", "enabled": true, "frame": [192.16, 450.68, 48.06, 9.29]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "dismiss popup", "0 330"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Dates", "value": "", "enabled": true, "frame": [178.83, 392.67, 44.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 433, 35.67, 20.33]},
+    {"kind": "text", "label": "Time", "value": "", "enabled": true, "frame": [16, 481.17, 37.67, 20.33]},
+    {"kind": "button", "label": "Time Picker", "value": "3:13 PM", "enabled": true, "frame": [299.67, 473.33, 86.33, 36]}
+   ]
+  }
+ ]
+}

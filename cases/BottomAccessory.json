@@ -1,0 +1,16 @@
+{
+  "main": [
+    ["line", "screen", "740"],
+    ["line", "screen", "750"],
+    ["line", "screen", "760"],
+    ["line", "screen", "770"],
+    ["tap", "Stop"],
+    ["tap", "Next"],
+    ["tap", "Turn"],
+    ["line", "screen", "760"],
+    ["tap", "Turn"],
+    ["tap", "Next"],
+    ["line", "screen", "760"],
+    ["tap", "Other"]
+  ]
+}

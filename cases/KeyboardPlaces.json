@@ -1,0 +1,72 @@
+{
+  "form": [
+    ["tap", "form"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "scroll": [
+    ["tap", "scroll"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "chat": [
+    ["tap", "chat"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "bars": [
+    ["tap", "bars"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "tabs": [
+    ["tap", "tabs"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "centered": [
+    ["tap", "centered"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "ignored": [
+    ["tap", "ignored"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "all-edges": [
+    ["tap", "all edges"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "medium": [
+    ["tap", "medium"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "large": [
+    ["tap", "large"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "number": [
+    ["tap", "number"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "decimal": [
+    ["tap", "decimal"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "email": [
+    ["tap", "email"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "plain": [
+    ["tap", "plain"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ]
+}

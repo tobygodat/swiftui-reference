@@ -1,0 +1,130 @@
+{
+ "case": "DateFingers",
+ "scenario": "day",
+ "sourceSha256": "4dec893817c9ea609aa6575b9ddb9858de40ad1d8a8a02c8d3f0362c8c171ca2",
+ "stepsSha256": "d5180a839619111efeede961829ce10d68e76090baba3ea4bce41eaf658a63bd",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T21:43:24Z", "seconds": 29.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52387004135", "commit": "b414727820fde069a9f40a910f9682107d02f6a0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Dates", "value": "", "enabled": true, "frame": [178.83, 393.5, 44.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 434, 35.67, 20.33]},
+    {"kind": "text", "label": "Day", "value": "", "enabled": true, "frame": [16, 481.17, 29.67, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 21, 2026", "enabled": true, "frame": [261.67, 474.33, 124.33, 34.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Dates"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Dates", "value": "", "enabled": true, "frame": [178.83, 393.5, 44.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 434, 35.67, 20.33]},
+    {"kind": "text", "label": "Day", "value": "", "enabled": true, "frame": [16, 481.17, 29.67, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 21, 2026", "enabled": true, "frame": [261.67, 474.33, 124.33, 34.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Date Picker"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Month", "value": "September 2026", "enabled": true, "frame": [16, 169.67, 320, 37.67]},
+    {"kind": "button", "label": "Tuesday, September 1", "value": "", "enabled": true, "frame": [111.67, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 2", "value": "", "enabled": true, "frame": [154.33, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Thursday, September 3", "value": "", "enabled": true, "frame": [197, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Friday, September 4", "value": "", "enabled": true, "frame": [239.67, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Saturday, September 5", "value": "", "enabled": true, "frame": [282.33, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Sunday, September 6", "value": "", "enabled": true, "frame": [26.33, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Monday, September 7", "value": "", "enabled": true, "frame": [69, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Tuesday, September 8", "value": "", "enabled": true, "frame": [111.67, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 9", "value": "", "enabled": true, "frame": [154.33, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Thursday, September 10", "value": "", "enabled": true, "frame": [197, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Friday, September 11", "value": "", "enabled": true, "frame": [239.67, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Saturday, September 12", "value": "", "enabled": true, "frame": [282.33, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Sunday, September 13", "value": "", "enabled": true, "frame": [26.33, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Monday, September 14", "value": "", "enabled": true, "frame": [69, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Tuesday, September 15", "value": "", "enabled": true, "frame": [111.67, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 16", "value": "", "enabled": true, "frame": [154.33, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Thursday, September 17", "value": "", "enabled": true, "frame": [197, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Friday, September 18", "value": "", "enabled": true, "frame": [239.67, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Saturday, September 19", "value": "", "enabled": true, "frame": [282.33, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Sunday, September 20", "value": "", "enabled": true, "frame": [26.33, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Monday, September 21", "value": "selected", "enabled": true, "frame": [69, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Tuesday, September 22", "value": "", "enabled": true, "frame": [111.67, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 23", "value": "", "enabled": true, "frame": [154.33, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Thursday, September 24", "value": "", "enabled": true, "frame": [197, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Friday, September 25", "value": "", "enabled": true, "frame": [239.67, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Saturday, September 26", "value": "", "enabled": true, "frame": [282.33, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "dismiss popup", "value": "", "enabled": true, "frame": [0, 0, 402, 874]},
+    {"kind": "button", "label": "Sunday, September 27", "value": "", "enabled": true, "frame": [26.33, 422.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Monday, September 28", "value": "", "enabled": true, "frame": [69, 422.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Tuesday, September 29", "value": "", "enabled": true, "frame": [111.67, 422.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 30", "value": "", "enabled": true, "frame": [154.33, 422.67, 42.67, 45.67]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["touch", "Tuesday, September 15"],
+   "printed": [
+    "date 1790000000 to 1789481580"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Month", "value": "September 2026", "enabled": true, "frame": [16, 169.67, 320, 37.67]},
+    {"kind": "button", "label": "Tuesday, September 1", "value": "", "enabled": true, "frame": [111.67, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 2", "value": "", "enabled": true, "frame": [154.33, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Thursday, September 3", "value": "", "enabled": true, "frame": [197, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Friday, September 4", "value": "", "enabled": true, "frame": [239.67, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Saturday, September 5", "value": "", "enabled": true, "frame": [282.33, 240, 42.67, 45.67]},
+    {"kind": "button", "label": "Sunday, September 6", "value": "", "enabled": true, "frame": [26.33, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Monday, September 7", "value": "", "enabled": true, "frame": [69, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Tuesday, September 8", "value": "", "enabled": true, "frame": [111.67, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 9", "value": "", "enabled": true, "frame": [154.33, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Thursday, September 10", "value": "", "enabled": true, "frame": [197, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Friday, September 11", "value": "", "enabled": true, "frame": [239.67, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Saturday, September 12", "value": "", "enabled": true, "frame": [282.33, 285.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Sunday, September 13", "value": "", "enabled": true, "frame": [26.33, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Monday, September 14", "value": "", "enabled": true, "frame": [69, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Tuesday, September 15", "value": "selected", "enabled": true, "frame": [111.67, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 16", "value": "", "enabled": true, "frame": [154.33, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Thursday, September 17", "value": "", "enabled": true, "frame": [197, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Friday, September 18", "value": "", "enabled": true, "frame": [239.67, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Saturday, September 19", "value": "", "enabled": true, "frame": [282.33, 331.33, 42.67, 45.67]},
+    {"kind": "button", "label": "Sunday, September 20", "value": "", "enabled": true, "frame": [26.33, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Monday, September 21", "value": "", "enabled": true, "frame": [69, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Tuesday, September 22", "value": "", "enabled": true, "frame": [111.67, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 23", "value": "", "enabled": true, "frame": [154.33, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Thursday, September 24", "value": "", "enabled": true, "frame": [197, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Friday, September 25", "value": "", "enabled": true, "frame": [239.67, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "Saturday, September 26", "value": "", "enabled": true, "frame": [282.33, 377, 42.67, 45.67]},
+    {"kind": "button", "label": "dismiss popup", "value": "", "enabled": true, "frame": [0, 0, 402, 874]},
+    {"kind": "button", "label": "Sunday, September 27", "value": "", "enabled": true, "frame": [26.33, 422.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Monday, September 28", "value": "", "enabled": true, "frame": [69, 422.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Tuesday, September 29", "value": "", "enabled": true, "frame": [111.67, 422.67, 42.67, 45.67]},
+    {"kind": "button", "label": "Wednesday, September 30", "value": "", "enabled": true, "frame": [154.33, 422.67, 42.67, 45.67]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "dismiss popup", "0 330"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Dates", "value": "", "enabled": true, "frame": [178.83, 393.5, 44.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 434, 35.67, 20.33]},
+    {"kind": "text", "label": "Day", "value": "", "enabled": true, "frame": [16, 481.17, 29.67, 20.33]},
+    {"kind": "button", "label": "Date Picker", "value": "Sep 15, 2026", "enabled": true, "frame": [261.67, 474.33, 124.33, 34.33]}
+   ]
+  }
+ ]
+}

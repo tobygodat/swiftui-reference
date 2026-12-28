@@ -1,0 +1,126 @@
+{
+ "case": "KeyboardPlaces",
+ "scenario": "scroll",
+ "sourceSha256": "a8ada69aaaedbbb7d1cd9e3809b99f738ad64653886fa879688b464fe85343f4",
+ "stepsSha256": "4af7dd4fc5be62e2f166cde6767125cc1be620391200a2692287835b82116dd7",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T21:45:49Z", "seconds": 31.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52387004135", "commit": "b414727820fde069a9f40a910f9682107d02f6a0", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "form", "value": "", "enabled": true, "frame": [183.33, 295.67, 35.67, 20.33]},
+    {"kind": "button", "label": "scroll", "value": "", "enabled": true, "frame": [180.67, 318, 41, 20.33]},
+    {"kind": "button", "label": "chat", "value": "", "enabled": true, "frame": [184.33, 340.33, 33.67, 20.33]},
+    {"kind": "button", "label": "bars", "value": "", "enabled": true, "frame": [184.33, 362.67, 33.33, 20.33]},
+    {"kind": "button", "label": "tabs", "value": "", "enabled": true, "frame": [184.33, 385, 33.33, 20.33]},
+    {"kind": "button", "label": "centered", "value": "", "enabled": true, "frame": [167, 407.33, 68, 20.33]},
+    {"kind": "button", "label": "ignored", "value": "", "enabled": true, "frame": [172, 429.67, 58, 20.33]},
+    {"kind": "button", "label": "all edges", "value": "", "enabled": true, "frame": [167, 452, 68, 20.33]},
+    {"kind": "button", "label": "medium", "value": "", "enabled": true, "frame": [170.33, 474.33, 61.33, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 496.67, 38, 20.33]},
+    {"kind": "button", "label": "number", "value": "", "enabled": true, "frame": [171.67, 519, 59, 20.33]},
+    {"kind": "button", "label": "decimal", "value": "", "enabled": true, "frame": [171.33, 541.33, 59.33, 20.33]},
+    {"kind": "button", "label": "email", "value": "", "enabled": true, "frame": [181, 563.67, 40.33, 20.33]},
+    {"kind": "button", "label": "plain", "value": "", "enabled": true, "frame": [183, 586, 36.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "scroll"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [357.33, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "Line 1", "value": "", "enabled": true, "frame": [179.17, 73.83, 43.67, 20.33]},
+    {"kind": "text", "label": "Line 2", "value": "", "enabled": true, "frame": [178, 117.83, 46, 20.33]},
+    {"kind": "text", "label": "Line 3", "value": "", "enabled": true, "frame": [177.67, 161.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 4", "value": "", "enabled": true, "frame": [177.67, 205.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 5", "value": "", "enabled": true, "frame": [177.83, 249.83, 46.33, 20.33]},
+    {"kind": "text", "label": "Line 6", "value": "", "enabled": true, "frame": [177.67, 293.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 7", "value": "", "enabled": true, "frame": [178.17, 337.83, 45.67, 20.33]},
+    {"kind": "text", "label": "Line 8", "value": "", "enabled": true, "frame": [177.67, 381.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 9", "value": "", "enabled": true, "frame": [177.67, 425.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 10", "value": "", "enabled": true, "frame": [174, 469.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 11", "value": "", "enabled": true, "frame": [175.33, 513.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Line 12", "value": "", "enabled": true, "frame": [174.17, 557.83, 53.67, 20.33]},
+    {"kind": "text", "label": "Line 13", "value": "", "enabled": true, "frame": [174, 601.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 14", "value": "", "enabled": true, "frame": [173.83, 645.83, 54.33, 20.33]},
+    {"kind": "text", "label": "Line 15", "value": "", "enabled": true, "frame": [174.17, 689.83, 53.67, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 733, 402, 22]},
+    {"kind": "text", "label": "Line 16", "value": "", "enabled": true, "frame": [174, 777.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 17", "value": "", "enabled": true, "frame": [174.5, 821.83, 53, 20.33]},
+    {"kind": "text", "label": "Line 18", "value": "", "enabled": true, "frame": [174, 865.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 19", "value": "", "enabled": true, "frame": [174, 909.83, 54, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Street"],
+   "printed": [
+    "focused true"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Line 1", "value": "", "enabled": true, "frame": [179.17, -135.17, 43.67, 20.33]},
+    {"kind": "text", "label": "Line 2", "value": "", "enabled": true, "frame": [178, -91.17, 46, 20.33]},
+    {"kind": "text", "label": "Line 3", "value": "", "enabled": true, "frame": [177.67, -47.17, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 4", "value": "", "enabled": true, "frame": [177.67, -3.17, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 5", "value": "", "enabled": true, "frame": [177.83, 40.83, 46.33, 20.33]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [357.33, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "Line 6", "value": "", "enabled": true, "frame": [177.67, 84.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 7", "value": "", "enabled": true, "frame": [178.17, 128.83, 45.67, 20.33]},
+    {"kind": "text", "label": "Line 8", "value": "", "enabled": true, "frame": [177.67, 172.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 9", "value": "", "enabled": true, "frame": [177.67, 216.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 10", "value": "", "enabled": true, "frame": [174, 260.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 11", "value": "", "enabled": true, "frame": [175.33, 304.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Line 12", "value": "", "enabled": true, "frame": [174.17, 348.83, 53.67, 20.33]},
+    {"kind": "text", "label": "Line 13", "value": "", "enabled": true, "frame": [174, 392.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 14", "value": "", "enabled": true, "frame": [173.83, 436.83, 54.33, 20.33]},
+    {"kind": "text", "label": "Line 15", "value": "", "enabled": true, "frame": [174.17, 480.83, 53.67, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 524, 402, 22]},
+    {"kind": "text", "label": "Line 16", "value": "", "enabled": true, "frame": [174, 568.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 17", "value": "", "enabled": true, "frame": [174.5, 612.83, 53, 20.33]},
+    {"kind": "text", "label": "Line 18", "value": "", "enabled": true, "frame": [174, 656.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 19", "value": "", "enabled": true, "frame": [174, 700.83, 54, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Leave"],
+   "printed": [
+    "focused false"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "Line 1", "value": "", "enabled": true, "frame": [179.17, -28.17, 43.67, 20.33]},
+    {"kind": "text", "label": "Line 2", "value": "", "enabled": true, "frame": [178, 15.83, 46, 20.33]},
+    {"kind": "text", "label": "Line 3", "value": "", "enabled": true, "frame": [177.67, 59.83, 46.67, 20.33]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [357.33, 62, 44.67, 20.33]},
+    {"kind": "text", "label": "Line 4", "value": "", "enabled": true, "frame": [177.67, 103.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 5", "value": "", "enabled": true, "frame": [177.83, 147.83, 46.33, 20.33]},
+    {"kind": "text", "label": "Line 6", "value": "", "enabled": true, "frame": [177.67, 191.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 7", "value": "", "enabled": true, "frame": [178.17, 235.83, 45.67, 20.33]},
+    {"kind": "text", "label": "Line 8", "value": "", "enabled": true, "frame": [177.67, 279.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 9", "value": "", "enabled": true, "frame": [177.67, 323.83, 46.67, 20.33]},
+    {"kind": "text", "label": "Line 10", "value": "", "enabled": true, "frame": [174, 367.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 11", "value": "", "enabled": true, "frame": [175.33, 411.83, 51.33, 20.33]},
+    {"kind": "text", "label": "Line 12", "value": "", "enabled": true, "frame": [174.17, 455.83, 53.67, 20.33]},
+    {"kind": "text", "label": "Line 13", "value": "", "enabled": true, "frame": [174, 499.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 14", "value": "", "enabled": true, "frame": [173.83, 543.83, 54.33, 20.33]},
+    {"kind": "text", "label": "Line 15", "value": "", "enabled": true, "frame": [174.17, 587.83, 53.67, 20.33]},
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [0, 631, 402, 22]},
+    {"kind": "text", "label": "Line 16", "value": "", "enabled": true, "frame": [174, 675.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 17", "value": "", "enabled": true, "frame": [174.5, 719.83, 53, 20.33]},
+    {"kind": "text", "label": "Line 18", "value": "", "enabled": true, "frame": [174, 763.83, 54, 20.33]},
+    {"kind": "text", "label": "Line 19", "value": "", "enabled": true, "frame": [174, 807.83, 54, 20.33]}
+   ]
+  }
+ ]
+}
