@@ -1,0 +1,10 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Old order"],
+    ["tap", "Remove"],
+    ["tap", "Stop"],
+    ["tap", "Bin"]
+  ]
+}
