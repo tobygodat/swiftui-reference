@@ -1,0 +1,30 @@
+{
+  "moves": [
+    ["tap", "Go"],
+    ["tap", "Half"],
+    ["tap", "Most"],
+    ["tap", "End"],
+    ["tap", "Go"],
+    ["tap", "End"]
+  ],
+  "letters": [
+    ["tap", "Next"],
+    ["tap", "Go"],
+    ["tap", "Half"],
+    ["tap", "End"]
+  ],
+  "rows": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Go"],
+    ["tap", "Half"],
+    ["tap", "End"]
+  ],
+  "back": [
+    ["tap", "Go"],
+    ["tap", "Half"],
+    ["tap", "Go"],
+    ["tap", "Half"],
+    ["tap", "End"]
+  ]
+}
