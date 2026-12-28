@@ -1,0 +1,282 @@
+{
+ "case": "ListChanges",
+ "scenario": "main",
+ "sourceSha256": "6e02f43a6090ba1c67d72e95395f3562c73271f3970561f0d365847538aca876",
+ "stepsSha256": "91d65c84abcbfd4d25aa3aa4368177069559d37b919c90b9a4de2221c186f84d",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T05:09:15Z", "seconds": 74.3, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52224311155", "commit": "53b7695370fb02cc20eb01e0522747996153573e", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "~ appear a",
+    "~ appear b",
+    "~ appear c"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a,b,c", "value": "", "enabled": true, "frame": [182.5, 62, 37, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 138.83, 9, 20.33]},
+    {"kind": "field", "label": "name a", "value": "a", "enabled": true, "frame": [33, 138, 293.33, 22]},
+    {"kind": "button", "label": "Mark a", "value": "", "enabled": true, "frame": [334.33, 139, 51.67, 20]},
+    {"kind": "text", "label": "b", "value": "", "enabled": true, "frame": [16, 190.83, 10.33, 20.33]},
+    {"kind": "field", "label": "name b", "value": "b", "enabled": true, "frame": [34.33, 190, 291, 22]},
+    {"kind": "button", "label": "Mark b", "value": "", "enabled": true, "frame": [333.33, 191, 52.67, 20]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [16, 242.83, 9.33, 20.33]},
+    {"kind": "field", "label": "name c", "value": "c", "enabled": true, "frame": [33.33, 242, 293, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 243, 51.67, 20]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Mark b"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "a,b,c", "value": "", "enabled": true, "frame": [182.5, 62, 37, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 138.83, 9, 20.33]},
+    {"kind": "field", "label": "name a", "value": "a", "enabled": true, "frame": [33, 138, 293.33, 22]},
+    {"kind": "button", "label": "Mark a", "value": "", "enabled": true, "frame": [334.33, 139, 51.67, 20]},
+    {"kind": "text", "label": "b marked", "value": "", "enabled": true, "frame": [16, 190.83, 71.67, 20.33]},
+    {"kind": "field", "label": "name b", "value": "b", "enabled": true, "frame": [95.67, 190, 229.67, 22]},
+    {"kind": "button", "label": "Mark b", "value": "", "enabled": true, "frame": [333.33, 191, 52.67, 20]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [16, 242.83, 9.33, 20.33]},
+    {"kind": "field", "label": "name c", "value": "c", "enabled": true, "frame": [33.33, 242, 293, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 243, 51.67, 20]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Insert"],
+   "printed": [
+    "~ appear new"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a,new,b,c", "value": "", "enabled": true, "frame": [165.17, 62, 71.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 138.83, 9, 20.33]},
+    {"kind": "field", "label": "name a", "value": "a", "enabled": true, "frame": [33, 138, 293.33, 22]},
+    {"kind": "button", "label": "Mark a", "value": "", "enabled": true, "frame": [334.33, 139, 51.67, 20]},
+    {"kind": "text", "label": "new", "value": "", "enabled": true, "frame": [16, 190.83, 31.67, 20.33]},
+    {"kind": "field", "label": "name new", "value": "new", "enabled": true, "frame": [55.67, 190, 248, 22]},
+    {"kind": "button", "label": "Mark new", "value": "", "enabled": true, "frame": [311.67, 191, 74.33, 20]},
+    {"kind": "text", "label": "b marked", "value": "", "enabled": true, "frame": [16, 242.83, 71.67, 20.33]},
+    {"kind": "field", "label": "name b", "value": "b", "enabled": true, "frame": [95.67, 242, 229.67, 22]},
+    {"kind": "button", "label": "Mark b", "value": "", "enabled": true, "frame": [333.33, 243, 52.67, 20]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [16, 294.83, 9.33, 20.33]},
+    {"kind": "field", "label": "name c", "value": "c", "enabled": true, "frame": [33.33, 294, 293, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 295, 51.67, 20]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Remove b"],
+   "printed": [
+    "~ disappear b"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a,new,c", "value": "", "enabled": true, "frame": [172.33, 62, 57.33, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 138.83, 9, 20.33]},
+    {"kind": "field", "label": "name a", "value": "a", "enabled": true, "frame": [33, 138, 293.33, 22]},
+    {"kind": "button", "label": "Mark a", "value": "", "enabled": true, "frame": [334.33, 139, 51.67, 20]},
+    {"kind": "text", "label": "new", "value": "", "enabled": true, "frame": [16, 190.83, 31.67, 20.33]},
+    {"kind": "field", "label": "name new", "value": "new", "enabled": true, "frame": [55.67, 190, 248, 22]},
+    {"kind": "button", "label": "Mark new", "value": "", "enabled": true, "frame": [311.67, 191, 74.33, 20]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [16, 242.83, 9.33, 20.33]},
+    {"kind": "field", "label": "name c", "value": "c", "enabled": true, "frame": [33.33, 242, 293, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 243, 51.67, 20]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Add b"],
+   "printed": [
+    "~ appear b"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "a,new,c,b", "value": "", "enabled": true, "frame": [165, 62, 72, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 138.83, 9, 20.33]},
+    {"kind": "field", "label": "name a", "value": "a", "enabled": true, "frame": [33, 138, 293.33, 22]},
+    {"kind": "button", "label": "Mark a", "value": "", "enabled": true, "frame": [334.33, 139, 51.67, 20]},
+    {"kind": "text", "label": "new", "value": "", "enabled": true, "frame": [16, 190.83, 31.67, 20.33]},
+    {"kind": "field", "label": "name new", "value": "new", "enabled": true, "frame": [55.67, 190, 248, 22]},
+    {"kind": "button", "label": "Mark new", "value": "", "enabled": true, "frame": [311.67, 191, 74.33, 20]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [16, 242.83, 9.33, 20.33]},
+    {"kind": "field", "label": "name c", "value": "c", "enabled": true, "frame": [33.33, 242, 293, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 243, 51.67, 20]},
+    {"kind": "text", "label": "b marked", "value": "", "enabled": true, "frame": [16, 294.83, 71.67, 20.33]},
+    {"kind": "field", "label": "name b", "value": "b", "enabled": true, "frame": [95.67, 294, 229.67, 22]},
+    {"kind": "button", "label": "Mark b", "value": "", "enabled": true, "frame": [333.33, 295, 52.67, 20]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Shuffle"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "b,c,new,a", "value": "", "enabled": true, "frame": [165.17, 62, 71.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "b marked", "value": "", "enabled": true, "frame": [16, 138.83, 71.67, 20.33]},
+    {"kind": "field", "label": "name b", "value": "b", "enabled": true, "frame": [95.67, 138, 229.67, 22]},
+    {"kind": "button", "label": "Mark b", "value": "", "enabled": true, "frame": [333.33, 139, 52.67, 20]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [16, 190.83, 9.33, 20.33]},
+    {"kind": "field", "label": "name c", "value": "c", "enabled": true, "frame": [33.33, 190, 293, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 191, 51.67, 20]},
+    {"kind": "text", "label": "new", "value": "", "enabled": true, "frame": [16, 242.83, 31.67, 20.33]},
+    {"kind": "field", "label": "name new", "value": "new", "enabled": true, "frame": [55.67, 242, 248, 22]},
+    {"kind": "button", "label": "Mark new", "value": "", "enabled": true, "frame": [311.67, 243, 74.33, 20]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 294.83, 9, 20.33]},
+    {"kind": "field", "label": "name a", "value": "a", "enabled": true, "frame": [33, 294, 293.33, 22]},
+    {"kind": "button", "label": "Mark a", "value": "", "enabled": true, "frame": [334.33, 295, 51.67, 20]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Rename c"],
+   "printed": [
+    "~ change c to c2"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "b,c2,new,a", "value": "", "enabled": true, "frame": [160.33, 62, 81.33, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "b marked", "value": "", "enabled": true, "frame": [16, 138.83, 71.67, 20.33]},
+    {"kind": "field", "label": "name b", "value": "b", "enabled": true, "frame": [95.67, 138, 229.67, 22]},
+    {"kind": "button", "label": "Mark b", "value": "", "enabled": true, "frame": [333.33, 139, 52.67, 20]},
+    {"kind": "text", "label": "c2", "value": "", "enabled": true, "frame": [16, 190.83, 19, 20.33]},
+    {"kind": "field", "label": "name c2", "value": "c2", "enabled": true, "frame": [43, 190, 283.33, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 191, 51.67, 20]},
+    {"kind": "text", "label": "new", "value": "", "enabled": true, "frame": [16, 242.83, 31.67, 20.33]},
+    {"kind": "field", "label": "name new", "value": "new", "enabled": true, "frame": [55.67, 242, 248, 22]},
+    {"kind": "button", "label": "Mark new", "value": "", "enabled": true, "frame": [311.67, 243, 74.33, 20]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 294.83, 9, 20.33]},
+    {"kind": "field", "label": "name a", "value": "a", "enabled": true, "frame": [33, 294, 293.33, 22]},
+    {"kind": "button", "label": "Mark a", "value": "", "enabled": true, "frame": [334.33, 295, 51.67, 20]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["enter", "name c2", "typed"],
+   "printed": [
+    "~ change c2 to typed"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "b,typed,new,a", "value": "", "enabled": true, "frame": [147.67, 62, 106.67, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "b marked", "value": "", "enabled": true, "frame": [16, 138.83, 71.67, 20.33]},
+    {"kind": "field", "label": "name b", "value": "b", "enabled": true, "frame": [95.67, 138, 229.67, 22]},
+    {"kind": "button", "label": "Mark b", "value": "", "enabled": true, "frame": [333.33, 139, 52.67, 20]},
+    {"kind": "text", "label": "typed", "value": "", "enabled": true, "frame": [16, 190.83, 44, 20.33]},
+    {"kind": "field", "label": "name typed", "value": "typed", "enabled": true, "frame": [68, 190, 258.33, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 191, 51.67, 20]},
+    {"kind": "text", "label": "new", "value": "", "enabled": true, "frame": [16, 242.83, 31.67, 20.33]},
+    {"kind": "field", "label": "name new", "value": "new", "enabled": true, "frame": [55.67, 242, 248, 22]},
+    {"kind": "button", "label": "Mark new", "value": "", "enabled": true, "frame": [311.67, 243, 74.33, 20]},
+    {"kind": "text", "label": "a", "value": "", "enabled": true, "frame": [16, 294.83, 9, 20.33]},
+    {"kind": "field", "label": "name a", "value": "a", "enabled": true, "frame": [33, 294, 293.33, 22]},
+    {"kind": "button", "label": "Mark a", "value": "", "enabled": true, "frame": [334.33, 295, 51.67, 20]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Replace all"],
+   "printed": [
+    "~ appear x",
+    "~ change typed to c",
+    "~ disappear a",
+    "~ disappear b",
+    "~ disappear new"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "x,c", "value": "", "enabled": true, "frame": [190, 62, 22, 20.33]},
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 82.33, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 82.33, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 82.33, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 82.33, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 102.67, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 102.67, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 102.67, 48.67, 20.33]},
+    {"kind": "text", "label": "x", "value": "", "enabled": true, "frame": [16, 138.83, 8.67, 20.33]},
+    {"kind": "field", "label": "name x", "value": "x", "enabled": true, "frame": [32.67, 138, 294, 22]},
+    {"kind": "button", "label": "Mark x", "value": "", "enabled": true, "frame": [334.67, 139, 51.33, 20]},
+    {"kind": "text", "label": "c", "value": "", "enabled": true, "frame": [16, 190.83, 9.33, 20.33]},
+    {"kind": "field", "label": "name c", "value": "c", "enabled": true, "frame": [33.33, 190, 293, 22]},
+    {"kind": "button", "label": "Mark c", "value": "", "enabled": true, "frame": [334.33, 191, 51.67, 20]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Empty"],
+   "printed": [
+    "~ disappear c",
+    "~ disappear x"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Insert", "value": "", "enabled": true, "frame": [80, 76, 43.33, 20.33]},
+    {"kind": "button", "label": "Remove b", "value": "", "enabled": true, "frame": [131.33, 76, 75.67, 20.33]},
+    {"kind": "button", "label": "Add b", "value": "", "enabled": true, "frame": [215, 76, 45, 20.33]},
+    {"kind": "button", "label": "Shuffle", "value": "", "enabled": true, "frame": [268, 76, 54.33, 20.33]},
+    {"kind": "button", "label": "Rename c", "value": "", "enabled": true, "frame": [90, 96.33, 75.33, 20.33]},
+    {"kind": "button", "label": "Replace all", "value": "", "enabled": true, "frame": [173.33, 96.33, 82, 20.33]},
+    {"kind": "button", "label": "Empty", "value": "", "enabled": true, "frame": [263.33, 96.33, 48.67, 20.33]}
+   ]
+  }
+ ]
+}

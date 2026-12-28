@@ -1,0 +1,229 @@
+{
+ "case": "HeldChange",
+ "scenario": "into-spring",
+ "sourceSha256": "bfd73e940b1900e487a458b087312ca5220ad61a01aa7c19e83be6f81f134ef8",
+ "stepsSha256": "85c1466a36b49ecc8099b3bdddad6fe6dc496657295e1c992159c248a0e9beb2",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T05:04:15Z", "seconds": 54.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52224311155", "commit": "53b7695370fb02cc20eb01e0522747996153573e", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Linear"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [71, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [101, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [131, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [161, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Bouncy"],
+   "printed": [
+    "~ merges true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Wait"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Linear", "value": "", "enabled": true, "frame": [121.67, 403.33, 47, 20.33]},
+    {"kind": "button", "label": "Ease", "value": "", "enabled": true, "frame": [176.67, 403.33, 36.67, 20.33]},
+    {"kind": "button", "label": "Smooth", "value": "", "enabled": true, "frame": [221.33, 403.33, 59.33, 20.33]},
+    {"kind": "button", "label": "Bouncy", "value": "", "enabled": true, "frame": [115, 425.67, 57.33, 20.33]},
+    {"kind": "button", "label": "Physics", "value": "", "enabled": true, "frame": [180.33, 425.67, 58, 20.33]},
+    {"kind": "button", "label": "None", "value": "", "enabled": true, "frame": [246.33, 425.67, 40.67, 20.33]},
+    {"kind": "button", "label": "Wait", "value": "", "enabled": true, "frame": [184.33, 448, 33.67, 20.33]},
+    {"kind": "element", "label": "box", "value": "", "enabled": true, "frame": [41, 478.67, 20, 20]}
+   ]
+  }
+ ]
+}
