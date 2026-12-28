@@ -1,23 +1,31 @@
 import SwiftUI
 
-/// What two fingers report on one square, to a pinch gesture, a turn gesture and both together. Needs real touches.
+/// When a pinch gesture, a turn gesture and both together start and end, and with which values. Needs real touches.
+/// Only the first change is printed, because the ones in between differ from run to run. So does the start of an app's first gesture, so nothing prints before "Print".
 struct PinchTurns: View {
+    final class Seen { var last = "" }
+
     @State private var page = 0
-    @State private var speeds = false
+    @State private var prints = false
+    @State private var seen = Seen()
 
     func number(_ value: Double) -> String { String(format: "%.3f", value) }
-    func say(_ word: String, _ value: MagnifyGesture.Value) {
-        print(word, "size", number(value.magnification), "from", number(value.startAnchor.x), number(value.startAnchor.y), "at", number(value.startLocation.x), number(value.startLocation.y))
-        if speeds { print(word, "speed", number(value.velocity)) }
+    func text(_ value: MagnifyGesture.Value?) -> String {
+        guard let value else { return "no size" }
+        return "size \(number(value.magnification)) from \(number(value.startAnchor.x)) \(number(value.startAnchor.y)) at \(number(value.startLocation.x)) \(number(value.startLocation.y))"
     }
-    func say(_ word: String, _ value: RotateGesture.Value) {
-        print(word, "turn", number(value.rotation.degrees), "from", number(value.startAnchor.x), number(value.startAnchor.y), "at", number(value.startLocation.x), number(value.startLocation.y))
-        if speeds { print(word, "speed", number(value.velocity.degrees)) }
+    func text(_ value: RotateGesture.Value?) -> String {
+        guard let value else { return "no turn" }
+        return "turn \(number(value.rotation.degrees)) from \(number(value.startAnchor.x)) \(number(value.startAnchor.y)) at \(number(value.startLocation.x)) \(number(value.startLocation.y))"
     }
-    func say(_ word: String, _ value: SimultaneousGesture<MagnifyGesture, RotateGesture>.Value) {
-        print(word, "both", value.first == nil ? "no size" : "size", value.second == nil ? "no turn" : "turn")
-        if let size = value.first { say(word, size) }
-        if let turn = value.second { say(word, turn) }
+    func changed(_ kind: String, _ text: String) {
+        guard prints, seen.last != kind else { return }
+        seen.last = kind
+        print("changed", text)
+    }
+    func ended(_ text: String) {
+        seen.last = ""
+        if prints { print("ended", text) }
     }
     var square: some View {
         Color.yellow.frame(width: 200, height: 200).contentShape(Rectangle()).accessibilityElement().accessibilityLabel("Square")
@@ -25,12 +33,24 @@ struct PinchTurns: View {
 
     var body: some View {
         VStack(spacing: 20) {
-            Button("Next") { page += 1; print("page \(page)") }
-            Button("Speeds") { speeds = true }
+            Button("Next") { page += 1; seen.last = ""; print("page \(page)") }
+            Button("Print") { prints = true; seen.last = ""; print("prints") }
             switch page {
-            case 0: square.gesture(MagnifyGesture().onChanged { say("changed", $0) }.onEnded { say("ended", $0) })
-            case 1: square.gesture(RotateGesture().onChanged { say("changed", $0) }.onEnded { say("ended", $0) })
-            default: square.gesture(MagnifyGesture().simultaneously(with: RotateGesture()).onChanged { say("changed", $0) }.onEnded { say("ended", $0) })
+            case 0:
+                square.gesture(MagnifyGesture().onChanged { changed("size", text($0)) }.onEnded { ended(text($0)) })
+            case 1:
+                square.gesture(RotateGesture().onChanged { changed("turn", text($0)) }.onEnded { ended(text($0)) })
+            case 2:
+                square.gesture(MagnifyGesture().simultaneously(with: RotateGesture())
+                    .onChanged { changed("\($0.first != nil) \($0.second != nil)", text($0.first) + ", " + text($0.second)) }
+                    .onEnded { ended(text($0.first) + ", " + text($0.second)) })
+            default:
+                square.gesture(
+                    MagnifyGesture().onChanged { value in if prints, !seen.last.contains("size") { seen.last += "size"; print("changed", text(value)) } }
+                        .onEnded { value in seen.last = seen.last.replacingOccurrences(of: "size", with: ""); print("ended", text(value)) }
+                        .simultaneously(with: RotateGesture()
+                            .onChanged { value in if prints, !seen.last.contains("turn") { seen.last += "turn"; print("changed", text(value)) } }
+                            .onEnded { value in seen.last = seen.last.replacingOccurrences(of: "turn", with: ""); print("ended", text(value)) }))
             }
         }
     }
