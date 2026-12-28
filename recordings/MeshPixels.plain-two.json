@@ -1,0 +1,198 @@
+{
+ "case": "MeshPixels",
+ "scenario": "plain-two",
+ "sourceSha256": "8ec28c177ccdebb4e25aebf6e1431a8772480cd5a07bd8496a0064ff8308f88e",
+ "stepsSha256": "0027deed750b4644db9f322c4d40d824ee7e740a7435e51a5fd73bc72dd2f4d3",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T07:17:52Z", "seconds": 65.1, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52236316593", "commit": "867ff96dba3680901f2c1d9cd920386222624b1b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 1,
+   "command": ["color", "screen", "211 176"],
+   "color": "#f33f42",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 2,
+   "command": ["color", "screen", "251 176"],
+   "color": "#bc506e",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 3,
+   "command": ["color", "screen", "296 176"],
+   "color": "#80649e",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 4,
+   "command": ["color", "screen", "341 176"],
+   "color": "#4478cf",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 5,
+   "command": ["color", "screen", "381 176"],
+   "color": "#0e89fa",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 6,
+   "command": ["color", "screen", "211 216"],
+   "color": "#c95e48",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 7,
+   "command": ["color", "screen", "251 216"],
+   "color": "#a96e73",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 8,
+   "command": ["color", "screen", "296 216"],
+   "color": "#8681a1",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 9,
+   "command": ["color", "screen", "341 216"],
+   "color": "#6393d0",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 10,
+   "command": ["color", "screen", "381 216"],
+   "color": "#44a4fa",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 11,
+   "command": ["color", "screen", "211 261"],
+   "color": "#9a8150",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 12,
+   "command": ["color", "screen", "251 261"],
+   "color": "#939078",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 13,
+   "command": ["color", "screen", "296 261"],
+   "color": "#8ca1a5",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 14,
+   "command": ["color", "screen", "341 261"],
+   "color": "#85b2d2",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 15,
+   "command": ["color", "screen", "381 261"],
+   "color": "#80c2fa",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 16,
+   "command": ["color", "screen", "211 306"],
+   "color": "#6aa657",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 17,
+   "command": ["color", "screen", "251 306"],
+   "color": "#7eb37e",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 18,
+   "command": ["color", "screen", "296 306"],
+   "color": "#93c3a8",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 19,
+   "command": ["color", "screen", "341 306"],
+   "color": "#a9d2d5",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 20,
+   "command": ["color", "screen", "381 306"],
+   "color": "#bddffb",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 21,
+   "command": ["color", "screen", "211 346"],
+   "color": "#3fc55c",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 22,
+   "command": ["color", "screen", "251 346"],
+   "color": "#69d182",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 23,
+   "command": ["color", "screen", "296 346"],
+   "color": "#99e0ac",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 24,
+   "command": ["color", "screen", "341 346"],
+   "color": "#c9edd6",
+   "printed": [],
+   "nodes": []
+  },
+  {
+   "step": 25,
+   "command": ["color", "screen", "381 346"],
+   "color": "#f3fafa",
+   "printed": [],
+   "nodes": []
+  }
+ ]
+}
