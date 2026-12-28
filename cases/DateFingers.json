@@ -1,0 +1,31 @@
+{
+  "day": [
+    ["touch", "Dates"],
+    ["touch", "Date Picker"],
+    ["touch", "Tuesday, September 15"],
+    ["touch", "Dates", "0 -200"]
+  ],
+  "time": [
+    ["tap", "Next"],
+    ["touch", "Dates"],
+    ["touch", "Time Picker"],
+    ["touch", "Dates", "0 -200"]
+  ],
+  "graphical": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Dates"],
+    ["touch", "Tuesday, September 15"],
+    ["touch", "Month", "163 0"],
+    ["touch", "Month", "119 0"],
+    ["touch", "Month", "-100 0"]
+  ],
+  "wheel": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Dates"],
+    ["touch", "Wheel", "0 34"],
+    ["touch", "Wheel", "0 -34"]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "hold": [
+    ["touch", "Steppers"],
+    ["press", "Count, Increment", "6"]
+  ],
+  "short": [
+    ["touch", "Steppers"],
+    ["press", "Count, Increment", "0.4"],
+    ["press", "Count, Increment", "0.7"],
+    ["press", "Count, Increment", "1"]
+  ]
+}

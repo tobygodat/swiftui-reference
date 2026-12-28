@@ -1,0 +1,50 @@
+{
+  "knob": [
+    ["touch", "Sliders"],
+    ["touch", "Level"],
+    ["drag", "Level", "60 0"],
+    ["tap", "Middle"],
+    ["drag", "Level", "-60 0"],
+    ["tap", "Middle"],
+    ["drag", "Level", "180 0"],
+    ["tap", "Middle"],
+    ["drag", "Level", "60 100"],
+    ["tap", "Middle"],
+    ["drag", "Level", "0 100"]
+  ],
+  "track": [
+    ["touch", "Sliders"],
+    ["touch", "Level", "100 0"],
+    ["touch", "Level", "-100 0"],
+    ["drag", "Level", "120 0"],
+    ["drag", "Level", "-60 0"]
+  ],
+  "steps": [
+    ["tap", "Next"],
+    ["touch", "Sliders"],
+    ["drag", "Steps", "60 0"],
+    ["tap", "Middle"],
+    ["drag", "Steps", "10 0"],
+    ["tap", "Middle"],
+    ["drag", "Steps", "20 0"],
+    ["tap", "Middle"],
+    ["drag", "Steps", "-180 0"],
+    ["touch", "Steps", "100 0"]
+  ],
+  "off": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Sliders"],
+    ["drag", "Level", "60 0"]
+  ],
+  "scroll": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Sliders"],
+    ["drag", "Level", "60 0"],
+    ["tap", "Middle"],
+    ["drag", "Level", "0 -100"],
+    ["drag", "Level", "60 60"]
+  ]
+}
