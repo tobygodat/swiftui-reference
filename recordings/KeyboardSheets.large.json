@@ -1,0 +1,60 @@
+{
+ "case": "KeyboardSheets",
+ "scenario": "large",
+ "sourceSha256": "a15f8c37d672ac189b308238d3d81cdf0703b4a58433b6fb97cc1eef831f0d6b",
+ "stepsSha256": "7ecc3f203dafbb09b43c6e7f15878b06dad2f66504c98d86f0c2bb6c8e1bc732",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T21:49:56Z", "seconds": 28.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52388978276", "commit": "5ebdd817585fc5eb9f7240ec552a873a53e5571b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "medium", "value": "", "enabled": true, "frame": [170.33, 429.67, 61.33, 20.33]},
+    {"kind": "button", "label": "large", "value": "", "enabled": true, "frame": [182, 452, 38, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "large"],
+   "printed": [],
+   "nodes": [
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [16, 78, 370, 22]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 106.33, 44.67, 20.33]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 803.67, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Street"],
+   "printed": [
+    "focused true"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [16, 78, 370, 22]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 106.33, 44.67, 20.33]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 509.67, 34.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Leave"],
+   "printed": [
+    "focused false"
+   ],
+   "nodes": [
+    {"kind": "field", "label": "Street", "value": "", "enabled": true, "frame": [16, 78, 370, 22]},
+    {"kind": "button", "label": "Leave", "value": "", "enabled": true, "frame": [178.67, 106.33, 44.67, 20.33]},
+    {"kind": "text", "label": "Foot", "value": "", "enabled": true, "frame": [183.83, 803.67, 34.33, 20.33]}
+   ]
+  }
+ ]
+}

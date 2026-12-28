@@ -1,0 +1,12 @@
+{
+  "medium": [
+    ["tap", "medium"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ],
+  "large": [
+    ["tap", "large"],
+    ["touch", "Street"],
+    ["tap", "Leave"]
+  ]
+}

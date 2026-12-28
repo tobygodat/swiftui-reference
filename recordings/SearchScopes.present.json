@@ -1,0 +1,86 @@
+{
+ "case": "SearchScopes",
+ "scenario": "present",
+ "sourceSha256": "26be3aeab352e55d2a95eb6e7d97689b61c761fa2bef35aa8b33ddafa8444a1f",
+ "stepsSha256": "0dc3d04f2c7b01f73d160a59c364c5ade32b4453ef6d44eefa8aef6a4dd59f70",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T21:50:19Z", "seconds": 23.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52388978276", "commit": "5ebdd817585fc5eb9f7240ec552a873a53e5571b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Search", "value": "", "enabled": true, "frame": [16, 119.67, 111.67, 40.67]},
+    {"kind": "text", "label": "Scope All", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Text ", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "field", "label": "Find", "value": "", "enabled": true, "frame": [28, 808, 346, 28]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Find"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "All", "value": "selected", "enabled": true, "frame": [16, 62, 123.33, 36]},
+    {"kind": "button", "label": "Stores", "value": "", "enabled": true, "frame": [139.33, 62, 123.33, 36]},
+    {"kind": "button", "label": "Items", "value": "", "enabled": true, "frame": [262.67, 62, 123.33, 36]},
+    {"kind": "text", "label": "Scope All", "value": "", "enabled": true, "frame": [16, 133, 370, 52]},
+    {"kind": "text", "label": "Text ", "value": "", "enabled": true, "frame": [16, 185, 370, 52]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 237, 370, 52]},
+    {"kind": "field", "label": "Find", "value": "", "enabled": true, "frame": [8, 500, 326, 28]},
+    {"kind": "button", "label": "close", "value": "", "enabled": true, "frame": [351, 495, 38, 38]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["enter", "Find", "p"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "All", "value": "selected", "enabled": true, "frame": [16, 62, 123.33, 36]},
+    {"kind": "button", "label": "Stores", "value": "", "enabled": true, "frame": [139.33, 62, 123.33, 36]},
+    {"kind": "button", "label": "Items", "value": "", "enabled": true, "frame": [262.67, 62, 123.33, 36]},
+    {"kind": "text", "label": "Scope All", "value": "", "enabled": true, "frame": [16, 133, 370, 52]},
+    {"kind": "text", "label": "Text p", "value": "", "enabled": true, "frame": [16, 185, 370, 52]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 237, 370, 52]},
+    {"kind": "field", "label": "Find", "value": "p", "enabled": true, "frame": [28, 808, 286, 28]},
+    {"kind": "button", "label": "close", "value": "", "enabled": true, "frame": [331, 803, 38, 38]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Stores"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "All", "value": "", "enabled": true, "frame": [16, 62, 123.33, 36]},
+    {"kind": "button", "label": "Stores", "value": "selected", "enabled": true, "frame": [139.33, 62, 123.33, 36]},
+    {"kind": "button", "label": "Items", "value": "", "enabled": true, "frame": [262.67, 62, 123.33, 36]},
+    {"kind": "text", "label": "Scope Stores", "value": "", "enabled": true, "frame": [16, 133, 370, 52]},
+    {"kind": "text", "label": "Text p", "value": "", "enabled": true, "frame": [16, 185, 370, 52]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 237, 370, 52]},
+    {"kind": "field", "label": "Find", "value": "p", "enabled": true, "frame": [28, 808, 286, 28]},
+    {"kind": "button", "label": "close", "value": "", "enabled": true, "frame": [331, 803, 38, 38]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["touch", "close"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Search", "value": "", "enabled": true, "frame": [16, 119.67, 111.67, 40.67]},
+    {"kind": "text", "label": "Scope Stores", "value": "", "enabled": true, "frame": [16, 168, 370, 52]},
+    {"kind": "text", "label": "Text ", "value": "", "enabled": true, "frame": [16, 220, 370, 52]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 272, 370, 52]},
+    {"kind": "field", "label": "Find", "value": "", "enabled": true, "frame": [28, 808, 346, 28]}
+   ]
+  }
+ ]
+}

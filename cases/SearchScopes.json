@@ -1,0 +1,24 @@
+{
+  "present": [
+    ["touch", "Find"],
+    ["enter", "Find", "p"],
+    ["tap", "Stores"],
+    ["touch", "close"]
+  ],
+  "text": [
+    ["tap", "Next"],
+    ["touch", "Find"],
+    ["enter", "Find", "p"],
+    ["tap", "Stores"],
+    ["enter", "Find", ""],
+    ["touch", "close"]
+  ],
+  "drawer": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["touch", "Find"],
+    ["enter", "Find", "p"],
+    ["tap", "Stores"],
+    ["touch", "Close"]
+  ]
+}
