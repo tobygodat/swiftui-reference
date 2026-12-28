@@ -1,0 +1,60 @@
+{
+ "case": "PageIfs",
+ "scenario": "main",
+ "sourceSha256": "c5b1c9e00f9e40d885b827680c3b7ac96b63ba76f11d0566373c2859ff1dc611",
+ "stepsSha256": "530735a60a439e66953a953c32ba1b22892226fd5940c369c654df68faf20bfc",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T12:27:11Z", "seconds": 20.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52276981475", "commit": "bee73681574063a003fbc005dce5e7c92838f4bd", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "page 1 appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show first", "value": "", "enabled": true, "frame": [163, 62, 76, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 182.83, 50, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "1 of 3", "enabled": true, "frame": [0, 255.33, 402, 25.67]},
+    {"kind": "text", "label": "Inside", "value": "", "enabled": true, "frame": [178.33, 535.83, 45.33, 20.33]},
+    {"kind": "button", "label": "In", "value": "selected", "enabled": true, "frame": [154, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show first"],
+   "printed": [
+    "page 0 appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show first", "value": "", "enabled": true, "frame": [163, 62, 76, 20.33]},
+    {"kind": "text", "label": "Page 0", "value": "", "enabled": true, "frame": [174.5, 182.83, 53, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "1 of 4", "enabled": true, "frame": [0, 255.33, 402, 25.67]},
+    {"kind": "text", "label": "Left out", "value": "", "enabled": true, "frame": [171.5, 535.83, 59, 20.33]},
+    {"kind": "button", "label": "Out", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "In", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Show first"],
+   "printed": [
+    "page 1 appears"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show first", "value": "", "enabled": true, "frame": [163, 62, 76, 20.33]},
+    {"kind": "text", "label": "Page 1", "value": "", "enabled": true, "frame": [176, 182.83, 50, 20.33]},
+    {"kind": "element", "label": "page dots", "value": "1 of 3", "enabled": true, "frame": [0, 255.33, 402, 25.67]},
+    {"kind": "text", "label": "Inside", "value": "", "enabled": true, "frame": [178.33, 535.83, 45.33, 20.33]},
+    {"kind": "button", "label": "In", "value": "selected", "enabled": true, "frame": [154, 795, 94, 54]}
+   ]
+  }
+ ]
+}
