@@ -1,0 +1,24 @@
+{
+  "main": [
+    ["color", "Row", "60 0"],
+    ["color", "screen", "200 600"],
+    ["tap", "Next"],
+    ["color", "Row", "60 0"],
+    ["color", "screen", "200 600"],
+    ["tap", "Next"],
+    ["color", "Row", "60 0"],
+    ["color", "screen", "200 600"],
+    ["tap", "Next"],
+    ["color", "Row", "60 0"],
+    ["color", "screen", "200 600"],
+    ["tap", "Next"],
+    ["color", "Row", "60 0"],
+    ["color", "screen", "200 600"],
+    ["tap", "Next"],
+    ["color", "Row", "60 0"],
+    ["color", "screen", "200 600"],
+    ["tap", "Next"],
+    ["color", "Row", "60 0"],
+    ["color", "screen", "200 600"]
+  ]
+}
