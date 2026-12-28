@@ -1,0 +1,217 @@
+{
+ "case": "AnchorFingers",
+ "scenario": "sizes",
+ "sourceSha256": "9729d7c49679c83d97d8325e998b410b52dafb1139ecd23c9fb2e69e0c570c87",
+ "stepsSha256": "e6dd6fd24ea861fb0073f1d6256e05f28d3b44ab4aab8a68a649b7afc19dc2a6",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T17:58:51Z", "seconds": 170.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52327960263", "commit": "d44d7b4223c9fd9c785c5e47205395a8dc25fc16", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show bottom", "value": "", "enabled": true, "frame": [150.33, 420.67, 101.33, 20.33]},
+    {"kind": "button", "label": "Show center", "value": "", "enabled": true, "frame": [153.33, 441, 95.33, 20.33]},
+    {"kind": "button", "label": "Show sizes", "value": "", "enabled": true, "frame": [158.67, 461.33, 85, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show sizes"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Say moved"],
+   "printed": [
+    "moved: content 1600, at the start"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["drag", "Area", "0 -150"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Say moved"],
+   "printed": [
+    "moved: content 1600, elsewhere, on the way"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "More"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Say grown"],
+   "printed": [
+    "grown: content 1800, elsewhere, moved by 0"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["drag", "Area", "0 -300"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["drag", "Area", "0 -300"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["drag", "Area", "0 -300"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["drag", "Area", "0 -300"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["drag", "Area", "0 -300"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["drag", "Area", "0 -300"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Say moved"],
+   "printed": [
+    "moved: content 1800, at the end"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "More"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["tap", "Say grown"],
+   "printed": [
+    "grown: content 2000, at the end"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [71.33, 237, 39.33, 20.33]},
+    {"kind": "button", "label": "Row", "value": "", "enabled": true, "frame": [118.67, 237, 32.67, 20.33]},
+    {"kind": "button", "label": "Say moved", "value": "", "enabled": true, "frame": [159.33, 237, 83.67, 20.33]},
+    {"kind": "button", "label": "Say grown", "value": "", "enabled": true, "frame": [251, 237, 79.67, 20.33]},
+    {"kind": "element", "label": "Area", "value": "", "enabled": true, "frame": [0, 275, 402, 400]}
+   ]
+  }
+ ]
+}
