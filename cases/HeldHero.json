@@ -1,0 +1,10 @@
+{
+  "main": [
+    ["tap", "Go"],
+    ["tap", "Half"],
+    ["tap", "End"],
+    ["tap", "Go"],
+    ["tap", "Half"],
+    ["tap", "End"]
+  ]
+}

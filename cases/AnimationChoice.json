@@ -1,0 +1,40 @@
+{
+  "with": [
+    ["tap", "With"],
+    ["tap", "End"]
+  ],
+  "without": [
+    ["tap", "Without"],
+    ["tap", "End"]
+  ],
+  "disabled": [
+    ["tap", "Disabled"],
+    ["tap", "End"]
+  ],
+  "bound": [
+    ["tap", "Bound"],
+    ["tap", "End"]
+  ],
+  "other": [
+    ["tap", "Other"],
+    ["tap", "End"]
+  ],
+  "both": [
+    ["tap", "Both"],
+    ["tap", "End"]
+  ],
+  "inner": [
+    ["tap", "Inner"],
+    ["tap", "End"]
+  ],
+  "back": [
+    ["tap", "With"],
+    ["tap", "With"],
+    ["tap", "End"]
+  ],
+  "then-none": [
+    ["tap", "With"],
+    ["tap", "Without"],
+    ["tap", "End"]
+  ]
+}
