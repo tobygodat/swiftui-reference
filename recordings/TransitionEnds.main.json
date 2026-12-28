@@ -1,0 +1,121 @@
+{
+ "case": "TransitionEnds",
+ "scenario": "main",
+ "sourceSha256": "0654e64aba3cc2b0b35f1cd61f1ad1b6d87348e88127f031b262a16ac633beef",
+ "stepsSha256": "07804903dea4042d9a1a374d58249e86e12b3d8f10a76368ff9335ca1c046b5e",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T05:57:30Z", "seconds": 20.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52230712687", "commit": "c3e708dafeb54734fa625c04b686d9b84b460317", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 319.67, 42, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 360, 46.33, 20.33]},
+    {"kind": "text", "label": "1", "value": "", "enabled": true, "frame": [197.17, 400.33, 7.67, 20.33]},
+    {"kind": "element", "label": "number", "value": "", "enabled": true, "frame": [197.33, 400.33, 7.67, 20.33]},
+    {"kind": "text", "label": "1", "value": "", "enabled": true, "frame": [197.17, 440.67, 7.67, 20.33]},
+    {"kind": "element", "label": "number value", "value": "", "enabled": true, "frame": [197.33, 440.67, 7.67, 20.33]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.17, 481, 41.67, 20.33]},
+    {"kind": "element", "label": "fade", "value": "", "enabled": true, "frame": [180.33, 481, 41.67, 20.33]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.17, 521.33, 41.67, 20.33]},
+    {"kind": "element", "label": "interpolate", "value": "", "enabled": true, "frame": [180.33, 521.33, 41.67, 20.33]},
+    {"kind": "element", "label": "symbol", "value": "", "enabled": true, "frame": [190, 561.67, 22, 20.67]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 563, 18.67, 18]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Show"],
+   "printed": [
+    "identity appears",
+    "push appears",
+    "offset appears",
+    "scale appears",
+    "asymmetric appears",
+    "move appears",
+    "done, shown true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 199.67, 42, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 240, 46.33, 20.33]},
+    {"kind": "text", "label": "1", "value": "", "enabled": true, "frame": [197.17, 280.33, 7.67, 20.33]},
+    {"kind": "element", "label": "number", "value": "", "enabled": true, "frame": [197.33, 280.33, 7.67, 20.33]},
+    {"kind": "text", "label": "1", "value": "", "enabled": true, "frame": [197.17, 320.67, 7.67, 20.33]},
+    {"kind": "element", "label": "number value", "value": "", "enabled": true, "frame": [197.33, 320.67, 7.67, 20.33]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.17, 361, 41.67, 20.33]},
+    {"kind": "element", "label": "fade", "value": "", "enabled": true, "frame": [180.33, 361, 41.67, 20.33]},
+    {"kind": "text", "label": "Short", "value": "", "enabled": true, "frame": [180.17, 401.33, 41.67, 20.33]},
+    {"kind": "element", "label": "interpolate", "value": "", "enabled": true, "frame": [180.33, 401.33, 41.67, 20.33]},
+    {"kind": "element", "label": "symbol", "value": "", "enabled": true, "frame": [190, 441.67, 22, 20.67]},
+    {"kind": "image", "label": "Favorite", "value": "", "enabled": true, "frame": [191.67, 443, 18.67, 18]},
+    {"kind": "element", "label": "move", "value": "", "enabled": true, "frame": [151, 482.33, 100, 20]},
+    {"kind": "element", "label": "asymmetric", "value": "", "enabled": true, "frame": [151, 522.33, 100, 20]},
+    {"kind": "element", "label": "scale", "value": "", "enabled": true, "frame": [151, 562.33, 100, 20]},
+    {"kind": "element", "label": "offset", "value": "", "enabled": true, "frame": [151, 602.33, 100, 20]},
+    {"kind": "element", "label": "push", "value": "", "enabled": true, "frame": [151, 642.33, 100, 20]},
+    {"kind": "element", "label": "identity", "value": "", "enabled": true, "frame": [151, 682.33, 100, 20]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Count"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 201, 42, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 241.33, 46.33, 20.33]},
+    {"kind": "element", "label": "number", "value": "", "enabled": true, "frame": [192, 281.67, 18, 20.33]},
+    {"kind": "text", "label": "10", "value": "", "enabled": true, "frame": [192, 281.67, 18, 20.33]},
+    {"kind": "text", "label": "10", "value": "", "enabled": true, "frame": [192, 322, 18, 20.33]},
+    {"kind": "element", "label": "number value", "value": "", "enabled": true, "frame": [192, 322, 18, 20.33]},
+    {"kind": "element", "label": "fade", "value": "", "enabled": true, "frame": [156.67, 362.33, 88.67, 20.33]},
+    {"kind": "text", "label": "Long words", "value": "", "enabled": true, "frame": [156.67, 362.33, 88.67, 20.33]},
+    {"kind": "element", "label": "interpolate", "value": "", "enabled": true, "frame": [156.67, 402.67, 88.67, 20.33]},
+    {"kind": "text", "label": "Long words", "value": "", "enabled": true, "frame": [156.67, 402.67, 88.67, 20.33]},
+    {"kind": "element", "label": "symbol", "value": "", "enabled": true, "frame": [190.67, 443, 20.67, 18]},
+    {"kind": "image", "label": "Love", "value": "", "enabled": true, "frame": [192.67, 444.33, 16.67, 15.33]},
+    {"kind": "element", "label": "move", "value": "", "enabled": true, "frame": [151, 481, 100, 20]},
+    {"kind": "element", "label": "asymmetric", "value": "", "enabled": true, "frame": [151, 521, 100, 20]},
+    {"kind": "element", "label": "scale", "value": "", "enabled": true, "frame": [151, 561, 100, 20]},
+    {"kind": "element", "label": "offset", "value": "", "enabled": true, "frame": [151, 601, 100, 20]},
+    {"kind": "element", "label": "push", "value": "", "enabled": true, "frame": [151, 641, 100, 20]},
+    {"kind": "element", "label": "identity", "value": "", "enabled": true, "frame": [151, 681, 100, 20]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Show"],
+   "printed": [
+    "identity goes",
+    "done, shown false",
+    "move goes",
+    "asymmetric goes",
+    "scale goes",
+    "offset goes",
+    "push goes"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Show", "value": "", "enabled": true, "frame": [180, 321, 42, 20.33]},
+    {"kind": "button", "label": "Count", "value": "", "enabled": true, "frame": [178, 361.33, 46.33, 20.33]},
+    {"kind": "text", "label": "10", "value": "", "enabled": true, "frame": [192, 401.67, 18, 20.33]},
+    {"kind": "element", "label": "number", "value": "", "enabled": true, "frame": [192, 401.67, 18, 20.33]},
+    {"kind": "text", "label": "10", "value": "", "enabled": true, "frame": [192, 442, 18, 20.33]},
+    {"kind": "element", "label": "number value", "value": "", "enabled": true, "frame": [192, 442, 18, 20.33]},
+    {"kind": "element", "label": "fade", "value": "", "enabled": true, "frame": [156.67, 482.33, 88.67, 20.33]},
+    {"kind": "text", "label": "Long words", "value": "", "enabled": true, "frame": [156.67, 482.33, 88.67, 20.33]},
+    {"kind": "element", "label": "interpolate", "value": "", "enabled": true, "frame": [156.67, 522.67, 88.67, 20.33]},
+    {"kind": "text", "label": "Long words", "value": "", "enabled": true, "frame": [156.67, 522.67, 88.67, 20.33]},
+    {"kind": "element", "label": "symbol", "value": "", "enabled": true, "frame": [190.67, 563, 20.67, 18]},
+    {"kind": "image", "label": "Love", "value": "", "enabled": true, "frame": [192.67, 564.33, 16.67, 15.33]}
+   ]
+  }
+ ]
+}

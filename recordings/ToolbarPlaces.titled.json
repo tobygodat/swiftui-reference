@@ -1,0 +1,47 @@
+{
+ "case": "ToolbarPlaces",
+ "scenario": "titled",
+ "sourceSha256": "442bb37159d64a26e13bb045409e466dcb2aef14c6247afd587579cdd03a4f9c",
+ "stepsSha256": "c30adeb31ff62630067b215599e14d07c13cedcfe982627317557199b5f55b74",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T06:00:21Z", "seconds": 18.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52230712687", "commit": "c3e708dafeb54734fa625c04b686d9b84b460317", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 52, 36]},
+    {"kind": "button", "label": "Nav", "value": "", "enabled": true, "frame": [88, 66, 44.33, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [280.67, 66, 47.33, 36]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [344, 66, 38, 36]},
+    {"kind": "title", "label": "Places", "value": "", "enabled": true, "frame": [16, 119.67, 105.33, 40.67]},
+    {"kind": "text", "label": "Log none, Named", "value": "", "enabled": true, "frame": [133.83, 435.83, 134.33, 20.33]},
+    {"kind": "button", "label": "Hide tabs", "value": "", "enabled": true, "frame": [164.67, 458.33, 73, 20.33]},
+    {"kind": "button", "label": "Titled", "value": "", "enabled": true, "frame": [179.67, 480.67, 43, 20.33]},
+    {"kind": "button", "label": "Grouped", "value": "", "enabled": true, "frame": [167.67, 503, 66.67, 20]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Last", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Titled"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Places", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "button", "label": "Named, Actions Menu", "value": "", "enabled": true, "frame": [159.33, 73.67, 57.33, 20.67]},
+    {"kind": "text", "label": "Titled body", "value": "", "enabled": true, "frame": [158.17, 443.33, 85.67, 20.33]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Last", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  }
+ ]
+}
