@@ -1,0 +1,67 @@
+{
+  "near": [
+    ["pull", "Area", "0 40 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 80 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 100 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 120 120"],
+    ["tap", "Say"]
+  ],
+  "far": [
+    ["pull", "Area", "0 140 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 160 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 200 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 240 120"],
+    ["tap", "Say"]
+  ],
+  "lower": [
+    ["pull", "Area", "0 -110 80"],
+    ["tap", "Say"],
+    ["pull", "Area", "0 300 120"]
+  ],
+  "scrollnear": [
+    ["tap", "Scroll view"],
+    ["pull", "Area", "0 40 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 80 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 100 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 120 120"],
+    ["tap", "Say"]
+  ],
+  "scrollfar": [
+    ["tap", "Scroll view"],
+    ["pull", "Area", "0 140 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 160 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 200 120"],
+    ["tap", "Say"],
+    ["tap", "Again"],
+    ["pull", "Area", "0 240 120"],
+    ["tap", "Say"]
+  ],
+  "scrolllower": [
+    ["tap", "Scroll view"],
+    ["pull", "Area", "0 -110 80"],
+    ["tap", "Say"],
+    ["pull", "Area", "0 300 120"]
+  ]
+}
