@@ -26,8 +26,11 @@ def main():
     scores = {name: item for file in files for name, item in file["scores"].items() if not args.case or name.split(".")[0] == args.case}
     print(f"Drawn by {data['drawings'].get('host', '?')}. 100 is identical.\n")
     heading = " score   position    shape    color   pixels"
-    print("Screens, everything but text and controls\n" + heading)
+    print("The worst screen of each case, outside the places where Apple has text and controls\n" + heading)
     screens = [(item["rest"], name, item) for name, item in scores.items() if "rest" in item]
+    screens.sort(key=lambda row: row[0]["score"])
+    if not args.case:
+        screens = list({name.split(".")[0]: (rest, name, item) for rest, name, item in reversed(screens)}.values())[::-1]
     for rest, name, item in sorted(screens, key=lambda row: row[0]["score"])[:args.count]:
         apart = ", ".join(f"{area} {item[area]['score']}" for area in ("text", "controls") if area in item)
         print(line(name, rest) + f"  ({apart}{', background ' + str(item['background']) if item['background'] else ''})")
