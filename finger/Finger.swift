@@ -25,3 +25,103 @@ final class Finger: XCTestCase {
         }
     }
 }
+
+/// Walks through elements/TeaShop.swift and writes what XCUITest sees on each screen. See elements.py.
+final class Elements: XCTestCase {
+    @MainActor func testScreens() throws {
+        guard let folder = ProcessInfo.processInfo.environment["ELEMENTS"].map(URL.init(fileURLWithPath:)) else { throw XCTSkip("elements.py asks for this") }
+        let app = XCUIApplication(bundleIdentifier: "reference.TeaShop")
+        var screens: [[String: Any]] = []
+        func told(_ element: any XCUIElementSnapshot) -> [String: Any] {
+            let frame = element.frame
+            var row: [String: Any] = ["type": element.elementType.rawValue, "frame": [frame.minX, frame.minY, frame.width, frame.height].map { (Double($0) * 100).rounded() / 100 }]
+            if !element.identifier.isEmpty { row["identifier"] = element.identifier }
+            if !element.label.isEmpty { row["label"] = element.label }
+            if !element.title.isEmpty { row["title"] = element.title }
+            if let value = element.value { row["value"] = "\(value)" }
+            if let hint = element.placeholderValue { row["placeholder"] = hint }
+            if !element.isEnabled { row["enabled"] = false }
+            if element.isSelected { row["selected"] = true }
+            if element.hasFocus { row["focus"] = true }
+            if !element.children.isEmpty { row["children"] = element.children.map(told) }
+            return row
+        }
+        func save() throws {
+            try JSONSerialization.data(withJSONObject: screens, options: [.sortedKeys, .prettyPrinted]).write(to: folder.appendingPathComponent("elements.json"))
+        }
+        func record(_ name: String, _ facts: [String: Any] = [:]) throws {
+            Thread.sleep(forTimeInterval: 1)
+            screens.append(["screen": name, "facts": facts, "tree": told(try app.snapshot())])
+            try save()
+        }
+        /// Goes on after what isn't there, so that one run records everything else.
+        func tap(_ element: XCUIElement, _ name: String) {
+            if element.waitForExistence(timeout: 3) { element.tap() } else { screens.append(["screen": "missing \(name)"]) }
+        }
+        continueAfterFailure = true
+        app.launch()
+        try record("teas", ["add hittable": app.buttons["Add"].isHittable, "cells": app.cells.count, "navigation bars": app.navigationBars.count])
+        tap(app.staticTexts["Ceylon"], "Ceylon")
+        try record("tea")
+        tap(app.navigationBars.buttons.element(boundBy: 0), "back")
+        app.staticTexts["Assam"].swipeLeft()
+        try record("swiped")
+        tap(app.buttons["Delete"], "Delete")
+        try record("alert", ["add exists": app.buttons["Add"].exists, "add hittable": app.buttons["Add"].exists && app.buttons["Add"].isHittable])
+        tap(app.alerts["Delete Tea?"].buttons["Cancel"], "Cancel in the alert")
+        tap(app.buttons["Add"], "Add")
+        let name = app.textFields["Name"]
+        _ = name.waitForExistence(timeout: 3)
+        try record("sheet", ["ceylon exists": app.staticTexts["Ceylon"].exists, "focus": "\(name.value(forKey: "hasKeyboardFocus") ?? "nil")", "value": "\(name.value ?? "nil")",
+                             "bars": app.navigationBars.allElementsBoundByIndex.map(\.identifier), "keyboards": app.keyboards.count])
+        name.tap()
+        name.typeText("Earl Grey")
+        try record("typed", ["value": "\(name.value ?? "nil")"])
+        name.tap()
+        name.doubleTap()
+        name.typeText("Lady")
+        try record("typed over", ["value": "\(name.value ?? "nil")"])
+        tap(app.buttons["Save"], "Save")
+        try record("saved")
+        tap(app.buttons["Edit"], "Edit")
+        try record("editing")
+        tap(app.buttons["Done"], "Done")
+        tap(app.tabBars.buttons["Order"], "Order")
+        try record("order", ["gift": "\(app.switches["Gift"].value ?? "nil")"])
+        tap(app.switches["Gift"], "Gift")
+        try record("gift", ["gift": "\(app.switches["Gift"].value ?? "nil")"])
+        tap(app.segmentedControls.buttons["Iced"], "Iced")
+        let kind = app.textFields["kind"]
+        tap(kind, "kind")
+        kind.typeText("X\(XCUIKeyboardKey.delete.rawValue)Y")
+        try record("kind", ["value": "\(kind.value ?? "nil")"])
+        kind.typeText("\n")
+        try record("returned", ["keyboards": app.keyboards.count])
+        tap(app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Size'")).firstMatch, "Size")
+        try record("size")
+        tap(app.buttons["Large"], "Large")
+        tap(app.datePickers.firstMatch, "day")
+        try record("day")
+        app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.08)).tap()
+        tap(app.buttons["Color"], "Color")
+        try record("color")
+        app.terminate()
+        app.launch()
+        tap(app.tabBars.buttons["More"], "More")
+        try record("more", ["line 29 exists": app.staticTexts["Line 29"].exists, "line 29 hittable": app.staticTexts["Line 29"].exists && app.staticTexts["Line 29"].isHittable])
+        tap(app.buttons["Menu"], "Menu")
+        try record("menu")
+        tap(app.buttons["First"], "First")
+        tap(app.staticTexts["Tapped text"], "Tapped text")
+        try record("tapped", ["said": app.staticTexts["said"].label])
+        tap(app.buttons["Ask"], "Ask")
+        try record("dialog")
+        tap(app.buttons["Black"], "Black")
+        tap(app.buttons["Cover"], "Cover")
+        try record("cover", ["ask exists": app.buttons["Ask"].exists])
+        tap(app.buttons["Uncover"], "Uncover")
+        app.swipeUp()
+        try record("swiped up")
+        try save()
+    }
+}
