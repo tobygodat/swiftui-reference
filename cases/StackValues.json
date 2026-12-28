@@ -1,0 +1,30 @@
+{
+  "both-paths": [
+    ["tap", "both paths"],
+    ["tap", "Open 7"]
+  ],
+  "no-inner-path": [
+    ["tap", "no inner path"],
+    ["tap", "Open 7"]
+  ],
+  "other-type": [
+    ["tap", "other type"],
+    ["tap", "Open 7"]
+  ],
+  "erased-path": [
+    ["tap", "erased path"],
+    ["tap", "Open 7"]
+  ],
+  "no-outer-path": [
+    ["tap", "no outer path"],
+    ["tap", "Open 7"]
+  ],
+  "no-paths": [
+    ["tap", "no paths"],
+    ["tap", "Open 7"]
+  ],
+  "link-to-path": [
+    ["tap", "link to path"],
+    ["tap", "Open 7"]
+  ]
+}
