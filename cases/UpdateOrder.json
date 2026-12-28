@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Change state"],
+    ["tap", "Change state"],
+    ["tap", "Pass another"],
+    ["tap", "Pass the same"],
+    ["tap", "Change state"]
+  ]
+}
