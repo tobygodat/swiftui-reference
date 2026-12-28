@@ -1,0 +1,627 @@
+{
+ "case": "UIViewPixels",
+ "scenario": "main",
+ "sourceSha256": "c48078e9999c4bc52e88b3088c3aab6771e0ba58ad4cb77d8752c902588faabf",
+ "stepsSha256": "7e58aa90c49bf0d0f3e84684475552d67613ad88bdf57be515a3df6e76cff025",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T02:12:48Z", "seconds": 116.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52206256811", "commit": "35e427807850f493791f2ed5cb21e89a196b0e02", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["color", "plain"],
+   "color": "#ff383c",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["color", "round"],
+   "color": "#0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["color", "round", "-99 -19"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["color", "round", "-90 -10"],
+   "color": "#0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["color", "bordered"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["color", "bordered", "-97 0"],
+   "color": "#800080",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["color", "faint"],
+   "color": "#7f7f7f",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["color", "gradient", "0 -18"],
+   "color": "#f1000e",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["color", "gradient"],
+   "color": "#7f0080",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["color", "gradient", "0 18"],
+   "color": "#0c00f3",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["color", "shape"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["color", "shape", "-80 0"],
+   "color": "#34c759",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["ink", "text view"],
+   "color": "#ff8d28",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["color", "label"],
+   "color": "#ffff00",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 15,
+   "command": ["ink", "label"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 16,
+   "command": ["color", "label", "80 0"],
+   "color": "#ffff00",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "element", "label": "plain", "value": "", "enabled": true, "frame": [101, 278.33, 200, 40]},
+    {"kind": "element", "label": "round", "value": "", "enabled": true, "frame": [101, 326.33, 200, 40]},
+    {"kind": "element", "label": "bordered", "value": "", "enabled": true, "frame": [101, 374.33, 200, 40]},
+    {"kind": "element", "label": "faint", "value": "", "enabled": true, "frame": [101, 422.33, 200, 40]},
+    {"kind": "element", "label": "gradient", "value": "", "enabled": true, "frame": [101, 470.33, 200, 40]},
+    {"kind": "element", "label": "shape", "value": "", "enabled": true, "frame": [101, 518.33, 200, 40]},
+    {"kind": "element", "label": "text view", "value": "Words", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "text", "label": "label", "value": "", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 17,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 18,
+   "command": ["color", "switch off"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 19,
+   "command": ["color", "switch off", "22 0"],
+   "color": "#c5c5c7",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 20,
+   "command": ["color", "switch on", "-22 0"],
+   "color": "#34c759",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 21,
+   "command": ["color", "switch on", "16 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 22,
+   "command": ["color", "slider", "-50 0"],
+   "color": "#0088ff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 23,
+   "command": ["color", "slider", "50 0"],
+   "color": "#e6e6e6",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 24,
+   "command": ["color", "slider"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 25,
+   "command": ["color", "progress", "-50 0"],
+   "color": "#0086fc",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 26,
+   "command": ["color", "progress", "50 0"],
+   "color": "#e4e4e5",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 27,
+   "command": ["color", "search bar"],
+   "color": "#979797",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 28,
+   "command": ["color", "search bar", "-99 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 29,
+   "command": ["color", "search bar", "60 0"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 30,
+   "command": ["ink", "search bar"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 31,
+   "command": ["color", "search minimal"],
+   "color": "#fdfdfd",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 32,
+   "command": ["color", "search minimal", "-99 0"],
+   "color": "#ffffff",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 33,
+   "command": ["color", "clipped"],
+   "color": "#00ff00",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 34,
+   "command": ["color", "clipped", "50 0"],
+   "color": "#00ff00",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  },
+  {
+   "step": 35,
+   "command": ["ink", "disabled field"],
+   "color": "#000000",
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 247.67, 35.67, 20.33]},
+    {"kind": "toggle", "label": "switch off", "value": "off", "enabled": true, "frame": [170.67, 284.33, 63, 28]},
+    {"kind": "toggle", "label": "switch on", "value": "on", "enabled": true, "frame": [170.67, 332.33, 63, 28]},
+    {"kind": "element", "label": "slider", "value": "50%", "enabled": true, "frame": [101, 377.33, 200, 34]},
+    {"kind": "element", "label": "progress", "value": "50%", "enabled": true, "frame": [101, 430.33, 200, 24]},
+    {"kind": "element", "label": "search bar", "value": "", "enabled": true, "frame": [101, 458.33, 200, 64]},
+    {"kind": "element", "label": "search minimal", "value": "", "enabled": true, "frame": [101, 506.33, 200, 64]},
+    {"kind": "element", "label": "clipped", "value": "", "enabled": true, "frame": [101, 566.33, 200, 40]},
+    {"kind": "field", "label": "disabled field", "value": "MMMM", "enabled": true, "frame": [101, 614.33, 200, 40]}
+   ]
+  }
+ ]
+}

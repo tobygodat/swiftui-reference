@@ -1,7 +1,7 @@
 {
   "main": [
     ["tap", "Press"],
-    ["tap", "Closure"],
+    ["touch", "Closure"],
     ["tap", "Toggle"],
     ["enter", "Find", "cat"],
     ["enter", "Notes", "new"]
