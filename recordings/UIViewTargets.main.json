@@ -1,0 +1,121 @@
+{
+ "case": "UIViewTargets",
+ "scenario": "main",
+ "sourceSha256": "67bffb4c29c6639b66d9279c924a0638a40765b0e44feb60623fb9a3195d8e7e",
+ "stepsSha256": "be121bc7c1e305354596c9e221db175368e1ef6790e34511016e621033f32826",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T02:27:49Z", "seconds": 40.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52208600370", "commit": "7d07fd3939f1c3bc658fb10f8861973ec11a0595", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Press", "value": "", "enabled": true, "frame": [101, 263.33, 200, 87.67]},
+    {"kind": "button", "label": "Closure", "value": "", "enabled": true, "frame": [101, 351, 200, 34.33]},
+    {"kind": "toggle", "label": "Toggle", "value": "off", "enabled": true, "frame": [101, 385.33, 202, 28]},
+    {"kind": "text", "label": "Count 0", "value": "", "enabled": true, "frame": [170.5, 419.64, 61, 20.33]},
+    {"kind": "field", "label": "Find", "value": "", "enabled": true, "frame": [8, 460.67, 386, 44]},
+    {"kind": "text", "label": "Finding ", "value": "", "enabled": true, "frame": [170.83, 521.05, 60.33, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "old", "enabled": true, "frame": [0, 552, 402, 60]},
+    {"kind": "text", "label": "Notes old", "value": "", "enabled": true, "frame": [164.33, 618.46, 73.33, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Press"],
+   "printed": [
+    "pressed"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Press", "value": "", "enabled": true, "frame": [101, 263.33, 200, 87.67]},
+    {"kind": "button", "label": "Closure", "value": "", "enabled": true, "frame": [101, 351, 200, 34.33]},
+    {"kind": "toggle", "label": "Toggle", "value": "off", "enabled": true, "frame": [101, 385.33, 202, 28]},
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 419.64, 58, 20.33]},
+    {"kind": "field", "label": "Find", "value": "", "enabled": true, "frame": [8, 460.67, 386, 44]},
+    {"kind": "text", "label": "Finding ", "value": "", "enabled": true, "frame": [170.83, 521.05, 60.33, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "old", "enabled": true, "frame": [0, 552, 402, 60]},
+    {"kind": "text", "label": "Notes old", "value": "", "enabled": true, "frame": [164.33, 618.46, 73.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["touch", "Closure"],
+   "printed": [
+    "closure"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Press", "value": "", "enabled": true, "frame": [101, 263.33, 200, 87.67]},
+    {"kind": "button", "label": "Closure", "value": "", "enabled": true, "frame": [101, 351, 200, 34.33]},
+    {"kind": "toggle", "label": "Toggle", "value": "off", "enabled": true, "frame": [101, 385.33, 202, 28]},
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 419.64, 58, 20.33]},
+    {"kind": "field", "label": "Find", "value": "", "enabled": true, "frame": [8, 460.67, 386, 44]},
+    {"kind": "text", "label": "Finding ", "value": "", "enabled": true, "frame": [170.83, 521.05, 60.33, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "old", "enabled": true, "frame": [0, 552, 402, 60]},
+    {"kind": "text", "label": "Notes old", "value": "", "enabled": true, "frame": [164.33, 618.46, 73.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Toggle"],
+   "printed": [
+    "changed true"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Press", "value": "", "enabled": true, "frame": [101, 263.33, 200, 87.67]},
+    {"kind": "button", "label": "Closure", "value": "", "enabled": true, "frame": [101, 351, 200, 34.33]},
+    {"kind": "toggle", "label": "Toggle", "value": "on", "enabled": true, "frame": [101, 385.33, 202, 28]},
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 419.64, 58, 20.33]},
+    {"kind": "field", "label": "Find", "value": "", "enabled": true, "frame": [8, 460.67, 386, 44]},
+    {"kind": "text", "label": "Finding ", "value": "", "enabled": true, "frame": [170.83, 521.05, 60.33, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "old", "enabled": true, "frame": [0, 552, 402, 60]},
+    {"kind": "text", "label": "Notes old", "value": "", "enabled": true, "frame": [164.33, 618.46, 73.33, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["enter", "Find", "cat"],
+   "printed": [
+    "begin",
+    "change cat",
+    "end"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Press", "value": "", "enabled": true, "frame": [101, 263.33, 200, 87.67]},
+    {"kind": "button", "label": "Closure", "value": "", "enabled": true, "frame": [101, 351, 200, 34.33]},
+    {"kind": "toggle", "label": "Toggle", "value": "on", "enabled": true, "frame": [101, 385.33, 202, 28]},
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 419.64, 58, 20.33]},
+    {"kind": "field", "label": "Find", "value": "cat", "enabled": true, "frame": [8, 460.67, 386, 44]},
+    {"kind": "text", "label": "Finding cat", "value": "", "enabled": true, "frame": [159, 521.05, 84, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "old", "enabled": true, "frame": [0, 552, 402, 60]},
+    {"kind": "text", "label": "Notes old", "value": "", "enabled": true, "frame": [164.33, 618.46, 73.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["enter", "Notes", "new"],
+   "printed": [
+    "notes begin",
+    "notes new",
+    "notes end"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Press", "value": "", "enabled": true, "frame": [101, 263.33, 200, 87.67]},
+    {"kind": "button", "label": "Closure", "value": "", "enabled": true, "frame": [101, 351, 200, 34.33]},
+    {"kind": "toggle", "label": "Toggle", "value": "on", "enabled": true, "frame": [101, 385.33, 202, 28]},
+    {"kind": "text", "label": "Count 1", "value": "", "enabled": true, "frame": [172, 419.64, 58, 20.33]},
+    {"kind": "field", "label": "Find", "value": "cat", "enabled": true, "frame": [8, 460.67, 386, 44]},
+    {"kind": "text", "label": "Finding cat", "value": "", "enabled": true, "frame": [159, 521.05, 84, 20.33]},
+    {"kind": "element", "label": "Notes", "value": "new", "enabled": true, "frame": [0, 552, 402, 60]},
+    {"kind": "text", "label": "Notes new", "value": "", "enabled": true, "frame": [160.33, 618.46, 81.33, 20.33]}
+   ]
+  }
+ ]
+}
