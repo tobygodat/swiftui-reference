@@ -1,0 +1,60 @@
+{
+ "case": "EditModes",
+ "scenario": "push",
+ "sourceSha256": "dbf169e766b46c0ae896b2f98d4407ad5f070864c0bd7e91d481f5784b1a6351",
+ "stepsSha256": "bb7b7ece313604db46bc55415e64fddecc5aeb51b9403ba9504056d238fcf03b",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T01:52:25Z", "seconds": 17.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52203850546", "commit": "6c81f769551566f9ba94a05b4bc9666322f2351b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "root inactive", "value": "", "enabled": true, "frame": [154, 62, 94, 20.33]},
+    {"kind": "text", "label": "beside inactive", "value": "", "enabled": true, "frame": [144, 82.33, 114, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [327.67, 116.67, 54.33, 36]},
+    {"kind": "text", "label": "row inactive", "value": "", "enabled": true, "frame": [16, 201.67, 370, 52]},
+    {"kind": "button", "label": "name Ada", "value": "", "enabled": true, "frame": [16, 253.67, 370, 52]},
+    {"kind": "button", "label": "name Bo", "value": "", "enabled": true, "frame": [16, 305.67, 370, 52]},
+    {"kind": "button", "label": "name Cy", "value": "", "enabled": true, "frame": [16, 357.67, 370, 52]},
+    {"kind": "button", "label": "Push", "value": "", "enabled": true, "frame": [16, 409.67, 370, 52]},
+    {"kind": "button", "label": "Sheet", "value": "", "enabled": true, "frame": [16, 461.67, 370, 52]},
+    {"kind": "text", "label": "inset inactive", "value": "", "enabled": true, "frame": [151, 532.33, 100, 20.33]},
+    {"kind": "text", "label": "bound inactive", "value": "", "enabled": true, "frame": [145.17, 552.67, 111.67, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [186.33, 575, 29.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 597.33, 25.67, 20.33]},
+    {"kind": "text", "label": "own inactive", "value": "", "enabled": true, "frame": [153.67, 619.67, 94.67, 20.33]},
+    {"kind": "text", "label": "Remove, fixed Ada", "value": "", "enabled": true, "frame": [16, 675, 370, 52]},
+    {"kind": "text", "label": "Remove, fixed Bo", "value": "", "enabled": true, "frame": [16, 727, 370, 52]},
+    {"kind": "text", "label": "Remove, fixed Cy", "value": "", "enabled": true, "frame": [16, 779, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Push"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "root inactive", "value": "", "enabled": true, "frame": [154, 62, 94, 20.33]},
+    {"kind": "text", "label": "beside inactive", "value": "", "enabled": true, "frame": [144, 82.33, 114, 20.33]},
+    {"kind": "button", "label": "Back", "value": "Back", "enabled": true, "frame": [16, 112.67, 44, 44]},
+    {"kind": "text", "label": "pushed inactive", "value": "", "enabled": true, "frame": [141, 338.33, 120, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [186.33, 360.67, 29.33, 20.33]},
+    {"kind": "text", "label": "bound inactive", "value": "", "enabled": true, "frame": [145.17, 552.67, 111.67, 20.33]},
+    {"kind": "button", "label": "Edit", "value": "", "enabled": true, "frame": [186.33, 575, 29.33, 20.33]},
+    {"kind": "button", "label": "Set", "value": "", "enabled": true, "frame": [188.33, 597.33, 25.67, 20.33]},
+    {"kind": "text", "label": "own inactive", "value": "", "enabled": true, "frame": [153.67, 619.67, 94.67, 20.33]},
+    {"kind": "text", "label": "Remove, fixed Ada", "value": "", "enabled": true, "frame": [16, 675, 370, 52]},
+    {"kind": "text", "label": "Remove, fixed Bo", "value": "", "enabled": true, "frame": [16, 727, 370, 52]},
+    {"kind": "text", "label": "Remove, fixed Cy", "value": "", "enabled": true, "frame": [16, 779, 370, 52]}
+   ]
+  }
+ ]
+}
