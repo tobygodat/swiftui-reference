@@ -1,0 +1,77 @@
+{
+ "case": "PickerLabels",
+ "scenario": "pick",
+ "sourceSha256": "37e7394f043210f5e0b117411a8df460ef36991a97c5316eb1c6f5ac784b5cca",
+ "stepsSha256": "dd05c800e9c767f7e1bcfa03069f9ec10ec5867985c9a7b37fd9f0f1ed91c08b",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T06:32:57Z", "seconds": 18.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52237665979", "commit": "1d9e7ae11a3192c426a79b15349d22a29f245d4b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "size 2 maybe nil", "value": "", "enabled": true, "frame": [140.33, 233.5, 121.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 264, 35.67, 20.33]},
+    {"kind": "button", "label": "Old label, Medium", "value": "", "enabled": true, "frame": [150, 294.33, 102, 34.33]},
+    {"kind": "element", "label": "a menu", "value": "", "enabled": true, "frame": [150, 294.33, 102, 34.33]},
+    {"kind": "button", "label": "New label, Medium", "value": "", "enabled": true, "frame": [150, 338.67, 102, 34.33]},
+    {"kind": "element", "label": "b label", "value": "", "enabled": true, "frame": [150, 338.67, 102, 34.33]},
+    {"kind": "button", "label": "Small", "value": "", "enabled": true, "frame": [0, 383, 134, 32]},
+    {"kind": "element", "label": "c segmented", "value": "", "enabled": true, "frame": [0, 383, 402, 31]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [134, 383, 134, 32]},
+    {"kind": "button", "label": "Large", "value": "", "enabled": true, "frame": [268, 383, 134, 32]},
+    {"kind": "button", "label": "Hidden, Medium", "value": "", "enabled": true, "frame": [150, 424, 102, 34.33]},
+    {"kind": "element", "label": "d hidden", "value": "", "enabled": true, "frame": [150, 424, 102, 34.33]},
+    {"kind": "button", "label": "Tinted, Medium", "value": "", "enabled": true, "frame": [150, 468.33, 102, 34.33]},
+    {"kind": "element", "label": "e tinted", "value": "", "enabled": true, "frame": [150, 468.33, 102, 34.33]},
+    {"kind": "button", "label": "Off, Medium", "value": "", "enabled": false, "frame": [150, 512.67, 102, 34.33]},
+    {"kind": "element", "label": "f off", "value": "", "enabled": true, "frame": [150, 512.67, 102, 34.33]},
+    {"kind": "button", "label": "No match", "value": "", "enabled": true, "frame": [181, 557, 40.33, 28.67]},
+    {"kind": "element", "label": "g no match", "value": "", "enabled": true, "frame": [181, 557, 40.33, 28.67]},
+    {"kind": "button", "label": "Maybe, None", "value": "", "enabled": true, "frame": [160.67, 595.67, 81, 34.33]},
+    {"kind": "element", "label": "h optional", "value": "", "enabled": true, "frame": [160.67, 595.67, 81, 34.33]},
+    {"kind": "button", "label": "Wrong tags", "value": "", "enabled": true, "frame": [181, 640, 40.33, 28.67]},
+    {"kind": "element", "label": "i plain tags", "value": "", "enabled": true, "frame": [181, 640, 40.33, 28.67]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Large"],
+   "printed": [
+    "size 2 to 3"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "size 3 maybe nil", "value": "", "enabled": true, "frame": [140.17, 233.5, 121.67, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 264, 35.67, 20.33]},
+    {"kind": "button", "label": "Old label, Large", "value": "", "enabled": true, "frame": [159, 294.33, 84, 34.33]},
+    {"kind": "element", "label": "a menu", "value": "", "enabled": true, "frame": [159, 294.33, 84, 34.33]},
+    {"kind": "button", "label": "New label, Large", "value": "", "enabled": true, "frame": [159, 338.67, 84, 34.33]},
+    {"kind": "element", "label": "b label", "value": "", "enabled": true, "frame": [159, 338.67, 84, 34.33]},
+    {"kind": "button", "label": "Small", "value": "", "enabled": true, "frame": [0, 383, 134, 32]},
+    {"kind": "element", "label": "c segmented", "value": "", "enabled": true, "frame": [0, 383, 402, 31]},
+    {"kind": "button", "label": "Medium", "value": "", "enabled": true, "frame": [134, 383, 134, 32]},
+    {"kind": "button", "label": "Large", "value": "", "enabled": true, "frame": [268, 383, 134, 32]},
+    {"kind": "button", "label": "Hidden, Large", "value": "", "enabled": true, "frame": [159, 424, 84, 34.33]},
+    {"kind": "element", "label": "d hidden", "value": "", "enabled": true, "frame": [159, 424, 84, 34.33]},
+    {"kind": "button", "label": "Tinted, Large", "value": "", "enabled": true, "frame": [159, 468.33, 84, 34.33]},
+    {"kind": "element", "label": "e tinted", "value": "", "enabled": true, "frame": [159, 468.33, 84, 34.33]},
+    {"kind": "button", "label": "Off, Large", "value": "", "enabled": false, "frame": [159, 512.67, 84, 34.33]},
+    {"kind": "element", "label": "f off", "value": "", "enabled": true, "frame": [159, 512.67, 84, 34.33]},
+    {"kind": "button", "label": "No match", "value": "", "enabled": true, "frame": [181, 557, 40.33, 28.67]},
+    {"kind": "element", "label": "g no match", "value": "", "enabled": true, "frame": [181, 557, 40.33, 28.67]},
+    {"kind": "button", "label": "Maybe, None", "value": "", "enabled": true, "frame": [160.67, 595.67, 81, 34.33]},
+    {"kind": "element", "label": "h optional", "value": "", "enabled": true, "frame": [160.67, 595.67, 81, 34.33]},
+    {"kind": "button", "label": "Wrong tags", "value": "", "enabled": true, "frame": [181, 640, 40.33, 28.67]},
+    {"kind": "element", "label": "i plain tags", "value": "", "enabled": true, "frame": [181, 640, 40.33, 28.67]}
+   ]
+  }
+ ]
+}

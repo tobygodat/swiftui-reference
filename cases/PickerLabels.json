@@ -1,0 +1,9 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ],
+  "pick": [
+    ["touch", "Large"]
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "open": [
+    ["press", "Card", "1"]
+  ],
+  "copy": [
+    ["press", "Card", "1"],
+    ["touch", "Copy"],
+    ["expect", "Last copied"]
+  ],
+  "toggle": [
+    ["press", "Card", "1"],
+    ["touch", "Loud"]
+  ],
+  "nested": [
+    ["press", "Card", "1"],
+    ["touch", "More"],
+    ["touch", "Deep"],
+    ["expect", "Last deep"]
+  ],
+  "tapped": [
+    ["touch", "Card"],
+    ["expect", "Last tapped"]
+  ],
+  "button": [
+    ["press", "Plain", "1"],
+    ["touch", "Rename"],
+    ["expect", "Last renamed"]
+  ],
+  "preview": [
+    ["press", "Shown", "1"],
+    ["touch", "Open"],
+    ["expect", "Last opened"]
+  ],
+  "empty": [
+    ["press", "Nothing", "1"]
+  ]
+}
