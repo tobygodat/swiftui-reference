@@ -1,0 +1,50 @@
+{
+  "link-plain": [
+    ["tap", "Show link plain"],
+    ["touch", "Spot card"],
+    ["tap", "Reset"],
+    ["touch", "Spot inner"],
+    ["tap", "Reset"],
+    ["touch", "Spot middle"]
+  ],
+  "link": [
+    ["tap", "Show link"],
+    ["touch", "Spot card"],
+    ["tap", "Reset"],
+    ["touch", "Spot inner"],
+    ["tap", "Reset"],
+    ["touch", "Spot middle"]
+  ],
+  "row": [
+    ["tap", "Show row"],
+    ["touch", "Spot card"],
+    ["tap", "Reset"],
+    ["touch", "Spot inner"],
+    ["tap", "Reset"],
+    ["touch", "Spot middle"]
+  ],
+  "button": [
+    ["tap", "Show button"],
+    ["touch", "Spot card"],
+    ["tap", "Reset"],
+    ["touch", "Spot inner"],
+    ["tap", "Reset"],
+    ["touch", "Spot middle"]
+  ],
+  "toggle": [
+    ["tap", "Show toggle"],
+    ["touch", "Spot card"],
+    ["tap", "Reset"],
+    ["touch", "Spot inner"],
+    ["tap", "Reset"],
+    ["touch", "Spot middle"]
+  ],
+  "text": [
+    ["tap", "Show text"],
+    ["touch", "Spot card"],
+    ["tap", "Reset"],
+    ["touch", "Spot inner"],
+    ["tap", "Reset"],
+    ["touch", "Spot middle"]
+  ]
+}
