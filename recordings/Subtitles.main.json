@@ -1,0 +1,89 @@
+{
+ "case": "Subtitles",
+ "scenario": "main",
+ "sourceSha256": "7941f2c00360405545e8ed07d2b5977a21f497eddad1122514644da1c0d58f81",
+ "stepsSha256": "1a6b572814d52815c67d93fb62800080931a052f4eb91f93d058651e7df47640",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T22:44:57Z", "seconds": 54.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52400470230", "commit": "c6c56175423de3d771c4227d18e5dd80b8700f43", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Large", "value": "", "enabled": true, "frame": [16, 122.67, 90, 40.67]},
+    {"kind": "title", "label": "Below large", "value": "", "enabled": true, "frame": [16.17, 161, 62.33, 13.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 187.33, 370, 52]},
+    {"kind": "text", "label": "Row 0", "value": "", "enabled": true, "frame": [16, 239.33, 370, 52]},
+    {"kind": "text", "label": "Row 1", "value": "", "enabled": true, "frame": [16, 291.33, 370, 52]},
+    {"kind": "text", "label": "Row 2", "value": "", "enabled": true, "frame": [16, 343.33, 370, 52]},
+    {"kind": "text", "label": "Row 3", "value": "", "enabled": true, "frame": [16, 395.33, 370, 52]},
+    {"kind": "text", "label": "Row 4", "value": "", "enabled": true, "frame": [16, 447.33, 370, 52]},
+    {"kind": "text", "label": "Row 5", "value": "", "enabled": true, "frame": [16, 499.33, 370, 52]},
+    {"kind": "text", "label": "Row 6", "value": "", "enabled": true, "frame": [16, 551.33, 370, 52]},
+    {"kind": "text", "label": "Row 7", "value": "", "enabled": true, "frame": [16, 603.33, 370, 52]},
+    {"kind": "text", "label": "Row 8", "value": "", "enabled": true, "frame": [16, 655.33, 370, 52]},
+    {"kind": "text", "label": "Row 9", "value": "", "enabled": true, "frame": [16, 707.33, 370, 52]},
+    {"kind": "text", "label": "Row 10", "value": "", "enabled": true, "frame": [16, 759.33, 370, 52]},
+    {"kind": "text", "label": "Row 11", "value": "", "enabled": true, "frame": [16, 811.33, 370, 52]},
+    {"kind": "text", "label": "Row 12", "value": "", "enabled": true, "frame": [16, 863.33, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Inline", "value": "", "enabled": true, "frame": [181.67, 67.67, 38.67, 18.33]},
+    {"kind": "title", "label": "Below inline", "value": "", "enabled": true, "frame": [167.33, 85.67, 67.33, 14.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 151, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Title", "value": "", "enabled": true, "frame": [16, 67.67, 31.67, 18.33]},
+    {"kind": "button", "label": "Save", "value": "", "enabled": true, "frame": [320.33, 66, 61.67, 36]},
+    {"kind": "title", "label": "A much longer subtitle that needs all of the room it can get", "value": "", "enabled": true, "frame": [16, 85.67, 288.33, 14.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 151, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 97, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Outer", "value": "", "enabled": true, "frame": [16, 119.67, 90.33, 40.67]},
+    {"kind": "button", "label": "Open", "value": "", "enabled": true, "frame": [16, 168, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["touch", "Open"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Outer", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "title", "label": "Deeper", "value": "", "enabled": true, "frame": [16, 122.67, 115.33, 40.67]},
+    {"kind": "title", "label": "Below deeper", "value": "", "enabled": true, "frame": [16, 161, 73.33, 13.33]},
+    {"kind": "text", "label": "Inside", "value": "", "enabled": true, "frame": [178.33, 503.5, 45.33, 20.33]}
+   ]
+  }
+ ]
+}

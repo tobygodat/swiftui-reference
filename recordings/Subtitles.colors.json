@@ -1,0 +1,120 @@
+{
+ "case": "Subtitles",
+ "scenario": "colors",
+ "sourceSha256": "7941f2c00360405545e8ed07d2b5977a21f497eddad1122514644da1c0d58f81",
+ "stepsSha256": "1a6b572814d52815c67d93fb62800080931a052f4eb91f93d058651e7df47640",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T22:45:31Z", "seconds": 33.5, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52400470230", "commit": "c6c56175423de3d771c4227d18e5dd80b8700f43", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Large", "value": "", "enabled": true, "frame": [16, 122.67, 90, 40.67]},
+    {"kind": "title", "label": "Below large", "value": "", "enabled": true, "frame": [16.17, 161, 62.33, 13.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 187.33, 370, 52]},
+    {"kind": "text", "label": "Row 0", "value": "", "enabled": true, "frame": [16, 239.33, 370, 52]},
+    {"kind": "text", "label": "Row 1", "value": "", "enabled": true, "frame": [16, 291.33, 370, 52]},
+    {"kind": "text", "label": "Row 2", "value": "", "enabled": true, "frame": [16, 343.33, 370, 52]},
+    {"kind": "text", "label": "Row 3", "value": "", "enabled": true, "frame": [16, 395.33, 370, 52]},
+    {"kind": "text", "label": "Row 4", "value": "", "enabled": true, "frame": [16, 447.33, 370, 52]},
+    {"kind": "text", "label": "Row 5", "value": "", "enabled": true, "frame": [16, 499.33, 370, 52]},
+    {"kind": "text", "label": "Row 6", "value": "", "enabled": true, "frame": [16, 551.33, 370, 52]},
+    {"kind": "text", "label": "Row 7", "value": "", "enabled": true, "frame": [16, 603.33, 370, 52]},
+    {"kind": "text", "label": "Row 8", "value": "", "enabled": true, "frame": [16, 655.33, 370, 52]},
+    {"kind": "text", "label": "Row 9", "value": "", "enabled": true, "frame": [16, 707.33, 370, 52]},
+    {"kind": "text", "label": "Row 10", "value": "", "enabled": true, "frame": [16, 759.33, 370, 52]},
+    {"kind": "text", "label": "Row 11", "value": "", "enabled": true, "frame": [16, 811.33, 370, 52]},
+    {"kind": "text", "label": "Row 12", "value": "", "enabled": true, "frame": [16, 863.33, 370, 52]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["line", "screen", "138"],
+   "color": "0.00 #f2f2f7, 17.67 #ececf1, 18.00 #000000, 23.00 #eeeef3, 23.33 #f2f2f7, 38.67 #d1d1d5, 39.00 #4d4d4e, 39.33 #000000, 48.67 #0a0a0b, 49.00 #808083, 49.33 #ececf1, 49.67 #f2f2f7, 55.00 #b1b1b5, 55.33 #000000, 60.00 #b0b0b3, 60.33 #f2f2f7, 61.00 #cacace, 61.33 #0c0c0d, 61.67 #000000, 65.33 #161616, 65.67 #f2f2f7, 69.33 #e3e3e8, 69.67 #3a3a3b, 70.00 #000000, 77.33 #232324, 77.67 #c9c9cd, 78.00 #f2f2f7, 79.33 #2e2e2e, 79.67 #000000, 84.00 #414142, 84.33 #f2f2f7, 90.67 #dddde2, 91.00 #3b3b3c, 91.33 #000000, 100.33 #424244, 100.67 #e1e1e6, 101.00 #f2f2f7",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Large", "value": "", "enabled": true, "frame": [16, 122.67, 90, 40.67]},
+    {"kind": "title", "label": "Below large", "value": "", "enabled": true, "frame": [16.17, 161, 62.33, 13.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 187.33, 370, 52]},
+    {"kind": "text", "label": "Row 0", "value": "", "enabled": true, "frame": [16, 239.33, 370, 52]},
+    {"kind": "text", "label": "Row 1", "value": "", "enabled": true, "frame": [16, 291.33, 370, 52]},
+    {"kind": "text", "label": "Row 2", "value": "", "enabled": true, "frame": [16, 343.33, 370, 52]},
+    {"kind": "text", "label": "Row 3", "value": "", "enabled": true, "frame": [16, 395.33, 370, 52]},
+    {"kind": "text", "label": "Row 4", "value": "", "enabled": true, "frame": [16, 447.33, 370, 52]},
+    {"kind": "text", "label": "Row 5", "value": "", "enabled": true, "frame": [16, 499.33, 370, 52]},
+    {"kind": "text", "label": "Row 6", "value": "", "enabled": true, "frame": [16, 551.33, 370, 52]},
+    {"kind": "text", "label": "Row 7", "value": "", "enabled": true, "frame": [16, 603.33, 370, 52]},
+    {"kind": "text", "label": "Row 8", "value": "", "enabled": true, "frame": [16, 655.33, 370, 52]},
+    {"kind": "text", "label": "Row 9", "value": "", "enabled": true, "frame": [16, 707.33, 370, 52]},
+    {"kind": "text", "label": "Row 10", "value": "", "enabled": true, "frame": [16, 759.33, 370, 52]},
+    {"kind": "text", "label": "Row 11", "value": "", "enabled": true, "frame": [16, 811.33, 370, 52]},
+    {"kind": "text", "label": "Row 12", "value": "", "enabled": true, "frame": [16, 863.33, 370, 52]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["line", "screen", "172"],
+   "color": "0.00 #f2f2f7, 65.67 #ceced4, 66.00 #98989e, 66.33 #85858b, 66.67 #87878d, 67.00 #a9a9af, 67.33 #dbdbe0, 67.67 #efeff4, 68.00 #f2f2f7, 68.67 #f0f0f5, 69.00 #d7d7dc, 69.33 #a3a3a9, 69.67 #85858b, 70.33 #8f8f95, 70.67 #c5c5cb, 71.00 #f2f2f7",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Large", "value": "", "enabled": true, "frame": [16, 122.67, 90, 40.67]},
+    {"kind": "title", "label": "Below large", "value": "", "enabled": true, "frame": [16.17, 161, 62.33, 13.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 187.33, 370, 52]},
+    {"kind": "text", "label": "Row 0", "value": "", "enabled": true, "frame": [16, 239.33, 370, 52]},
+    {"kind": "text", "label": "Row 1", "value": "", "enabled": true, "frame": [16, 291.33, 370, 52]},
+    {"kind": "text", "label": "Row 2", "value": "", "enabled": true, "frame": [16, 343.33, 370, 52]},
+    {"kind": "text", "label": "Row 3", "value": "", "enabled": true, "frame": [16, 395.33, 370, 52]},
+    {"kind": "text", "label": "Row 4", "value": "", "enabled": true, "frame": [16, 447.33, 370, 52]},
+    {"kind": "text", "label": "Row 5", "value": "", "enabled": true, "frame": [16, 499.33, 370, 52]},
+    {"kind": "text", "label": "Row 6", "value": "", "enabled": true, "frame": [16, 551.33, 370, 52]},
+    {"kind": "text", "label": "Row 7", "value": "", "enabled": true, "frame": [16, 603.33, 370, 52]},
+    {"kind": "text", "label": "Row 8", "value": "", "enabled": true, "frame": [16, 655.33, 370, 52]},
+    {"kind": "text", "label": "Row 9", "value": "", "enabled": true, "frame": [16, 707.33, 370, 52]},
+    {"kind": "text", "label": "Row 10", "value": "", "enabled": true, "frame": [16, 759.33, 370, 52]},
+    {"kind": "text", "label": "Row 11", "value": "", "enabled": true, "frame": [16, 811.33, 370, 52]},
+    {"kind": "text", "label": "Row 12", "value": "", "enabled": true, "frame": [16, 863.33, 370, 52]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Inline", "value": "", "enabled": true, "frame": [181.67, 67.67, 38.67, 18.33]},
+    {"kind": "title", "label": "Below inline", "value": "", "enabled": true, "frame": [167.33, 85.67, 67.33, 14.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 151, 370, 52]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["line", "screen", "78"],
+   "color": "0.00 #f2f2f7, 182.67 #dedee3, 183.00 #000000, 184.67 #67676a, 185.00 #f2f2f7, 186.67 #525253, 187.00 #000000, 188.33 #2f2f30, 188.67 #f2f2f7, 191.67 #dfdfe4, 192.00 #000000, 193.67 #959598, 194.00 #f2f2f7, 195.67 #87878a, 196.00 #000000, 197.67 #ededf2, 198.00 #f2f2f7, 199.67 #606062, 200.00 #000000, 201.33 #212122, 201.67 #f2f2f7, 203.67 #525253, 204.00 #000000, 205.33 #2f2f30, 205.67 #f2f2f7, 208.67 #dfdfe4, 209.00 #000000, 210.67 #959598, 211.00 #f2f2f7, 212.00 #2f2f2f, 212.33 #000000, 219.33 #939396, 219.67 #f2f2f7",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Inline", "value": "", "enabled": true, "frame": [181.67, 67.67, 38.67, 18.33]},
+    {"kind": "title", "label": "Below inline", "value": "", "enabled": true, "frame": [167.33, 85.67, 67.33, 14.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 151, 370, 52]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["line", "screen", "96"],
+   "color": "0.00 #f2f2f7, 168.33 #9e9ea4, 168.67 #85858b, 169.33 #c6c6cb, 169.67 #f2f2f7, 172.00 #f0f0f5, 172.33 #d8d8dd, 172.67 #a5a5ab, 173.00 #85858b, 174.00 #9e9ea4, 174.33 #f2f2f7, 176.00 #b4b4ba, 176.33 #85858b, 177.33 #c7c7cd, 177.67 #f1f1f6, 178.00 #f2f2f7, 179.33 #e4e4e9, 179.67 #a2a2a8, 180.00 #85858b, 180.67 #99999f, 181.00 #f2f2f7, 183.00 #87878d, 183.33 #85858b, 184.00 #e9e9ee, 184.33 #f2f2f7, 186.00 #b5b5bb, 186.33 #85858b, 187.33 #c6c6cb, 187.67 #f2f2f7, 189.33 #dddde3, 189.67 #8a8a90, 190.00 #85858b, 190.67 #9a9aa0, 191.00 #f0f0f5, 191.33 #f2f2f7, 193.33 #bdbdc3, 193.67 #85858b, 194.00 #86868c, 194.33 #8b8b91, 194.67 #85858b, 195.00 #b3b3b9, 195.33 #f2f2f7, 197.33 #a3a3a9, 197.67 #85858b, 198.00 #8c8c92, 198.33 #85858b, 199.00 #cbcbd0, 199.33 #f2f2f7, 205.00 #e9e9ee, 205.33 #85858b, 206.00 #87878d, 206.33 #f2f2f7, 208.00 #e1e1e6, 208.33 #85858b, 209.00 #8e8e94, 209.33 #f2f2f7, 212.33 #a3a3a9, 212.67 #85858b, 213.33 #ceced3, 213.67 #f2f2f7, 215.33 #87878d, 215.67 #85858b, 216.33 #e9e9ee, 216.67 #f2f2f7, 218.00 #e9e9ee, 218.33 #85858b, 219.00 #87878d, 219.33 #f2f2f7, 221.00 #e1e1e6, 221.33 #85858b, 222.00 #8e8e94, 222.33 #f2f2f7, 225.33 #a3a3a9, 225.67 #85858b, 226.33 #ceced3, 226.67 #f2f2f7, 228.33 #b4b4ba, 228.67 #85858b, 229.67 #c7c7cd, 230.00 #f1f1f6, 230.33 #f2f2f7, 231.67 #e4e4e9, 232.00 #a2a2a8, 232.33 #85858b, 233.00 #99999f, 233.33 #f2f2f7",
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "Inline", "value": "", "enabled": true, "frame": [181.67, 67.67, 38.67, 18.33]},
+    {"kind": "title", "label": "Below inline", "value": "", "enabled": true, "frame": [167.33, 85.67, 67.33, 14.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [16, 151, 370, 52]}
+   ]
+  }
+ ]
+}
