@@ -1,0 +1,23 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["scroll", "3000"],
+    ["scroll", "3000"],
+    ["tap", "Next"],
+    ["scroll", "3000"],
+    ["scroll", "3000"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["scroll", "3000"],
+    ["tap", "Next"],
+    ["scroll", "3000"]
+  ]
+}
