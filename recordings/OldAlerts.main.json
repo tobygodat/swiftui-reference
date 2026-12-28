@@ -1,0 +1,191 @@
+{
+ "case": "OldAlerts",
+ "scenario": "main",
+ "sourceSha256": "b94e5f0a21358c516d87b839ce44fe5a2cd813413acf957dd821095367628452",
+ "stepsSha256": "ac98854a534bed054ad7590a995e10bf98d8d36937bb3ace85b17ae8834305ad",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T11:39:50Z", "seconds": 38.9, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52263722157", "commit": "3415b46836c7dbdda36765982d80e7808272c44b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 360, 31.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 392.33, 31.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [183.67, 424.67, 35, 20.33]},
+    {"kind": "button", "label": "Item", "value": "", "enabled": true, "frame": [184.33, 457, 33.67, 20.33]},
+    {"kind": "button", "label": "Fail", "value": "", "enabled": true, "frame": [188.33, 489.33, 25.33, 20.33]},
+    {"kind": "text", "label": "last none false false false true false", "value": "", "enabled": true, "frame": [68.17, 521.67, 265.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Two"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Two title", "value": "", "enabled": true, "frame": [71, 397, 260, 20.33]},
+    {"kind": "text", "label": "Two message", "value": "", "enabled": true, "frame": [71, 424.67, 260, 18]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [57, 463, 140, 48]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [205, 463, 140, 48]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Remove"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 360, 31.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 392.33, 31.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [183.67, 424.67, 35, 20.33]},
+    {"kind": "button", "label": "Item", "value": "", "enabled": true, "frame": [184.33, 457, 33.67, 20.33]},
+    {"kind": "button", "label": "Fail", "value": "", "enabled": true, "frame": [188.33, 489.33, 25.33, 20.33]},
+    {"kind": "text", "label": "last removed false false false true false", "value": "", "enabled": true, "frame": [53.83, 521.67, 294.33, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Two"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Two title", "value": "", "enabled": true, "frame": [71, 397, 260, 20.33]},
+    {"kind": "text", "label": "Two message", "value": "", "enabled": true, "frame": [71, 424.67, 260, 18]},
+    {"kind": "button", "label": "Keep", "value": "", "enabled": true, "frame": [57, 463, 140, 48]},
+    {"kind": "button", "label": "Remove", "value": "", "enabled": true, "frame": [205, 463, 140, 48]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Keep"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 360, 31.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 392.33, 31.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [183.67, 424.67, 35, 20.33]},
+    {"kind": "button", "label": "Item", "value": "", "enabled": true, "frame": [184.33, 457, 33.67, 20.33]},
+    {"kind": "button", "label": "Fail", "value": "", "enabled": true, "frame": [188.33, 489.33, 25.33, 20.33]},
+    {"kind": "text", "label": "last kept false false false true false", "value": "", "enabled": true, "frame": [70.33, 521.67, 261.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "One"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "One title", "value": "", "enabled": true, "frame": [71, 409.67, 260, 20.33]},
+    {"kind": "button", "label": "Cancel", "value": "", "enabled": true, "frame": [57, 450, 288, 48]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Cancel"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 360, 31.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 392.33, 31.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [183.67, 424.67, 35, 20.33]},
+    {"kind": "button", "label": "Item", "value": "", "enabled": true, "frame": [184.33, 457, 33.67, 20.33]},
+    {"kind": "button", "label": "Fail", "value": "", "enabled": true, "frame": [188.33, 489.33, 25.33, 20.33]},
+    {"kind": "text", "label": "last kept false false false true false", "value": "", "enabled": true, "frame": [70.33, 521.67, 261.33, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Bare"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Bare title", "value": "", "enabled": true, "frame": [71, 397, 260, 20.33]},
+    {"kind": "text", "label": "Bare message", "value": "", "enabled": true, "frame": [71, 424.67, 260, 18]},
+    {"kind": "button", "label": "OK", "value": "", "enabled": true, "frame": [57, 463, 288, 48]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "OK"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 360, 31.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 392.33, 31.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [183.67, 424.67, 35, 20.33]},
+    {"kind": "button", "label": "Item", "value": "", "enabled": true, "frame": [184.33, 457, 33.67, 20.33]},
+    {"kind": "button", "label": "Fail", "value": "", "enabled": true, "frame": [188.33, 489.33, 25.33, 20.33]},
+    {"kind": "text", "label": "last kept false false false true false", "value": "", "enabled": true, "frame": [70.33, 521.67, 261.33, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Item"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Item seven", "value": "", "enabled": true, "frame": [71, 409.67, 260, 20.33]},
+    {"kind": "button", "label": "Fine", "value": "", "enabled": true, "frame": [57, 450, 140, 48]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [205, 450, 140, 48]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Fine"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 360, 31.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 392.33, 31.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [183.67, 424.67, 35, 20.33]},
+    {"kind": "button", "label": "Item", "value": "", "enabled": true, "frame": [184.33, 457, 33.67, 20.33]},
+    {"kind": "button", "label": "Fail", "value": "", "enabled": true, "frame": [188.33, 489.33, 25.33, 20.33]},
+    {"kind": "text", "label": "last fine false false false true false", "value": "", "enabled": true, "frame": [73, 521.67, 256, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Item"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Item seven", "value": "", "enabled": true, "frame": [71, 409.67, 260, 20.33]},
+    {"kind": "button", "label": "Fine", "value": "", "enabled": true, "frame": [57, 450, 140, 48]},
+    {"kind": "button", "label": "Drop", "value": "", "enabled": true, "frame": [205, 450, 140, 48]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Drop"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 360, 31.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 392.33, 31.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [183.67, 424.67, 35, 20.33]},
+    {"kind": "button", "label": "Item", "value": "", "enabled": true, "frame": [184.33, 457, 33.67, 20.33]},
+    {"kind": "button", "label": "Fail", "value": "", "enabled": true, "frame": [188.33, 489.33, 25.33, 20.33]},
+    {"kind": "text", "label": "last dropped false false false true false", "value": "", "enabled": true, "frame": [54.83, 521.67, 292.33, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Fail"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Disk is full", "value": "", "enabled": true, "frame": [71, 409.67, 260, 20.33]},
+    {"kind": "button", "label": "Retry", "value": "", "enabled": true, "frame": [57, 450, 288, 48]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Retry"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Two", "value": "", "enabled": true, "frame": [185.33, 360, 31.33, 20.33]},
+    {"kind": "button", "label": "One", "value": "", "enabled": true, "frame": [185.33, 392.33, 31.67, 20.33]},
+    {"kind": "button", "label": "Bare", "value": "", "enabled": true, "frame": [183.67, 424.67, 35, 20.33]},
+    {"kind": "button", "label": "Item", "value": "", "enabled": true, "frame": [184.33, 457, 33.67, 20.33]},
+    {"kind": "button", "label": "Fail", "value": "", "enabled": true, "frame": [188.33, 489.33, 25.33, 20.33]},
+    {"kind": "text", "label": "last retried false false false true false", "value": "", "enabled": true, "frame": [62.17, 521.67, 277.67, 20.33]}
+   ]
+  }
+ ]
+}

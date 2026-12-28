@@ -1,0 +1,128 @@
+{
+ "case": "SafeEdges",
+ "scenario": "main",
+ "sourceSha256": "e595e21df91df9fcdbb8cd42bbdaa305aa5bf5b9a787ec77c33bc4f399b5a966",
+ "stepsSha256": "7b34ce761bc80489781b6ad3672db9dc5f48e1ef76cb1f024c48e06fee7ae86a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T11:41:08Z", "seconds": 34.4, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52263722157", "commit": "3415b46836c7dbdda36765982d80e7808272c44b", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "old all", "value": "", "enabled": true, "frame": [0, 0, 402, 874]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "old top", "value": "", "enabled": true, "frame": [0, 0, 402, 840]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]},
+    {"kind": "element", "label": "old bottom", "value": "", "enabled": true, "frame": [0, 62, 402, 812]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "old horizontal", "value": "", "enabled": true, "frame": [0, 62, 402, 778]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "old vertical", "value": "", "enabled": true, "frame": [0, 0, 402, 874]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "new all", "value": "", "enabled": true, "frame": [0, 0, 402, 874]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "new edges all", "value": "", "enabled": true, "frame": [0, 0, 402, 874]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "keyboard only", "value": "", "enabled": true, "frame": [0, 62, 402, 778]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "fixed", "value": "", "enabled": true, "frame": [151, 401, 100, 100]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "upper", "value": "", "enabled": true, "frame": [0, 0, 402, 321.33]},
+    {"kind": "element", "label": "middle", "value": "", "enabled": true, "frame": [0, 321.33, 402, 259.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]},
+    {"kind": "element", "label": "lower", "value": "", "enabled": true, "frame": [0, 580.67, 402, 293.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "element", "label": "small", "value": "", "enabled": true, "frame": [0, 0, 402, 60]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "On top", "value": "", "enabled": true, "frame": [175, 0, 52, 20.33]},
+    {"kind": "element", "label": "behind text", "value": "", "enabled": true, "frame": [0, 0, 402, 840]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 441, 35.67, 20.33]}
+   ]
+  }
+ ]
+}
