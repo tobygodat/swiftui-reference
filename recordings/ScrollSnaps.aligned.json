@@ -1,0 +1,115 @@
+{
+ "case": "ScrollSnaps",
+ "scenario": "aligned",
+ "sourceSha256": "837f4a23d2173cb47e5c457e34390877501d4918e667592f2028f0d20b2e4469",
+ "stepsSha256": "3c9249708b60368991e55dbbbedeb888e3d1381e2365a4f1883875f478676e8a",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T04:20:12Z", "seconds": 16.8, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52216007325", "commit": "21e917ab1feaf9b9365516deaa3944d9cf992cb3", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "text", "label": "row -1", "value": "", "enabled": true, "frame": [177.33, 82.33, 47.33, 20.33]},
+    {"kind": "element", "label": "marker", "value": "", "enabled": true, "frame": [0, 102.67, 402, 20]},
+    {"kind": "text", "label": "s 0", "value": "", "enabled": true, "frame": [189.33, 152.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 1", "value": "", "enabled": true, "frame": [190.83, 232.5, 20.33, 20.33]},
+    {"kind": "text", "label": "s 2", "value": "", "enabled": true, "frame": [189.67, 312.5, 22.67, 20.33]},
+    {"kind": "text", "label": "s 3", "value": "", "enabled": true, "frame": [189.33, 392.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 4", "value": "", "enabled": true, "frame": [189.33, 472.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 5", "value": "", "enabled": true, "frame": [189.5, 552.5, 23, 20.33]},
+    {"kind": "text", "label": "s 6", "value": "", "enabled": true, "frame": [189.33, 632.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 7", "value": "", "enabled": true, "frame": [189.83, 712.5, 22.33, 20.33]},
+    {"kind": "text", "label": "s 8", "value": "", "enabled": true, "frame": [189.33, 792.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 9", "value": "", "enabled": true, "frame": [189.33, 872.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 10", "value": "", "enabled": true, "frame": [185.67, 952.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 11", "value": "", "enabled": true, "frame": [187, 1032.5, 28, 20.33]},
+    {"kind": "text", "label": "s 12", "value": "", "enabled": true, "frame": [185.83, 1112.5, 30.33, 20.33]},
+    {"kind": "text", "label": "s 13", "value": "", "enabled": true, "frame": [185.67, 1192.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 14", "value": "", "enabled": true, "frame": [185.5, 1272.5, 31, 20.33]},
+    {"kind": "text", "label": "s 15", "value": "", "enabled": true, "frame": [185.67, 1352.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 16", "value": "", "enabled": true, "frame": [185.67, 1432.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 17", "value": "", "enabled": true, "frame": [186.17, 1512.5, 29.67, 20.33]},
+    {"kind": "text", "label": "s 18", "value": "", "enabled": true, "frame": [185.5, 1592.5, 31, 20.33]},
+    {"kind": "text", "label": "s 19", "value": "", "enabled": true, "frame": [185.67, 1672.5, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [
+    "phase idle to idle"
+   ],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "text", "label": "row -1", "value": "", "enabled": true, "frame": [177.33, 82.33, 47.33, 20.33]},
+    {"kind": "element", "label": "marker", "value": "", "enabled": true, "frame": [0, 102.67, 402, 20]},
+    {"kind": "text", "label": "s 0", "value": "", "enabled": true, "frame": [189.33, 152.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 1", "value": "", "enabled": true, "frame": [190.83, 232.5, 20.33, 20.33]},
+    {"kind": "text", "label": "s 2", "value": "", "enabled": true, "frame": [189.67, 312.5, 22.67, 20.33]},
+    {"kind": "text", "label": "s 3", "value": "", "enabled": true, "frame": [189.33, 392.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 4", "value": "", "enabled": true, "frame": [189.33, 472.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 5", "value": "", "enabled": true, "frame": [189.5, 552.5, 23, 20.33]},
+    {"kind": "text", "label": "s 6", "value": "", "enabled": true, "frame": [189.33, 632.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 7", "value": "", "enabled": true, "frame": [189.83, 712.5, 22.33, 20.33]},
+    {"kind": "text", "label": "s 8", "value": "", "enabled": true, "frame": [189.33, 792.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 9", "value": "", "enabled": true, "frame": [189.33, 872.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 10", "value": "", "enabled": true, "frame": [185.67, 952.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 11", "value": "", "enabled": true, "frame": [187, 1032.5, 28, 20.33]},
+    {"kind": "text", "label": "s 12", "value": "", "enabled": true, "frame": [185.83, 1112.5, 30.33, 20.33]},
+    {"kind": "text", "label": "s 13", "value": "", "enabled": true, "frame": [185.67, 1192.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 14", "value": "", "enabled": true, "frame": [185.5, 1272.5, 31, 20.33]},
+    {"kind": "text", "label": "s 15", "value": "", "enabled": true, "frame": [185.67, 1352.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 16", "value": "", "enabled": true, "frame": [185.67, 1432.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 17", "value": "", "enabled": true, "frame": [186.17, 1512.5, 29.67, 20.33]},
+    {"kind": "text", "label": "s 18", "value": "", "enabled": true, "frame": [185.5, 1592.5, 31, 20.33]},
+    {"kind": "text", "label": "s 19", "value": "", "enabled": true, "frame": [185.67, 1672.5, 30.67, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["drag", "s 2", "0 -60 0.5"],
+   "printed": [
+    "phase idle to interacting",
+    "phase interacting to decelerating",
+    "phase decelerating to idle"
+   ],
+   "nodes": [
+    {"kind": "text", "label": "s 0", "value": "", "enabled": true, "frame": [189.33, -87.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 1", "value": "", "enabled": true, "frame": [190.83, -7.5, 20.33, 20.33]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 62, 35.67, 20.33]},
+    {"kind": "text", "label": "s 2", "value": "", "enabled": true, "frame": [189.67, 72.5, 22.67, 20.33]},
+    {"kind": "text", "label": "row 3", "value": "", "enabled": true, "frame": [179.67, 82.33, 42.67, 20.33]},
+    {"kind": "element", "label": "marker", "value": "", "enabled": true, "frame": [0, 102.67, 402, 20]},
+    {"kind": "text", "label": "s 3", "value": "", "enabled": true, "frame": [189.33, 152.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 4", "value": "", "enabled": true, "frame": [189.33, 232.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 5", "value": "", "enabled": true, "frame": [189.5, 312.5, 23, 20.33]},
+    {"kind": "text", "label": "s 6", "value": "", "enabled": true, "frame": [189.33, 392.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 7", "value": "", "enabled": true, "frame": [189.83, 472.5, 22.33, 20.33]},
+    {"kind": "text", "label": "s 8", "value": "", "enabled": true, "frame": [189.33, 552.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 9", "value": "", "enabled": true, "frame": [189.33, 632.5, 23.33, 20.33]},
+    {"kind": "text", "label": "s 10", "value": "", "enabled": true, "frame": [185.67, 712.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 11", "value": "", "enabled": true, "frame": [187, 792.5, 28, 20.33]},
+    {"kind": "text", "label": "s 12", "value": "", "enabled": true, "frame": [185.83, 872.5, 30.33, 20.33]},
+    {"kind": "text", "label": "s 13", "value": "", "enabled": true, "frame": [185.67, 952.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 14", "value": "", "enabled": true, "frame": [185.5, 1032.5, 31, 20.33]},
+    {"kind": "text", "label": "s 15", "value": "", "enabled": true, "frame": [185.67, 1112.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 16", "value": "", "enabled": true, "frame": [185.67, 1192.5, 30.67, 20.33]},
+    {"kind": "text", "label": "s 17", "value": "", "enabled": true, "frame": [186.17, 1272.5, 29.67, 20.33]},
+    {"kind": "text", "label": "s 18", "value": "", "enabled": true, "frame": [185.5, 1352.5, 31, 20.33]},
+    {"kind": "text", "label": "s 19", "value": "", "enabled": true, "frame": [185.67, 1432.5, 30.67, 20.33]}
+   ]
+  }
+ ]
+}

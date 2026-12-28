@@ -1,0 +1,27 @@
+{
+  "paging": [
+    ["drag", "s 2", "0 -60 0.5"]
+  ],
+  "aligned": [
+    ["tap", "Next"],
+    ["drag", "s 2", "0 -60 0.5"]
+  ],
+  "one": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["drag", "s 2", "0 -60 0.5"]
+  ],
+  "own": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["drag", "s 2", "0 -60 0.5"]
+  ],
+  "off": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["drag", "s 2", "0 -60 0.5"]
+  ]
+}
