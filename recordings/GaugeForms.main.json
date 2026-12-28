@@ -1,0 +1,106 @@
+{
+ "case": "GaugeForms",
+ "scenario": "main",
+ "sourceSha256": "bae43f20ca7a2b0be8ba29ccaa1a1e50f3c1fdd413243b9ea07257612e6928f4",
+ "stepsSha256": "c70a711b0e8893bbf1e9f14d8acc3af307b9bedba3f0bd15e12bbfb6cab6fc2c",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T05:05:58Z", "seconds": 169.6, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52227449321", "commit": "6a41daa9029308ccfd70f920e75089735abb4ccb", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 293.33, 35.67, 20.33]},
+    {"kind": "element", "label": "Plain", "value": "25%", "enabled": true, "frame": [20, 333.77, 362, 46.9]},
+    {"kind": "element", "label": "Now, 30", "value": "75%", "enabled": true, "frame": [20, 400.74, 362, 73.74]},
+    {"kind": "element", "label": "All, 5", "value": "50%", "enabled": true, "frame": [20, 494.49, 362, 78.08]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 293.33, 35.67, 20.33]},
+    {"kind": "element", "label": "Plain", "value": "25%", "enabled": true, "frame": [20, 333.77, 362, 46.9]},
+    {"kind": "element", "label": "Now, 30", "value": "75%", "enabled": true, "frame": [20, 400.74, 362, 73.74]},
+    {"kind": "element", "label": "All, 5", "value": "50%", "enabled": true, "frame": [20, 494.49, 362, 78.08]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 385, 35.67, 20.33]},
+    {"kind": "element", "label": "Plain", "value": "25%", "enabled": true, "frame": [20, 421.33, 362, 16]},
+    {"kind": "element", "label": "Now, 30", "value": "75%", "enabled": true, "frame": [20, 447, 362, 20.33]},
+    {"kind": "element", "label": "All, 5", "value": "50%", "enabled": true, "frame": [20, 475, 362, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 338, 35.67, 20.33]},
+    {"kind": "element", "label": "Plain", "value": "25%", "enabled": true, "frame": [20, 378.33, 362, 28.33]},
+    {"kind": "element", "label": "Now, 30", "value": "75%", "enabled": true, "frame": [20, 426.67, 362, 46.67]},
+    {"kind": "element", "label": "0, All, 5, 10", "value": "50%", "enabled": true, "frame": [20, 493.33, 362, 46.67]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 285, 35.67, 20.33]},
+    {"kind": "element", "label": "Plain", "value": "25%", "enabled": true, "frame": [171.76, 325.33, 58.24, 56.97]},
+    {"kind": "element", "label": "Now, 30", "value": "75%", "enabled": true, "frame": [172, 403.33, 58.24, 56.97]},
+    {"kind": "element", "label": "All, 5", "value": "50%", "enabled": true, "frame": [172, 478.93, 58, 59.37]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 285, 35.67, 20.33]},
+    {"kind": "element", "label": "Plain", "value": "25%", "enabled": true, "frame": [172, 325.33, 58, 58]},
+    {"kind": "element", "label": "30", "value": "75%", "enabled": true, "frame": [172, 403.33, 58, 58]},
+    {"kind": "element", "label": "5", "value": "50%", "enabled": true, "frame": [172, 481.33, 58, 58]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 319.33, 35.67, 20.33]},
+    {"kind": "element", "label": "Over, value 1.0", "value": "100%", "enabled": true, "frame": [168.17, 359.67, 65.67, 40.67]},
+    {"kind": "element", "label": "Under, value 0.0", "value": "0%", "enabled": true, "frame": [166.83, 420.33, 68.33, 40.67]},
+    {"kind": "element", "label": "All, value 0.5, has current, has least, has most", "value": "50%", "enabled": true, "frame": [157.67, 481, 86.67, 101.67]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 254.33, 35.67, 20.33]},
+    {"kind": "element", "label": "Plain", "value": "25%", "enabled": true, "frame": [20, 294.77, 362, 46.9]},
+    {"kind": "element", "label": "Now, 30", "value": "75%", "enabled": true, "frame": [20, 361.74, 362, 73.74]},
+    {"kind": "element", "label": "All, 5", "value": "50%", "enabled": true, "frame": [20, 455.49, 362, 78.08]},
+    {"kind": "element", "label": "Shaded", "value": "50%", "enabled": true, "frame": [172, 587.26, 58, 58.27]}
+   ]
+  }
+ ]
+}
