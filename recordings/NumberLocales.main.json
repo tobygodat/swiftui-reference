@@ -1,0 +1,339 @@
+{
+ "case": "NumberLocales",
+ "scenario": "main",
+ "sourceSha256": "26d890fdfa7307c60586536e975e29c17fae3bb8da6adb20bebe437a242c212e",
+ "stepsSha256": "ae0640c86d0f47db886cb25136d91c813e62619bbddef8bccf3a1ad837be13b9",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T06:07:59Z", "seconds": 40.7, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52233402932", "commit": "edde6693b3ee0f919db4c2626a70bb6be5f19d06", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [
+    "current en_US"
+   ],
+   "nodes": [
+    {"kind": "title", "label": "price €1,234.50", "value": "", "enabled": true, "frame": [138.33, 73.67, 125.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 296, 35.67, 20.33]},
+    {"kind": "text", "label": "en_US", "value": "", "enabled": true, "frame": [175.83, 318.34, 50.33, 20.33]},
+    {"kind": "text", "label": "whole 1,234,567 -98,765", "value": "", "enabled": true, "frame": [105.83, 340.67, 190.33, 20.33]},
+    {"kind": "text", "label": "half 0.500000 -0.500000", "value": "", "enabled": true, "frame": [103.5, 363.01, 195, 20.33]},
+    {"kind": "text", "label": "large 1,234,567.891000", "value": "", "enabled": true, "frame": [111.67, 385.34, 178.67, 20.33]},
+    {"kind": "text", "label": "float 2.250000 1,024.500000", "value": "", "enabled": true, "frame": [89, 407.67, 224, 20.33]},
+    {"kind": "text", "label": "odd ∞ NaN", "value": "", "enabled": true, "frame": [157.67, 430.01, 86.67, 20.33]},
+    {"kind": "text", "label": "percent 1,234,567%", "value": "", "enabled": true, "frame": [124.17, 452.34, 153.67, 20.33]},
+    {"kind": "text", "label": "verbatim 1234567 0.5", "value": "", "enabled": true, "frame": [117.5, 474.67, 167, 20.33]},
+    {"kind": "text", "label": "string 1234567 0.5", "value": "", "enabled": true, "frame": [129.17, 497.01, 143.67, 20.33]},
+    {"kind": "text", "label": "printed 1234567.89 1234567", "value": "", "enabled": true, "frame": [90.17, 519.34, 221.67, 20.33]},
+    {"kind": "text", "label": "formatted 1,234,567.891 1,234,567", "value": "", "enabled": true, "frame": [68.67, 541.67, 264.67, 20.33]},
+    {"kind": "button", "label": "button 1,234,567 0.500000", "value": "", "enabled": true, "frame": [96.67, 564, 209, 20.33]},
+    {"kind": "toggle", "label": "toggle 1,234,567", "value": "on", "enabled": true, "frame": [0, 586.33, 402, 28]},
+    {"kind": "text", "label": "label 1,234,567", "value": "", "enabled": true, "frame": [130, 617.33, 143.83, 20.33]},
+    {"kind": "text", "label": "spoken 1,234,567.891000", "value": "", "enabled": true, "frame": [196.5, 639.66, 9, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "fixed 1,234.50", "value": "", "enabled": true, "frame": [144.33, 73.67, 113.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 367.67, 35.67, 20.33]},
+    {"kind": "text", "label": "en_US", "value": "", "enabled": true, "frame": [175.83, 389.83, 50.33, 20.33]},
+    {"kind": "text", "label": "places 0.50 1,234,567.9 1,234,568", "value": "", "enabled": true, "frame": [70.67, 412.17, 260.67, 20.33]},
+    {"kind": "text", "label": "double 1,234,567.891000 1.23457E+06 1.234568E+06", "value": "", "enabled": true, "frame": [49.17, 434.5, 303.67, 42.33]},
+    {"kind": "text", "label": "wide     0.50  1,234,567.9 +0.5", "value": "", "enabled": true, "frame": [87.83, 478.83, 226.33, 20.33]},
+    {"kind": "text", "label": "grouped '.2f 'd", "value": "", "enabled": true, "frame": [145.83, 501.17, 110.33, 20.33]},
+    {"kind": "text", "label": "whole 1,234,567 1,234,567 00,042", "value": "", "enabled": true, "frame": [69.5, 523.5, 263, 20.33]},
+    {"kind": "text", "label": "signed +42   42 2a", "value": "", "enabled": true, "frame": [129.67, 545.83, 142.67, 20.33]},
+    {"kind": "text", "label": "small float 2.2 1,024.5", "value": "", "enabled": true, "frame": [118.33, 568.17, 165.33, 20.33]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "title 1,234,567 0.500000", "value": "", "enabled": true, "frame": [101.67, 73.67, 198.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 311.67, 35.67, 20.33]},
+    {"kind": "text", "label": "en_US", "value": "", "enabled": true, "frame": [175.83, 333.83, 50.33, 20.33]},
+    {"kind": "text", "label": "price €1,234.50", "value": "", "enabled": true, "frame": [141.67, 356.17, 118.67, 20.33]},
+    {"kind": "text", "label": "fixed 1,234.50", "value": "", "enabled": true, "frame": [147.5, 378.5, 107, 20.33]},
+    {"kind": "text", "label": "number 1,234,567 1,234,567.891", "value": "", "enabled": true, "frame": [76.83, 400.83, 248.33, 20.33]},
+    {"kind": "text", "label": "fraction 1,234,567.89 0.5", "value": "", "enabled": true, "frame": [106.33, 423.17, 189.33, 20.33]},
+    {"kind": "text", "label": "no groups 1234567", "value": "", "enabled": true, "frame": [126.5, 445.5, 149, 20.33]},
+    {"kind": "text", "label": "percent 50% 42%", "value": "", "enabled": true, "frame": [131.67, 467.83, 138.67, 20.33]},
+    {"kind": "text", "label": "euro €1,234,567.89 dollar $1,234,567.89", "value": "", "enabled": true, "frame": [47.67, 490.17, 306.67, 20.33]},
+    {"kind": "text", "label": "short 1.2M 1.234568E6", "value": "", "enabled": true, "frame": [112.5, 512.5, 177, 20.33]},
+    {"kind": "text", "label": "signed +1,234,567", "value": "", "enabled": true, "frame": [130.67, 534.83, 140.67, 20.33]},
+    {"kind": "text", "label": "decimal 1,234,567.891", "value": "", "enabled": true, "frame": [116.33, 557.17, 169.33, 20.33]},
+    {"kind": "text", "label": "1,234,567", "value": "", "enabled": true, "frame": [163.33, 579.5, 75.33, 20.33]},
+    {"kind": "text", "label": "1,234,567.9", "value": "", "enabled": true, "frame": [157.17, 601.83, 87.67, 20.33]},
+    {"kind": "text", "label": "own locale 1,234,567.891", "value": "", "enabled": true, "frame": [105.67, 624.17, 190.67, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "price 1.234,50 €", "value": "", "enabled": true, "frame": [136, 73.67, 129.67, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 296, 35.67, 20.33]},
+    {"kind": "text", "label": "de_DE", "value": "", "enabled": true, "frame": [175.83, 318.34, 50.33, 20.33]},
+    {"kind": "text", "label": "whole 1.234.567 -98.765", "value": "", "enabled": true, "frame": [105.83, 340.67, 190.33, 20.33]},
+    {"kind": "text", "label": "half 0,500000 -0,500000", "value": "", "enabled": true, "frame": [103.5, 363.01, 195, 20.33]},
+    {"kind": "text", "label": "large 1.234.567,891000", "value": "", "enabled": true, "frame": [111.67, 385.34, 178.67, 20.33]},
+    {"kind": "text", "label": "float 2,250000 1.024,500000", "value": "", "enabled": true, "frame": [89, 407.67, 224, 20.33]},
+    {"kind": "text", "label": "odd ∞ NaN", "value": "", "enabled": true, "frame": [157.67, 430.01, 86.67, 20.33]},
+    {"kind": "text", "label": "percent 1.234.567%", "value": "", "enabled": true, "frame": [124.17, 452.34, 153.67, 20.33]},
+    {"kind": "text", "label": "verbatim 1234567 0.5", "value": "", "enabled": true, "frame": [117.5, 474.67, 167, 20.33]},
+    {"kind": "text", "label": "string 1234567 0.5", "value": "", "enabled": true, "frame": [129.17, 497.01, 143.67, 20.33]},
+    {"kind": "text", "label": "printed 1234567.89 1234567", "value": "", "enabled": true, "frame": [90.17, 519.34, 221.67, 20.33]},
+    {"kind": "text", "label": "formatted 1,234,567.891 1,234,567", "value": "", "enabled": true, "frame": [68.67, 541.67, 264.67, 20.33]},
+    {"kind": "button", "label": "button 1.234.567 0,500000", "value": "", "enabled": true, "frame": [96.67, 564, 209, 20.33]},
+    {"kind": "toggle", "label": "toggle 1.234.567", "value": "on", "enabled": true, "frame": [0, 586.33, 402, 28]},
+    {"kind": "text", "label": "label 1.234.567", "value": "", "enabled": true, "frame": [130, 617.33, 143.83, 20.33]},
+    {"kind": "text", "label": "spoken 1.234.567,891000", "value": "", "enabled": true, "frame": [196.5, 639.66, 9, 20.33]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "fixed 1.234,50", "value": "", "enabled": true, "frame": [144.33, 73.67, 113.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 367.67, 35.67, 20.33]},
+    {"kind": "text", "label": "de_DE", "value": "", "enabled": true, "frame": [175.83, 389.83, 50.33, 20.33]},
+    {"kind": "text", "label": "places 0,50 1.234.567,9 1.234.568", "value": "", "enabled": true, "frame": [70.67, 412.17, 260.67, 20.33]},
+    {"kind": "text", "label": "double 1.234.567,891000 1,23457E+06 1,234568E+06", "value": "", "enabled": true, "frame": [49.17, 434.5, 303.67, 42.33]},
+    {"kind": "text", "label": "wide     0,50  1.234.567,9 +0,5", "value": "", "enabled": true, "frame": [87.83, 478.83, 226.33, 20.33]},
+    {"kind": "text", "label": "grouped '.2f 'd", "value": "", "enabled": true, "frame": [145.83, 501.17, 110.33, 20.33]},
+    {"kind": "text", "label": "whole 1.234.567 1.234.567 00.042", "value": "", "enabled": true, "frame": [69.5, 523.5, 263, 20.33]},
+    {"kind": "text", "label": "signed +42   42 2a", "value": "", "enabled": true, "frame": [129.67, 545.83, 142.67, 20.33]},
+    {"kind": "text", "label": "small float 2,2 1.024,5", "value": "", "enabled": true, "frame": [118.33, 568.17, 165.33, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "title 1.234.567 0,500000", "value": "", "enabled": true, "frame": [101.67, 73.67, 198.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 311.67, 35.67, 20.33]},
+    {"kind": "text", "label": "de_DE", "value": "", "enabled": true, "frame": [175.83, 333.83, 50.33, 20.33]},
+    {"kind": "text", "label": "price 1.234,50 €", "value": "", "enabled": true, "frame": [139.5, 356.17, 123, 20.33]},
+    {"kind": "text", "label": "fixed 1.234,50", "value": "", "enabled": true, "frame": [147.5, 378.5, 107, 20.33]},
+    {"kind": "text", "label": "number 1.234.567 1.234.567,891", "value": "", "enabled": true, "frame": [76.83, 400.83, 248.33, 20.33]},
+    {"kind": "text", "label": "fraction 1.234.567,89 0,5", "value": "", "enabled": true, "frame": [106.33, 423.17, 189.33, 20.33]},
+    {"kind": "text", "label": "no groups 1234567", "value": "", "enabled": true, "frame": [126.5, 445.5, 149, 20.33]},
+    {"kind": "text", "label": "percent 50 % 42 %", "value": "", "enabled": true, "frame": [127.33, 467.83, 147.33, 20.33]},
+    {"kind": "text", "label": "euro 1.234.567,89 € dollar 1.234.567,89 $", "value": "", "enabled": true, "frame": [43.33, 490.17, 315.33, 20.33]},
+    {"kind": "text", "label": "short 1,2 Mio. 1,234568E6", "value": "", "enabled": true, "frame": [101.5, 512.5, 199, 20.33]},
+    {"kind": "text", "label": "signed +1.234.567", "value": "", "enabled": true, "frame": [130.67, 534.83, 140.67, 20.33]},
+    {"kind": "text", "label": "decimal 1.234.567,891", "value": "", "enabled": true, "frame": [116.33, 557.17, 169.33, 20.33]},
+    {"kind": "text", "label": "1.234.567", "value": "", "enabled": true, "frame": [163.33, 579.5, 75.33, 20.33]},
+    {"kind": "text", "label": "1.234.567,9", "value": "", "enabled": true, "frame": [157.17, 601.83, 87.67, 20.33]},
+    {"kind": "text", "label": "own locale 1.234.567,891", "value": "", "enabled": true, "frame": [105.67, 624.17, 190.67, 20.33]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "price 1 234,50 €", "value": "", "enabled": true, "frame": [137.33, 73.67, 127, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 296, 35.67, 20.33]},
+    {"kind": "text", "label": "fr_FR", "value": "", "enabled": true, "frame": [180.67, 318.34, 40.67, 20.33]},
+    {"kind": "text", "label": "whole 1 234 567 -98 765", "value": "", "enabled": true, "frame": [108.33, 340.67, 185.33, 20.33]},
+    {"kind": "text", "label": "half 0,500000 -0,500000", "value": "", "enabled": true, "frame": [103.5, 363.01, 195, 20.33]},
+    {"kind": "text", "label": "large 1 234 567,891000", "value": "", "enabled": true, "frame": [113.33, 385.34, 175.33, 20.33]},
+    {"kind": "text", "label": "float 2,250000 1 024,500000", "value": "", "enabled": true, "frame": [89.83, 407.67, 222.33, 20.33]},
+    {"kind": "text", "label": "odd ∞ NaN", "value": "", "enabled": true, "frame": [157.67, 430.01, 86.67, 20.33]},
+    {"kind": "text", "label": "percent 1 234 567%", "value": "", "enabled": true, "frame": [126, 452.34, 150, 20.33]},
+    {"kind": "text", "label": "verbatim 1234567 0.5", "value": "", "enabled": true, "frame": [117.5, 474.67, 167, 20.33]},
+    {"kind": "text", "label": "string 1234567 0.5", "value": "", "enabled": true, "frame": [129.17, 497.01, 143.67, 20.33]},
+    {"kind": "text", "label": "printed 1234567.89 1234567", "value": "", "enabled": true, "frame": [90.17, 519.34, 221.67, 20.33]},
+    {"kind": "text", "label": "formatted 1,234,567.891 1,234,567", "value": "", "enabled": true, "frame": [68.67, 541.67, 264.67, 20.33]},
+    {"kind": "button", "label": "button 1 234 567 0,500000", "value": "", "enabled": true, "frame": [98.33, 564, 205.67, 20.33]},
+    {"kind": "toggle", "label": "toggle 1 234 567", "value": "on", "enabled": true, "frame": [0, 586.33, 402, 28]},
+    {"kind": "text", "label": "label 1 234 567", "value": "", "enabled": true, "frame": [131.67, 617.33, 140.33, 20.33]},
+    {"kind": "text", "label": "spoken 1 234 567,891000", "value": "", "enabled": true, "frame": [196.5, 639.66, 9, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "fixed 1 234,50", "value": "", "enabled": true, "frame": [145.67, 73.67, 110.67, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 367.67, 35.67, 20.33]},
+    {"kind": "text", "label": "fr_FR", "value": "", "enabled": true, "frame": [180.67, 389.83, 40.67, 20.33]},
+    {"kind": "text", "label": "places 0,50 1 234 567,9 1 234 568", "value": "", "enabled": true, "frame": [74, 412.17, 254, 20.33]},
+    {"kind": "text", "label": "double 1 234 567,891000 1,23457E+06 1,234568E+06", "value": "", "enabled": true, "frame": [50.83, 434.5, 300.33, 42.33]},
+    {"kind": "text", "label": "wide     0,50  1 234 567,9 +0,5", "value": "", "enabled": true, "frame": [89.5, 478.83, 223, 20.33]},
+    {"kind": "text", "label": "grouped '.2f 'd", "value": "", "enabled": true, "frame": [145.83, 501.17, 110.33, 20.33]},
+    {"kind": "text", "label": "whole 1 234 567 1 234 567 00 042", "value": "", "enabled": true, "frame": [73.67, 523.5, 254.67, 20.33]},
+    {"kind": "text", "label": "signed +42   42 2a", "value": "", "enabled": true, "frame": [129.67, 545.83, 142.67, 20.33]},
+    {"kind": "text", "label": "small float 2,2 1 024,5", "value": "", "enabled": true, "frame": [119.17, 568.17, 163.67, 20.33]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "title 1 234 567 0,500000", "value": "", "enabled": true, "frame": [104.33, 73.67, 193.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 311.67, 35.67, 20.33]},
+    {"kind": "text", "label": "fr_FR", "value": "", "enabled": true, "frame": [180.67, 333.83, 40.67, 20.33]},
+    {"kind": "text", "label": "price 1 234,50 €", "value": "", "enabled": true, "frame": [140.5, 356.17, 121, 20.33]},
+    {"kind": "text", "label": "fixed 1 234,50", "value": "", "enabled": true, "frame": [148.33, 378.5, 105.33, 20.33]},
+    {"kind": "text", "label": "number 1 234 567 1 234 567,891", "value": "", "enabled": true, "frame": [80.33, 400.83, 241.33, 20.33]},
+    {"kind": "text", "label": "fraction 1 234 567,89 0,5", "value": "", "enabled": true, "frame": [108, 423.17, 186, 20.33]},
+    {"kind": "text", "label": "no groups 1234567", "value": "", "enabled": true, "frame": [126.5, 445.5, 149, 20.33]},
+    {"kind": "text", "label": "percent 50 % 42 %", "value": "", "enabled": true, "frame": [127.33, 467.83, 147.33, 20.33]},
+    {"kind": "text", "label": "euro 1 234 567,89 € dollar 1 234 567,89 $US", "value": "", "enabled": true, "frame": [35.5, 490.17, 331, 20.33]},
+    {"kind": "text", "label": "short 1,2 M 1,234568E6", "value": "", "enabled": true, "frame": [110.33, 512.5, 181.33, 20.33]},
+    {"kind": "text", "label": "signed +1 234 567", "value": "", "enabled": true, "frame": [132.33, 534.83, 137.33, 20.33]},
+    {"kind": "text", "label": "decimal 1 234 567,891", "value": "", "enabled": true, "frame": [118, 557.17, 166, 20.33]},
+    {"kind": "text", "label": "1 234 567", "value": "", "enabled": true, "frame": [165.17, 579.5, 71.67, 20.33]},
+    {"kind": "text", "label": "1 234 567,9", "value": "", "enabled": true, "frame": [158.83, 601.83, 84.33, 20.33]},
+    {"kind": "text", "label": "own locale 1 234 567,891", "value": "", "enabled": true, "frame": [107.5, 624.17, 187, 20.33]}
+   ]
+  },
+  {
+   "step": 9,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "price €1,234.50", "value": "", "enabled": true, "frame": [138.33, 73.67, 125.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 296, 35.67, 20.33]},
+    {"kind": "text", "label": "en_IN", "value": "", "enabled": true, "frame": [178.67, 318.34, 44.67, 20.33]},
+    {"kind": "text", "label": "whole 12,34,567 -98,765", "value": "", "enabled": true, "frame": [105.83, 340.67, 190.33, 20.33]},
+    {"kind": "text", "label": "half 0.500000 -0.500000", "value": "", "enabled": true, "frame": [103.5, 363.01, 195, 20.33]},
+    {"kind": "text", "label": "large 12,34,567.891000", "value": "", "enabled": true, "frame": [111.67, 385.34, 178.67, 20.33]},
+    {"kind": "text", "label": "float 2.250000 1,024.500000", "value": "", "enabled": true, "frame": [89, 407.67, 224, 20.33]},
+    {"kind": "text", "label": "odd ∞ NaN", "value": "", "enabled": true, "frame": [157.67, 430.01, 86.67, 20.33]},
+    {"kind": "text", "label": "percent 12,34,567%", "value": "", "enabled": true, "frame": [124.17, 452.34, 153.67, 20.33]},
+    {"kind": "text", "label": "verbatim 1234567 0.5", "value": "", "enabled": true, "frame": [117.5, 474.67, 167, 20.33]},
+    {"kind": "text", "label": "string 1234567 0.5", "value": "", "enabled": true, "frame": [129.17, 497.01, 143.67, 20.33]},
+    {"kind": "text", "label": "printed 1234567.89 1234567", "value": "", "enabled": true, "frame": [90.17, 519.34, 221.67, 20.33]},
+    {"kind": "text", "label": "formatted 1,234,567.891 1,234,567", "value": "", "enabled": true, "frame": [68.67, 541.67, 264.67, 20.33]},
+    {"kind": "button", "label": "button 12,34,567 0.500000", "value": "", "enabled": true, "frame": [96.67, 564, 209, 20.33]},
+    {"kind": "toggle", "label": "toggle 12,34,567", "value": "on", "enabled": true, "frame": [0, 586.33, 402, 28]},
+    {"kind": "text", "label": "label 12,34,567", "value": "", "enabled": true, "frame": [130, 617.33, 143.83, 20.33]},
+    {"kind": "text", "label": "spoken 12,34,567.891000", "value": "", "enabled": true, "frame": [196.5, 639.66, 9, 20.33]}
+   ]
+  },
+  {
+   "step": 10,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "fixed 1,234.50", "value": "", "enabled": true, "frame": [144.33, 73.67, 113.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 367.67, 35.67, 20.33]},
+    {"kind": "text", "label": "en_IN", "value": "", "enabled": true, "frame": [178.67, 389.83, 44.67, 20.33]},
+    {"kind": "text", "label": "places 0.50 12,34,567.9 12,34,568", "value": "", "enabled": true, "frame": [70.67, 412.17, 260.67, 20.33]},
+    {"kind": "text", "label": "double 12,34,567.891000 1.23457E+06 1.234568E+06", "value": "", "enabled": true, "frame": [49.17, 434.5, 303.67, 42.33]},
+    {"kind": "text", "label": "wide     0.50  12,34,567.9 +0.5", "value": "", "enabled": true, "frame": [87.83, 478.83, 226.33, 20.33]},
+    {"kind": "text", "label": "grouped '.2f 'd", "value": "", "enabled": true, "frame": [145.83, 501.17, 110.33, 20.33]},
+    {"kind": "text", "label": "whole 12,34,567 12,34,567 00,042", "value": "", "enabled": true, "frame": [69.5, 523.5, 263, 20.33]},
+    {"kind": "text", "label": "signed +42   42 2a", "value": "", "enabled": true, "frame": [129.67, 545.83, 142.67, 20.33]},
+    {"kind": "text", "label": "small float 2.2 1,024.5", "value": "", "enabled": true, "frame": [118.33, 568.17, 165.33, 20.33]}
+   ]
+  },
+  {
+   "step": 11,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "title 12,34,567 0.500000", "value": "", "enabled": true, "frame": [101.67, 73.67, 198.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 311.67, 35.67, 20.33]},
+    {"kind": "text", "label": "en_IN", "value": "", "enabled": true, "frame": [178.67, 333.83, 44.67, 20.33]},
+    {"kind": "text", "label": "price €1,234.50", "value": "", "enabled": true, "frame": [141.67, 356.17, 118.67, 20.33]},
+    {"kind": "text", "label": "fixed 1,234.50", "value": "", "enabled": true, "frame": [147.5, 378.5, 107, 20.33]},
+    {"kind": "text", "label": "number 12,34,567 12,34,567.891", "value": "", "enabled": true, "frame": [76.83, 400.83, 248.33, 20.33]},
+    {"kind": "text", "label": "fraction 12,34,567.89 0.5", "value": "", "enabled": true, "frame": [106.33, 423.17, 189.33, 20.33]},
+    {"kind": "text", "label": "no groups 1234567", "value": "", "enabled": true, "frame": [126.5, 445.5, 149, 20.33]},
+    {"kind": "text", "label": "percent 50% 42%", "value": "", "enabled": true, "frame": [131.67, 467.83, 138.67, 20.33]},
+    {"kind": "text", "label": "euro €12,34,567.89 dollar $12,34,567.89", "value": "", "enabled": true, "frame": [47.67, 490.17, 306.67, 20.33]},
+    {"kind": "text", "label": "short 12L 1.234568E6", "value": "", "enabled": true, "frame": [117, 512.5, 168, 20.33]},
+    {"kind": "text", "label": "signed +12,34,567", "value": "", "enabled": true, "frame": [130.67, 534.83, 140.67, 20.33]},
+    {"kind": "text", "label": "decimal 12,34,567.891", "value": "", "enabled": true, "frame": [116.33, 557.17, 169.33, 20.33]},
+    {"kind": "text", "label": "12,34,567", "value": "", "enabled": true, "frame": [163.33, 579.5, 75.33, 20.33]},
+    {"kind": "text", "label": "12,34,567.9", "value": "", "enabled": true, "frame": [157.17, 601.83, 87.67, 20.33]},
+    {"kind": "text", "label": "own locale 12,34,567.891", "value": "", "enabled": true, "frame": [105.67, 624.17, 190.67, 20.33]}
+   ]
+  },
+  {
+   "step": 12,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "price EUR 1'234.50", "value": "", "enabled": true, "frame": [124.67, 73.67, 152.33, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 296, 35.67, 20.33]},
+    {"kind": "text", "label": "de_CH", "value": "", "enabled": true, "frame": [175.17, 318.34, 51.67, 20.33]},
+    {"kind": "text", "label": "whole 1'234'567 -98'765", "value": "", "enabled": true, "frame": [104.67, 340.67, 192.67, 20.33]},
+    {"kind": "text", "label": "half 0.500000 -0.500000", "value": "", "enabled": true, "frame": [103.5, 363.01, 195, 20.33]},
+    {"kind": "text", "label": "large 1'234'567.891000", "value": "", "enabled": true, "frame": [110.83, 385.34, 180.33, 20.33]},
+    {"kind": "text", "label": "float 2.250000 1'024.500000", "value": "", "enabled": true, "frame": [88.83, 407.67, 224.33, 20.33]},
+    {"kind": "text", "label": "odd ∞ NaN", "value": "", "enabled": true, "frame": [157.67, 430.01, 86.67, 20.33]},
+    {"kind": "text", "label": "percent 1'234'567%", "value": "", "enabled": true, "frame": [123.5, 452.34, 155, 20.33]},
+    {"kind": "text", "label": "verbatim 1234567 0.5", "value": "", "enabled": true, "frame": [117.5, 474.67, 167, 20.33]},
+    {"kind": "text", "label": "string 1234567 0.5", "value": "", "enabled": true, "frame": [129.17, 497.01, 143.67, 20.33]},
+    {"kind": "text", "label": "printed 1234567.89 1234567", "value": "", "enabled": true, "frame": [90.17, 519.34, 221.67, 20.33]},
+    {"kind": "text", "label": "formatted 1,234,567.891 1,234,567", "value": "", "enabled": true, "frame": [68.67, 541.67, 264.67, 20.33]},
+    {"kind": "button", "label": "button 1'234'567 0.500000", "value": "", "enabled": true, "frame": [95.67, 564, 210.67, 20.33]},
+    {"kind": "toggle", "label": "toggle 1'234'567", "value": "on", "enabled": true, "frame": [0, 586.33, 402, 28]},
+    {"kind": "text", "label": "label 1'234'567", "value": "", "enabled": true, "frame": [129.33, 617.33, 145.17, 20.33]},
+    {"kind": "text", "label": "spoken 1'234'567.891000", "value": "", "enabled": true, "frame": [196.5, 639.66, 9, 20.33]}
+   ]
+  },
+  {
+   "step": 13,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "fixed 1'234.50", "value": "", "enabled": true, "frame": [144, 73.67, 113.67, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 367.67, 35.67, 20.33]},
+    {"kind": "text", "label": "de_CH", "value": "", "enabled": true, "frame": [175.17, 389.83, 51.67, 20.33]},
+    {"kind": "text", "label": "places 0.50 1'234'567.9 1'234'568", "value": "", "enabled": true, "frame": [69.17, 412.17, 263.67, 20.33]},
+    {"kind": "text", "label": "double 1'234'567.891000 1.23457E+06 1.234568E+06", "value": "", "enabled": true, "frame": [48.33, 434.5, 305.33, 42.33]},
+    {"kind": "text", "label": "wide     0.50  1'234'567.9 +0.5", "value": "", "enabled": true, "frame": [87, 478.83, 228, 20.33]},
+    {"kind": "text", "label": "grouped '.2f 'd", "value": "", "enabled": true, "frame": [145.83, 501.17, 110.33, 20.33]},
+    {"kind": "text", "label": "whole 1'234'567 1'234'567 00'042", "value": "", "enabled": true, "frame": [67.67, 523.5, 266.67, 20.33]},
+    {"kind": "text", "label": "signed +42   42 2a", "value": "", "enabled": true, "frame": [129.67, 545.83, 142.67, 20.33]},
+    {"kind": "text", "label": "small float 2.2 1'024.5", "value": "", "enabled": true, "frame": [118.17, 568.17, 165.67, 20.33]}
+   ]
+  },
+  {
+   "step": 14,
+   "command": ["tap", "Next"],
+   "printed": [],
+   "nodes": [
+    {"kind": "title", "label": "title 1'234'567 0.500000", "value": "", "enabled": true, "frame": [101, 73.67, 199.67, 20.67]},
+    {"kind": "button", "label": "Next", "value": "", "enabled": true, "frame": [183.33, 311.67, 35.67, 20.33]},
+    {"kind": "text", "label": "de_CH", "value": "", "enabled": true, "frame": [175.17, 333.83, 51.67, 20.33]},
+    {"kind": "text", "label": "price EUR 1'234.50", "value": "", "enabled": true, "frame": [128.17, 356.17, 145.67, 20.33]},
+    {"kind": "text", "label": "fixed 1'234.50", "value": "", "enabled": true, "frame": [147.17, 378.5, 107.67, 20.33]},
+    {"kind": "text", "label": "number 1'234'567 1'234'567.891", "value": "", "enabled": true, "frame": [75.33, 400.83, 251.33, 20.33]},
+    {"kind": "text", "label": "fraction 1'234'567.89 0.5", "value": "", "enabled": true, "frame": [105.5, 423.17, 191, 20.33]},
+    {"kind": "text", "label": "no groups 1234567", "value": "", "enabled": true, "frame": [126.5, 445.5, 149, 20.33]},
+    {"kind": "text", "label": "percent 50% 42%", "value": "", "enabled": true, "frame": [131.67, 467.83, 138.67, 20.33]},
+    {"kind": "text", "label": "euro EUR 1'234'567.89 dollar $ 1'234'567.89", "value": "", "enabled": true, "frame": [30.67, 490.17, 340.67, 20.33]},
+    {"kind": "text", "label": "short 1.2 Mio. 1.234568E6", "value": "", "enabled": true, "frame": [101.5, 512.5, 199, 20.33]},
+    {"kind": "text", "label": "signed +1'234'567", "value": "", "enabled": true, "frame": [129.83, 534.83, 142.33, 20.33]},
+    {"kind": "text", "label": "decimal 1'234'567.891", "value": "", "enabled": true, "frame": [115.5, 557.17, 171, 20.33]},
+    {"kind": "text", "label": "1'234'567", "value": "", "enabled": true, "frame": [162.67, 579.5, 76.67, 20.33]},
+    {"kind": "text", "label": "1'234'567.9", "value": "", "enabled": true, "frame": [156.33, 601.83, 89.33, 20.33]},
+    {"kind": "text", "label": "own locale 1'234'567.891", "value": "", "enabled": true, "frame": [105, 624.17, 192, 20.33]}
+   ]
+  }
+ ]
+}
