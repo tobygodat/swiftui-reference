@@ -1,0 +1,112 @@
+{
+ "case": "AlertViews",
+ "scenario": "main",
+ "sourceSha256": "4bcf7457f82b40fd6795cee33a10826bf0e631e903601f326597559f6755b454",
+ "stepsSha256": "94751d04f7ee7c286c5a572c835d06198ffa9c25a433c9427ecbd87e8eff70ae",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T19:43:35Z", "seconds": 52.2, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52360769732", "commit": "a9ce1ed947f9106dd63909a3bf2d466ee17483a4", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Stack", "value": "", "enabled": true, "frame": [179.67, 380.33, 43, 20.33]},
+    {"kind": "button", "label": "Pair", "value": "", "enabled": true, "frame": [186.67, 420.67, 29, 20.33]},
+    {"kind": "button", "label": "Picture", "value": "", "enabled": true, "frame": [174, 461, 54, 20.33]},
+    {"kind": "button", "label": "Joined", "value": "", "enabled": true, "frame": [175.67, 501.33, 51, 20.33]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["tap", "Stack"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Error", "value": "", "enabled": true, "frame": [71, 397, 260, 20.33]},
+    {"kind": "text", "label": "First", "value": "", "enabled": true, "frame": [71, 424.67, 260, 18]},
+    {"kind": "button", "label": "OK", "value": "", "enabled": true, "frame": [57, 463, 288, 48]}
+   ]
+  },
+  {
+   "step": 2,
+   "command": ["tap", "OK"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Stack", "value": "", "enabled": true, "frame": [179.67, 380.33, 43, 20.33]},
+    {"kind": "button", "label": "Pair", "value": "", "enabled": true, "frame": [186.67, 420.67, 29, 20.33]},
+    {"kind": "button", "label": "Picture", "value": "", "enabled": true, "frame": [174, 461, 54, 20.33]},
+    {"kind": "button", "label": "Joined", "value": "", "enabled": true, "frame": [175.67, 501.33, 51, 20.33]}
+   ]
+  },
+  {
+   "step": 3,
+   "command": ["tap", "Pair"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Error", "value": "", "enabled": true, "frame": [71, 397, 260, 20.33]},
+    {"kind": "text", "label": "First", "value": "", "enabled": true, "frame": [71, 424.67, 260, 18]},
+    {"kind": "button", "label": "OK", "value": "", "enabled": true, "frame": [57, 463, 288, 48]}
+   ]
+  },
+  {
+   "step": 4,
+   "command": ["tap", "OK"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Stack", "value": "", "enabled": true, "frame": [179.67, 380.33, 43, 20.33]},
+    {"kind": "button", "label": "Pair", "value": "", "enabled": true, "frame": [186.67, 420.67, 29, 20.33]},
+    {"kind": "button", "label": "Picture", "value": "", "enabled": true, "frame": [174, 461, 54, 20.33]},
+    {"kind": "button", "label": "Joined", "value": "", "enabled": true, "frame": [175.67, 501.33, 51, 20.33]}
+   ]
+  },
+  {
+   "step": 5,
+   "command": ["tap", "Picture"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Error", "value": "", "enabled": true, "frame": [71, 397, 260, 20.33]},
+    {"kind": "text", "label": "First", "value": "", "enabled": true, "frame": [71, 424.67, 260, 18]},
+    {"kind": "button", "label": "OK", "value": "", "enabled": true, "frame": [57, 463, 288, 48]}
+   ]
+  },
+  {
+   "step": 6,
+   "command": ["tap", "OK"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Stack", "value": "", "enabled": true, "frame": [179.67, 380.33, 43, 20.33]},
+    {"kind": "button", "label": "Pair", "value": "", "enabled": true, "frame": [186.67, 420.67, 29, 20.33]},
+    {"kind": "button", "label": "Picture", "value": "", "enabled": true, "frame": [174, 461, 54, 20.33]},
+    {"kind": "button", "label": "Joined", "value": "", "enabled": true, "frame": [175.67, 501.33, 51, 20.33]}
+   ]
+  },
+  {
+   "step": 7,
+   "command": ["tap", "Joined"],
+   "printed": [],
+   "nodes": [
+    {"kind": "text", "label": "Error", "value": "", "enabled": true, "frame": [71, 387, 260, 20.33]},
+    {"kind": "text", "label": "First Second", "value": "", "enabled": true, "frame": [71, 414.67, 260, 38]},
+    {"kind": "button", "label": "OK", "value": "", "enabled": true, "frame": [57, 473, 288, 48]}
+   ]
+  },
+  {
+   "step": 8,
+   "command": ["tap", "OK"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Stack", "value": "", "enabled": true, "frame": [179.67, 380.33, 43, 20.33]},
+    {"kind": "button", "label": "Pair", "value": "", "enabled": true, "frame": [186.67, 420.67, 29, 20.33]},
+    {"kind": "button", "label": "Picture", "value": "", "enabled": true, "frame": [174, 461, 54, 20.33]},
+    {"kind": "button", "label": "Joined", "value": "", "enabled": true, "frame": [175.67, 501.33, 51, 20.33]}
+   ]
+  }
+ ]
+}
