@@ -121,6 +121,6 @@ jobs:
         if: always() && steps.numbers.outcome == 'success'
         with:
           name: scores-${{ strategy.job-index }}
-          path: scores/scores.json
+          path: scores/*.json
           if-no-files-found: error
           retention-days: 14
