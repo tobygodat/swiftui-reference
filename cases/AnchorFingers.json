@@ -1,0 +1,61 @@
+{
+  "bottom": [
+    ["tap", "Say moved"],
+    ["drag", "Area", "0 300"],
+    ["tap", "Say moved"],
+    ["tap", "More"],
+    ["tap", "Say grown"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["tap", "Say moved"],
+    ["tap", "More"],
+    ["tap", "Say grown"]
+  ],
+  "center": [
+    ["tap", "Center"],
+    ["tap", "Say moved"],
+    ["drag", "Area", "0 300"],
+    ["tap", "Say moved"],
+    ["tap", "More"],
+    ["tap", "Say grown"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["tap", "Say moved"],
+    ["tap", "More"],
+    ["tap", "Say grown"]
+  ],
+  "sizes": [
+    ["tap", "Sizes"],
+    ["tap", "Say moved"],
+    ["drag", "Area", "0 -150"],
+    ["tap", "Say moved"],
+    ["tap", "More"],
+    ["tap", "Say grown"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["drag", "Area", "0 -300"],
+    ["tap", "Say moved"],
+    ["tap", "More"],
+    ["tap", "Say grown"]
+  ],
+  "row": [
+    ["tap", "Say moved"],
+    ["tap", "Row"],
+    ["tap", "Say grown"],
+    ["tap", "More"],
+    ["tap", "Say grown"],
+    ["tap", "More"],
+    ["tap", "Say grown"]
+  ]
+}
