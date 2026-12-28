@@ -1,0 +1,21 @@
+{
+  "main": [
+    ["ink", "Large in caption"],
+    ["ink", "Bare in title"],
+    ["ink", "Own and preferred"],
+    ["tap", "Next"],
+    ["color", "Symbol automatic", "0 0"],
+    ["color", "Square automatic", "0 0"],
+    ["color", "Symbol original", "0 0"],
+    ["color", "Square original", "0 0"],
+    ["color", "Symbol template", "0 0"],
+    ["color", "Square template", "0 0"],
+    ["tap", "Next"],
+    ["color", "Symbol automatic", "0 0"],
+    ["color", "Square automatic", "0 0"],
+    ["color", "Symbol original", "0 0"],
+    ["color", "Square original", "0 0"],
+    ["color", "Symbol template", "0 0"],
+    ["color", "Square template", "0 0"]
+  ]
+}

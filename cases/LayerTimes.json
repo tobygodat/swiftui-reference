@@ -1,0 +1,19 @@
+{
+  "layers": [
+    ["tap", "Nothing"],
+    ["eventually", "Ended nothing", "3000"],
+    ["tap", "Own layer"],
+    ["eventually", "Ended own layer", "3000"],
+    ["tap", "Sublayer"],
+    ["eventually", "Ended sublayer", "3000"],
+    ["tap", "Nested"]
+  ],
+  "links": [
+    ["tap", "Links"],
+    ["eventually", "Ended default", "3000"],
+    ["tap", "Thirty"],
+    ["eventually", "Ended thirty", "3000"],
+    ["tap", "Range"],
+    ["eventually", "Ended range", "3000"]
+  ]
+}

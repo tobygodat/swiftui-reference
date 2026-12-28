@@ -1,0 +1,17 @@
+{
+  "direct": [
+    ["touch", "Direct"],
+    ["touch", "First"]
+  ],
+  "held-touch": [
+    ["touch", "Held"]
+  ],
+  "held": [
+    ["press", "Held", "1"],
+    ["touch", "Second"]
+  ],
+  "box": [
+    ["press", "Box", "1"],
+    ["touch", "Copy"]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "sheet": [
+    ["tap", "Sheet"],
+    ["tap", "Close"]
+  ],
+  "inline": [
+    ["tap", "Inline"],
+    ["tap", "Inline"]
+  ]
+}

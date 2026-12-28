@@ -1,0 +1,11 @@
+{
+  "plain": [
+    ["pull", "Plain", "40 20 60"]
+  ],
+  "scaled": [
+    ["pull", "Scaled", "40 20 60"]
+  ],
+  "tapped": [
+    ["touch", "Tapped", "30 -10"]
+  ]
+}

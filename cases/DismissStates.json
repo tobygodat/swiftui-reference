@@ -1,0 +1,14 @@
+{
+  "sheet": [
+    ["tap", "Present"],
+    ["touch", "Leave sheet"]
+  ],
+  "cover": [
+    ["tap", "Cover"],
+    ["touch", "Leave cover"]
+  ],
+  "push": [
+    ["tap", "Push"],
+    ["touch", "Leave pushed"]
+  ]
+}

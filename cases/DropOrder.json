@@ -1,0 +1,24 @@
+{
+  "moves": [
+    ["drag", "Provider", "0 145 1"]
+  ],
+  "over": [
+    ["drag", "Provider", "0 145 1"],
+    ["drag", "Provider", "0 335 1"]
+  ],
+  "refuses": [
+    ["drag", "Provider", "0 240 1"]
+  ],
+  "forbids": [
+    ["drag", "Provider", "0 335 1"]
+  ],
+  "takes": [
+    ["drag", "Typed", "0 355 1"]
+  ],
+  "typed-to-delegate": [
+    ["drag", "Typed", "20 70 1"]
+  ],
+  "nowhere": [
+    ["drag", "Provider", "0 -200 1"]
+  ]
+}
