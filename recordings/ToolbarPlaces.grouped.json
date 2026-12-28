@@ -1,0 +1,52 @@
+{
+ "case": "ToolbarPlaces",
+ "scenario": "grouped",
+ "sourceSha256": "442bb37159d64a26e13bb045409e466dcb2aef14c6247afd587579cdd03a4f9c",
+ "stepsSha256": "c30adeb31ff62630067b215599e14d07c13cedcfe982627317557199b5f55b74",
+ "xcode": "27.3 (27C47)",
+ "sdk": "iphonesimulator27.3",
+ "swift": "6.4.4",
+ "runtime": "iOS 27.2 (24B8117)",
+ "device": "iPhone 17 Pro",
+ "swiftMode": 6,
+ "swift6Errors": [],
+ "window": [402, 874],
+ "scale": 3,
+ "volatile": {"recordedAt": "2026-12-28T06:00:34Z", "seconds": 13.0, "run": "https://github.com/tobygodat/swiftui-reference/actions/runs/52230712687", "commit": "c3e708dafeb54734fa625c04b686d9b84b460317", "image": "20261216.0451.1"},
+ "steps": [
+  {
+   "step": 0,
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Lead", "value": "", "enabled": true, "frame": [20, 66, 52, 36]},
+    {"kind": "button", "label": "Nav", "value": "", "enabled": true, "frame": [88, 66, 44.33, 36]},
+    {"kind": "button", "label": "Trail", "value": "", "enabled": true, "frame": [280.67, 66, 47.33, 36]},
+    {"kind": "button", "label": "More", "value": "", "enabled": true, "frame": [344, 66, 38, 36]},
+    {"kind": "title", "label": "Places", "value": "", "enabled": true, "frame": [16, 119.67, 105.33, 40.67]},
+    {"kind": "text", "label": "Log none, Named", "value": "", "enabled": true, "frame": [133.83, 435.83, 134.33, 20.33]},
+    {"kind": "button", "label": "Hide tabs", "value": "", "enabled": true, "frame": [164.67, 458.33, 73, 20.33]},
+    {"kind": "button", "label": "Titled", "value": "", "enabled": true, "frame": [179.67, 480.67, 43, 20.33]},
+    {"kind": "button", "label": "Grouped", "value": "", "enabled": true, "frame": [167.67, 503, 66.67, 20]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Last", "value": "", "enabled": true, "frame": [197, 795, 94, 54]}
+   ]
+  },
+  {
+   "step": 1,
+   "command": ["touch", "Grouped"],
+   "printed": [],
+   "nodes": [
+    {"kind": "button", "label": "Back", "value": "Places", "enabled": true, "frame": [16, 62, 44, 44]},
+    {"kind": "button", "label": "G1", "value": "", "enabled": true, "frame": [227.33, 66, 34, 36]},
+    {"kind": "button", "label": "G2", "value": "", "enabled": true, "frame": [278.33, 66, 36.67, 36]},
+    {"kind": "button", "label": "G3", "value": "", "enabled": true, "frame": [335, 66, 47, 36]},
+    {"kind": "title", "label": "Groups", "value": "", "enabled": true, "frame": [16, 119.67, 115.67, 40.67]},
+    {"kind": "text", "label": "Grouped body", "value": "", "enabled": true, "frame": [146.33, 467.83, 109.33, 20.33]},
+    {"kind": "button", "label": "B1", "value": "", "enabled": true, "frame": [33, 804, 41, 36]},
+    {"kind": "button", "label": "First", "value": "selected", "enabled": true, "frame": [111, 795, 94, 54]},
+    {"kind": "button", "label": "Last", "value": "", "enabled": true, "frame": [197, 795, 94, 54]},
+    {"kind": "button", "label": "B2", "value": "", "enabled": true, "frame": [325.67, 804, 43.33, 36]}
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "main": [
+    ["color", "mono", "0 0"],
+    ["color", "layers", "0 0"],
+    ["color", "palette", "0 0"],
+    ["color", "multi", "0 0"],
+    ["color", "original", "0 0"],
+    ["color", "template", "0 0"],
+    ["tap", "Next"],
+    ["color", "mono", "0 0"],
+    ["color", "layers", "0 0"],
+    ["color", "palette", "0 0"],
+    ["color", "multi", "0 0"],
+    ["tap", "Next"],
+    ["color", "mono", "0 0"],
+    ["color", "layers", "0 0"],
+    ["color", "palette", "0 0"],
+    ["color", "multi", "0 0"],
+    ["tap", "Next"],
+    ["color", "mono", "0 0"],
+    ["color", "layers", "0 0"],
+    ["color", "palette", "0 0"],
+    ["color", "multi", "0 0"]
+  ]
+}
