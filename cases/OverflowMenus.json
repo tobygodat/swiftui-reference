@@ -1,0 +1,16 @@
+{
+  "main": [
+    ["tap", "Next"],
+    ["tap", "Next"],
+    ["tap", "Next"]
+  ],
+  "menu": [
+    ["touch", "More"],
+    ["touch", "Show totals"]
+  ],
+  "secondary": [
+    ["tap", "Next"],
+    ["touch", "More"],
+    ["touch", "Sort"]
+  ]
+}
